@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T11:47",
+ "stand": "2026-12-01T15:46",
  "meldungen": [
   {
    "id": "fehlt-stegemann-vfb-1611",
@@ -268,6 +268,30 @@
    ],
    "quelle_live": true,
    "kurz": "Reimann nicht im Kader"
+  },
+  {
+   "id": "kaestner-0112",
+   "zeit": "2026-12-01T01:00",
+   "spielerin": "Florian Kästner",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Trainer",
+   "tags": [
+    "TOP",
+    "UPDATE"
+   ],
+   "headline": "Kästner wird neuer Mainz-Trainer",
+   "text": [
+    "Mainz 05 hat Florian Kästner als neuen Cheftrainer der Frauen vorgestellt. Der 27-Jährige kommt mit sofortiger Wirkung vom Zweitligisten Carl Zeiss Jena, den er 2023 übernommen und ein Jahr später in die Bundesliga geführt hatte.",
+    "Die Co-Trainer Marcel Kostadinov und Sho Chikaraishi, die das Team seit der Trennung von Takashi Yamashita am 17. November interimsweise betreut hatten, bleiben an seiner Seite. Kästner leitet am Dienstagnachmittag erstmals das Training."
+   ],
+   "kickbase": "Ein neuer Trainer kann die Startelf verändern. Wir beobachten im Training und beim nächsten Spiel, ob Kästner die Aufstellung umbaut.",
+   "quellen": [
+    {
+     "name": "1. FSV Mainz 05",
+     "url": "https://www.mainz05.de/news/florian-kaestner-wird-neuer-trainer-der-frauen"
+    }
+   ]
   },
   {
    "id": "lichtfus-2711",
