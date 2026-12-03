@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T18:45",
+ "stand": "2026-12-03T15:45",
  "meldungen": [
   {
    "id": "fehlt-stegemann-vfb-1611",
@@ -5402,72 +5402,6 @@
     "autor": "Bayer 04",
     "lizenz": "mit Genehmigung: Bayer 04 Leverkusen",
     "url": "https://www.bayer04.de/de-de/team/frauen/frauen"
-   }
-  },
-  {
-   "id": "amani-1811",
-   "pid": "00016",
-   "zeit": "2026-11-18T15:31",
-   "spielerin": "Bernadette Amani",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "SPERRE",
-    "EUROPAPOKAL"
-   ],
-   "headline": "Amani fehlt gegen Austria Wien gelbgesperrt",
-   "kurz": "Amani fehlt in Wien gelbgesperrt",
-   "text": [
-    "Bernadette Amani fehlt dem FC Bayern am Donnerstag (18:45 Uhr) im Champions-League-Spiel bei Austria Wien wegen einer Gelbsperre. Das berichtet Sky Sport Austria vor dem Spiel.",
-    "Weiterhin fehlen Vanessa Gilles und Kassandra Potsi verletzt. Amani hatte zuletzt beim 4:1 in Wolfsburg zweimal getroffen."
-   ],
-   "kickbase": "Die Sperre gilt für das Champions-League-Spiel, über eine Liga-Sperre ist nichts gemeldet. Für den nächsten Bundesliga-Spieltag ist Amani damit nach aktuellem Stand nicht betroffen.",
-   "status": "fit",
-   "quellen": [
-    {
-     "name": "Sky Sport Austria",
-     "url": "https://www.skysportaustria.at/starke-bayern-frauen-bei-der-wiener-austria-gefordert/"
-    }
-   ],
-   "foto": "fotos/fcb-bernadette-amani.webp",
-   "foto_credit": {
-    "autor": "WOSOINSIDER",
-    "lizenz": "Platzhalter (kein Vereinsfoto)",
-    "url": "https://fcbayern.com/frauen/de/teams/1.-mannschaft"
-   }
-  },
-  {
-   "id": "hsv-comeback-1811",
-   "pid": "00175",
-   "zeit": "2026-11-18",
-   "spielerin": "Andrea Švíbková",
-   "verein": "Hamburger SV",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "VERLETZUNG",
-    "VORBERICHT"
-   ],
-   "headline": "HSV: fünf Spielerinnen weiter im Aufbautraining",
-   "kurz": "HSV: fünf weiter im Aufbautraining",
-   "status": "verletzt",
-   "text": [
-    "Vor dem Auswärtsspiel bei Eintracht Frankfurt am Samstag um 12 Uhr trainierten beim HSV Andrea Švíbková, Melina Krüger, Victoria Schulz, Sophie Hillebrand und Lotta Wrede weiter individuell an ihren Comebacks. Der Verein nennt keine Rückkehrtermine.",
-    "Švíbková, Krüger und Schulz stehen schon länger wegen Verletzungen auf der Ausfallliste. Bei Hillebrand und Wrede nennt der HSV keinen Grund. Der Rest des Kaders trainierte laut Verein in voller Gruppenstärke."
-   ],
-   "kickbase": "Alle fünf gelten für Frankfurt nicht als Option. Nach dem Spiel folgt die dreiwöchige Länderspielpause, danach sind Fortschritte bei den Rückkehrerinnen ein Thema für die Aufstellung.",
-   "quellen": [
-    {
-     "name": "Hamburger SV",
-     "url": "https://www.hsv.de/news/gegen-wind-und-wetter-hsv-frauen-bereit-fuer-frankfurt"
-    }
-   ],
-   "foto": "fotos/hsv-17-svibkova.webp",
-   "foto_credit": {
-    "autor": "HSV",
-    "lizenz": "mit Genehmigung des Hamburger SV",
-    "url": "Pressepaket Hamburger SV, Freigabe per Mail 10/2026"
    }
   }
  ]
