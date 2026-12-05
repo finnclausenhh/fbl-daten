@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-05T12:45",
+ "stand": "2026-12-05T19:44",
  "meldungen": [
+  {
+   "id": "redzepi-0512",
+   "pid": "00347",
+   "zeit": "2026-12-05T18:16",
+   "spielerin": "Dafina Redzepi",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Redzepi und Hechler spielen im Test wieder",
+   "kurz": "Redzepi und Hechler wieder im Test dabei",
+   "text": [
+    "Dafina Redzepi stand im Testspiel des VfB bei Eintracht Frankfurt (2:1) in der Startformation und hatte nach 14 Minuten die erste gute Chance. Elf Tage zuvor war bekannt geworden, dass sie wegen eines Nasenbeinbruchs und einer leichten Gehirnerschütterung ein bis zwei Wochen fehlt.",
+    "Auch Janina Hechler, zuletzt wegen Krankheit raus, steht im Aufgebot des Tests, ebenso Tamar Dongus nach ihrer Nasenverletzung. Chantal Hagel erzielte das 2:0 (65.)."
+   ],
+   "kickbase": "Redzepi ist zum Ligaspiel gegen RB Leipzig am 13. Dezember voraussichtlich wieder eine Option und führt beim VfB die Ecken an. Ein Testspiel ist kein Beleg für Startelf-Fitness, die Ausfälle gelten aber als erledigt.",
+   "quellen": [
+    {
+     "name": "Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/testspielniederlage-gegen-stuttgart-180832"
+    }
+   ],
+   "foto": "fotos/vfb-dafina-redzepi.webp",
+   "foto_credit": {
+    "autor": "VfB Stuttgart",
+    "lizenz": "mit Genehmigung: VfB Stuttgart",
+    "url": "https://www.vfb.de/de/1893/frauen/frauen/kader/saisonen/2026-2027/kader/?data=&mobile="
+   }
+  },
   {
    "id": "fehlt-stegemann-vfb-1611",
    "pid": "00339",
