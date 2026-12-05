@@ -1,42 +1,85 @@
 {
- "md": 11,
- "erstellt": "2026-11-17T08:34",
- "erst": "2026-11-20T18:30",
- "schluss": "2026-11-20T17:00",
+ "md": 12,
+ "erstellt": "2026-12-05T18:33",
+ "erst": "2026-12-11T18:30",
+ "schluss": "2026-12-11T17:00",
  "hinweis": "Fragen festgeschrieben von tools/spielt_sie.py, ändern sich bis zur Wertung nicht.",
  "fragen": [
   {
-   "id": "weste-md11",
-   "typ": "weste",
-   "art": "WEISSE WESTE",
-   "partie": "12306319",
-   "k": "B04",
+   "id": "mvp-md12",
+   "typ": "mvp",
+   "art": "MVP",
+   "partie": "12306358",
+   "k": "FCB",
    "multi": true,
    "einsehbar": false,
-   "frage": "Welche Torhüterin bleibt ohne Gegentor?",
-   "warum": "Borggräfe: Union trifft 1,5-mal pro Spiel · Johannes: Leipzig trifft 1,6-mal pro Spiel · Romero: Mainz trifft 0,6-mal pro Spiel. Spiele ohne Gegentor bringen Torhüterin und Abwehr Kickbase-Punkte.",
-   "prognose": "Borggräfe: Leverkusen hat 14 Gegentore in 10 Spielen.",
+   "frage": "Wer wird MVP des 12. Spieltags?",
+   "warum": "Die vier besten Notenschnitte* der Saison unter allen, die laut Prognose spielen, höchstens eine je Verein. MVP ist, wer am Spieltag die beste Note* holt. *Note von API-Football, keine Kickbase-Punkte.",
+   "prognose": "Bühl: bester Schnitt der vier (8,3*), Nürnberg hat 25 Gegentore in 11 Spielen.",
    "optionen": [
+    {
+     "id": "00023",
+     "n": "Bühl",
+     "sid": "00023",
+     "k": "FCB",
+     "info": "Ø 8,3* · gegen Nürnberg"
+    },
     {
      "id": "00238",
      "n": "Borggräfe",
      "sid": "00238",
      "k": "B04",
-     "info": "in Berlin"
+     "info": "Ø 7,5* · gegen Köln"
+    },
+    {
+     "id": "00213",
+     "n": "Herzog",
+     "sid": "00213",
+     "k": "RBL",
+     "info": "Ø 7,1* · in Stuttgart"
+    },
+    {
+     "id": "00030",
+     "n": "Sherif",
+     "sid": "00030",
+     "k": "SVW",
+     "info": "Ø 7,1* · gegen Frankfurt"
+    }
+   ],
+   "daten": "00023"
+  },
+  {
+   "id": "weste-md12",
+   "typ": "weste",
+   "art": "WEISSE WESTE",
+   "partie": "12306358",
+   "k": "FCB",
+   "multi": true,
+   "einsehbar": false,
+   "frage": "Welche Torhüterin bleibt ohne Gegentor?",
+   "warum": "Mahmutovic: Nürnberg trifft 1,5-mal pro Spiel · Johannes: Freiburg trifft 1,2-mal pro Spiel · Böhi: Mainz trifft 0,6-mal pro Spiel. Spiele ohne Gegentor bringen Torhüterin und Abwehr Kickbase-Punkte.",
+   "prognose": "Mahmutovic: Bayern hat 9 Gegentore in 11 Spielen.",
+   "optionen": [
+    {
+     "id": "00003",
+     "n": "Mahmutovic",
+     "sid": "00003",
+     "k": "FCB",
+     "info": "gegen Nürnberg"
     },
     {
      "id": "00389",
      "n": "Johannes",
      "sid": "00389",
      "k": "WOB",
-     "info": "in Leipzig"
+     "info": "in Freiburg"
     },
     {
-     "id": "00298",
-     "n": "Romero",
-     "sid": "00298",
-     "k": "FCN",
-     "info": "in Mainz"
+     "id": "00357",
+     "n": "Böhi",
+     "sid": "00357",
+     "k": "FCU",
+     "info": "gegen Mainz"
     },
     {
      "id": "keine",
@@ -44,62 +87,65 @@
      "info": "Alle kassieren"
     }
    ],
-   "daten": "00238"
+   "daten": "00003"
   },
   {
-   "id": "mvp-md11",
-   "typ": "mvp",
-   "art": "MVP",
-   "partie": "12306331",
-   "k": "SGE",
-   "multi": true,
+   "id": "s-00054",
+   "art": "STARTELF",
+   "partie": "12306343",
+   "k": "SVW",
+   "sid": "00054",
    "einsehbar": false,
-   "frage": "Wer wird MVP des 11. Spieltags?",
-   "warum": "Die vier besten Notenschnitte* der Saison unter allen, die laut Prognose spielen, höchstens eine je Verein. MVP ist, wer am Spieltag die beste Note* holt. *Note von API-Football, keine Kickbase-Punkte.",
-   "prognose": "Freigang: bester Schnitt der vier (7,5*), Der HSV hat 18 Gegentore in 10 Spielen.",
+   "frage": "Steht Shimada in der Startelf?",
+   "warum": "Zuletzt in der Liga gegen 1. FC Köln nur eingewechselt. Diese Saison 4 Tore, 1 Vorlage.",
+   "prognose": "Unsicher. 0 von 5 zuletzt in der Startelf, Einsatzwert 40 %.",
    "optionen": [
     {
-     "id": "00077",
-     "n": "Freigang",
-     "sid": "00077",
-     "k": "SGE",
-     "info": "Ø 7,5* · gegen den HSV"
+     "id": "ja",
+     "n": "Ja"
     },
     {
-     "id": "00260",
-     "n": "Kramer",
-     "sid": "00260",
-     "k": "B04",
-     "info": "Ø 7,2* · in Berlin"
-    },
-    {
-     "id": "00381",
-     "n": "Bauereisen",
-     "sid": "00381",
-     "k": "FCU",
-     "info": "Ø 7,2* · gegen Leverkusen"
-    },
-    {
-     "id": "00317",
-     "n": "Proniez",
-     "sid": "00317",
-     "k": "FCN",
-     "info": "Ø 7,0* · in Mainz"
+     "id": "nein",
+     "n": "Nein"
     }
    ],
-   "daten": "00077"
+   "daten": "nein",
+   "typ": "einsatz"
   },
   {
-   "id": "serie-md11",
+   "id": "s-00171",
+   "art": "STARTELF",
+   "partie": "12306349",
+   "k": "HSV",
+   "sid": "00171",
+   "einsehbar": false,
+   "frage": "Steht Karczewska in der Startelf?",
+   "warum": "In den letzten 3 Ligaspielen 2-mal in der Startelf. Diese Saison 4 Tore, 1 Vorlage.",
+   "prognose": "Erwartet. 2 von 5 zuletzt in der Startelf, Einsatzwert 65 %.",
+   "optionen": [
+    {
+     "id": "ja",
+     "n": "Ja"
+    },
+    {
+     "id": "nein",
+     "n": "Nein"
+    }
+   ],
+   "daten": "ja",
+   "typ": "einsatz"
+  },
+  {
+   "id": "serie-md12",
    "typ": "serie",
    "art": "SERIE",
-   "partie": "12306334",
+   "partie": "12306346",
    "k": "WOB",
    "multi": false,
    "einsehbar": false,
    "frage": "Trifft Peddemors zum 8. Mal?",
-   "warum": "Getroffen in 7 von 10 Ligaspielen, 11 Tore. Leipzig hat 22 Gegentore in 10 Spielen.",
-   "prognose": "Eher ja: sie trifft in 70 % ihrer Spiele.",
+   "warum": "Getroffen in 7 von 11 Ligaspielen, 11 Tore. Freiburg hat 19 Gegentore in 11 Spielen.",
+   "prognose": "Eher ja: sie trifft in 64 % ihrer Spiele.",
    "optionen": [
     {
      "id": "ja",
@@ -114,52 +160,6 @@
    ],
    "sid": "00405",
    "daten": "ja"
-  },
-  {
-   "id": "s-00023",
-   "art": "STARTELF",
-   "partie": "12306337",
-   "k": "FCB",
-   "sid": "00023",
-   "einsehbar": false,
-   "frage": "Steht Bühl in der Startelf?",
-   "warum": "In den letzten 3 Ligaspielen 2-mal in der Startelf. Diese Saison 6 Tore, 7 Vorlagen.",
-   "prognose": "Erwartet. 4 von 5 zuletzt in der Startelf, Einsatzwert 75 %.",
-   "optionen": [
-    {
-     "id": "ja",
-     "n": "Ja"
-    },
-    {
-     "id": "nein",
-     "n": "Nein"
-    }
-   ],
-   "daten": "ja",
-   "typ": "einsatz"
-  },
-  {
-   "id": "s-00026",
-   "art": "STARTELF",
-   "partie": "12306337",
-   "k": "FCB",
-   "sid": "00026",
-   "einsehbar": false,
-   "frage": "Steht Imade in der Startelf?",
-   "warum": "Zuletzt in der Liga gegen VfL Wolfsburg nur eingewechselt. Diese Saison 6 Tore, 1 Vorlage.",
-   "prognose": "Erwartet. 3 von 5 zuletzt in der Startelf, Einsatzwert 70 %.",
-   "optionen": [
-    {
-     "id": "ja",
-     "n": "Ja"
-    },
-    {
-     "id": "nein",
-     "n": "Nein"
-    }
-   ],
-   "daten": "ja",
-   "typ": "einsatz"
   }
  ]
 }
