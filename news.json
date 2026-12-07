@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T10:51",
+ "stand": "2026-12-07T12:00",
  "meldungen": [
   {
    "id": "fehlt-reimann-scf-0111",
@@ -399,6 +399,37 @@
     }
    ],
    "quelle_live": true
+  },
+  {
+   "id": "eurlings-0712",
+   "pid": "00384",
+   "zeit": "2026-12-07T11:00",
+   "spielerin": "Hannah Eurlings",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Eurlings feiert Comeback im Länderspiel",
+   "text": [
+    "Hannah Eurlings ist nach ihrer Verletzung auf den Platz zurückgekehrt. Beim 3:1 der belgischen Nationalmannschaft im Testspiel gegen Südkorea wurde die Stürmerin von Union Berlin nach 77 Minuten eingewechselt.",
+    "Der Verein hatte sie seit Mitte Oktober als verletzt geführt, eine Diagnose wurde nicht veröffentlicht. Ein Einsatz im Ligaspiel steht noch aus."
+   ],
+   "kickbase": "Für Kickbase vermutlich ohne Bedeutung: Eurlings stand in dieser Saison noch in keinem Spieltagskader von Union. Ein Startelf-Einsatz ist zum Auftakt nach der Pause nicht zu erwarten.",
+   "quellen": [
+    {
+     "name": "1. FC Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/aus-fuer-kamber-und-pawollek-in-den-play-offs-campbell-und-reissner-traeumen-weiter-von-der-wm-2027-ARs6gN"
+    }
+   ],
+   "foto": "fotos/fcu-hannah-eurlings.webp",
+   "foto_credit": {
+    "autor": "Union Berlin",
+    "lizenz": "mit Genehmigung: 1. FC Union Berlin",
+    "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
+   }
   },
   {
    "id": "redzepi-0512",
@@ -2299,71 +2330,6 @@
     "autor": "VfL Wolfsburg",
     "lizenz": "mit Genehmigung: VfL Wolfsburg",
     "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
-   }
-  },
-  {
-   "id": "hausicke-sperre-2311",
-   "pid": "00373",
-   "zeit": "2026-11-23",
-   "spielerin": "Lina Hausicke",
-   "verein": "Union Berlin",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "SPERRE"
-   ],
-   "headline": "Hausicke nach fünfter Gelber Karte gesperrt",
-   "kurz": "Hausicke nach fünfter Gelber gesperrt",
-   "text": [
-    "Lina Hausicke vom 1. FC Union Berlin ist nach ihrer fünften Gelben Karte der Saison für ein Meisterschaftsspiel gesperrt. Das führt die DFB-Sperrenliste vom 23. November.",
-    "Sie sieht die Karte beim 0:3 gegen Bayer Leverkusen am 20. November. Der nächste Ligatermin ist das Heimspiel gegen Mainz 05 am 13. Dezember."
-   ],
-   "kickbase": "Hausicke stand in allen letzten Ligaspielen in der Startelf und fehlt gegen Mainz. Das lässt sich in der Aufstellung einplanen.",
-   "status": "gesperrt",
-   "quellen": [
-    {
-     "name": "DFB Sperrenliste",
-     "url": "https://www.dfb.de/ueber-uns/verbandsrecht/sperren"
-    }
-   ],
-   "foto": "fotos/fcu-lina-hausicke.webp",
-   "foto_credit": {
-    "autor": "Union Berlin",
-    "lizenz": "mit Genehmigung: 1. FC Union Berlin",
-    "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
-   }
-  },
-  {
-   "id": "varley-sperre-2311",
-   "pid": "00307",
-   "zeit": "2026-11-23",
-   "spielerin": "Leia Varley",
-   "verein": "1. FC Nürnberg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "SPERRE",
-    "UPDATE"
-   ],
-   "headline": "Varley fehlte gesperrt, noch ein Spiel offen",
-   "kurz": "Varley fehlte gesperrt, noch ein Spiel offen",
-   "text": [
-    "Der Grund für das Fehlen von Leia Varley im Kader gegen Mainz 05 ist bekannt: Sie war nach ihrer Roten Karte gegen den 1. FC Köln (Notbremse) gesperrt.",
-    "Die DFB-Sperrenliste vom 23. November führt sie weiterhin mit \"noch ein Meisterschaftsspiel\". Damit fehlt sie nach aktuellem Stand auch im nächsten Ligaspiel gegen den FC Bayern."
-   ],
-   "kickbase": "Varley ist bis zum nächsten Ligaspiel nicht einzuplanen. Danach spricht nichts gegen die Rückkehr der Stammspielerin in die Startelf.",
-   "status": "gesperrt",
-   "quellen": [
-    {
-     "name": "DFB Sperrenliste",
-     "url": "https://www.dfb.de/ueber-uns/verbandsrecht/sperren"
-    }
-   ],
-   "foto": "fotos/fcn-leia-varley.webp",
-   "foto_credit": {
-    "autor": "1. FC Nürnberg",
-    "lizenz": "mit Genehmigung: 1. FC Nürnberg",
-    "url": "https://www.fcn.de/clubfrauen/spielerinnen/"
    }
   }
  ]
