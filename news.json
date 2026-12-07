@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T16:51",
+ "stand": "2026-12-07T17:44",
  "meldungen": [
   {
    "id": "fehlt-reimann-scf-0111",
@@ -399,6 +399,37 @@
     }
    ],
    "quelle_live": true
+  },
+  {
+   "id": "kats-0712",
+   "pid": "00292",
+   "zeit": "2026-12-07T17:33",
+   "spielerin": "Vital Kats",
+   "verein": "Mainz 05",
+   "nr": "30",
+   "pos": "ST",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Kats trifft per Elfmeter für Israel",
+   "kurz": "Kats trifft per Elfmeter für Israel",
+   "text": [
+    "Vital Kats stand für Israel im Test gegen Kosovo über 90 Minuten auf dem Platz, Mainz-Kollegin Gentiana Fetaj traf dabei für den Kosovo zum 1:0 beim 2:1 und spielte ebenfalls durch. Im zweiten Spiel gegen Malta begann Kats, wurde in der 65. Minute ausgewechselt und traf per Strafstoß zum 1:0 beim 2:1-Sieg, dazu bereitete sie das zweite Tor vor.",
+    "Fetaj spielte beim 2:2 des Kosovo in Malta die erste Halbzeit. Verletzungen werden in dem Bericht nicht erwähnt."
+   ],
+   "kickbase": "Beide kommen ohne bekannte Blessuren und mit Spielpraxis zurück. Kats ist beim 1. FSV Mainz 05 als Elfmeter- und Eckenschützin gesetzt und startet vermutlich wieder, bei Fetaj ist ebenfalls kein Ausfall bekannt.",
+   "quellen": [
+    {
+     "name": "Wochenblatt Reporter",
+     "url": "https://www.wochenblatt-reporter.de/rheinhessen/c-sport/mainz-05-frauen-kats-und-fetaj-zurueck-von-laenderspielen_a964969"
+    }
+   ],
+   "foto": "fotos/m05-vital-kats.webp",
+   "foto_credit": {
+    "autor": "Mainz 05",
+    "lizenz": "mit Genehmigung: 1. FSV Mainz 05",
+    "url": "https://www.mainz05.de/Tab/Kader-Frauen"
+   }
   },
   {
    "id": "eurlings-0712",
