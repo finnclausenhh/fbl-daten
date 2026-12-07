@@ -1,617 +1,35 @@
 {
- "stand": "2026-12-07T22:51",
+ "stand": "2026-12-07T19:44",
  "meldungen": [
   {
-   "id": "fehlt-reimann-scf-0111",
-   "pid": "00085",
-   "zeit": "2026-11-01T14:08",
-   "spielerin": "Anna Reimann",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
-   ],
-   "status": "fraglich",
-   "headline": "Reimann nicht im Kader gegen FC Carl Zeiss Jena",
-   "text": [
-    "Anna Reimann steht im DFB-Pokal gegen FC Carl Zeiss Jena weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "DFB-Datencenter",
-     "url": "https://datencenter.dfb.de/matches/sc-freiburg-fc-carl-zeiss-jena-2431333"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Reimann nicht im Kader"
-  },
-  {
-   "id": "fehlt-viggosdottir-fcb-0111",
-   "pid": "00013",
-   "zeit": "2026-11-01T13:53",
-   "spielerin": "Glódís Viggósdóttir",
+   "id": "eriksson-0712",
+   "pid": "00007",
+   "zeit": "2026-12-06T08:10",
+   "spielerin": "Magdalena Eriksson",
    "verein": "FC Bayern",
    "nr": "",
    "pos": "ABW",
    "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
+    "NATIONALTEAM"
    ],
-   "status": "fraglich",
-   "headline": "Viggósdóttir nicht im Kader gegen Bayer Leverkusen",
+   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
    "text": [
-    "Glódís Viggósdóttir steht im DFB-Pokal gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
+    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
    ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
+   "status": "fit",
    "quellen": [
     {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
+     "name": "TV4 (Schweden)",
+     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
     }
    ],
-   "quelle_live": true,
-   "kurz": "Viggósdóttir nicht im Kader"
-  },
-  {
-   "id": "fehlt-bender-b04-0111",
-   "pid": "00257",
-   "zeit": "2026-11-01T13:53",
-   "spielerin": "Loreen Bender",
-   "verein": "Bayer Leverkusen",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
-   ],
-   "status": "fraglich",
-   "headline": "Bender nicht im Kader gegen FC Bayern",
-   "text": [
-    "Loreen Bender steht im DFB-Pokal gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-altenburg-sge-0111",
-   "pid": "00056",
-   "zeit": "2026-11-01T13:12",
-   "spielerin": "Lina Altenburg",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
-   ],
-   "status": "fraglich",
-   "headline": "Altenburg nicht im Kader gegen 1. FC Nürnberg",
-   "text": [
-    "Lina Altenburg steht im DFB-Pokal gegen 1. FC Nürnberg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "DFB-Datencenter",
-     "url": "https://datencenter.dfb.de/matches/1-fc-nuernberg-eintracht-frankfurt-2431335"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-lattwein-wob-0611",
-   "pid": "00403",
-   "zeit": "2026-11-06T18:30",
-   "spielerin": "Lena Lattwein",
-   "verein": "VfL Wolfsburg",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Lattwein nicht im Kader gegen Eintracht Frankfurt",
-   "text": [
-    "Lena Lattwein steht in der Liga gegen Eintracht Frankfurt weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 1-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306271/eintracht-frankfurt_vfl-wolfsburg/aufstellung"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Lattwein nicht im Kader"
-  },
-  {
-   "id": "fehlt-proost-fcb-0611",
-   "pid": "00020",
-   "zeit": "2026-11-06T18:30",
-   "spielerin": "Sophie Proost",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Proost nicht im Kader gegen Werder Bremen",
-   "text": [
-    "Sophie Proost steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 3-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306283/bayern-muenchen_werder-bremen/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-fudalla-b04-0711",
-   "pid": "00258",
-   "zeit": "2026-11-07T14:00",
-   "spielerin": "Vanessa Fudalla",
-   "verein": "Bayer Leverkusen",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Fudalla nicht im Kader gegen Hamburger SV",
-   "text": [
-    "Vanessa Fudalla steht in der Liga gegen Hamburger SV weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 2-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306280/bayer-leverkusen_hamburger-sv/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-martret-tsg-0811",
-   "pid": "00142",
-   "zeit": "2026-11-08T13:01",
-   "spielerin": "Laia Martret",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Martret nicht im Kader gegen Union Berlin",
-   "text": [
-    "Laia Martret steht in der Liga gegen Union Berlin weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306286/1-fc-union-berlin_tsg-hoffenheim/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-kaut-tsg-1411",
-   "pid": "00125",
-   "zeit": "2026-11-14T12:00",
-   "spielerin": "Lisann Kaut",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Kaut nicht im Kader gegen SC Freiburg",
-   "text": [
-    "Lisann Kaut steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306301/tsg-hoffenheim_sc-freiburg/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-stegemann-vfb-1611",
-   "pid": "00339",
-   "zeit": "2026-11-16T17:03",
-   "spielerin": "Greta Stegemann",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Stegemann nicht im Kader gegen Bayer Leverkusen",
-   "text": [
-    "Greta Stegemann steht in der Liga gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306304/vfb-stuttgart_bayer-leverkusen/aufstellung"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Stegemann nicht im Kader"
-  },
-  {
-   "id": "fehlt-donges-hsv-2111",
-   "pid": "00153",
-   "zeit": "2026-11-21T10:56",
-   "spielerin": "Jaqueline Dönges",
-   "verein": "Hamburger SV",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Dönges nicht im Kader gegen Eintracht Frankfurt",
-   "text": [
-    "Jaqueline Dönges steht in der Liga gegen Eintracht Frankfurt weder in der Startelf noch auf der Bank. Im letzten Ligaspiel saß sie auf der Bank, in den letzten 5 Ligaspielen begann sie 3-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306331/eintracht-frankfurt_hamburger-sv/aufstellung"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Dönges nicht im Kader"
-  },
-  {
-   "id": "fehlt-bohnen-koe-2111",
-   "pid": "00184",
-   "zeit": "2026-11-21T14:00",
-   "spielerin": "Amelie Bohnen",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Bohnen nicht im Kader gegen Werder Bremen",
-   "text": [
-    "Amelie Bohnen steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-hechler-vfb-2211",
-   "pid": "00333",
-   "zeit": "2026-11-22T14:00",
-   "spielerin": "Janina Hechler",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Hechler nicht im Kader gegen SC Freiburg",
-   "text": [
-    "Janina Hechler steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-mathys-rbl-2211",
-   "pid": "00219",
-   "zeit": "2026-11-22T14:58",
-   "spielerin": "Jasmien Mathys",
-   "verein": "RB Leipzig",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Mathys nicht im Kader gegen VfL Wolfsburg",
-   "text": [
-    "Jasmien Mathys steht in der Liga gegen VfL Wolfsburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306334/rb-leipzig_vfl-wolfsburg/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-varley-fcn-2211",
-   "pid": "00307",
-   "zeit": "2026-11-22T18:30",
-   "spielerin": "Leia Varley",
-   "verein": "1. FC Nürnberg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Varley nicht im Kader gegen Mainz 05",
-   "text": [
-    "Leia Varley steht in der Liga gegen Mainz 05 weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "pk-md12",
-   "zeit": "2026-12-07T18:45",
-   "spielerin": "Pressekonferenzen",
-   "verein": "",
-   "nr": "",
-   "pos": "12. Spieltag",
-   "symbol": "pk",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Vor dem 12. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
-   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (0 von 14 Vorberichten da)",
-   "text": [
-    "Vor dem 12. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
-    "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Vor solchen Spielen gibt es üblicherweise eine Pressekonferenz mit Trainer José Barcala, meist am Vortag (Do 10.12.). Einen Termin hat der Verein noch nicht genannt, danach FC Bayern TV, Aussagen meist auch auf fcbayern.com.",
-    "Keine Pressekonferenz vor dem Spiel bekannt: 1. FC Nürnberg, Werder Bremen, Eintracht Frankfurt, TSG Hoffenheim, Hamburger SV, Union Berlin, Mainz 05, SC Freiburg, VfL Wolfsburg, VfB Stuttgart, RB Leipzig, Bayer Leverkusen, 1. FC Köln. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
-    "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
-    "FC Bayern gegen 1. FC Nürnberg (Fr 11.12., 18:30 Uhr): FC Bayern noch nicht da, meist am Vortag, gegen 14 Uhr; 1. FC Nürnberg noch nicht da, meist zwei Tage vorher.",
-    "Werder Bremen gegen Eintracht Frankfurt (Sa 12.12., 12:00 Uhr): Werder Bremen noch nicht da, meist am Vortag, gegen 16 Uhr; Eintracht Frankfurt noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
-    "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim noch nicht da, meist zwei Tage vorher, gegen 17 Uhr; Hamburger SV noch nicht da, zuletzt am Vortag.",
-    "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin noch nicht da, meist am Vortag, gegen 9 Uhr; Mainz 05 noch nicht da, meist zwei Tage vorher.",
-    "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg noch nicht da, zuletzt zwei Tage vorher; VfL Wolfsburg noch nicht da, meist am Vortag.",
-    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart noch nicht da, meist zwei Tage vorher, gegen 15 Uhr; RB Leipzig noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
-    "Bayer Leverkusen gegen 1. FC Köln (Mo 14.12., 18:00 Uhr): Bayer Leverkusen noch nicht da, meist am Vortag; 1. FC Köln noch nicht da, meist zwei Tage vorher, gegen 12 Uhr.",
-    "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
-   ],
-   "kickbase": "Aufstellung erst nach den Pressekonferenzen festzurren (FC Bayern). Bei allen anderen ist die offizielle Aufstellung vor Anpfiff die erste sichere Info.",
-   "quellen": [
-    {
-     "name": "FC Bayern Frauen",
-     "url": "https://fcbayern.com/frauen/de"
-    }
-   ],
-   "fahrplan": {
-    "md": 12,
-    "pin_bis": "2026-12-11T18:30",
-    "vereine": [
-     {
-      "k": "FCB",
-      "name": "FC Bayern",
-      "anstoss": "2026-12-11T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T17:15",
-       "uhr": true
-      },
-      "seite": "https://fcbayern.com/frauen/de",
-      "pk": {
-       "tag": "Do 10.12.",
-       "bestaetigt": false,
-       "kurz": null
-      }
-     },
-     {
-      "k": "FCN",
-      "name": "1. FC Nürnberg",
-      "anstoss": "2026-12-11T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10",
-       "uhr": false
-      },
-      "seite": "https://www.fcn.de/",
-      "pk": null
-     },
-     {
-      "k": "SVW",
-      "name": "Werder Bremen",
-      "anstoss": "2026-12-12T12:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T16:00",
-       "uhr": true
-      },
-      "seite": "https://www.werder.de/",
-      "pk": null
-     },
-     {
-      "k": "SGE",
-      "name": "Eintracht Frankfurt",
-      "anstoss": "2026-12-12T12:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T16:00",
-       "uhr": true
-      },
-      "seite": "https://frauen.eintracht.de/",
-      "pk": null
-     },
-     {
-      "k": "TSG",
-      "name": "TSG Hoffenheim",
-      "anstoss": "2026-12-12T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T17:15",
-       "uhr": true
-      },
-      "seite": "https://www.tsg-hoffenheim.de/",
-      "pk": null
-     },
-     {
-      "k": "HSV",
-      "name": "Hamburger SV",
-      "anstoss": "2026-12-12T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11",
-       "uhr": false
-      },
-      "seite": "https://www.hsv.de/",
-      "pk": null
-     },
-     {
-      "k": "FCU",
-      "name": "Union Berlin",
-      "anstoss": "2026-12-13T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12T09:00",
-       "uhr": true
-      },
-      "seite": "https://www.fc-union-berlin.de/",
-      "pk": null
-     },
-     {
-      "k": "M05",
-      "name": "Mainz 05",
-      "anstoss": "2026-12-13T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12T13:00",
-       "uhr": true
-      },
-      "seite": "https://www.mainz05.de/",
-      "pk": null
-     },
-     {
-      "k": "SCF",
-      "name": "SC Freiburg",
-      "anstoss": "2026-12-13T16:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11",
-       "uhr": false
-      },
-      "seite": "https://www.scfreiburg.com/",
-      "pk": null
-     },
-     {
-      "k": "WOB",
-      "name": "VfL Wolfsburg",
-      "anstoss": "2026-12-13T16:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12",
-       "uhr": false
-      },
-      "seite": "https://www.vfl-wolfsburg.de/",
-      "pk": null
-     },
-     {
-      "k": "VFB",
-      "name": "VfB Stuttgart",
-      "anstoss": "2026-12-13T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T15:15",
-       "uhr": true
-      },
-      "seite": "https://www.vfb.de/",
-      "pk": null
-     },
-     {
-      "k": "RBL",
-      "name": "RB Leipzig",
-      "anstoss": "2026-12-13T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T16:30",
-       "uhr": true
-      },
-      "seite": "https://rbleipzig.com/",
-      "pk": null
-     },
-     {
-      "k": "B04",
-      "name": "Bayer Leverkusen",
-      "anstoss": "2026-12-14T18:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-13",
-       "uhr": false
-      },
-      "seite": "https://www.bayer04.de/",
-      "pk": null
-     },
-     {
-      "k": "KOE",
-      "name": "1. FC Köln",
-      "anstoss": "2026-12-14T18:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12T12:00",
-       "uhr": true
-      },
-      "seite": "https://fc.de/",
-      "pk": null
-     }
-    ],
-    "stand": "2026-12-07T22:51"
+   "foto": "fotos/fcb-magdalena-eriksson.webp",
+   "foto_credit": {
+    "autor": "Mikael Hervestad",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
    }
   },
   {
@@ -674,37 +92,6 @@
     "autor": "Union Berlin",
     "lizenz": "mit Genehmigung: 1. FC Union Berlin",
     "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
-   }
-  },
-  {
-   "id": "eriksson-0712",
-   "pid": "00007",
-   "zeit": "2026-12-06T08:10",
-   "spielerin": "Magdalena Eriksson",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "NATIONALTEAM"
-   ],
-   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
-   "text": [
-    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
-    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
-   ],
-   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
-   "status": "fit",
-   "quellen": [
-    {
-     "name": "TV4 (Schweden)",
-     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
-    }
-   ],
-   "foto": "fotos/fcb-magdalena-eriksson.webp",
-   "foto_credit": {
-    "autor": "Mikael Hervestad",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
    }
   },
   {
@@ -806,6 +193,29 @@
    }
   },
   {
+   "id": "touon-0212",
+   "zeit": "2026-12-02T12:29",
+   "spielerin": "Ella Touon",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
+   "text": [
+    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
+    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
+   ],
+   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
+   "quellen": [
+    {
+     "name": "1. FC Köln",
+     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
+    }
+   ]
+  },
+  {
    "id": "altenburg-0212",
    "pid": "00056",
    "zeit": "2026-12-02T16:41",
@@ -837,29 +247,6 @@
     "lizenz": "mit Genehmigung: Eintracht Frankfurt",
     "url": "https://frauen.eintracht.de/kader/"
    }
-  },
-  {
-   "id": "touon-0212",
-   "zeit": "2026-12-02T12:29",
-   "spielerin": "Ella Touon",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
-   "text": [
-    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
-    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
-   ],
-   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
-   "quellen": [
-    {
-     "name": "1. FC Köln",
-     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
-    }
-   ]
   },
   {
    "id": "moment-00009-20261202",
@@ -1260,37 +647,6 @@
    ]
   },
   {
-   "id": "maas-2711",
-   "pid": "00092",
-   "zeit": "2026-11-27T16:15",
-   "spielerin": "Mia-Lena Maas",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Maas verlängert beim SC Freiburg",
-   "kurz": "Maas verlängert beim SC Freiburg",
-   "text": [
-    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
-    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
-   ],
-   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
-   "quellen": [
-    {
-     "name": "SC Freiburg",
-     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
-    }
-   ],
-   "foto": "fotos/scf-mia-lena-maas.webp",
-   "foto_credit": {
-    "autor": "SC Freiburg",
-    "lizenz": "mit Genehmigung: SC Freiburg",
-    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
-   }
-  },
-  {
    "id": "lichtfus-2711",
    "pid": "00120",
    "zeit": "2026-11-27T16:10",
@@ -1320,6 +676,37 @@
     "autor": "WOSOINSIDER",
     "lizenz": "Platzhalter (kein Vereinsfoto)",
     "url": "https://www.tsg-hoffenheim.de/teams/frauen"
+   }
+  },
+  {
+   "id": "maas-2711",
+   "pid": "00092",
+   "zeit": "2026-11-27T16:15",
+   "spielerin": "Mia-Lena Maas",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Maas verlängert beim SC Freiburg",
+   "kurz": "Maas verlängert beim SC Freiburg",
+   "text": [
+    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
+    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
+   ],
+   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
+   "quellen": [
+    {
+     "name": "SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
+    }
+   ],
+   "foto": "fotos/scf-mia-lena-maas.webp",
+   "foto_credit": {
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
    }
   },
   {
@@ -1843,6 +1230,30 @@
    }
   },
   {
+   "id": "leverkusen-nationalteam-2511",
+   "zeit": "2026-11-25T01:00",
+   "spielerin": "Spielansetzung",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Acht Leverkusenerinnen auf Länderspielreise",
+   "kurz": "Acht Leverkusenerinnen auf Länderspielreise",
+   "text": [
+    "Acht Spielerinnen von Bayer Leverkusen sind bei Nationalteams. Maja Sternad (Slowenien), Paulina Tomasiak (Polen), Claudia Wenger und Valentina Mädl (beide Österreich) stehen in der zweiten WM-Playoff-Runde am 1. und 5. Dezember. Mädl ist erstmals seit Dezember 2025 wieder im österreichischen Kader. Lumbardha Misini spielt mit dem Kosovo zwei Tests gegen Malta und Israel.",
+    "Estrella Merino, Loreen Bender und Sofie Zdebel sind bei der deutschen U23. Cornelia Kramer wurde laut Verein aus Gründen der Belastungssteuerung nicht für Dänemark nominiert. Die übrigen Spielerinnen haben bis zum 30. November frei, am 3. Dezember testet Leverkusen gegen AZ Alkmaar."
+   ],
+   "kickbase": "Die Länderspielpause gibt es für die Liga ohnehin. Kramer bleibt ohne Länderspielreise geschont, was für die Frische nach der Pause spricht. Bei den Reisenden zählt, ob sich jemand verletzt zurückmeldet.",
+   "quellen": [
+    {
+     "name": "Bayer 04 Leverkusen",
+     "url": "https://www.bayer04.de/de-de/news/frauen/maedl-feiert-oesterreich-comeback-acht-bayer-04-frauen-auf-laenderspiel-reisen"
+    }
+   ]
+  },
+  {
    "id": "freiburg-nationalteam-2511",
    "zeit": "2026-11-25T10:17",
    "spielerin": "Spielansetzung",
@@ -1936,30 +1347,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "leverkusen-nationalteam-2511",
-   "zeit": "2026-11-25T01:00",
-   "spielerin": "Spielansetzung",
-   "verein": "Bayer Leverkusen",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "NATIONALTEAM"
-   ],
-   "headline": "Acht Leverkusenerinnen auf Länderspielreise",
-   "kurz": "Acht Leverkusenerinnen auf Länderspielreise",
-   "text": [
-    "Acht Spielerinnen von Bayer Leverkusen sind bei Nationalteams. Maja Sternad (Slowenien), Paulina Tomasiak (Polen), Claudia Wenger und Valentina Mädl (beide Österreich) stehen in der zweiten WM-Playoff-Runde am 1. und 5. Dezember. Mädl ist erstmals seit Dezember 2025 wieder im österreichischen Kader. Lumbardha Misini spielt mit dem Kosovo zwei Tests gegen Malta und Israel.",
-    "Estrella Merino, Loreen Bender und Sofie Zdebel sind bei der deutschen U23. Cornelia Kramer wurde laut Verein aus Gründen der Belastungssteuerung nicht für Dänemark nominiert. Die übrigen Spielerinnen haben bis zum 30. November frei, am 3. Dezember testet Leverkusen gegen AZ Alkmaar."
-   ],
-   "kickbase": "Die Länderspielpause gibt es für die Liga ohnehin. Kramer bleibt ohne Länderspielreise geschont, was für die Frische nach der Pause spricht. Bei den Reisenden zählt, ob sich jemand verletzt zurückmeldet.",
-   "quellen": [
-    {
-     "name": "Bayer 04 Leverkusen",
-     "url": "https://www.bayer04.de/de-de/news/frauen/maedl-feiert-oesterreich-comeback-acht-bayer-04-frauen-auf-laenderspiel-reisen"
-    }
-   ]
   },
   {
    "id": "redzepi-2411",
@@ -2094,71 +1481,6 @@
     "autor": "Eintracht Frankfurt",
     "lizenz": "mit Genehmigung: Eintracht Frankfurt",
     "url": "https://frauen.eintracht.de/kader/"
-   }
-  },
-  {
-   "id": "natter-2311",
-   "pid": "00144",
-   "zeit": "2026-11-23T21:00",
-   "spielerin": "Linda Natter",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "UPDATE"
-   ],
-   "status": "fraglich",
-   "headline": "Natter fehlte gegen Bayern angeschlagen",
-   "kurz": "Natter fehlte gegen Bayern angeschlagen",
-   "text": [
-    "Linda Natter stand beim 0:1 der TSG Hoffenheim gegen den FC Bayern nicht im Kader. Laut Rhein-Neckar-Zeitung war sie angeschlagen, für sie begann Martine Fenger.",
-    "Eine genaue Verletzung oder Ausfallzeit nennt der Bericht nicht. Der Verein hat sich dazu bisher nicht geäußert."
-   ],
-   "kickbase": "Der Grund ist damit bekannt, aber nicht die Dauer. Bis zum nächsten Spieltag nach der Länderspielpause bleibt sie fraglich, Fenger ist die Alternative im Angriff.",
-   "quellen": [
-    {
-     "name": "Rhein-Neckar-Zeitung",
-     "url": "https://www.rnz.de/sport/sportregional_artikel,-Frauenfussball-Bundesliga-Hoffenheim-liefert-den-Bayern-einen-grossen-Kampf-_arid,2492806.html"
-    }
-   ],
-   "foto": "fotos/tsg-linda-natter.webp",
-   "foto_credit": {
-    "autor": "WOSOINSIDER",
-    "lizenz": "Platzhalter (kein Vereinsfoto)",
-    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
-   }
-  },
-  {
-   "id": "oberdorf-2311",
-   "pid": "00019",
-   "zeit": "2026-11-23T20:30",
-   "spielerin": "Lena Oberdorf",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "RÜCKKEHR",
-    "TOP"
-   ],
-   "status": "fit",
-   "headline": "Oberdorf spielt nach fünf Wochen wieder",
-   "kurz": "Oberdorf spielt wieder, 8 Minuten als Jokerin",
-   "text": [
-    "Lena Oberdorf stand beim 1:0 des FC Bayern gegen die TSG Hoffenheim wieder im Kader und wurde in der 82. Minute eingewechselt.",
-    "Seit Mitte Oktober fehlte die Mittelfeldspielerin wegen einer Reaktion im rechten Kniegelenk."
-   ],
-   "kickbase": "Fit gehört sie zu den Besten der Liga, in dieser Saison kam sie aber erst auf drei Joker-Einsätze. Jetzt zählt, wie schnell die Minuten kommen. Wer sie holt, kauft vor der ersten Startelf und braucht Geduld.",
-   "quellen": [
-    {
-     "name": "BR24 Sport",
-     "url": "https://www.sportschau.de/regional/br/br-fc-bayern-frauen-knapper-sieg-bei-oberdorf-comeback-102.html"
-    }
-   ],
-   "foto": "fotos/fcb-lena-oberdorf.webp",
-   "foto_credit": {
-    "autor": "Steffen Prößdorf",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6658_by_Stepro-2.jpg"
    }
   },
   {
@@ -2542,6 +1864,100 @@
    "quelle_live": true
   },
   {
+   "id": "natter-2311",
+   "pid": "00144",
+   "zeit": "2026-11-23T21:00",
+   "spielerin": "Linda Natter",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "UPDATE"
+   ],
+   "status": "fraglich",
+   "headline": "Natter fehlte gegen Bayern angeschlagen",
+   "kurz": "Natter fehlte gegen Bayern angeschlagen",
+   "text": [
+    "Linda Natter stand beim 0:1 der TSG Hoffenheim gegen den FC Bayern nicht im Kader. Laut Rhein-Neckar-Zeitung war sie angeschlagen, für sie begann Martine Fenger.",
+    "Eine genaue Verletzung oder Ausfallzeit nennt der Bericht nicht. Der Verein hat sich dazu bisher nicht geäußert."
+   ],
+   "kickbase": "Der Grund ist damit bekannt, aber nicht die Dauer. Bis zum nächsten Spieltag nach der Länderspielpause bleibt sie fraglich, Fenger ist die Alternative im Angriff.",
+   "quellen": [
+    {
+     "name": "Rhein-Neckar-Zeitung",
+     "url": "https://www.rnz.de/sport/sportregional_artikel,-Frauenfussball-Bundesliga-Hoffenheim-liefert-den-Bayern-einen-grossen-Kampf-_arid,2492806.html"
+    }
+   ],
+   "foto": "fotos/tsg-linda-natter.webp",
+   "foto_credit": {
+    "autor": "WOSOINSIDER",
+    "lizenz": "Platzhalter (kein Vereinsfoto)",
+    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
+   }
+  },
+  {
+   "id": "oberdorf-2311",
+   "pid": "00019",
+   "zeit": "2026-11-23T20:30",
+   "spielerin": "Lena Oberdorf",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "RÜCKKEHR",
+    "TOP"
+   ],
+   "status": "fit",
+   "headline": "Oberdorf spielt nach fünf Wochen wieder",
+   "kurz": "Oberdorf spielt wieder, 8 Minuten als Jokerin",
+   "text": [
+    "Lena Oberdorf stand beim 1:0 des FC Bayern gegen die TSG Hoffenheim wieder im Kader und wurde in der 82. Minute eingewechselt.",
+    "Seit Mitte Oktober fehlte die Mittelfeldspielerin wegen einer Reaktion im rechten Kniegelenk."
+   ],
+   "kickbase": "Fit gehört sie zu den Besten der Liga, in dieser Saison kam sie aber erst auf drei Joker-Einsätze. Jetzt zählt, wie schnell die Minuten kommen. Wer sie holt, kauft vor der ersten Startelf und braucht Geduld.",
+   "quellen": [
+    {
+     "name": "BR24 Sport",
+     "url": "https://www.sportschau.de/regional/br/br-fc-bayern-frauen-knapper-sieg-bei-oberdorf-comeback-102.html"
+    }
+   ],
+   "foto": "fotos/fcb-lena-oberdorf.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6658_by_Stepro-2.jpg"
+   }
+  },
+  {
+   "id": "berger-2311",
+   "zeit": "2026-11-23T16:00",
+   "spielerin": "Ann-Katrin Berger",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Berger wechselt im Januar zu Union Berlin",
+   "kurz": "Berger wechselt im Januar zu Union",
+   "text": [
+    "Torhüterin Ann-Katrin Berger schließt sich ab Januar 2027 dem 1. FC Union Berlin an. Die 36-Jährige kommt von Gotham FC aus der amerikanischen NWSL zurück in die Bundesliga.",
+    "Berger ist Stammtorhüterin der deutschen Nationalmannschaft und wurde zuletzt zur besten Torhüterin der NWSL gewählt.",
+    "Update 15:45: Laut 90min.de, die sich auf Bild und Sport Bild berufen, will Union im Winter auch Nationalspielerin Lea Schüller verpflichten. Das ist unbestätigt."
+   ],
+   "kickbase": "Berger ist erst ab Januar spielberechtigt und bis dahin kein Thema für die Aufstellung. Danach kann sie im Union-Tor zur Option werden, sobald sie im Kader steht.",
+   "quellen": [
+    {
+     "name": "1. FC Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/ann-katrin-berger-wird-unionerin-W100j0"
+    },
+    {
+     "name": "90min.de",
+     "url": "https://www.90min.de/nach-berger-coup-union-berlin-baggert-an-nachster-nationalspielerin"
+    }
+   ]
+  },
+  {
    "id": "huth-bandriss-2311",
    "pid": "00402",
    "zeit": "2026-11-23T16:39",
@@ -2578,35 +1994,6 @@
     "lizenz": "mit Genehmigung: VfL Wolfsburg",
     "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
    }
-  },
-  {
-   "id": "berger-2311",
-   "zeit": "2026-11-23T16:00",
-   "spielerin": "Ann-Katrin Berger",
-   "verein": "Union Berlin",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Berger wechselt im Januar zu Union Berlin",
-   "kurz": "Berger wechselt im Januar zu Union",
-   "text": [
-    "Torhüterin Ann-Katrin Berger schließt sich ab Januar 2027 dem 1. FC Union Berlin an. Die 36-Jährige kommt von Gotham FC aus der amerikanischen NWSL zurück in die Bundesliga.",
-    "Berger ist Stammtorhüterin der deutschen Nationalmannschaft und wurde zuletzt zur besten Torhüterin der NWSL gewählt.",
-    "Update 15:45: Laut 90min.de, die sich auf Bild und Sport Bild berufen, will Union im Winter auch Nationalspielerin Lea Schüller verpflichten. Das ist unbestätigt."
-   ],
-   "kickbase": "Berger ist erst ab Januar spielberechtigt und bis dahin kein Thema für die Aufstellung. Danach kann sie im Union-Tor zur Option werden, sobald sie im Kader steht.",
-   "quellen": [
-    {
-     "name": "1. FC Union Berlin",
-     "url": "https://www.fc-union-berlin.de/de/meldungen/ann-katrin-berger-wird-unionerin-W100j0"
-    },
-    {
-     "name": "90min.de",
-     "url": "https://www.90min.de/nach-berger-coup-union-berlin-baggert-an-nachster-nationalspielerin"
-    }
-   ]
   }
  ]
 }
