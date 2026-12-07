@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""Doppel-Check fuer news.json (Finn 09.11.2026, Anlass Gilles).
+
+Gleiche Nachricht aus zwei Quellen ist EINE Meldung. Dieses Skript sucht
+Meldungspaare zur selben Spielerin, die vermutlich denselben Sachverhalt
+beschreiben: beide zu Ausfall oder Status (Tags VERLETZUNG, UPDATE,
+ABWESEND, SPERRE, RUECKKEHR), gleicher Status, hoechstens 4 Tage auseinander.
+
+Aufruf:
+  python3 engine/doppel_check.txt --news news.json [--alt news_alt.json]
+
+Mit --alt werden nur Paare gemeldet, bei denen mindestens eine Meldung neu
+ist (also in diesem Lauf geschrieben wurde). Letzte Zeile ist JSON:
+  {"paare": [{"alt": id, "neu": id, "spielerin", "status", "stunden"}], "anzahl": N}
+"""
+import argparse
+import json
+from datetime import datetime
+
+THEMA = {"VERLETZUNG", "UPDATE", "ABWESEND", "SPERRE", "RÜCKKEHR"}
+FENSTER_STUNDEN = 96
+
+
+def zeit(m):
+    z = m.get("zeit") or ""
+    for f in ("%Y-%m-%dT%H:%M", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(z[:16] if "T" in z else z[:10], f)
+        except ValueError:
+            pass
+    return None
+
+
+def schluessel(m):
+    if m.get("pid"):
+        return "pid:" + str(m["pid"])
+    s = (m.get("spielerin") or "").strip()
+    if not s or s == "Spielansetzung" or m.get("pos") in ("Trainer", "Trainerin", "Spielansetzung"):
+        return None
+    return "name:" + s.lower()
+
+
+def relevant(m):
+    if m.get("typ") == "punkt" or m.get("aufstellung") or m.get("platzhalter"):
+        return False
+    mid = m.get("id", "")
+    if mid.startswith(("aufstellung-", "fehlt-")):
+        return False
+    return bool(THEMA & set(m.get("tags") or []))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--news", required=True)
+    ap.add_argument("--alt")
+    a = ap.parse_args()
+    meld = json.load(open(a.news, encoding="utf-8"))["meldungen"]
+    alt_ids = None
+    if a.alt:
+        try:
+            alt_ids = {m.get("id") for m in json.load(open(a.alt, encoding="utf-8"))["meldungen"]}
+        except (OSError, ValueError, KeyError):
+            alt_ids = None
+    gruppen = {}
+    for m in meld:
+        if not relevant(m):
+            continue
+        k = schluessel(m)
+        t = zeit(m)
+        if k and t:
+            gruppen.setdefault(k, []).append((t, m))
+    paare = []
+    for liste in gruppen.values():
+        liste.sort(key=lambda x: x[0])
+        for i in range(1, len(liste)):
+            t1, m1 = liste[i - 1]
+            t2, m2 = liste[i]
+            h = (t2 - t1).total_seconds() / 3600
+            if h > FENSTER_STUNDEN:
+                continue
+            if (m1.get("status") or "") != (m2.get("status") or ""):
+                continue  # Statuswechsel ist eine echte Neuigkeit
+            if alt_ids is not None and m1.get("id") in alt_ids and m2.get("id") in alt_ids:
+                continue
+            paare.append({"alt": m1.get("id"), "neu": m2.get("id"),
+                          "spielerin": m2.get("spielerin"), "status": m2.get("status"),
+                          "stunden": round(h, 1)})
+    for p in paare:
+        print(f"{p['spielerin']}: {p['alt']} -> {p['neu']} ({p['stunden']} h, Status {p['status']})")
+    print(json.dumps({"paare": paare, "anzahl": len(paare)}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

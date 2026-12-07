@@ -1,0 +1,1143 @@
+{
+ "hinweis": "Einschätzung zur Rückkehr verletzter oder gesperrter Spielerinnen. Wird im wöchentlichen Inside-Lauf gepflegt. Pro Spielerin: seit (Datum der Verletzung, ISO), typisch (optional [von, bis] Tage, nur mit Quelle), satz, phasen [{d, iso, t, typ: verletzung|reha|kader|startelf, prog: true = unsere Einschätzung}], vergleich und quelle {name, url} (nur mit belegter Quelle zu Spielerinnen), stand. Einschätzung realistisch: nach langer Pause zuerst Kader und Kurzeinsätze, Startelf frühestens ein bis zwei Spiele später, eher in Heimspielen und nicht gegen Topgegner; Englische Wochen und Länderspielpausen berücksichtigen. Einträge entfernen, sobald sie wieder im Kader steht.",
+ "spielerinnen": {
+  "Sana Coşkun": {
+   "seit": "2026-10-16",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Köln (Mo 14.12., Heimspiel), Startelf am ehesten gegen Leipzig (Fr 15.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Muskel-Sehnen-Verletzung",
+     "typ": "verletzung"
+    },
+    {
+     "d": "6.11.",
+     "iso": "2026-11-06",
+     "t": "laut Verein weiter nicht dabei",
+     "typ": "reha"
+    },
+    {
+     "d": "19.11.",
+     "iso": "2026-11-19",
+     "t": "laut Verein vor dem Spiel bei Union weiter nicht dabei",
+     "typ": "reha"
+    },
+    {
+     "d": "14.12.",
+     "iso": "2026-12-14",
+     "t": "Kader gegen Köln",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "15.01.",
+     "iso": "2027-01-15",
+     "t": "Startelf gegen Leipzig",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Melissa Friedrich": {
+   "seit": "2026-10-16",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Köln (Mo 14.12., Heimspiel), Startelf am ehesten gegen Leipzig (Fr 15.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Aufbautraining",
+     "typ": "verletzung"
+    },
+    {
+     "d": "6.11.",
+     "iso": "2026-11-06",
+     "t": "Rückschlag im Aufbautraining nach einer Krankheit",
+     "typ": "reha"
+    },
+    {
+     "d": "19.11.",
+     "iso": "2026-11-19",
+     "t": "laut Verein weiter im Aufbautraining",
+     "typ": "reha"
+    },
+    {
+     "d": "14.12.",
+     "iso": "2026-12-14",
+     "t": "Kader gegen Köln",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "15.01.",
+     "iso": "2027-01-15",
+     "t": "Startelf gegen Leipzig",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Amy Wrigge": {
+   "seit": "2026-10-02",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, der Verein spricht von einem Kreuzbandriss und einer langen Pause.",
+   "phasen": [
+    {
+     "d": "2.10.",
+     "iso": "2026-10-02",
+     "t": "Kreuzbandriss",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Diána Németh": {
+   "seit": "2026-10-22",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, nach Kreuzbandriss und OP rechnet Leipzig mit mehreren Monaten.",
+   "phasen": [
+    {
+     "d": "22.10.",
+     "iso": "2026-10-22",
+     "t": "Kreuzbandriss linkes Knie, OP",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Mirja Kropp": {
+   "seit": "2026-10-22",
+   "satz": "Fehlt laut Status nach der U17-WM in Marokko weiter, in Leipzig stand sie nicht im Kader. Unsere Einschätzung: vermutlich wieder im Kader bei Stuttgart (So 13.12.). Ob sie dann spielt, ist offen.",
+   "phasen": [
+    {
+     "d": "22.10.",
+     "iso": "2026-10-22",
+     "t": "U17-WM in Marokko",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader bei Stuttgart",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Sophie Nachtigall": {
+   "seit": "2026-10-06",
+   "satz": "Nach der Fuß-OP nennt Köln keinen Zeitpunkt. Unsere Einschätzung: frühestens im Dezember wieder im Kader, gegen Stuttgart (Sa 19.12., Heimspiel); Startelf eher erst 2027.",
+   "phasen": [
+    {
+     "d": "6.10.",
+     "iso": "2026-10-06",
+     "t": "Bänderverletzung am Fuß, operiert",
+     "typ": "verletzung"
+    },
+    {
+     "d": "19.12.",
+     "iso": "2026-12-19",
+     "t": "Kader gegen Stuttgart",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Sandra Maria Jessen": {
+   "seit": "2026-09-23",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, nach der Meniskus-OP rechnet Köln mit mehreren Monaten.",
+   "phasen": [
+    {
+     "d": "23.9.",
+     "iso": "2026-09-23",
+     "t": "Meniskus-OP",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Anna Gerhardt": {
+   "seit": "2026-10-19",
+   "satz": "Köln nennt keine Diagnose, deshalb unsichere Einschätzung: vermutlich zuerst wieder im Kader bei Leverkusen (Mo 14.12.), Startelf am ehesten gegen Stuttgart (Sa 19.12., Heimspiel).",
+   "phasen": [
+    {
+     "d": "19.10.",
+     "iso": "2026-10-19",
+     "t": "nicht verfügbar, keine Diagnose",
+     "typ": "verletzung"
+    },
+    {
+     "d": "14.12.",
+     "iso": "2026-12-14",
+     "t": "Kader bei Leverkusen",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "19.12.",
+     "iso": "2026-12-19",
+     "t": "Startelf gegen Stuttgart",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Julia Magerl": {
+   "seit": "2026-10-18",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Frankfurt (Sa 12.12., Heimspiel), Startelf am ehesten gegen Mainz (Sa 16.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "Knieverletzung",
+     "typ": "verletzung"
+    },
+    {
+     "d": "12.12.",
+     "iso": "2026-12-12",
+     "t": "Kader gegen Frankfurt",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "16.01.",
+     "iso": "2027-01-16",
+     "t": "Startelf gegen Mainz",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Lena Petermann": {
+   "seit": "2026-10-18",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, Werder führt sie als langzeitverletzt.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "langzeitverletzt",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Caroline Siems": {
+   "seit": "2026-10-18",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, Werder führt sie als langzeitverletzt.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "langzeitverletzt",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Chiara D'Angelo": {
+   "seit": "2026-10-18",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, Werder führt sie als langzeitverletzt.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "langzeitverletzt",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Laura Benkarth": {
+   "seit": "2026-10-16",
+   "satz": "In Babypause, eine Rückkehr in dieser Hinrunde ist nicht zu erwarten.",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Babypause",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Ingibjörg Sigurðardóttir": {
+   "seit": "2026-10-16",
+   "satz": "In Schwangerschaftspause, eine Rückkehr in dieser Saison ist nicht zu erwarten.",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Schwangerschaftspause",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Meret Felde": {
+   "seit": "2026-10-16",
+   "satz": "In Schwangerschaftspause, eine Rückkehr in dieser Saison ist nicht zu erwarten.",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Schwangerschaftspause",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Zoe Schick": {
+   "seit": "2026-10-16",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, nach dem Kreuzbandriss fällt sie lange aus.",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Kreuzbandriss",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Tessa Blumenberg": {
+   "seit": "2026-10-16",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Wolfsburg (So 13.12., Heimspiel), Startelf am ehesten gegen HSV (So 17.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Reha",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Wolfsburg",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "17.01.",
+     "iso": "2027-01-17",
+     "t": "Startelf gegen HSV",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Nia Szenk": {
+   "seit": "2026-10-16",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Wolfsburg (So 13.12., Heimspiel), Startelf am ehesten gegen HSV (So 17.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "Adduktorenprobleme",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Wolfsburg",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "17.01.",
+     "iso": "2027-01-17",
+     "t": "Startelf gegen HSV",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Jana Vojteková": {
+   "seit": "2026-10-16",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Wolfsburg (So 13.12., Heimspiel), Startelf am ehesten gegen HSV (So 17.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "muskuläre Beschwerden",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Wolfsburg",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "17.01.",
+     "iso": "2027-01-17",
+     "t": "Startelf gegen HSV",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Laura Ernst": {
+   "seit": "2026-10-20",
+   "satz": "Fehlt laut Status nach der U17-WM in Marokko weiter, gegen Stuttgart kam sie nicht zum Einsatz. Unsere Einschätzung: vermutlich wieder im Kader gegen Wolfsburg (So 13.12., Heimspiel). Ob sie dann spielt, ist offen.",
+   "phasen": [
+    {
+     "d": "20.10.",
+     "iso": "2026-10-20",
+     "t": "U17-WM in Marokko",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Wolfsburg",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Johanna Putzer": {
+   "seit": "2026-10-20",
+   "satz": "Fehlt laut Status nach der U17-WM in Marokko weiter, gegen Stuttgart kam sie nicht zum Einsatz. Unsere Einschätzung: vermutlich wieder im Kader gegen Wolfsburg (So 13.12., Heimspiel). Ob sie dann spielt, ist offen.",
+   "phasen": [
+    {
+     "d": "20.10.",
+     "iso": "2026-10-20",
+     "t": "U17-WM in Marokko",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Wolfsburg",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Hannah Eurlings": {
+   "seit": "2026-10-18",
+   "satz": "Union nennt keine Diagnose, deshalb unsichere Einschätzung: vermutlich zuerst wieder im Kader gegen Mainz (So 13.12., Heimspiel). Startelf offen, danach warten Wolfsburg und FC Bayern.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "verletzt, keine Diagnose veröffentlicht",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Mainz",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Anna Aehling": {
+   "seit": "2026-10-18",
+   "satz": "Union nennt keine Diagnose, deshalb unsichere Einschätzung: vermutlich zuerst wieder im Kader gegen Mainz (So 13.12., Heimspiel). Startelf offen, danach warten Wolfsburg und FC Bayern.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "verletzt, keine Diagnose veröffentlicht",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Mainz",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Korina Janež": {
+   "seit": "2026-10-18",
+   "satz": "Union nennt keine Diagnose, deshalb unsichere Einschätzung: vermutlich zuerst wieder im Kader gegen Mainz (So 13.12., Heimspiel). Startelf offen, danach warten Wolfsburg und FC Bayern.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "verletzt, keine Diagnose veröffentlicht",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Mainz",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Ida Heikkinen": {
+   "seit": "2026-10-18",
+   "satz": "Union nennt keine Diagnose, deshalb unsichere Einschätzung: vermutlich zuerst wieder im Kader gegen Mainz (So 13.12., Heimspiel). Startelf offen, danach warten Wolfsburg und FC Bayern.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "verletzt, keine Diagnose veröffentlicht",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Mainz",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Nelly Smolarczyk": {
+   "seit": "2026-10-18",
+   "satz": "Union nennt keine Diagnose. Unsere Einschätzung: vermutlich wieder im Kader gegen Mainz (So 13.12., Heimspiel). Ob die Torhüterin dann spielt, hängt an der Nummer eins.",
+   "phasen": [
+    {
+     "d": "18.10.",
+     "iso": "2026-10-18",
+     "t": "verletzt, keine Diagnose veröffentlicht",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Mainz",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Mariann Noack": {
+   "seit": "2026-10-09",
+   "satz": "Fehlt laut Status nach der U17-WM weiter. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Mainz (So 13.12., Heimspiel). Startelf offen, danach warten Wolfsburg und FC Bayern.",
+   "phasen": [
+    {
+     "d": "9.10.",
+     "iso": "2026-10-09",
+     "t": "U17-WM in Marokko",
+     "typ": "verletzung"
+    },
+    {
+     "d": "29.10.",
+     "iso": "2026-10-29",
+     "t": "Comeback bei der U17-WM, Deutschland im Achtelfinale ausgeschieden",
+     "typ": "reha"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Mainz",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Julia Glaser": {
+   "seit": "2026-10-19",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Leipzig (So 13.12., Heimspiel), Startelf am ehesten gegen Hoffenheim (Mo 18.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "19.10.",
+     "iso": "2026-10-19",
+     "t": "Rückenprobleme",
+     "typ": "verletzung"
+    },
+    {
+     "d": "23.10.",
+     "iso": "2026-10-23",
+     "t": "wieder volles Mannschaftstraining",
+     "typ": "reha"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Leipzig",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "18.01.",
+     "iso": "2027-01-18",
+     "t": "Startelf gegen Hoffenheim",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Reena Wichmann": {
+   "seit": "2026-10-19",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, Stuttgart rechnet nach der Meniskus-OP mit mehreren Monaten.",
+   "phasen": [
+    {
+     "d": "19.10.",
+     "iso": "2026-10-19",
+     "t": "Knieprobleme",
+     "typ": "verletzung"
+    },
+    {
+     "d": "25.10.",
+     "iso": "2026-10-25",
+     "t": "Meniskus operiert, Ausfall für Monate",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Naomi Luyet": {
+   "seit": "2026-10-22",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, sie fehlt seit Juli und Hoffenheim nennt keinen Zeitpunkt.",
+   "phasen": [
+    {
+     "d": "22.10.",
+     "iso": "2026-10-22",
+     "t": "Verletzungspause seit Juli",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Victoria Schulz": {
+   "seit": "2026-10-17",
+   "satz": "Laut HSV mehrere Wochen raus. Unsere Einschätzung: vermutlich zuerst wieder im Kader in Hoffenheim (Sa 12.12.); Startelf eher erst nach der Winterpause.",
+   "phasen": [
+    {
+     "d": "17.10.",
+     "iso": "2026-10-17",
+     "t": "Bänderverletzung am Fuß",
+     "typ": "verletzung"
+    },
+    {
+     "d": "18.11.",
+     "iso": "2026-11-18",
+     "t": "trainiert laut HSV weiter individuell",
+     "typ": "reha"
+    },
+    {
+     "d": "12.12.",
+     "iso": "2026-12-12",
+     "t": "Kader in Hoffenheim",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Andrea Švíbková": {
+   "seit": "2026-10-04",
+   "satz": "Laut HSV trainiert sie weiter individuell, einen Termin nennt der Verein nicht. Unsere Einschätzung: vermutlich zuerst wieder im Kader bei Hoffenheim (Sa 12.12.), Startelf am ehesten bei Freiburg (So 17.01.).",
+   "phasen": [
+    {
+     "d": "4.10.",
+     "iso": "2026-10-04",
+     "t": "Oberschenkelverletzung",
+     "typ": "verletzung"
+    },
+    {
+     "d": "18.11.",
+     "iso": "2026-11-18",
+     "t": "trainiert laut HSV weiter individuell",
+     "typ": "reha"
+    },
+    {
+     "d": "12.12.",
+     "iso": "2026-12-12",
+     "t": "Kader bei Hoffenheim",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "17.01.",
+     "iso": "2027-01-17",
+     "t": "Startelf bei Freiburg",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Melina Krüger": {
+   "seit": "2026-10-22",
+   "satz": "Laut soccerdonna Syndesmosebandriss, der HSV nennt keinen Zeitpunkt. Unsere Einschätzung: frühestens im Dezember wieder im Kader, gegen FC Bayern (So 20.12., Heimspiel).",
+   "phasen": [
+    {
+     "d": "22.10.",
+     "iso": "2026-10-22",
+     "t": "Syndesmosebandriss laut soccerdonna",
+     "typ": "verletzung"
+    },
+    {
+     "d": "18.11.",
+     "iso": "2026-11-18",
+     "t": "trainiert laut HSV weiter individuell",
+     "typ": "reha"
+    },
+    {
+     "d": "20.12.",
+     "iso": "2026-12-20",
+     "t": "Kader gegen FC Bayern",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Amélie Thöle": {
+   "seit": "2026-10-09",
+   "satz": "Nach der Schulter-OP nennt Nürnberg keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader beim FC Bayern (Fr 11.12.), Startelf am ehesten gegen Werder (Sa 19.12., Heimspiel).",
+   "phasen": [
+    {
+     "d": "9.10.",
+     "iso": "2026-10-09",
+     "t": "Schulter-OP",
+     "typ": "verletzung"
+    },
+    {
+     "d": "11.12.",
+     "iso": "2026-12-11",
+     "t": "Kader beim FC Bayern",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "19.12.",
+     "iso": "2026-12-19",
+     "t": "Startelf gegen Werder",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Marlene Lindner": {
+   "seit": "2026-09-23",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, nach der Meniskus-OP rechnet Nürnberg mit Monaten.",
+   "phasen": [
+    {
+     "d": "23.9.",
+     "iso": "2026-09-23",
+     "t": "Meniskus-OP",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Mamiko Matsumoto": {
+   "seit": "2026-09-23",
+   "satz": "Der Verein nennt keinen Zeitpunkt. Unsere Einschätzung: vermutlich zuerst wieder im Kader bei Union (So 13.12.), Startelf am ehesten bei Werder (Sa 16.01.).",
+   "phasen": [
+    {
+     "d": "23.9.",
+     "iso": "2026-09-23",
+     "t": "Innenbandverletzung linkes Knie",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader bei Union",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "16.01.",
+     "iso": "2027-01-16",
+     "t": "Startelf bei Werder",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Saskia Matheis": {
+   "seit": "2026-10-16",
+   "satz": "Fehlt laut Mainz auf Dauer, eine Rückkehr ist nicht absehbar.",
+   "phasen": [
+    {
+     "d": "16.10.",
+     "iso": "2026-10-16",
+     "t": "nicht verfügbar, Grund vom Verein nicht genannt",
+     "typ": "verletzung"
+    },
+    {
+     "d": "28.10.",
+     "iso": "2026-10-28",
+     "t": "fehlt laut Sportlicher Leiterin auf Dauer",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Vanessa Gilles": {
+   "seit": "2026-11-09",
+   "satz": "Unsere Einschätzung, laut SPORT1 fehlt sie mehrere Wochen: vermutlich zuerst wieder im Kader gegen Nürnberg (Fr 11.12., Heimspiel), Startelf am ehesten beim HSV (So 20.12.).",
+   "phasen": [
+    {
+     "d": "6.11.",
+     "iso": "2026-11-06",
+     "t": "zuletzt in der Startelf gegen Werder, 63 Minuten",
+     "typ": "reha"
+    },
+    {
+     "d": "9.11.",
+     "iso": "2026-11-09",
+     "t": "Muskelverletzung, fällt mehrere Wochen aus (Kicker, SPORT1)",
+     "typ": "verletzung"
+    },
+    {
+     "d": "18.11.",
+     "iso": "2026-11-18",
+     "t": "fehlt in Wien weiter verletzt (Sky Sport Austria)",
+     "typ": "verletzung"
+    },
+    {
+     "d": "11.12.",
+     "iso": "2026-12-11",
+     "t": "Kader gegen Nürnberg",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "20.12.",
+     "iso": "2026-12-20",
+     "t": "Startelf beim HSV",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Kassandra Potsi": {
+   "seit": "2026-11-09",
+   "satz": "Wie lange sie fehlt, ist laut SPORT1 offen, gegen Hoffenheim stand sie nicht auf dem Platz. Unsere Einschätzung: vermutlich zuerst wieder im Kader gegen Nürnberg (Fr 11.12., Heimspiel), Startelf am ehesten gegen Union (So 17.01., Heimspiel).",
+   "phasen": [
+    {
+     "d": "6.11.",
+     "iso": "2026-11-06",
+     "t": "90 Minuten in der Startelf gegen Werder",
+     "typ": "reha"
+    },
+    {
+     "d": "9.11.",
+     "iso": "2026-11-09",
+     "t": "fällt nach Schlag aufs Knie aus (SPORT1)",
+     "typ": "verletzung"
+    },
+    {
+     "d": "18.11.",
+     "iso": "2026-11-18",
+     "t": "fehlt in Wien weiter verletzt (Sky Sport Austria)",
+     "typ": "verletzung"
+    },
+    {
+     "d": "11.12.",
+     "iso": "2026-12-11",
+     "t": "Kader gegen Nürnberg",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "17.01.",
+     "iso": "2027-01-17",
+     "t": "Startelf gegen Union",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Emilía Ásgeirsdóttir": {
+   "seit": "2026-11-06",
+   "satz": "Leipzig spricht von den kommenden Wochen, gegen Wolfsburg spielte sie nicht. Unsere Einschätzung: vermutlich zuerst wieder im Kader bei Stuttgart (So 13.12.), Startelf am ehesten gegen Hoffenheim (So 20.12., Heimspiel).",
+   "phasen": [
+    {
+     "d": "6.11.",
+     "iso": "2026-11-06",
+     "t": "Muskelverletzung im vorderen Oberschenkel (RB Leipzig)",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader bei Stuttgart",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "20.12.",
+     "iso": "2026-12-20",
+     "t": "Startelf gegen Hoffenheim",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Jule Baum": {
+   "seit": "2026-10-31",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, nach dem Riss des hinteren Kreuzbands fällt sie laut HSV monatelang aus. In der Liga stand ohnehin meist Szemik im Tor.",
+   "phasen": [
+    {
+     "d": "31.10.",
+     "iso": "2026-10-31",
+     "t": "hinteres Kreuzband im rechten Knie gerissen, im Pokal gegen Union",
+     "typ": "verletzung"
+    },
+    {
+     "d": "3.11.",
+     "iso": "2026-11-03",
+     "t": "Diagnose: monatelanger Ausfall",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Julia Mickenhagen": {
+   "seit": "2026-10-30",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, der VfB rechnet mit einem Ausfall bis zum Ende der Hinrunde.",
+   "phasen": [
+    {
+     "d": "30.10.",
+     "iso": "2026-10-30",
+     "t": "Bänderriss im linken Sprunggelenk, im Pokal gegen Essen",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Nora Scherer": {
+   "seit": "2026-11-10",
+   "satz": "Eine Rückkehr in dieser Saison ist nicht zu erwarten, Freiburg meldet einen Kreuzbandriss.",
+   "phasen": [
+    {
+     "d": "10.11.",
+     "iso": "2026-11-10",
+     "t": "Kreuzbandriss, Saisonaus laut SC Freiburg",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Sandra Starke": {
+   "seit": "2026-11-15",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar. Sie verletzte sich vor dem Spiel gegen Frankfurt beim Aufwärmen, Verdacht auf eine Achillessehnenverletzung (noch unbestätigt).",
+   "phasen": [
+    {
+     "d": "15.11.",
+     "iso": "2026-11-15",
+     "t": "Verletzung beim Aufwärmen, Verdacht Achillessehne",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Jamilla Rankin": {
+   "seit": "2026-11-20",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, Frankfurt meldet eine operierte Verletzung im linken Sprunggelenk und einen Ausfall für die kommenden Monate.",
+   "phasen": [
+    {
+     "d": "20.11.",
+     "iso": "2026-11-20",
+     "t": "Verletzung im linken Sprunggelenk im Training, operiert",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Sophie Hillebrand": {
+   "seit": "2026-11-18",
+   "satz": "Der HSV nennt keinen Grund und keinen Termin, deshalb unsichere Einschätzung: vermutlich zuerst wieder im Kader bei Hoffenheim (Sa 12.12.), Startelf am ehesten bei Freiburg (So 17.01.).",
+   "phasen": [
+    {
+     "d": "18.11.",
+     "iso": "2026-11-18",
+     "t": "individuelles Aufbautraining, Grund nicht veröffentlicht",
+     "typ": "reha"
+    },
+    {
+     "d": "12.12.",
+     "iso": "2026-12-12",
+     "t": "Kader bei Hoffenheim",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "17.01.",
+     "iso": "2027-01-17",
+     "t": "Startelf bei Freiburg",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Lotta Wrede": {
+   "seit": "2026-11-18",
+   "satz": "Der HSV nennt keinen Grund und keinen Termin, deshalb unsichere Einschätzung: vermutlich zuerst wieder im Kader bei Hoffenheim (Sa 12.12.), Startelf am ehesten bei Freiburg (So 17.01.).",
+   "phasen": [
+    {
+     "d": "18.11.",
+     "iso": "2026-11-18",
+     "t": "individuelles Aufbautraining, Grund nicht veröffentlicht",
+     "typ": "reha"
+    },
+    {
+     "d": "12.12.",
+     "iso": "2026-12-12",
+     "t": "Kader bei Hoffenheim",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "17.01.",
+     "iso": "2027-01-17",
+     "t": "Startelf bei Freiburg",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Lena Lattwein": {
+   "seit": "2026-11-20",
+   "satz": "Wolfsburg setzte sie intern für das Spiel in Leipzig aus, laut Verein ist die Sache damit erledigt. Unsere Einschätzung: wieder im Kader bei Freiburg (So 13.12.).",
+   "phasen": [],
+   "stand": "2026-12-01"
+  },
+  "Janina Hechler": {
+   "seit": "2026-11-22",
+   "satz": "Fehlte in Freiburg krank, der VfB nennt keine Dauer. Unsere Einschätzung: nach gut drei Wochen ohne Ligaspiel vermutlich wieder im Kader und in der Startelf gegen Leipzig (So 13.12., Heimspiel).",
+   "phasen": [
+    {
+     "d": "22.11.",
+     "iso": "2026-11-22",
+     "t": "kurzfristig erkrankt, nicht im Kader in Freiburg",
+     "typ": "verletzung"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Leipzig",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Startelf gegen Leipzig",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Svenja Huth": {
+   "seit": "2026-11-22",
+   "satz": "Laut Kicker und WAZ fällt sie mit einer Bänderverletzung bis Jahresende aus, also in Freiburg und gegen Union. Unsere Einschätzung: vermutlich wieder im Kader gegen Nürnberg (Sa 16.01., Heimspiel), nach der Winterpause dann auch schon in der Startelf möglich.",
+   "phasen": [
+    {
+     "d": "22.11.",
+     "iso": "2026-11-22",
+     "t": "verletzt vom Platz in Leipzig",
+     "typ": "verletzung"
+    },
+    {
+     "d": "23.11.",
+     "iso": "2026-11-23",
+     "t": "Bänderverletzung, Ausfall bis Jahresende (Kicker, WAZ)",
+     "typ": "verletzung"
+    },
+    {
+     "d": "16.01.",
+     "iso": "2027-01-16",
+     "t": "Kader gegen Nürnberg",
+     "typ": "kader",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Leia Varley": {
+   "seit": "2026-11-15",
+   "satz": "Laut DFB-Sperrenliste noch ein Ligaspiel gesperrt, sie fehlt am Fr 11.12. beim FC Bayern. Rückkehr nach Ablauf der Sperre gegen Werder (Sa 19.12., Heimspiel).",
+   "phasen": [],
+   "stand": "2026-12-01"
+  },
+  "Lina Hausicke": {
+   "seit": "2026-11-20",
+   "satz": "Nach der fünften Gelben Karte laut DFB ein Ligaspiel gesperrt, sie fehlt am So 13.12. gegen Mainz. Rückkehr nach Ablauf der Sperre bei Wolfsburg (Mo 21.12.).",
+   "phasen": [],
+   "stand": "2026-12-01"
+  },
+  "Dafina Redzepi": {
+   "seit": "2026-11-22",
+   "satz": "Laut VfB fehlt sie nach der Operation an der Nase voraussichtlich ein bis zwei Wochen. Unsere Einschätzung: vermutlich wieder im Kader und in der Startelf gegen Leipzig (So 13.12., Heimspiel).",
+   "phasen": [
+    {
+     "d": "22.11.",
+     "iso": "2026-11-22",
+     "t": "Nasenbeinbruch und leichte Gehirnerschütterung in Freiburg, in der 76. Minute ausgewechselt",
+     "typ": "verletzung"
+    },
+    {
+     "d": "24.11.",
+     "iso": "2026-11-24",
+     "t": "laut VfB Operation, Ausfall ein bis zwei Wochen, Absage für die U23",
+     "typ": "reha"
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Kader gegen Leipzig",
+     "typ": "kader",
+     "prog": true
+    },
+    {
+     "d": "13.12.",
+     "iso": "2026-12-13",
+     "t": "Startelf gegen Leipzig",
+     "typ": "startelf",
+     "prog": true
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Lisa Lichtfus": {
+   "seit": "2026-11-27",
+   "satz": "Eine Rückkehr in den nächsten drei Spieltagen ist nicht absehbar, Hoffenheim meldet einen Kreuzbandriss. In der Liga kam sie in dieser Saison nicht zum Einsatz.",
+   "phasen": [
+    {
+     "d": "27.11.",
+     "iso": "2026-11-27",
+     "t": "Kreuzbandriss laut TSG Hoffenheim",
+     "typ": "verletzung"
+    }
+   ],
+   "stand": "2026-12-01"
+  },
+  "Laura Freigang": {
+   "seit": "2026-11-26",
+   "satz": "Wegen verpasster Dopingkontrollen laut Nada bis zum 7. Oktober 2027 gesperrt. Eine Rückkehr in dieser Saison ist damit ausgeschlossen.",
+   "phasen": [],
+   "stand": "2026-12-01"
+  }
+ }
+}

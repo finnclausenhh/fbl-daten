@@ -1,0 +1,167 @@
+{
+ "hinweis": "Aktuelle Standardschützinnen je Verein (Kürzel). Wird im wöchentlichen Inside-Lauf gepflegt. Reihenfolge = Hierarchie.",
+ "vereine": {
+  "FCB": {
+   "ecken": [
+    "Bühl"
+   ],
+   "freistoesse": [
+    "Bühl",
+    "Alara"
+   ],
+   "elfmeter": [
+    "Alara"
+   ]
+  },
+  "WOB": {
+   "ecken": [
+    "Huth",
+    "Peddemors"
+   ],
+   "freistoesse": [
+    "Huth",
+    "Peddemors",
+    "Prašnikar"
+   ],
+   "elfmeter": [
+    "Minge"
+   ]
+  },
+  "SGE": {
+   "ecken": [
+    "Lührßen",
+    "Memeti"
+   ],
+   "freistoesse": [
+    "Memeti"
+   ],
+   "elfmeter": []
+  },
+  "SVW": {
+   "ecken": [
+    "Vanzeir",
+    "Mahmoud"
+   ],
+   "freistoesse": [
+    "Vanzeir"
+   ],
+   "elfmeter": [
+    "Vanzeir"
+   ]
+  },
+  "B04": {
+   "ecken": [
+    "Bender",
+    "Merino"
+   ],
+   "freistoesse": [
+    "Tomasiak",
+    "Simon"
+   ],
+   "elfmeter": [
+    "Kramer"
+   ]
+  },
+  "KOE": {
+   "ecken": [
+    "Elsen",
+    "Feiersinger"
+   ],
+   "freistoesse": [
+    "Vogt"
+   ],
+   "elfmeter": [
+    "Vogt",
+    "Bremer"
+   ]
+  },
+  "RBL": {
+   "ecken": [
+    "Schasching",
+    "Tuin"
+   ],
+   "freistoesse": [],
+   "elfmeter": [
+    "Schasching"
+   ]
+  },
+  "FCU": {
+   "ecken": [
+    "Weidauer",
+    "Egli"
+   ],
+   "freistoesse": [
+    "Heiseler",
+    "Pujols"
+   ],
+   "elfmeter": []
+  },
+  "SCF": {
+   "ecken": [
+    "Acikgöz",
+    "Ojukwu"
+   ],
+   "freistoesse": [
+    "Ojukwu",
+    "Acikgöz"
+   ],
+   "elfmeter": []
+  },
+  "TSG": {
+   "ecken": [
+    "Martret"
+   ],
+   "freistoesse": [
+    "Steiner"
+   ],
+   "elfmeter": []
+  },
+  "VFB": {
+   "ecken": [
+    "Redzepi",
+    "Hagel"
+   ],
+   "freistoesse": [],
+   "elfmeter": [
+    "Billa"
+   ]
+  },
+  "HSV": {
+   "ecken": [
+    "Stoldt",
+    "Linberg"
+   ],
+   "freistoesse": [
+    "Linberg",
+    "Stoldt"
+   ],
+   "elfmeter": [
+    "Stoldt",
+    "Linberg"
+   ]
+  },
+  "FCN": {
+   "ecken": [
+    "Lein",
+    "Pápai",
+    "Brengel"
+   ],
+   "freistoesse": [
+    "Brengel"
+   ],
+   "elfmeter": [
+    "Pápai"
+   ]
+  },
+  "M05": {
+   "ecken": [
+    "Kats",
+    "Fetaj"
+   ],
+   "freistoesse": [
+    "Kats"
+   ],
+   "elfmeter": []
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "hinweis": "Pflichtspiele außerhalb der Liga (Pokal P, Europapokal E). Wird im wöchentlichen Inside-Lauf gepflegt. ort H/A aus Sicht des Vereins, gegner_k nur bei Bundesliga-Gegnern, sonst km direkt angeben (Luftlinie einfach).",
+  "spiele": [
+    {"verein": "FCB", "datum": "2026-10-28T18:45", "art": "E", "ort": "H", "gegner": "Real Madrid, Champions League"},
+    {"verein": "WOB", "datum": "2026-10-28T19:00", "art": "E", "ort": "H", "gegner": "Feyenoord, Europa Cup"},
+    {"verein": "SGE", "datum": "2026-10-28T19:00", "art": "E", "ort": "A", "gegner": "PSV Eindhoven, Europa Cup", "km": 266},
+    {"verein": "VFB", "datum": "2026-10-30T18:00", "art": "P", "ort": "H", "gegner": "SGS Essen, Pokal"},
+    {"verein": "KOE", "datum": "2026-10-31T13:00", "art": "P", "ort": "H", "gegner": "RB Leipzig, Pokal"},
+    {"verein": "RBL", "datum": "2026-10-31T13:00", "art": "P", "ort": "A", "gegner": "1. FC Köln, Pokal", "gegner_k": "KOE"},
+    {"verein": "HSV", "datum": "2026-10-31T13:00", "art": "P", "ort": "H", "gegner": "Union Berlin, Pokal"},
+    {"verein": "FCU", "datum": "2026-10-31T13:00", "art": "P", "ort": "A", "gegner": "Hamburger SV, Pokal", "gegner_k": "HSV"},
+    {"verein": "M05", "datum": "2026-11-01T14:00", "art": "P", "ort": "H", "gegner": "Werder Bremen, Pokal"},
+    {"verein": "SVW", "datum": "2026-11-01T14:00", "art": "P", "ort": "A", "gegner": "Mainz 05, Pokal", "gegner_k": "M05"},
+    {"verein": "SCF", "datum": "2026-11-01T14:00", "art": "P", "ort": "H", "gegner": "Carl Zeiss Jena, Pokal"},
+    {"verein": "FCN", "datum": "2026-11-01T14:00", "art": "P", "ort": "H", "gegner": "Eintracht Frankfurt, Pokal"},
+    {"verein": "SGE", "datum": "2026-11-01T14:00", "art": "P", "ort": "A", "gegner": "1. FC Nürnberg, Pokal", "gegner_k": "FCN"},
+    {"verein": "FCB", "datum": "2026-11-01T15:00", "art": "P", "ort": "H", "gegner": "Bayer Leverkusen, Pokal"},
+    {"verein": "B04", "datum": "2026-11-01T15:00", "art": "P", "ort": "A", "gegner": "FC Bayern, Pokal", "gegner_k": "FCB"},
+    {"verein": "WOB", "datum": "2026-11-02T18:00", "art": "P", "ort": "H", "gegner": "TSG Hoffenheim, Pokal"},
+    {"verein": "TSG", "datum": "2026-11-02T18:00", "art": "P", "ort": "A", "gegner": "VfL Wolfsburg, Pokal", "gegner_k": "WOB"},
+    {"verein": "FCB", "datum": "2026-11-10T21:00", "art": "E", "ort": "A", "gegner": "Paris Saint-Germain, Champions League", "km": 689},
+    {"verein": "WOB", "datum": "2026-11-10T19:00", "art": "E", "ort": "A", "gegner": "Feyenoord in Rotterdam, Europa Cup", "km": 432},
+    {"verein": "SGE", "datum": "2026-11-11T18:30", "art": "E", "ort": "H", "gegner": "PSV Eindhoven, Europa Cup"},
+    {"verein": "FCB", "datum": "2026-11-19T18:45", "art": "E", "ort": "A", "gegner": "Austria Wien, Champions League", "km": 400},
+    {"verein": "FCB", "datum": "2026-12-16T21:00", "art": "E", "ort": "H", "gegner": "FC Barcelona, Champions League"}
+  ]
+}

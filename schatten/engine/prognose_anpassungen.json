@@ -1,0 +1,12 @@
+{
+ "hinweis": "Redaktionelle Einschätzungen von FBL Insider. Werden nach den Datenregeln angewendet. Felder: verein (wie in news.json), spielerin, stufe (sicher|erwartet|unsicher|unwahrscheinlich|ausgeschlossen) oder delta (+1/-1), grund, optional bis (YYYY-MM-DD) und spiel (ma-Nummer der Sportschau). Abgelaufene Einträge entfernen.",
+ "anpassungen": [
+  {
+   "verein": "FC Bayern",
+   "spielerin": "Giulia Gwinn",
+   "stufe": "erwartet",
+   "grund": "nach dem Comeback in der CL gegen PSG (10.11.) und in Wolfsburg (14.11.) in der Startelf, Stammplatz rechts hinten zurück (Finn, 17.11.)",
+   "bis": "2026-12-20"
+  }
+ ]
+}

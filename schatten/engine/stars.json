@@ -1,0 +1,24 @@
+{
+ "hinweis": "Topspielerinnen der Liga (Finn 01.11.2026). Für sie gibt es eine eigene Meldung, wenn sie in einer offiziellen Aufstellung nur auf der Bank sitzen, und im Pokal oder Europapokal eine eigene STANDARD-Meldung. Zusätzlich gelten automatisch alle Dauerbrennerinnen: in jedem Ligaspiel der Saison mit offizieller Aufstellung in der Startelf (mindestens 5 Spiele, aus spielplan.json). Pflege durch Finn; pro Verein je eine Spielerin nach Daten (Tore und Startelf-Einsätze 1. bis 8. Spieltag) ergänzt.",
+ "stars": [
+  {"verein": "FC Bayern", "spielerin": "Klara Bühl"},
+  {"verein": "FC Bayern", "spielerin": "Pernille Harder"},
+  {"verein": "VfL Wolfsburg", "spielerin": "Ella Peddemors"},
+  {"verein": "VfL Wolfsburg", "spielerin": "Camilla Küver"},
+  {"verein": "VfL Wolfsburg", "spielerin": "Janina Minge"},
+  {"verein": "VfL Wolfsburg", "spielerin": "Svenja Huth"},
+  {"verein": "Eintracht Frankfurt", "spielerin": "Erëleta Memeti"},
+  {"verein": "Eintracht Frankfurt", "spielerin": "Laura Freigang"},
+  {"verein": "Bayer Leverkusen", "spielerin": "Cornelia Kramer", "warum": "8/8 Startelf, 4 Tore"},
+  {"verein": "1. FC Köln", "spielerin": "Pauline Bremer", "warum": "7/8 Startelf, 4 Tore"},
+  {"verein": "RB Leipzig", "spielerin": "Delice Boboy", "warum": "8/8 Startelf, 3 Tore"},
+  {"verein": "Werder Bremen", "spielerin": "Isabella Jaron", "warum": "8/8 Startelf, 3 Tore"},
+  {"verein": "SC Freiburg", "spielerin": "Lisa Kolb", "warum": "8/8 Startelf"},
+  {"verein": "Union Berlin", "spielerin": "Samantha Steuerwald", "warum": "8/8 Startelf, 2 Tore"},
+  {"verein": "VfB Stuttgart", "spielerin": "Nicole Billa", "warum": "8/8 Startelf, 3 Tore"},
+  {"verein": "TSG Hoffenheim", "spielerin": "Svenja Fölmli", "warum": "8/8 Startelf, 2 Tore"},
+  {"verein": "Hamburger SV", "spielerin": "Svea Stoldt", "warum": "8/8 Startelf, 4 Tore"},
+  {"verein": "1. FC Nürnberg", "spielerin": "Emőke Pápai", "warum": "8/8 Startelf, 3 Tore"},
+  {"verein": "Mainz 05", "spielerin": "Kara Bathmann", "warum": "7/8 Startelf, 1 Tor (bestes Mainzer Profil, Daten knapp)"}
+ ]
+}

@@ -1,0 +1,73 @@
+name: WOSOINSIDER Schattenlauf (API-Test)
+
+# Test seit 07.12.2026: Der Lauf "Wochentage" läuft hier zusätzlich über die Claude API (API-Guthaben aus dem Ultra-Plan),
+# um Kosten und Qualität zu messen. Er arbeitet nur im Ordner schatten/ auf dem Branch schatten.
+# App, Web-Ticker, Artifact und der Branch main bleiben unberührt. Der echte Lauf läuft unverändert weiter.
+# Braucht das Repository-Secret ANTHROPIC_API_KEY. Fehlt es, wird der Lauf ohne Fehler übersprungen.
+# Abschalten: diese Datei löschen oder den Workflow unter Actions deaktivieren.
+on:
+  schedule:
+    # wie "WOSOINSIDER Wochentage": Mo bis Do, 7 bis 22 Uhr (Europe/Berlin, Winterzeit), hier zur Minute 27
+    - cron: "27 6,8,10,12,14,16,17,18,19,21 * * 1-4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: woso-schatten
+  cancel-in-progress: false
+
+jobs:
+  lauf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      HAT_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    steps:
+      - name: Ohne API-Schlüssel überspringen
+        if: env.HAT_KEY != 'true'
+        run: echo "Secret ANTHROPIC_API_KEY fehlt, Schattenlauf übersprungen." >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/checkout@v4
+        if: env.HAT_KEY == 'true'
+        with:
+          ref: schatten
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        if: env.HAT_KEY == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Claude Code installieren
+        if: env.HAT_KEY == 'true'
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Lauf über die Claude API
+        if: env.HAT_KEY == 'true'
+        working-directory: schatten
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TZ: Europe/Berlin
+        run: |
+          rm -f bericht.json
+          claude --bare -p "$(cat AUFTRAG_SCHATTEN.md)" \
+            --model claude-sonnet-5-5 \
+            --allowedTools "Bash,Read,Edit,Write" \
+            --permission-prompts none \
+            --max-budget-usd 3 \
+            --output-format json > /tmp/ergebnis.json || echo "claude endete mit Fehler"
+          python3 kosten.py /tmp/ergebnis.json
+
+      - name: Stand auf dem Branch schatten sichern
+        if: env.HAT_KEY == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add schatten
+          git diff --cached --quiet && exit 0
+          git -c user.name="WOSOINSIDER Schatten" -c user.email="finnclausenhh@users.noreply.github.com" commit -qm "Schattenlauf"
+          git push -q "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" HEAD:schatten
