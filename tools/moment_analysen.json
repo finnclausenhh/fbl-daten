@@ -2,6 +2,318 @@
  "hinweis": "Von tools/moment_analyse.py erzeugte Analysen. Die Läufe fügen fehlende ids vorne in news.json ein (wie aufstellungen_live.json).",
  "meldungen": [
   {
+   "id": "moment-00026-20261208",
+   "pid": "00026",
+   "zeit": "2026-12-08T00:51",
+   "spielerin": "Edna Imade",
+   "verein": "FC Bayern",
+   "nr": "29",
+   "pos": "ST",
+   "tags": [
+    "INSIDER"
+   ],
+   "headline": "Imade im Daten-Check: Was sie so stark macht",
+   "kurz": "Imade im Daten-Check: Was sie so stark macht",
+   "text": [
+    "Am 11. Spieltag holte Edna Imade die Note 7,8. Zeit für den Blick auf ihre ganze Saison. Imade stand in 5 von 11 Ligaspielen in der Startelf, mit 7 Toren und 1 Vorlage.",
+    "Verglichen wird sie mit den anderen 16 Stürmerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
+   ],
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Gefahr nach vorn",
+      "g": {
+       "typ": "perzentil",
+       "n": "Edna Imade",
+       "k": "FCB",
+       "verein": "FC Bayern",
+       "posname": "Stürmerin",
+       "gruppe": "Stürmerinnen",
+       "pos": "ST",
+       "min": 483,
+       "vgl": 17,
+       "hinweis": "",
+       "bl": [
+        {
+         "t": "OFFENSIVE",
+         "z": [
+          {
+           "k": "tb",
+           "l": "Torbeteiligungen",
+           "w": "1,49",
+           "p": 100,
+           "r": 1,
+           "hb": 1
+          },
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "2,98",
+           "p": 56,
+           "r": 8,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "0,37",
+           "p": 0,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "drib",
+           "l": "Dribblings erfolgreich",
+           "w": "0,19",
+           "p": 31,
+           "r": 12,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "77 %",
+           "p": 94,
+           "r": 2,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "0,56",
+           "p": 6,
+           "r": 16,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "45 %",
+           "p": 62,
+           "r": 7,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "7,7",
+           "p": 100,
+           "r": 1,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Torbeteiligungen (1,49 pro 90, Platz 1 von 17), Passquote (77 %, Platz 2 von 17) und Note (7,7, Platz 1 von 17). Luft nach oben hat sie bei den Schlüsselpässen."
+      ]
+     },
+     {
+      "h": "Gefahr vor dem Tor: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "GEFAHR VOR DEM TOR",
+       "ecke": "BEIDES STARK",
+       "x": "Torschüsse pro 90 Min.",
+       "y": "Torbeteiligungen pro 90 Min.",
+       "chips": [
+        "FBL 2026/27",
+        "ST",
+        "pro 90 Min.",
+        "17 Spielerinnen"
+       ],
+       "lab": [
+        "Edna Imade",
+        "Laura Freigang",
+        "Nastassja Lein",
+        "Mei Shimada"
+       ],
+       "mx": 2.76,
+       "my": 0.57,
+       "p": [
+        {
+         "n": "Nele Bauereisen",
+         "k": "FCU",
+         "x": 3.11,
+         "y": 0.59,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Edna Imade",
+         "k": "FCB",
+         "x": 2.98,
+         "y": 1.49,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Luca-Emily Birkholz",
+         "k": "SCF",
+         "x": 2.76,
+         "y": 0.34,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nikola Karczewska",
+         "k": "HSV",
+         "x": 1.99,
+         "y": 0.66,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Delice Boboy",
+         "k": "RBL",
+         "x": 3.29,
+         "y": 0.38,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Maja Sternad",
+         "k": "B04",
+         "x": 0.93,
+         "y": 0.63,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Cornelia Kramer",
+         "k": "B04",
+         "x": 3.07,
+         "y": 0.67,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lydia Andrade",
+         "k": "KOE",
+         "x": 3.17,
+         "y": 0.57,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Pauline Bremer",
+         "k": "KOE",
+         "x": 2.33,
+         "y": 0.73,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svenja Fölmli",
+         "k": "TSG",
+         "x": 3.82,
+         "y": 0.41,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nicole Billa",
+         "k": "VFB",
+         "x": 2.32,
+         "y": 0.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Mei Shimada",
+         "k": "SVW",
+         "x": 2.62,
+         "y": 0.8,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Louna Lapassouse",
+         "k": "FCN",
+         "x": 2.25,
+         "y": 0.49,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lara Prašnikar",
+         "k": "WOB",
+         "x": 1.96,
+         "y": 0.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Rebecka Blomqvist",
+         "k": "SGE",
+         "x": 2.3,
+         "y": 0.47,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nastassja Lein",
+         "k": "FCN",
+         "x": 4.27,
+         "y": 0.29,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Laura Freigang",
+         "k": "SGE",
+         "x": 3.64,
+         "y": 0.75,
+         "l": 1,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Imade über dem Median bei den Abschlüssen, über dem Median bei den Torbeteiligungen."
+      ]
+     }
+    ],
+    "fazit": [
+     "Imade ist eine Stürmerin mit vielen Torbeteiligungen, sauberem Passspiel und konstant guten Noten. Zulegen kann sie noch bei den Schlüsselpässen."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Stürmerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: erwartet in der Startelf. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
+   "quellen": [
+    {
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    }
+   ],
+   "moment": {
+    "art": "daten",
+    "modus": "positiv"
+   }
+  },
+  {
    "id": "moment-00009-20261202",
    "pid": "00009",
    "zeit": "2026-12-02T09:01",
