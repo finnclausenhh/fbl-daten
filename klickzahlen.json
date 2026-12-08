@@ -1,244 +1,179 @@
 {
- "stand": "2026-12-01T08:18",
+ "stand": "2026-12-08T17:33",
  "zeitraum_tage": 28,
  "quelle": "GoatCounter (nur Webversion, die App zählt nicht)",
- "belastbar": true,
- "hinweis": "Genug Daten: Interesse darf zwischen gleich starken Themen entscheiden.",
+ "belastbar": false,
+ "hinweis": "Noch zu wenig Daten (98 von 150 geöffneten Meldungen). Themenwahl ohne Klickzahlen, Top-Teams bevorzugen.",
  "summen": {
-  "besuche_seiten": 323,
-  "meldungen_geoeffnet": 199,
-  "meldungen_veroeffentlicht": 266,
-  "analyse_geoeffnet": 8,
-  "spiele_geoeffnet": 63
+  "besuche_seiten": 265,
+  "meldungen_geoeffnet": 98,
+  "meldungen_veroeffentlicht": 179,
+  "analyse_geoeffnet": 5,
+  "spiele_geoeffnet": 25
  },
  "reiter": {
-  "spielplan": 103,
-  "inside": 87,
-  "meldungen": 42,
-  "analyse": 1
+  "spielplan": 75,
+  "inside": 67,
+  "meldungen": 24
  },
  "vereine": [
+  {
+   "k": "FCB",
+   "name": "FC Bayern",
+   "top_team": true,
+   "meldungen": 31,
+   "oeffnungen": 13,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.42,
+   "interesse": null
+  },
   {
    "k": "WOB",
    "name": "VfL Wolfsburg",
    "top_team": true,
-   "meldungen": 14,
-   "oeffnungen": 16,
-   "oeffnungen_7t": 1,
-   "pro_meldung": 1.14,
-   "interesse": 1.96
-  },
-  {
-   "k": "SVW",
-   "name": "Werder Bremen",
-   "top_team": false,
-   "meldungen": 7,
-   "oeffnungen": 8,
+   "meldungen": 10,
+   "oeffnungen": 9,
    "oeffnungen_7t": 0,
-   "pro_meldung": 1.14,
-   "interesse": 1.82
+   "pro_meldung": 0.9,
+   "interesse": null
   },
   {
    "k": "SGE",
    "name": "Eintracht Frankfurt",
    "top_team": true,
-   "meldungen": 17,
-   "oeffnungen": 13,
-   "oeffnungen_7t": 1,
-   "pro_meldung": 0.76,
-   "interesse": 1.38
-  },
-  {
-   "k": "M05",
-   "name": "Mainz 05",
-   "top_team": false,
-   "meldungen": 10,
-   "oeffnungen": 7,
+   "meldungen": 14,
+   "oeffnungen": 5,
    "oeffnungen_7t": 0,
-   "pro_meldung": 0.7,
-   "interesse": 1.25
-  },
-  {
-   "k": "FCU",
-   "name": "Union Berlin",
-   "top_team": false,
-   "meldungen": 12,
-   "oeffnungen": 7,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 0.58,
-   "interesse": 1.08
-  },
-  {
-   "k": "FCB",
-   "name": "FC Bayern",
-   "top_team": true,
-   "meldungen": 44,
-   "oeffnungen": 25,
-   "oeffnungen_7t": 3,
-   "pro_meldung": 0.57,
-   "interesse": 1.07
-  },
-  {
-   "k": "FCN",
-   "name": "1. FC Nürnberg",
-   "top_team": false,
-   "meldungen": 13,
-   "oeffnungen": 7,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 0.54,
-   "interesse": 1.02
-  },
-  {
-   "k": "SCF",
-   "name": "SC Freiburg",
-   "top_team": false,
-   "meldungen": 15,
-   "oeffnungen": 8,
-   "oeffnungen_7t": 3,
-   "pro_meldung": 0.53,
-   "interesse": 1.01
-  },
-  {
-   "k": "TSG",
-   "name": "TSG Hoffenheim",
-   "top_team": false,
-   "meldungen": 13,
-   "oeffnungen": 4,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 0.31,
-   "interesse": 0.66
-  },
-  {
-   "k": "B04",
-   "name": "Bayer Leverkusen",
-   "top_team": true,
-   "meldungen": 19,
-   "oeffnungen": 6,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 0.32,
-   "interesse": 0.65
-  },
-  {
-   "k": "KOE",
-   "name": "1. FC Köln",
-   "top_team": false,
-   "meldungen": 11,
-   "oeffnungen": 3,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 0.27,
-   "interesse": 0.62
-  },
-  {
-   "k": "HSV",
-   "name": "Hamburger SV",
-   "top_team": false,
-   "meldungen": 11,
-   "oeffnungen": 3,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 0.27,
-   "interesse": 0.62
+   "pro_meldung": 0.36,
+   "interesse": null
   },
   {
    "k": "VFB",
    "name": "VfB Stuttgart",
    "top_team": false,
-   "meldungen": 15,
+   "meldungen": 13,
    "oeffnungen": 4,
-   "oeffnungen_7t": 2,
-   "pro_meldung": 0.27,
-   "interesse": 0.59
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.31,
+   "interesse": null
+  },
+  {
+   "k": "SCF",
+   "name": "SC Freiburg",
+   "top_team": false,
+   "meldungen": 10,
+   "oeffnungen": 4,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.4,
+   "interesse": null
+  },
+  {
+   "k": "FCU",
+   "name": "Union Berlin",
+   "top_team": false,
+   "meldungen": 9,
+   "oeffnungen": 4,
+   "oeffnungen_7t": 1,
+   "pro_meldung": 0.44,
+   "interesse": null
+  },
+  {
+   "k": "M05",
+   "name": "Mainz 05",
+   "top_team": false,
+   "meldungen": 8,
+   "oeffnungen": 4,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.5,
+   "interesse": null
+  },
+  {
+   "k": "B04",
+   "name": "Bayer Leverkusen",
+   "top_team": true,
+   "meldungen": 7,
+   "oeffnungen": 4,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.57,
+   "interesse": null
+  },
+  {
+   "k": "TSG",
+   "name": "TSG Hoffenheim",
+   "top_team": false,
+   "meldungen": 9,
+   "oeffnungen": 3,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.33,
+   "interesse": null
+  },
+  {
+   "k": "FCN",
+   "name": "1. FC Nürnberg",
+   "top_team": false,
+   "meldungen": 9,
+   "oeffnungen": 3,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.33,
+   "interesse": null
+  },
+  {
+   "k": "HSV",
+   "name": "Hamburger SV",
+   "top_team": false,
+   "meldungen": 8,
+   "oeffnungen": 3,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.38,
+   "interesse": null
+  },
+  {
+   "k": "SVW",
+   "name": "Werder Bremen",
+   "top_team": false,
+   "meldungen": 5,
+   "oeffnungen": 3,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.6,
+   "interesse": null
   },
   {
    "k": "RBL",
    "name": "RB Leipzig",
    "top_team": false,
-   "meldungen": 15,
-   "oeffnungen": 3,
+   "meldungen": 12,
+   "oeffnungen": 2,
    "oeffnungen_7t": 0,
-   "pro_meldung": 0.2,
-   "interesse": 0.48
+   "pro_meldung": 0.17,
+   "interesse": null
+  },
+  {
+   "k": "KOE",
+   "name": "1. FC Köln",
+   "top_team": false,
+   "meldungen": 9,
+   "oeffnungen": 2,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.22,
+   "interesse": null
   }
  ],
  "spielerinnen": [
-  {
-   "n": "Giulia Gwinn",
-   "k": "FCB",
-   "meldungen": 5,
-   "oeffnungen": 6,
-   "oeffnungen_7t": 1,
-   "pro_meldung": 1.2
-  },
-  {
-   "n": "Laura Freigang",
-   "k": "SGE",
-   "meldungen": 4,
-   "oeffnungen": 5,
-   "oeffnungen_7t": 1,
-   "pro_meldung": 1.25
-  },
-  {
-   "n": "Lena Lattwein",
-   "k": "WOB",
-   "meldungen": 2,
-   "oeffnungen": 4,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 2.0
-  },
   {
    "n": "Lena Oberdorf",
    "k": "FCB",
    "meldungen": 1,
    "oeffnungen": 3,
-   "oeffnungen_7t": 2,
+   "oeffnungen_7t": 0,
    "pro_meldung": 3.0
   },
   {
-   "n": "Anna Reimann",
-   "k": "SCF",
-   "meldungen": 2,
-   "oeffnungen": 3,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 1.5
-  },
-  {
-   "n": "Sophie Weidauer",
-   "k": "FCU",
-   "meldungen": 2,
-   "oeffnungen": 3,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 1.5
-  },
-  {
-   "n": "Klara Bühl",
-   "k": "FCB",
-   "meldungen": 7,
-   "oeffnungen": 3,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 0.43
-  },
-  {
-   "n": "Kassandra Potsi",
-   "k": "FCB",
+   "n": "Mariella El Sherif",
+   "k": "SVW",
    "meldungen": 1,
    "oeffnungen": 2,
    "oeffnungen_7t": 0,
    "pro_meldung": 2.0
-  },
-  {
-   "n": "Marina Georgieva",
-   "k": "M05",
-   "meldungen": 1,
-   "oeffnungen": 2,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 2.0
-  },
-  {
-   "n": "Lina Altenburg",
-   "k": "SGE",
-   "meldungen": 2,
-   "oeffnungen": 2,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 1.0
   },
   {
    "n": "Svenja Huth",
@@ -249,40 +184,8 @@
    "pro_meldung": 1.0
   },
   {
-   "n": "Mariella El Sherif",
-   "k": "SVW",
-   "meldungen": 2,
-   "oeffnungen": 2,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 1.0
-  },
-  {
-   "n": "Vanessa Gilles",
-   "k": "FCB",
-   "meldungen": 2,
-   "oeffnungen": 2,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 1.0
-  },
-  {
-   "n": "Jonna Brengel",
-   "k": "FCN",
-   "meldungen": 2,
-   "oeffnungen": 2,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 1.0
-  },
-  {
-   "n": "Ella Peddemors",
-   "k": "WOB",
-   "meldungen": 2,
-   "oeffnungen": 2,
-   "oeffnungen_7t": 0,
-   "pro_meldung": 1.0
-  },
-  {
-   "n": "Sarah Zadrazil",
-   "k": "FCB",
+   "n": "Paulina Tomasiak",
+   "k": "B04",
    "meldungen": 2,
    "oeffnungen": 2,
    "oeffnungen_7t": 0,
@@ -293,7 +196,15 @@
    "k": "VFB",
    "meldungen": 3,
    "oeffnungen": 2,
-   "oeffnungen_7t": 2,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.67
+  },
+  {
+   "n": "Laura Freigang",
+   "k": "SGE",
+   "meldungen": 3,
+   "oeffnungen": 2,
+   "oeffnungen_7t": 0,
    "pro_meldung": 0.67
   },
   {
@@ -305,54 +216,111 @@
    "pro_meldung": 0.67
   },
   {
-   "n": "Paulina Tomasiak",
-   "k": "B04",
-   "meldungen": 3,
+   "n": "Giulia Gwinn",
+   "k": "FCB",
+   "meldungen": 4,
    "oeffnungen": 2,
    "oeffnungen_7t": 0,
-   "pro_meldung": 0.67
+   "pro_meldung": 0.5
   },
   {
-   "n": "Sophie Proost",
-   "k": "FCB",
+   "n": "Hannah Eurlings",
+   "k": "FCU",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 1,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Sophia Kleinherne",
+   "k": "WOB",
    "meldungen": 1,
    "oeffnungen": 1,
    "oeffnungen_7t": 0,
    "pro_meldung": 1.0
+  },
+  {
+   "n": "Jaqueline Dönges",
+   "k": "HSV",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Lisann Kaut",
+   "k": "TSG",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Ann-Katrin Berger",
+   "k": "FCU",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Lena Lattwein",
+   "k": "WOB",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Anna-Lena Stolze",
+   "k": "KOE",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Elise Stenevik",
+   "k": "KOE",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Laia Martret",
+   "k": "TSG",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Anna Reimann",
+   "k": "SCF",
+   "meldungen": 1,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 1.0
+  },
+  {
+   "n": "Vital Kats",
+   "k": "M05",
+   "meldungen": 2,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.5
+  },
+  {
+   "n": "Lobke Loonen",
+   "k": "B04",
+   "meldungen": 2,
+   "oeffnungen": 1,
+   "oeffnungen_7t": 0,
+   "pro_meldung": 0.5
   }
  ],
  "meldungen_top": [
-  {
-   "id": "punkt-md9",
-   "headline": "Spieltag 9 auf den Punkt",
-   "verein": "",
-   "tags": [],
-   "oeffnungen": 7
-  },
-  {
-   "id": "weidauer-standards-0811",
-   "headline": "Weidauer und Heiseler auf der Bank: Standards bei Union",
-   "verein": "FCU",
-   "tags": [
-    "STANDARD",
-    "AUFSTELLUNG"
-   ],
-   "oeffnungen": 4
-  },
-  {
-   "id": "wolfsburg-pokal-0211",
-   "headline": "Wolfsburg schlägt Hoffenheim 8:0 im Pokal",
-   "verein": "",
-   "tags": [],
-   "oeffnungen": 4
-  },
-  {
-   "id": "statistik",
-   "headline": "",
-   "verein": "",
-   "tags": [],
-   "oeffnungen": 4
-  },
   {
    "id": "freiburg-nationalteam-2511",
    "headline": "Zehn Freiburgerinnen bei Nationalteams",
@@ -373,61 +341,6 @@
    "oeffnungen": 3
   },
   {
-   "id": "spielerin/00405",
-   "headline": "",
-   "verein": "",
-   "tags": [],
-   "oeffnungen": 3
-  },
-  {
-   "id": "freigang-sperre-0811",
-   "headline": "Freigang: keine Einigung, bis zu zwei Jahre Sperre drohen",
-   "verein": "SGE",
-   "tags": [
-    "SPERRE"
-   ],
-   "oeffnungen": 3
-  },
-  {
-   "id": "fehlt-lattwein-wob-0611",
-   "headline": "Lattwein nicht im Kader gegen Eintracht Frankfurt",
-   "verein": "WOB",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "oeffnungen": 3
-  },
-  {
-   "id": "aufstellung-folgt-ma12306283",
-   "headline": "Aufstellung FC Bayern gegen Werder Bremen folgt",
-   "verein": "FCB",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "oeffnungen": 3
-  },
-  {
-   "id": "tipp-runde-md9",
-   "headline": "",
-   "verein": "",
-   "tags": [],
-   "oeffnungen": 3
-  },
-  {
-   "id": "gutmann-0111",
-   "headline": "Gutmann trifft zweimal, Werder im Pokal-Viertelfinale",
-   "verein": "",
-   "tags": [],
-   "oeffnungen": 3
-  },
-  {
-   "id": "gwinn-0211",
-   "headline": "Gwinn lässt Zukunft beim FC Bayern offen",
-   "verein": "",
-   "tags": [],
-   "oeffnungen": 3
-  },
-  {
    "id": "redzepi-2411",
    "headline": "Redzepi fällt mit Nasenbeinbruch aus",
    "verein": "VFB",
@@ -444,87 +357,175 @@
     "SPIELBERICHT"
    ],
    "oeffnungen": 2
+  },
+  {
+   "id": "aufstellung-fcu-2011",
+   "headline": "Offizielle Aufstellung: Union Berlin gegen Bayer Leverkusen",
+   "verein": "FCU",
+   "tags": [
+    "TOP"
+   ],
+   "oeffnungen": 2
+  },
+  {
+   "id": "mainz-trainer-1711",
+   "headline": "Mainz trennt sich von Trainer Yamashita",
+   "verein": "M05",
+   "tags": [
+    "TOP",
+    "UPDATE"
+   ],
+   "oeffnungen": 2
+  },
+  {
+   "id": "endstand-vfb-1611",
+   "headline": "Bayer Leverkusen gewinnt 3:2 beim VfB Stuttgart, Bender, Sternad und Kehrer treffen",
+   "verein": "VFB",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "oeffnungen": 2
+  },
+  {
+   "id": "tipp-runde-md11",
+   "headline": "",
+   "verein": "",
+   "tags": [],
+   "oeffnungen": 2
+  },
+  {
+   "id": "suche",
+   "headline": "",
+   "verein": "",
+   "tags": [],
+   "oeffnungen": 2
+  },
+  {
+   "id": "comeback-sherif-svw-1411",
+   "headline": "Sherif feiert Comeback nach Handverletzung",
+   "verein": "SVW",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "oeffnungen": 2
+  },
+  {
+   "id": "endstand-hsv-1311",
+   "headline": "Hamburger SV gewinnt 6:1 gegen Mainz 05 mit fünf verschiedenen Torschützinnen",
+   "verein": "HSV",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "oeffnungen": 2
+  },
+  {
+   "id": "af-gelb-vor-md10",
+   "headline": "",
+   "verein": "",
+   "tags": [],
+   "oeffnungen": 2
+  },
+  {
+   "id": "pk-md10",
+   "headline": "Vor dem 10. Spieltag: Pressekonferenzen und späte Updates",
+   "verein": "",
+   "tags": [
+    "UPDATE"
+   ],
+   "oeffnungen": 2
+  },
+  {
+   "id": "endstand-ec-sge-1111",
+   "headline": "Eintracht Frankfurt gewinnt 2:1 gegen PSV Vrouwen Eindhoven",
+   "verein": "SGE",
+   "tags": [
+    "SPIELBERICHT",
+    "EUROPAPOKAL"
+   ],
+   "oeffnungen": 2
+  },
+  {
+   "id": "potsi-0911",
+   "headline": "Potsi fällt nach Schlag aufs Knie aus",
+   "verein": "",
+   "tags": [],
+   "oeffnungen": 2
   }
  ],
  "tags": {
   "OHNE": {
-   "oeffnungen": 75,
-   "meldungen": 48,
-   "pro_meldung": 1.56
+   "oeffnungen": 27,
+   "meldungen": 22,
+   "pro_meldung": 1.23
   },
-  "STANDARD": {
-   "oeffnungen": 11,
-   "meldungen": 12,
-   "pro_meldung": 0.92
-  },
-  "NATIONALTEAM": {
-   "oeffnungen": 10,
-   "meldungen": 12,
-   "pro_meldung": 0.83
-  },
-  "SPERRE": {
-   "oeffnungen": 7,
-   "meldungen": 9,
-   "pro_meldung": 0.78
-  },
-  "RÜCKKEHR": {
+  "SPIELBERICHT": {
    "oeffnungen": 13,
    "meldungen": 19,
    "pro_meldung": 0.68
   },
-  "SPIELBERICHT": {
-   "oeffnungen": 20,
-   "meldungen": 30,
+  "RÜCKKEHR": {
+   "oeffnungen": 8,
+   "meldungen": 12,
    "pro_meldung": 0.67
   },
-  "TOP": {
-   "oeffnungen": 30,
-   "meldungen": 52,
-   "pro_meldung": 0.58
+  "ABWESEND": {
+   "oeffnungen": 2,
+   "meldungen": 3,
+   "pro_meldung": 0.67
   },
-  "AUFSTELLUNG": {
-   "oeffnungen": 31,
-   "meldungen": 55,
-   "pro_meldung": 0.56
+  "NATIONALTEAM": {
+   "oeffnungen": 10,
+   "meldungen": 16,
+   "pro_meldung": 0.62
+  },
+  "SPERRE": {
+   "oeffnungen": 4,
+   "meldungen": 7,
+   "pro_meldung": 0.57
   },
   "EUROPAPOKAL": {
    "oeffnungen": 7,
    "meldungen": 13,
    "pro_meldung": 0.54
   },
-  "VERLETZUNG": {
-   "oeffnungen": 14,
-   "meldungen": 28,
+  "STANDARD": {
+   "oeffnungen": 3,
+   "meldungen": 6,
    "pro_meldung": 0.5
-  },
-  "ABWESEND": {
-   "oeffnungen": 2,
-   "meldungen": 5,
-   "pro_meldung": 0.4
   },
   "VORBERICHT": {
    "oeffnungen": 2,
-   "meldungen": 6,
-   "pro_meldung": 0.33
+   "meldungen": 4,
+   "pro_meldung": 0.5
+  },
+  "TOP": {
+   "oeffnungen": 16,
+   "meldungen": 36,
+   "pro_meldung": 0.44
+  },
+  "VERLETZUNG": {
+   "oeffnungen": 7,
+   "meldungen": 17,
+   "pro_meldung": 0.41
   },
   "UPDATE": {
-   "oeffnungen": 7,
-   "meldungen": 25,
-   "pro_meldung": 0.28
+   "oeffnungen": 6,
+   "meldungen": 19,
+   "pro_meldung": 0.32
+  },
+  "AUFSTELLUNG": {
+   "oeffnungen": 11,
+   "meldungen": 36,
+   "pro_meldung": 0.31
   },
   "INSIDER": {
-   "oeffnungen": 0,
-   "meldungen": 1,
-   "pro_meldung": 0.0
-  },
-  "ROTATION": {
    "oeffnungen": 0,
    "meldungen": 3,
    "pro_meldung": 0.0
   }
  },
  "_technik": {
-  "pfade": 236,
-  "news_staende": 1165
+  "pfade": 152,
+  "news_staende": 1113
  }
 }
