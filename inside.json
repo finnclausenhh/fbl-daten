@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-01T07:44",
+ "stand": "2026-12-08T07:48",
  "ausgabe": {
-  "kicker": "Inside · KW 49 · nach Spieltag 11",
-  "titel": "Frankfurt ohne Freigang, Stuttgart wartet auf Redzepi",
+  "kicker": "Inside · KW 50 · nach Spieltag 11",
+  "titel": "Wolfsburg ohne Huth, FC Bayern zwischen Nürnberg und Barcelona",
   "punkte": [
    {
     "art": "risk",
     "label": "Risiko",
-    "text": "Laura Freigang ist laut Nada bis zum 7. Oktober 2027 gesperrt. Sie begann alle 11 Ligaspiele und war an 8 der 23 Frankfurter Tore direkt beteiligt."
+    "text": "Svenja Huth fehlt Wolfsburg laut Kicker und WAZ bis Jahresende. Sie begann alle 11 Ligaspiele und bereitete 5 Tore vor, alle 4 von Camilla Küver."
    },
    {
     "art": "chance",
     "label": "Chance",
-    "text": "Danique Tolhoek traf in 224 Ligaminuten 3 Mal, eines alle 75 Minuten. Freigang brauchte 159 Minuten pro Tor. Frankfurt spielt am 12.12. bei Werder."
+    "text": "Cecilie Fløe kam an den letzten 4 Spieltagen auf 17, 30, 33 und 90 Minuten und traf zweimal. Wolfsburg spielt am 13.12. in Freiburg, das 1,7 Tore pro Spiel kassiert."
    },
    {
     "art": "watch",
     "label": "Beobachten",
-    "text": "Dafina Redzepi stand im Testspiel am 5.12. gegen Frankfurt nach ihrem Nasenbeinbruch wieder in der Startelf. Sie führt bei Stuttgart die Ecken an, das nächste Ligaspiel ist am 13.12. gegen Leipzig."
+    "text": "Der FC Bayern spielt am 11.12. gegen Nürnberg, am 16.12. gegen Barcelona und am 20.12. beim HSV. Zuletzt änderte er im Schnitt 6,7 Positionen der Startelf pro Spieltag."
    }
   ]
  },
@@ -745,28 +745,7 @@
    }
   ]
  },
- "swaps": [
-  {
-   "k": "KOE",
-   "el": true,
-   "art": "Elfmeter",
-   "alt": "Pauline Bremer",
-   "neu": "Laura Vogt",
-   "text": "Gegen Werder verwandelte Vogt in der 26. Minute einen Elfmeter zum 1:0. Bremer hatte eine Woche vorher in Nürnberg in der Nachspielzeit verschossen.",
-   "check": "Geprüft im Sportschau-Liveticker: Bremer stand 90 Minuten auf dem Platz, gefoult wurde Andrade. Ein echter Wechsel.",
-   "kb": "Unsere Einschätzung: Bis Nachtigall zurück ist, liegt der Elfmeter bei Vogt, die auch die Freistöße tritt."
-  },
-  {
-   "k": "SGE",
-   "el": false,
-   "art": "Ecken",
-   "alt": "Erëleta Memeti",
-   "neu": "Nina Lührßen",
-   "text": "Gegen den HSV trat Lührßen drei der vier erfassten Frankfurter Ecken, von rechts und von links. Nach ihrer Ecke traf Raso zum 1:0. Memeti spielte eine Ecke kurz auf Lührßen.",
-   "check": "Geprüft im Sportschau-Liveticker: Memeti stand 90 Minuten auf dem Platz. Ein echter Wechsel, schon gegen Wolfsburg trat Lührßen eine Ecke.",
-   "kb": "Unsere Einschätzung: Bei Ecken liegt Lührßen jetzt vorn, Freistöße bleiben bei Memeti."
-  }
- ],
+ "swaps": [],
  "standards": [
   {
    "k": "FCB",
@@ -1401,9 +1380,9 @@
   ]
  },
  "kalender": {
-  "titel": "Belastung bis 22.12.",
-  "von": "2026-12-01",
-  "bis": "2026-12-22",
+  "titel": "Belastung bis 29.12.",
+  "von": "2026-12-08",
+  "bis": "2026-12-29",
   "vereine": {
    "FCB": [
     {
@@ -1625,44 +1604,568 @@
   "hinweis": "Die Liga ruht bis zum 11.12., danach folgen die Spieltage 12 und 13 bis zum 21.12. Ein weiteres Pflichtspiel hat in diesem Fenster nur der FC Bayern: am 16.12. in der Champions League gegen Barcelona, fünf Tage nach dem Ligaspiel gegen Nürnberg und vier Tage vor dem Spiel beim HSV."
  },
  "analyse": {
-  "id": "analyse-frankfurt-kw49",
-  "verein": "SGE",
+  "id": "analyse-wolfsburg-kw50",
+  "verein": "WOB",
   "tag": "AUSFALL",
-  "titel": "Frankfurt verliert die Spielerin, die bei jedem Ligaspiel begann",
-  "teaser": "Laura Freigang stand in allen 11 Ligaspielen in der Startelf und war an 8 der 23 Frankfurter Tore direkt beteiligt. Sie ist bis Oktober 2027 gesperrt. Die meisten Tore pro Minute erzielte bisher eine Einwechselspielerin.",
+  "titel": "Wolfsburg ohne Huth: wer ihre Minuten und Standards übernimmt",
+  "teaser": "Huth begann jedes Ligaspiel und bereitete alle 4 Tore von Küver vor. Bis Jahresende fehlt sie, Fløe bekam zuletzt immer mehr Minuten.",
   "stats": [
    [
-    "8 von 23",
-    "Frankfurter Ligatore mit Freigang als Torschützin (6) oder Vorlagengeberin (2)"
+    "960",
+    "Ligaminuten von 990 möglichen für Huth, 11 von 11 Spielen in der Startelf"
    ],
    [
-    "954",
-    "Minuten von 990 möglichen, 11 von 11 Spielen in der Startelf"
+    "6",
+    "Torbeteiligungen von Huth: 1 Tor, 5 Vorlagen, davon 4 für Küver"
    ],
    [
-    "75",
-    "Minuten pro Tor bei Danique Tolhoek (3 Tore in 224 Minuten), Freigang: 159"
+    "17, 30, 33, 90",
+    "Minuten von Fløe an den Spieltagen 8 bis 11, dazu 2 Tore"
    ]
   ],
   "spalten": [
-   "Köln",
    "Nürnberg",
-   "Union",
-   "Hoffenheim",
-   "Mainz",
-   "FC Bayern",
    "Leverkusen",
+   "Werder",
    "Stuttgart",
-   "Wolfsburg",
-   "Leipzig",
-   "HSV"
+   "Hoffenheim",
+   "HSV",
+   "Mainz",
+   "Köln",
+   "Frankfurt",
+   "FC Bayern",
+   "Leipzig"
   ],
   "cl_ab": null,
   "matrix": {
-   "Freigang": {
+   "Huth": {
     "1": [
      "S",
-     81,
+     90,
+     0,
+     "1 Vorlage (Küver)"
+    ],
+    "2": [
+     "S",
+     90,
+     0,
+     "Freistoß"
+    ],
+    "3": [
+     "S",
+     90,
+     0,
+     "2 Vorlagen (Küver)"
+    ],
+    "4": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "5": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "6": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "7": [
+     "S",
+     90,
+     1,
+     "Freistoß"
+    ],
+    "8": [
+     "S",
+     80,
+     0,
+     "Ecke, Vorlage zum Kopfballtor von Küver"
+    ],
+    "9": [
+     "S",
+     90,
+     0,
+     "1 Vorlage (Peddemors)"
+    ],
+    "10": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     70,
+     0,
+     "Ecke; in der 70. Minute verletzt ausgewechselt"
+    ]
+   },
+   "Peddemors": {
+    "1": [
+     "S",
+     90,
+     2,
+     "Ecke"
+    ],
+    "2": [
+     "S",
+     90,
+     1,
+     ""
+    ],
+    "3": [
+     "S",
+     90,
+     0,
+     "Freistoß, Vorlage (Alber)"
+    ],
+    "4": [
+     "S",
+     90,
+     1,
+     "1 Vorlage (Zicai)"
+    ],
+    "5": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "6": [
+     "S",
+     90,
+     1,
+     ""
+    ],
+    "7": [
+     "S",
+     90,
+     2,
+     ""
+    ],
+    "8": [
+     "S",
+     90,
+     2,
+     "Freistoß"
+    ],
+    "9": [
+     "S",
+     90,
+     2,
+     "1 Vorlage (Vallotto)"
+    ],
+    "10": [
+     "S",
+     90,
+     0,
+     "1 Vorlage (Fløe)"
+    ],
+    "11": [
+     "S",
+     90,
+     0,
+     ""
+    ]
+   },
+   "Küver": {
+    "1": [
+     "S",
+     90,
+     1,
+     "Tor nach Vorlage Huth"
+    ],
+    "2": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "3": [
+     "E",
+     25,
+     2,
+     "beide Tore nach Vorlage Huth"
+    ],
+    "4": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "5": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "6": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "7": [
+     "S",
+     66,
+     0,
+     ""
+    ],
+    "8": [
+     "S",
+     90,
+     1,
+     "Kopfball nach Huth-Ecke"
+    ],
+    "9": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "10": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     0,
+     ""
+    ]
+   },
+   "Fløe": {
+    "8": [
+     "E",
+     17,
+     0,
+     ""
+    ],
+    "9": [
+     "E",
+     30,
+     0,
+     ""
+    ],
+    "10": [
+     "E",
+     33,
+     1,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     1,
+     "erste Ligastartelf, Tor zum 1:0 und Vorlage zum 2:0"
+    ]
+   },
+   "Bussy": {
+    "2": [
+     "E",
+     6,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
+     62,
+     0,
+     ""
+    ],
+    "6": [
+     "E",
+     30,
+     0,
+     ""
+    ],
+    "7": [
+     "E",
+     25,
+     1,
+     ""
+    ],
+    "8": [
+     "S",
+     67,
+     0,
+     ""
+    ],
+    "9": [
+     "E",
+     30,
+     0,
+     ""
+    ],
+    "10": [
+     "E",
+     33,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     0,
+     "Startelf, 90 Minuten"
+    ]
+   },
+   "Vallotto": {
+    "1": [
+     "S",
+     61,
+     0,
+     ""
+    ],
+    "3": [
+     "S",
+     66,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
+     61,
+     0,
+     ""
+    ],
+    "5": [
+     "S",
+     46,
+     0,
+     ""
+    ],
+    "7": [
+     "S",
+     54,
+     0,
+     "1 Vorlage (Huth)"
+    ],
+    "9": [
+     "S",
+     70,
+     1,
+     ""
+    ],
+    "10": [
+     "S",
+     58,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     1,
+     ""
+    ]
+   },
+   "Zicai": {
+    "1": [
+     "S",
+     90,
+     2,
+     ""
+    ],
+    "2": [
+     "S",
+     85,
+     1,
+     ""
+    ],
+    "3": [
+     "S",
+     56,
+     0,
+     ""
+    ],
+    "4": [
+     "E",
+     29,
+     1,
+     ""
+    ],
+    "5": [
+     "S",
+     68,
+     0,
+     ""
+    ],
+    "6": [
+     "S",
+     61,
+     0,
+     ""
+    ],
+    "7": [
+     "S",
+     66,
+     0,
+     ""
+    ],
+    "8": [
+     "E",
+     24,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     61,
+     0,
+     ""
+    ],
+    "10": [
+     "S",
+     58,
+     0,
+     ""
+    ],
+    "11": [
+     "E",
+     21,
+     0,
+     "kam in der 70. Minute für Huth"
+    ]
+   },
+   "Prašnikar": {
+    "1": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "2": [
+     "E",
+     31,
+     0,
+     ""
+    ],
+    "3": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
+     90,
+     0,
+     "Freistoß"
+    ],
+    "5": [
+     "S",
+     59,
+     0,
+     ""
+    ],
+    "6": [
+     "S",
+     74,
+     0,
+     ""
+    ],
+    "8": [
+     "S",
+     74,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     61,
+     0,
+     ""
+    ],
+    "10": [
+     "S",
+     58,
+     0,
+     ""
+    ]
+   },
+   "Lattwein": {
+    "5": [
+     "E",
+     45,
+     0,
+     ""
+    ],
+    "6": [
+     "E",
+     30,
+     0,
+     ""
+    ],
+    "7": [
+     "E",
+     37,
+     0,
+     ""
+    ],
+    "8": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "10": [
+     "E",
+     33,
+     0,
+     ""
+    ],
+    "11": [
+     "V",
+     0,
+     0,
+     "vom Verein für ein Spiel suspendiert"
+    ]
+   },
+   "Kerim-Lindland": {
+    "2": [
+     "S",
+     60,
+     0,
+     ""
+    ],
+    "5": [
+     "E",
+     32,
+     1,
+     ""
+    ],
+    "6": [
+     "E",
+     17,
+     1,
+     ""
+    ],
+    "7": [
+     "S",
+     90,
+     1,
+     ""
+    ],
+    "11": [
+     "E",
+     1,
+     0,
+     ""
+    ]
+   },
+   "Minge": {
+    "1": [
+     "S",
+     83,
      2,
      ""
     ],
@@ -1674,82 +2177,14 @@
     ],
     "3": [
      "S",
-     88,
-     1,
-     ""
-    ],
-    "4": [
-     "S",
      90,
-     1,
-     ""
-    ],
-    "5": [
-     "S",
-     86,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     83,
-     1,
-     ""
-    ],
-    "8": [
-     "S",
-     90,
-     1,
-     "1 Vorlage (Tolhoek)"
-    ],
-    "9": [
-     "S",
-     76,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     90,
-     0,
-     "1 Vorlage (Blomqvist)"
-    ],
-    "11": [
-     "S",
-     90,
-     0,
-     ""
-    ]
-   },
-   "Memeti": {
-    "1": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "2": [
-     "E",
-     45,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     88,
      0,
      ""
     ],
     "4": [
      "S",
      90,
-     1,
+     0,
      ""
     ],
     "5": [
@@ -1766,75 +2201,13 @@
     ],
     "7": [
      "S",
-     90,
+     54,
      0,
      ""
     ],
     "8": [
      "S",
-     90,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
-     0,
-     ""
-    ]
-   },
-   "Lührßen": {
-    "1": [
-     "S",
-     61,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     81,
-     1,
-     ""
-    ],
-    "5": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     90,
+     67,
      0,
      ""
     ],
@@ -1847,626 +2220,921 @@
     "10": [
      "S",
      78,
-     1,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
-     0,
-     ""
-    ]
-   },
-   "Blomqvist": {
-    "1": [
-     "E",
-     30,
-     0,
-     ""
-    ],
-    "2": [
-     "E",
-     35,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     80,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "5": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "6": [
-     "S",
-     83,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     83,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     75,
-     0,
-     ""
-    ],
-    "9": [
-     "E",
-     27,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "11": [
-     "S",
-     88,
-     0,
-     ""
-    ]
-   },
-   "Bennison": {
-    "1": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "2": [
-     "S",
-     46,
-     0,
-     ""
-    ],
-    "3": [
-     "E",
-     11,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     81,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     64,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     82,
-     1,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
-     0,
-     ""
-    ]
-   },
-   "Acikgöz": {
-    "1": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "2": [
-     "E",
-     18,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     73,
-     0,
-     ""
-    ],
-    "5": [
-     "S",
-     64,
-     0,
-     ""
-    ],
-    "6": [
-     "E",
-     34,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     69,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     75,
-     0,
-     ""
-    ],
-    "9": [
-     "E",
-     27,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     66,
-     0,
-     ""
-    ],
-    "11": [
-     "E",
-     16,
-     0,
-     ""
-    ]
-   },
-   "Mühlhaus": {
-    "1": [
-     "S",
-     70,
-     0,
-     ""
-    ],
-    "2": [
-     "E",
-     11,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     74,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     80,
-     1,
-     ""
-    ],
-    "9": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     66,
      0,
      ""
     ],
     "11": [
      "S",
-     75,
-     0,
-     ""
-    ]
-   },
-   "Ivelj": {
-    "1": [
-     "E",
-     30,
-     0,
-     ""
-    ],
-    "2": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "4": [
-     "E",
-     18,
-     0,
-     ""
-    ],
-    "5": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "E",
-     8,
-     0,
-     ""
-    ],
-    "8": [
-     "E",
-     16,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "10": [
-     "E",
-     25,
-     0,
-     ""
-    ],
-    "11": [
-     "S",
-     75,
-     0,
-     ""
-    ]
-   },
-   "Krumbiegel": {
-    "1": [
-     "S",
-     81,
-     0,
-     ""
-    ],
-    "3": [
-     "E",
-     25,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     58,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     66,
-     0,
-     ""
-    ]
-   },
-   "Raso": {
-    "1": [
-     "S",
-     61,
-     0,
-     ""
-    ],
-    "2": [
-     "S",
-     46,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     66,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     58,
-     0,
-     ""
-    ],
-    "5": [
-     "E",
-     45,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     57,
-     0,
-     ""
-    ],
-    "7": [
-     "E",
-     17,
-     0,
-     ""
-    ],
-    "8": [
-     "E",
-     11,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     64,
-     0,
-     ""
-    ],
-    "10": [
-     "E",
-     25,
-     1,
-     ""
-    ],
-    "11": [
-     "E",
-     16,
-     1,
-     ""
-    ]
-   },
-   "Tolhoek": {
-    "1": [
-     "E",
-     10,
-     0,
-     ""
-    ],
-    "2": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "3": [
-     "E",
-     3,
-     0,
-     ""
-    ],
-    "4": [
-     "E",
-     33,
-     1,
-     ""
-    ],
-    "5": [
-     "S",
-     46,
-     0,
-     ""
-    ],
-    "7": [
-     "E",
-     8,
-     0,
-     ""
-    ],
-    "8": [
-     "E",
-     16,
-     1,
-     ""
-    ],
-    "9": [
-     "E",
-     15,
-     0,
-     ""
-    ],
-    "11": [
-     "E",
-     3,
-     0,
-     ""
-    ]
-   },
-   "Ilestedt": {
-    "1": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "2": [
-     "E",
-     29,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "5": [
-     "E",
-     1,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "10": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
+     62,
      0,
      ""
     ]
    }
   },
   "vorschau": [
-   "Freigang",
-   "Tolhoek",
-   "Raso",
-   "Blomqvist",
-   "Mühlhaus"
+   "Huth",
+   "Peddemors",
+   "Fløe",
+   "Bussy",
+   "Küver"
   ],
   "kurz": [
-   "Freigang begann alle 11 Ligaspiele, 954 von 990 Minuten. Sie ist laut Nada bis 07.10.2027 gesperrt.",
-   "An 8 der 23 Ligatore direkt beteiligt: 6 Tore, 2 Vorlagen. Dazu 36 der 193 Frankfurter Schüsse.",
-   "Tolhoek traf 3 Mal in 224 Minuten, meist als Einwechselspielerin. Raso traf in den letzten 2 Spielen."
+   "Huth begann alle 11 Ligaspiele (960 Minuten) und fällt laut Kicker und WAZ bis Jahresende aus.",
+   "Sie bereitete 5 Tore vor, alle 4 Ligatore von Küver. Dazu trat sie Ecken und Freistöße.",
+   "Fløe kam zuletzt auf 17, 30, 33 und 90 Minuten, mit 2 Toren. Bei Standards folgt Peddemors."
   ],
   "ausblick": [
    {
     "md": 12,
-    "datum": "2026-12-12",
-    "gk": "SVW",
+    "datum": "2026-12-13",
+    "gk": "SCF",
     "ha": "A",
-    "satz": "Erstes Spiel ohne Freigang, bei Werder, das zu Hause 16 Punkte aus 6 Spielen holte.",
+    "satz": "Erstes Spiel ohne Huth, in Freiburg, das zu Hause 9 Punkte aus 6 Spielen holte (7:9 Tore).",
     "namen": [
-     "Tolhoek",
-     "Raso",
-     "Blomqvist",
-     "Mühlhaus"
+     "Fløe",
+     "Bussy",
+     "Vallotto",
+     "Zicai"
     ],
     "fehlt": [
-     "Freigang gesperrt",
-     "Rankin verletzt"
+     "Huth verletzt"
     ],
     "kb": "Einsatz offen"
    },
    {
     "md": 13,
-    "datum": "2026-12-18",
-    "gk": "SCF",
+    "datum": "2026-12-21",
+    "gk": "FCU",
     "ha": "H",
-    "satz": "Heimspiel gegen Freiburg, das 1,7 Tore pro Spiel kassiert. Die neue Angriffsreihe hat dann ein Spiel hinter sich.",
+    "satz": "Heimspiel gegen Union, das 2,0 Tore pro Spiel kassiert. Huth fehlt laut Kicker auch hier.",
     "namen": [
-     "Tolhoek",
-     "Raso",
-     "Blomqvist"
+     "Fløe",
+     "Bussy",
+     "Peddemors"
     ],
     "fehlt": [
-     "Freigang gesperrt",
-     "Rankin verletzt"
+     "Huth verletzt"
     ],
     "kb": "Einsatz offen"
    }
   ],
   "text": [
-   "Laura Freigang war in dieser Saison die einzige Frankfurter Feldspielerin, die in allen 11 Ligaspielen begann. Sie spielte 954 von 990 Minuten, nur Torhüterin Altenburg kam auf mehr. Mit 6 Toren ist sie Frankfurts beste Torschützin, laut Sportschau-Liveticker gab sie dazu den letzten Pass vor den Toren von Tolhoek in Stuttgart und Blomqvist in Leipzig. 36 der 193 Frankfurter Schüsse kamen von ihr.",
-   "Am 26.11. meldete die Nada eine Sperre bis zum 7. Oktober 2027 wegen dreier verpasster Dopingkontrollen innerhalb von zwölf Monaten. Unter Dopingverdacht steht sie laut Medien nicht. Für Frankfurt heißt das: Die Rückrunde und der Rest der Saison laufen ohne sie.",
-   "Die Matrix zeigt, wer bisher dahinter spielte. Rebecka Blomqvist begann 8 Mal und traf 2 Mal. Larissa Mühlhaus kam seit dem 6. Spieltag auf 6 Startelfeinsätze, ein Tor. Hayley Raso begann 6 Mal, traf aber erst in den letzten beiden Spielen, beide Male nach Einwechslung, gegen den HSV nach einer Lührßen-Ecke. Danique Tolhoek kam auf nur 224 Minuten und 2 Startelfeinsätze, erzielte aber 3 Tore, eines alle 75 Minuten. Freigang brauchte im Schnitt 159 Minuten für ein Tor."
+   "Svenja Huth stand in allen 11 Ligaspielen in der Startelf und spielte 960 von 990 möglichen Minuten. Mehr hatten bei Wolfsburg nur Peddemors und Torhüterin Johannes mit je 990. In Leipzig wurde sie in der 70. Minute für Zicai ausgewechselt. Laut Kicker und WAZ fällt sie mit einer Bänderverletzung bis zum Jahresende aus, also in Freiburg (13.12.) und gegen Union (21.12.).",
+   "Huth war an 6 der 32 Wolfsburger Ligatore direkt beteiligt: 1 Tor, 5 Vorlagen. Alle 4 Ligatore der Abwehrspielerin Camilla Küver bereitete sie vor, gegen Köln per Ecke von rechts zum Kopfballtor. Bei den im Sportschau-Ticker erfassten Standards trat Huth 2 Ecken und 2 Freistöße, Peddemors 1 Ecke und 2 Freistöße, Prašnikar 1 Freistoß.",
+   "Wer die Minuten übernimmt, deutet sich an. Cecilie Fløe kam an den Spieltagen 8 bis 11 auf 17, 30, 33 und 90 Minuten. Sie traf gegen den FC Bayern und in Leipzig und bereitete dort das 2:0 von Vallotto vor. Kessya Bussy begann in Leipzig und spielte durch. Cora Zicai, die für Huth kam, spielte seit Spieltag 8 nur noch 24, 61, 58 und 21 Minuten."
   ],
   "einschaetzung": [
-   "Unsere Einschätzung: Wer Freigangs Platz in der Spitze bekommt, ist offen. Die Zahlen sprechen für mehr Minuten bei Tolhoek und Raso, beide trafen zuletzt als Einwechselspielerinnen. Blomqvist und Mühlhaus standen schon vorher meist in der Startelf, ihre Rolle dürfte sich weniger ändern.",
-   "Die Quote von Tolhoek beruht auf 224 Minuten, also auf wenig Spielzeit. Ob sie über 90 Minuten ähnlich trifft, zeigt erst die Aufstellung in Bremen. Bei Ecken bleibt Lührßen vorn, Freistöße tritt Memeti. Beide sind von der Sperre nicht betroffen."
+   "Unsere Einschätzung: Bei Ecken und Freistößen dürfte Peddemors mehr übernehmen. Sie trat schon in 3 Spielen Standards, spielte jede Ligaminute und traf 11 Mal in 11 Spielen.",
+   "Für Küver fällt die Vorlagengeberin aller 4 Tore weg. Solange Huth fehlt, rechnen wir bei ihr mit weniger Torgefahr.",
+   "Für die offenen Minuten kommen nach den Zahlen am ehesten Fløe und Bussy infrage. Wer in Freiburg beginnt, ist offen, nach einem Spiel ohne Huth gibt es noch kein festes Muster."
   ],
-  "kb": "Unsere Einschätzung: Bei Werder und gegen Freiburg dürften Tolhoek und Raso mehr Minuten bekommen als bisher. Wer die Startelfplätze bekommt, klärt erst die Aufstellung. Freigang fällt für den Rest der Saison aus.",
-  "quelle": "Daten: Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 11. Sperre: Nada über FOCUS online, DW und RND (26.11.).",
-  "news_zeit": "2026-12-01T12:00"
+  "kb": "Unsere Einschätzung: In Freiburg und gegen Union fehlt Huth. Peddemors bleibt mit 990 von 990 Minuten die feste Größe, bei Fløe und Bussy ist der Einsatz offen, bei Küver fällt die Vorlagengeberin weg.",
+  "quelle": "Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 11. Verletzung: Kicker und WAZ (23.11.).",
+  "news_zeit": "2026-12-08T12:00"
  },
  "analyse_archiv": [
+  {
+   "id": "analyse-frankfurt-kw49",
+   "verein": "SGE",
+   "tag": "AUSFALL",
+   "titel": "Frankfurt verliert die Spielerin, die bei jedem Ligaspiel begann",
+   "teaser": "Laura Freigang stand in allen 11 Ligaspielen in der Startelf und war an 8 der 23 Frankfurter Tore direkt beteiligt. Sie ist bis Oktober 2027 gesperrt. Die meisten Tore pro Minute erzielte bisher eine Einwechselspielerin.",
+   "stats": [
+    [
+     "8 von 23",
+     "Frankfurter Ligatore mit Freigang als Torschützin (6) oder Vorlagengeberin (2)"
+    ],
+    [
+     "954",
+     "Minuten von 990 möglichen, 11 von 11 Spielen in der Startelf"
+    ],
+    [
+     "75",
+     "Minuten pro Tor bei Danique Tolhoek (3 Tore in 224 Minuten), Freigang: 159"
+    ]
+   ],
+   "spalten": [
+    "Köln",
+    "Nürnberg",
+    "Union",
+    "Hoffenheim",
+    "Mainz",
+    "FC Bayern",
+    "Leverkusen",
+    "Stuttgart",
+    "Wolfsburg",
+    "Leipzig",
+    "HSV"
+   ],
+   "cl_ab": null,
+   "matrix": {
+    "Freigang": {
+     "1": [
+      "S",
+      81,
+      2,
+      ""
+     ],
+     "2": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      88,
+      1,
+      ""
+     ],
+     "4": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "5": [
+      "S",
+      86,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      83,
+      1,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      1,
+      "1 Vorlage (Tolhoek)"
+     ],
+     "9": [
+      "S",
+      76,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      90,
+      0,
+      "1 Vorlage (Blomqvist)"
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      ""
+     ]
+    },
+    "Memeti": {
+     "1": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "2": [
+      "E",
+      45,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      88,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "5": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      ""
+     ]
+    },
+    "Lührßen": {
+     "1": [
+      "S",
+      61,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      81,
+      1,
+      ""
+     ],
+     "5": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      78,
+      1,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      ""
+     ]
+    },
+    "Blomqvist": {
+     "1": [
+      "E",
+      30,
+      0,
+      ""
+     ],
+     "2": [
+      "E",
+      35,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      80,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "5": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "6": [
+      "S",
+      83,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      83,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      75,
+      0,
+      ""
+     ],
+     "9": [
+      "E",
+      27,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "11": [
+      "S",
+      88,
+      0,
+      ""
+     ]
+    },
+    "Bennison": {
+     "1": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "2": [
+      "S",
+      46,
+      0,
+      ""
+     ],
+     "3": [
+      "E",
+      11,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      81,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      64,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      82,
+      1,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      ""
+     ]
+    },
+    "Acikgöz": {
+     "1": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "2": [
+      "E",
+      18,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      73,
+      0,
+      ""
+     ],
+     "5": [
+      "S",
+      64,
+      0,
+      ""
+     ],
+     "6": [
+      "E",
+      34,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      69,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      75,
+      0,
+      ""
+     ],
+     "9": [
+      "E",
+      27,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      66,
+      0,
+      ""
+     ],
+     "11": [
+      "E",
+      16,
+      0,
+      ""
+     ]
+    },
+    "Mühlhaus": {
+     "1": [
+      "S",
+      70,
+      0,
+      ""
+     ],
+     "2": [
+      "E",
+      11,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      74,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      80,
+      1,
+      ""
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      66,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      75,
+      0,
+      ""
+     ]
+    },
+    "Ivelj": {
+     "1": [
+      "E",
+      30,
+      0,
+      ""
+     ],
+     "2": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "4": [
+      "E",
+      18,
+      0,
+      ""
+     ],
+     "5": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "E",
+      8,
+      0,
+      ""
+     ],
+     "8": [
+      "E",
+      16,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "E",
+      25,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      75,
+      0,
+      ""
+     ]
+    },
+    "Krumbiegel": {
+     "1": [
+      "S",
+      81,
+      0,
+      ""
+     ],
+     "3": [
+      "E",
+      25,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      58,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      66,
+      0,
+      ""
+     ]
+    },
+    "Raso": {
+     "1": [
+      "S",
+      61,
+      0,
+      ""
+     ],
+     "2": [
+      "S",
+      46,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      66,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      58,
+      0,
+      ""
+     ],
+     "5": [
+      "E",
+      45,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      57,
+      0,
+      ""
+     ],
+     "7": [
+      "E",
+      17,
+      0,
+      ""
+     ],
+     "8": [
+      "E",
+      11,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      64,
+      0,
+      ""
+     ],
+     "10": [
+      "E",
+      25,
+      1,
+      ""
+     ],
+     "11": [
+      "E",
+      16,
+      1,
+      ""
+     ]
+    },
+    "Tolhoek": {
+     "1": [
+      "E",
+      10,
+      0,
+      ""
+     ],
+     "2": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "3": [
+      "E",
+      3,
+      0,
+      ""
+     ],
+     "4": [
+      "E",
+      33,
+      1,
+      ""
+     ],
+     "5": [
+      "S",
+      46,
+      0,
+      ""
+     ],
+     "7": [
+      "E",
+      8,
+      0,
+      ""
+     ],
+     "8": [
+      "E",
+      16,
+      1,
+      ""
+     ],
+     "9": [
+      "E",
+      15,
+      0,
+      ""
+     ],
+     "11": [
+      "E",
+      3,
+      0,
+      ""
+     ]
+    },
+    "Ilestedt": {
+     "1": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "2": [
+      "E",
+      29,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "5": [
+      "E",
+      1,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "10": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      ""
+     ]
+    }
+   },
+   "vorschau": [
+    "Freigang",
+    "Tolhoek",
+    "Raso",
+    "Blomqvist",
+    "Mühlhaus"
+   ],
+   "kurz": [
+    "Freigang begann alle 11 Ligaspiele, 954 von 990 Minuten. Sie ist laut Nada bis 07.10.2027 gesperrt.",
+    "An 8 der 23 Ligatore direkt beteiligt: 6 Tore, 2 Vorlagen. Dazu 36 der 193 Frankfurter Schüsse.",
+    "Tolhoek traf 3 Mal in 224 Minuten, meist als Einwechselspielerin. Raso traf in den letzten 2 Spielen."
+   ],
+   "ausblick": [
+    {
+     "md": 12,
+     "datum": "2026-12-12",
+     "gk": "SVW",
+     "ha": "A",
+     "satz": "Erstes Spiel ohne Freigang, bei Werder, das zu Hause 16 Punkte aus 6 Spielen holte.",
+     "namen": [
+      "Tolhoek",
+      "Raso",
+      "Blomqvist",
+      "Mühlhaus"
+     ],
+     "fehlt": [
+      "Freigang gesperrt",
+      "Rankin verletzt"
+     ],
+     "kb": "Einsatz offen"
+    },
+    {
+     "md": 13,
+     "datum": "2026-12-18",
+     "gk": "SCF",
+     "ha": "H",
+     "satz": "Heimspiel gegen Freiburg, das 1,7 Tore pro Spiel kassiert. Die neue Angriffsreihe hat dann ein Spiel hinter sich.",
+     "namen": [
+      "Tolhoek",
+      "Raso",
+      "Blomqvist"
+     ],
+     "fehlt": [
+      "Freigang gesperrt",
+      "Rankin verletzt"
+     ],
+     "kb": "Einsatz offen"
+    }
+   ],
+   "text": [
+    "Laura Freigang war in dieser Saison die einzige Frankfurter Feldspielerin, die in allen 11 Ligaspielen begann. Sie spielte 954 von 990 Minuten, nur Torhüterin Altenburg kam auf mehr. Mit 6 Toren ist sie Frankfurts beste Torschützin, laut Sportschau-Liveticker gab sie dazu den letzten Pass vor den Toren von Tolhoek in Stuttgart und Blomqvist in Leipzig. 36 der 193 Frankfurter Schüsse kamen von ihr.",
+    "Am 26.11. meldete die Nada eine Sperre bis zum 7. Oktober 2027 wegen dreier verpasster Dopingkontrollen innerhalb von zwölf Monaten. Unter Dopingverdacht steht sie laut Medien nicht. Für Frankfurt heißt das: Die Rückrunde und der Rest der Saison laufen ohne sie.",
+    "Die Matrix zeigt, wer bisher dahinter spielte. Rebecka Blomqvist begann 8 Mal und traf 2 Mal. Larissa Mühlhaus kam seit dem 6. Spieltag auf 6 Startelfeinsätze, ein Tor. Hayley Raso begann 6 Mal, traf aber erst in den letzten beiden Spielen, beide Male nach Einwechslung, gegen den HSV nach einer Lührßen-Ecke. Danique Tolhoek kam auf nur 224 Minuten und 2 Startelfeinsätze, erzielte aber 3 Tore, eines alle 75 Minuten. Freigang brauchte im Schnitt 159 Minuten für ein Tor."
+   ],
+   "einschaetzung": [
+    "Unsere Einschätzung: Wer Freigangs Platz in der Spitze bekommt, ist offen. Die Zahlen sprechen für mehr Minuten bei Tolhoek und Raso, beide trafen zuletzt als Einwechselspielerinnen. Blomqvist und Mühlhaus standen schon vorher meist in der Startelf, ihre Rolle dürfte sich weniger ändern.",
+    "Die Quote von Tolhoek beruht auf 224 Minuten, also auf wenig Spielzeit. Ob sie über 90 Minuten ähnlich trifft, zeigt erst die Aufstellung in Bremen. Bei Ecken bleibt Lührßen vorn, Freistöße tritt Memeti. Beide sind von der Sperre nicht betroffen."
+   ],
+   "kb": "Unsere Einschätzung: Bei Werder und gegen Freiburg dürften Tolhoek und Raso mehr Minuten bekommen als bisher. Wer die Startelfplätze bekommt, klärt erst die Aufstellung. Freigang fällt für den Rest der Saison aus.",
+   "quelle": "Daten: Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 11. Sperre: Nada über FOCUS online, DW und RND (26.11.).",
+   "news_zeit": "2026-12-01T12:00"
+  },
   {
    "id": "analyse-bayern-kw48",
    "verein": "FCB",
@@ -4684,656 +5352,6 @@
    "kb": "Unsere Einschätzung: Für das Topspiel ist die Elf aus Paris die bessere Referenz als die vom Werder-Spiel. Harder, Bühl, Mahmutovic, Amani und Dallmann sehen wir in der Startelf. Bei Gwinn, Eriksson, Viggósdóttir, Damnjanović und Imade entscheidet sich der Platz wohl erst mit der Aufstellung, Viggósdóttir ist nach drei Pflichtspielen ohne Einsatz das größte Fragezeichen. Kein Verein der Liga hat weniger feste Startplätze als der FC Bayern, fünf Tage vor dem Spiel in Wien gilt das besonders.",
    "quelle": "Daten: Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 9, Champions League in Paris (10.11.). Meldungen: SPORT1, Kicker, DFB-Datencenter (Europa Cup 10.11.).",
    "news_zeit": "2026-11-12T20:04"
-  },
-  {
-   "id": "analyse-werder-kw46",
-   "verein": "SVW",
-   "tag": "ROLLE",
-   "titel": "Werder stellt um: Shimada nur noch von der Bank",
-   "teaser": "Mei Shimada begann die ersten sechs Ligaspiele und traf dreimal. Seit dem 7. Spieltag kommt sie nur noch von der Bank, Purtscheller und Hipp beginnen.",
-   "stats": [
-    [
-     "79",
-     "Ligaminuten von Shimada an den Spieltagen 7 bis 9, davor sechsmal Startelf"
-    ],
-    [
-     "5 von 8",
-     "Werder-Toren an den Spieltagen 7 bis 9 von Hipp, Dešić, Gutmann und Purtscheller"
-    ],
-    [
-     "13",
-     "Heimpunkte aus 5 Spielen, nur der FC Bayern holte zu Hause mehr"
-    ]
-   ],
-   "spalten": [
-    "Mainz",
-    "Leipzig",
-    "Wolfsburg",
-    "HSV",
-    "Stuttgart",
-    "Leverkusen",
-    "Hoffenheim",
-    "Freiburg",
-    "FC Bayern"
-   ],
-   "cl_ab": null,
-   "matrix": {
-    "Shimada": {
-     "1": [
-      "S",
-      83,
-      1
-     ],
-     "2": [
-      "S",
-      76,
-      1
-     ],
-     "3": [
-      "S",
-      81,
-      0
-     ],
-     "4": [
-      "S",
-      86,
-      0
-     ],
-     "5": [
-      "S",
-      75,
-      1
-     ],
-     "6": [
-      "S",
-      59,
-      0
-     ],
-     "7": [
-      "E",
-      45,
-      0,
-      "zur Pause gekommen, Vorlage zum 2:0"
-     ],
-     "8": [
-      "E",
-      14,
-      0
-     ],
-     "9": [
-      "E",
-      20,
-      0
-     ]
-    },
-    "Jaron": {
-     "1": [
-      "S",
-      58,
-      1
-     ],
-     "2": [
-      "S",
-      67,
-      0
-     ],
-     "3": [
-      "S",
-      58,
-      0
-     ],
-     "4": [
-      "S",
-      77,
-      1
-     ],
-     "5": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "S",
-      68,
-      0
-     ],
-     "7": [
-      "S",
-      46,
-      0
-     ],
-     "8": [
-      "S",
-      67,
-      1
-     ],
-     "9": [
-      "E",
-      20,
-      0
-     ]
-    },
-    "Dhont": {
-     "1": [
-      "S",
-      74,
-      0
-     ],
-     "2": [
-      "S",
-      82,
-      0
-     ],
-     "3": [
-      "E",
-      33,
-      1
-     ],
-     "4": [
-      "S",
-      86,
-      0
-     ],
-     "5": [
-      "S",
-      63,
-      0
-     ],
-     "6": [
-      "S",
-      84,
-      0
-     ],
-     "7": [
-      "E",
-      45,
-      0
-     ],
-     "8": [
-      "E",
-      14,
-      0
-     ],
-     "9": [
-      "S",
-      71,
-      1,
-      "Tor zum 1:1"
-     ]
-    },
-    "Purtscheller": {
-     "1": [
-      "E",
-      33,
-      0
-     ],
-     "2": [
-      "E",
-      24,
-      0
-     ],
-     "3": [
-      "S",
-      58,
-      0
-     ],
-     "4": [
-      "E",
-      14,
-      0
-     ],
-     "5": [
-      "E",
-      28,
-      0
-     ],
-     "6": [
-      "E",
-      32,
-      0
-     ],
-     "7": [
-      "S",
-      80,
-      0
-     ],
-     "8": [
-      "S",
-      77,
-      1
-     ],
-     "9": [
-      "S",
-      88,
-      0
-     ]
-    },
-    "Hipp": {
-     "5": [
-      "E",
-      28,
-      0
-     ],
-     "6": [
-      "S",
-      68,
-      0
-     ],
-     "7": [
-      "S",
-      66,
-      1,
-      "Nachholspiel am 29.10."
-     ],
-     "8": [
-      "S",
-      90,
-      0
-     ],
-     "9": [
-      "S",
-      90,
-      0
-     ]
-    },
-    "Dešić": {
-     "1": [
-      "E",
-      8,
-      0
-     ],
-     "2": [
-      "E",
-      15,
-      0
-     ],
-     "3": [
-      "E",
-      33,
-      0
-     ],
-     "4": [
-      "E",
-      5,
-      0
-     ],
-     "5": [
-      "E",
-      7,
-      0
-     ],
-     "6": [
-      "E",
-      23,
-      0
-     ],
-     "7": [
-      "S",
-      46,
-      1
-     ],
-     "8": [
-      "S",
-      90,
-      0
-     ]
-    },
-    "Gutmann": {
-     "1": [
-      "S",
-      83,
-      0
-     ],
-     "3": [
-      "E",
-      21,
-      0
-     ],
-     "5": [
-      "E",
-      28,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      0
-     ],
-     "8": [
-      "S",
-      90,
-      2,
-      "ein Tor nach Ecke von Mahmoud"
-     ],
-     "9": [
-      "S",
-      90,
-      0
-     ]
-    },
-    "Mahmoud": {
-     "4": [
-      "E",
-      1,
-      0
-     ],
-     "5": [
-      "E",
-      16,
-      0
-     ],
-     "6": [
-      "E",
-      7,
-      0
-     ],
-     "7": [
-      "E",
-      19,
-      0
-     ],
-     "8": [
-      "E",
-      24,
-      0
-     ],
-     "9": [
-      "S",
-      60,
-      0
-     ]
-    },
-    "Vanzeir": {
-     "1": [
-      "S",
-      90,
-      0
-     ],
-     "2": [
-      "S",
-      76,
-      0
-     ],
-     "3": [
-      "S",
-      70,
-      1
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      84,
-      0
-     ],
-     "6": [
-      "S",
-      84,
-      1
-     ],
-     "7": [
-      "S",
-      72,
-      0
-     ],
-     "8": [
-      "S",
-      77,
-      0
-     ],
-     "9": [
-      "S",
-      60,
-      0
-     ]
-    },
-    "Zieniewicz": {
-     "1": [
-      "E",
-      8,
-      0
-     ],
-     "2": [
-      "E",
-      24,
-      0
-     ],
-     "3": [
-      "S",
-      90,
-      0
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      0
-     ],
-     "8": [
-      "S",
-      90,
-      0
-     ],
-     "9": [
-      "S",
-      90,
-      0
-     ]
-    },
-    "Gmeineder": {
-     "1": [
-      "E",
-      17,
-      0
-     ],
-     "2": [
-      "E",
-      15,
-      0
-     ],
-     "3": [
-      "S",
-      90,
-      0
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      63,
-      0
-     ],
-     "6": [
-      "E",
-      23,
-      0
-     ],
-     "7": [
-      "E",
-      25,
-      0
-     ],
-     "9": [
-      "E",
-      31,
-      0
-     ]
-    },
-    "Wirtz": {
-     "1": [
-      "S",
-      90,
-      0
-     ],
-     "2": [
-      "S",
-      90,
-      0
-     ],
-     "3": [
-      "S",
-      90,
-      0
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      0
-     ],
-     "8": [
-      "S",
-      85,
-      0
-     ],
-     "9": [
-      "S",
-      71,
-      0
-     ]
-    },
-    "Magerl": {
-     "1": [
-      "E",
-      8,
-      0
-     ],
-     "2": [
-      "S",
-      67,
-      1
-     ],
-     "3": [
-      "S",
-      70,
-      0
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      63,
-      0
-     ],
-     "7": [
-      "V",
-      0,
-      0,
-      "Knieverletzung"
-     ],
-     "8": [
-      "V",
-      0,
-      0,
-      "Knieverletzung"
-     ],
-     "9": [
-      "V",
-      0,
-      0,
-      "Knieverletzung"
-     ]
-    }
-   },
-   "vorschau": [
-    "Shimada",
-    "Purtscheller",
-    "Hipp",
-    "Gutmann",
-    "Jaron"
-   ],
-   "kurz": [
-    "Shimada begann die ersten 6 Ligaspiele (3 Tore), seit Spieltag 7 nur Einwechslungen: 79 Minuten.",
-    "Purtscheller und Hipp begannen die letzten 3 Ligaspiele, Gutmann spielt seit Spieltag 6 immer 90 Minuten.",
-    "Ein Platz vorne wechselt: Jaron begann an den Spieltagen 7 und 8, Dhont am 9. Spieltag."
-   ],
-   "ausblick": [
-    {
-     "md": 10,
-     "datum": "2026-11-14",
-     "gk": "FCU",
-     "ha": "H",
-     "satz": "Union kassiert 1,89 Tore pro Spiel. Wir erwarten die Elf der letzten Wochen, Shimada eher als Einwechselspielerin.",
-     "namen": [
-      "Purtscheller",
-      "Hipp",
-      "Gutmann",
-      "Shimada"
-     ],
-     "fehlt": [
-      "Magerl verletzt",
-      "El Sherif verletzt"
-     ],
-     "kb": "Stammelf",
-     "kbart": "gut"
-    },
-    {
-     "md": 11,
-     "datum": "2026-11-21",
-     "gk": "KOE",
-     "ha": "A",
-     "satz": "Köln kassierte zu Hause 3 Tore in 5 Spielen. Ob Jaron oder Dhont beginnt, ist offen.",
-     "namen": [
-      "Jaron",
-      "Dhont"
-     ],
-     "kb": "Einsatz offen"
-    }
-   ],
-   "text": [
-    "In den ersten sechs Ligaspielen gehörte Mei Shimada fest zur Werder-Startelf: sechs Starts mit 59 bis 86 Minuten und drei Tore. Mit Jaron ist sie die beste Werder-Torschützin. Seit dem 7. Spieltag kam sie nur noch von der Bank: 45 Minuten gegen Hoffenheim, 14 gegen Freiburg und 20 in München, zusammen 79 Minuten.",
-    "In derselben Zeit begannen Lilli Purtscheller und Jenny Hipp alle drei Ligaspiele, Sarah Gutmann spielt seit dem 6. Spieltag jedes Mal 90 Minuten. Von den acht Werder-Toren an den Spieltagen 7 bis 9 erzielten Hipp, Dešić, Gutmann und Purtscheller fünf. Gutmann traf gegen Freiburg zweimal, einmal nach einer Ecke von Mahmoud. Das Spiel gegen Hoffenheim (7. Spieltag) wurde am 29.10. nachgeholt.",
-    "Eine Verletzung meldet für Shimada keine Quelle. Im Pokal in Mainz (1.11.) begann sie für Dešić, in der Liga danach in München wieder nur als Einwechselspielerin. Ein Platz vorne wechselt von Spiel zu Spiel: Jaron begann an den Spieltagen 7 und 8, Dhont am 9. Spieltag, sie traf in München zum 1:1."
-   ],
-   "einschaetzung": [
-    "<b>Spieltag 10 gegen Union (Sa 14.11.):</b> Werder holte zu Hause 13 Punkte aus 5 Spielen bei 11:4 Toren. Union holte auswärts 4 Punkte aus 4 Spielen und kassiert insgesamt 1,89 Tore pro Spiel. Wir rechnen wieder mit Purtscheller, Hipp und Gutmann in der Startelf, Shimada sehen wir eher als Einwechselspielerin.",
-    "<b>Spieltag 11 in Köln (Sa 21.11.):</b> Köln kassierte zu Hause nur 3 Tore in 5 Spielen. Werder holte auswärts 3 Punkte aus 4 Spielen. Zwischen Jaron und Dhont entscheidet sich ein Platz offenbar kurzfristig."
-   ],
-   "kb": "Unsere Einschätzung: Bei Werder ist die Startelf der letzten drei Ligaspiele die Referenz, nicht die der ersten sechs. Purtscheller, Hipp und Gutmann haben aktuell die sicheren Minuten, Shimada bekommt eher Kurzeinsätze. Zwischen Jaron und Dhont ist ein Platz offen. Ligaweit holte zu Hause nur der FC Bayern mehr Punkte als Werder, gegen Union ist das Umfeld für Werders Startelf gut.",
-   "quelle": "Sportschau Liveticker und Aufstellungen, Spieltag 1 bis 9. Pokal und Nachholspiel: Meldungen vom 29.10. und 1.11.",
-   "news_zeit": "2026-11-10T12:00"
   }
  ],
  "punkt_hinweis": null,
