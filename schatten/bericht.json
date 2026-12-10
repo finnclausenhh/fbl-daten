@@ -1,1 +1,16 @@
-{"zeit": "2026-12-10T09:28", "nichts_neu": true, "kandidaten": 11, "verworfen": 11, "neue_meldungen": [], "ergaenzt": [], "spielplan_geaendert": true, "spielerinnen_geaendert": true, "anlaesse": [], "fehler": ["Hinweis: moment-00026-20261208 aus moment_analysen.json eingefügt (Schritt 1)"], "nachricht": ""}
+{
+ "zeit": "2026-12-10T22:08",
+ "nichts_neu": true,
+ "kandidaten": 12,
+ "verworfen": 12,
+ "neue_meldungen": [],
+ "ergaenzt": [],
+ "spielplan_geaendert": true,
+ "spielerinnen_geaendert": true,
+ "anlaesse": [],
+ "fehler": [
+  "Kicker-Artikel zu Oberdorf (Bayern bremst) nicht lesbar (Seite gesperrt, Auszug leer, keine Vereinsseite erreichbar): verworfen",
+  "TV4-Clip Blomqvist 'Bara en stämpling' ohne Text: verworfen, Verletzungsart unklar"
+ ],
+ "nachricht": ""
+}
