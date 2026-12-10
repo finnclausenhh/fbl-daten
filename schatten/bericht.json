@@ -1,16 +1,16 @@
 {
- "zeit": "2026-12-10T22:08",
- "nichts_neu": true,
- "kandidaten": 12,
- "verworfen": 12,
+ "zeit": "2026-12-11T00:25",
+ "nichts_neu": false,
+ "kandidaten": 7,
+ "verworfen": 7,
  "neue_meldungen": [],
  "ergaenzt": [],
- "spielplan_geaendert": true,
- "spielerinnen_geaendert": true,
+ "spielplan_geaendert": false,
+ "spielerinnen_geaendert": false,
  "anlaesse": [],
  "fehler": [
-  "Kicker-Artikel zu Oberdorf (Bayern bremst) nicht lesbar (Seite gesperrt, Auszug leer, keine Vereinsseite erreichbar): verworfen",
-  "TV4-Clip Blomqvist 'Bara en stämpling' ohne Text: verworfen, Verletzungsart unklar"
+  "Hoffenheim-Artikel (403) und FC-Bayern-Vorschau (Fehlerseite) nicht lesbar; Vereinsquellen laufen nur über Google News, Inhalt blieb unklar, verworfen",
+  "fbl_fetch.py brauchte über 2 Minuten (erster Versuch mit 2-Minuten-Limit abgebrochen, zweiter Lauf ok)"
  ],
  "nachricht": ""
 }
