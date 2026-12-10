@@ -1,0 +1,5131 @@
+{
+ "stand": "2026-12-01T11:47",
+ "meldungen": [
+  {
+   "id": "fehlt-stegemann-vfb-1611",
+   "pid": "00339",
+   "zeit": "2026-11-16T17:03",
+   "spielerin": "Greta Stegemann",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Stegemann nicht im Kader gegen Bayer Leverkusen",
+   "text": [
+    "Greta Stegemann steht in der Liga gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306304/vfb-stuttgart_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Stegemann nicht im Kader"
+  },
+  {
+   "id": "fehlt-kaut-tsg-1411",
+   "pid": "00125",
+   "zeit": "2026-11-14T12:00",
+   "spielerin": "Lisann Kaut",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Kaut nicht im Kader gegen SC Freiburg",
+   "text": [
+    "Lisann Kaut steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306301/tsg-hoffenheim_sc-freiburg/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-martret-tsg-0811",
+   "pid": "00142",
+   "zeit": "2026-11-08T13:01",
+   "spielerin": "Laia Martret",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Martret nicht im Kader gegen Union Berlin",
+   "text": [
+    "Laia Martret steht in der Liga gegen Union Berlin weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306286/1-fc-union-berlin_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-fudalla-b04-0711",
+   "pid": "00258",
+   "zeit": "2026-11-07T14:00",
+   "spielerin": "Vanessa Fudalla",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Fudalla nicht im Kader gegen Hamburger SV",
+   "text": [
+    "Vanessa Fudalla steht in der Liga gegen Hamburger SV weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 2-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306280/bayer-leverkusen_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-proost-fcb-0611",
+   "pid": "00020",
+   "zeit": "2026-11-06T18:30",
+   "spielerin": "Sophie Proost",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Proost nicht im Kader gegen Werder Bremen",
+   "text": [
+    "Sophie Proost steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 3-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306283/bayern-muenchen_werder-bremen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-lattwein-wob-0611",
+   "pid": "00403",
+   "zeit": "2026-11-06T18:30",
+   "spielerin": "Lena Lattwein",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Lattwein nicht im Kader gegen Eintracht Frankfurt",
+   "text": [
+    "Lena Lattwein steht in der Liga gegen Eintracht Frankfurt weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 1-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306271/eintracht-frankfurt_vfl-wolfsburg/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Lattwein nicht im Kader"
+  },
+  {
+   "id": "fehlt-altenburg-sge-0111",
+   "pid": "00056",
+   "zeit": "2026-11-01T13:12",
+   "spielerin": "Lina Altenburg",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "AUFSTELLUNG",
+    "POKAL"
+   ],
+   "status": "fraglich",
+   "headline": "Altenburg nicht im Kader gegen 1. FC Nürnberg",
+   "text": [
+    "Lina Altenburg steht im DFB-Pokal gegen 1. FC Nürnberg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "DFB-Datencenter",
+     "url": "https://datencenter.dfb.de/matches/1-fc-nuernberg-eintracht-frankfurt-2431335"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-bender-b04-0111",
+   "pid": "00257",
+   "zeit": "2026-11-01T13:53",
+   "spielerin": "Loreen Bender",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG",
+    "POKAL"
+   ],
+   "status": "fraglich",
+   "headline": "Bender nicht im Kader gegen FC Bayern",
+   "text": [
+    "Loreen Bender steht im DFB-Pokal gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-viggosdottir-fcb-0111",
+   "pid": "00013",
+   "zeit": "2026-11-01T13:53",
+   "spielerin": "Glódís Viggósdóttir",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG",
+    "POKAL"
+   ],
+   "status": "fraglich",
+   "headline": "Viggósdóttir nicht im Kader gegen Bayer Leverkusen",
+   "text": [
+    "Glódís Viggósdóttir steht im DFB-Pokal gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Viggósdóttir nicht im Kader"
+  },
+  {
+   "id": "fehlt-reimann-scf-0111",
+   "pid": "00085",
+   "zeit": "2026-11-01T14:08",
+   "spielerin": "Anna Reimann",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "AUFSTELLUNG",
+    "POKAL"
+   ],
+   "status": "fraglich",
+   "headline": "Reimann nicht im Kader gegen FC Carl Zeiss Jena",
+   "text": [
+    "Anna Reimann steht im DFB-Pokal gegen FC Carl Zeiss Jena weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "DFB-Datencenter",
+     "url": "https://datencenter.dfb.de/matches/sc-freiburg-fc-carl-zeiss-jena-2431333"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Reimann nicht im Kader"
+  },
+  {
+   "id": "lichtfus-2711",
+   "pid": "00120",
+   "zeit": "2026-11-27T16:10",
+   "spielerin": "Lisa Lichtfus",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Lichtfus erleidet Kreuzbandriss",
+   "kurz": "Lichtfus fällt mit Kreuzbandriss aus",
+   "text": [
+    "Torhüterin Lisa Lichtfus von der TSG Hoffenheim hat sich einen Kreuzbandriss zugezogen. Das meldet der Verein auf seiner Webseite.",
+    "Zu Operation und Ausfallzeit lag beim Lauf noch keine Angabe vor. Ein Kreuzbandriss bedeutet in der Regel eine Pause von mehreren Monaten."
+   ],
+   "kickbase": "Lichtfus stand in dieser Saison in keinem Ligaspiel auf dem Platz und saß seit dem 3. Spieltag auf der Bank. Für Kickbase vermutlich ohne Bedeutung.",
+   "quellen": [
+    {
+     "name": "TSG Hoffenheim",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/11/kreuzbandriss-bei-lisa-lichtfus"
+    }
+   ],
+   "foto": "fotos/tsg-lisa-lichtfus.webp",
+   "foto_credit": {
+    "autor": "WOSOINSIDER",
+    "lizenz": "Platzhalter (kein Vereinsfoto)",
+    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
+   }
+  },
+  {
+   "id": "maas-2711",
+   "pid": "00092",
+   "zeit": "2026-11-27T16:15",
+   "spielerin": "Mia-Lena Maas",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Maas verlängert beim SC Freiburg",
+   "kurz": "Maas verlängert beim SC Freiburg",
+   "text": [
+    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
+    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
+   ],
+   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
+   "quellen": [
+    {
+     "name": "SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
+    }
+   ],
+   "foto": "fotos/scf-mia-lena-maas.webp",
+   "foto_credit": {
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
+   }
+  },
+  {
+   "id": "gwinn-2711",
+   "pid": "00009",
+   "zeit": "2026-11-27T05:40",
+   "spielerin": "Giulia Gwinn",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "status": "fit",
+   "headline": "Gwinn lässt Zukunft beim FC Bayern offen",
+   "text": [
+    "Giulia Gwinn hat über eine Vertragsverlängerung beim FC Bayern noch nicht entschieden. Ihr Vertrag läuft bis zum 30. Juni 2027. Auf einer Pressekonferenz der DFB-Frauen in Südamerika sagte sie, sie wolle sich Zeit nehmen und werde \"keine zehn Verträge mehr\" unterschreiben.",
+    "Gleichzeitig betonte die Rechtsverteidigerin, dass sie sich in München sehr wohlfühle. Auch der Vertrag von Klara Bühl läuft im Sommer aus."
+   ],
+   "kickbase": "Für die Aufstellung ändert das nichts: Gwinn ist beim FC Bayern gesetzt, die Vertragsfrage betrifft erst die Zeit nach der Saison.",
+   "quellen": [
+    {
+     "name": "Saarbrücker Zeitung",
+     "url": "https://www.saarbruecker-zeitung.de/sport/fussball/frauenfussball/gwinn-laesst-zukunft-beim-fc-bayern-offen_aid-159093285"
+    }
+   ],
+   "foto": "fotos/fcb-giulia-gwinn.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0722_by_Stepro.jpg"
+   }
+  },
+  {
+   "id": "moment-00167-20261126",
+   "pid": "00167",
+   "zeit": "2026-11-26T21:03",
+   "spielerin": "Svea Stoldt",
+   "verein": "Hamburger SV",
+   "nr": "8",
+   "pos": "ABW",
+   "tags": [
+    "INSIDER",
+    "NATIONALTEAM"
+   ],
+   "headline": "U23-Ruf für die Torjägerin aus der Abwehr",
+   "kurz": "U23-Ruf für die Torjägerin aus der Abwehr",
+   "text": [
+    "Svea Stoldt ist für die U23-Länderspiele gegen die USA (30.11. in Worms) und Frankreich (4.12.) nachnominiert. Stoldt stand in 11 von 11 Ligaspielen in der Startelf, mit 5 Toren und 1 Vorlage.",
+    "Wichtig für die Einordnung: Innenverteidigerin war sie in 9 von 11 Spielen. Gegen Union Berlin und Bayer Leverkusen spielte sie im Mittelfeld, dort fielen 3 ihrer Tore. Für den Vergleich zählen deshalb nur ihre 810 Minuten als Innenverteidigerin.",
+    "Verglichen wird sie mit 29 Innenverteidigerinnen mit mindestens 450 Minuten. Ein Perzentil von 90 heißt: 90 Prozent der Vergleichsspielerinnen liegen darunter."
+   ],
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Im Aufbau mit Ideen",
+      "g": {
+       "typ": "perzentil",
+       "n": "Svea Stoldt",
+       "k": "HSV",
+       "pos": "IV",
+       "min": 810,
+       "vgl": 30,
+       "hinweis": "nur Spiele als Innenverteidigerin",
+       "bl": [
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pass",
+           "l": "Pässe",
+           "w": "48,8",
+           "p": 45,
+           "hb": 1
+          },
+          {
+           "k": "pass_ok",
+           "l": "Angekommene Pässe",
+           "w": "39,1",
+           "p": 41,
+           "hb": 1
+          },
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "80 %",
+           "p": 34,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "0,56",
+           "p": 90,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "2,44",
+           "p": 34,
+           "hb": 1
+          },
+          {
+           "k": "tkl",
+           "l": "Tacklings",
+           "w": "1,33",
+           "p": 38,
+           "hb": 1
+          },
+          {
+           "k": "int",
+           "l": "Interceptions",
+           "w": "1,11",
+           "p": 45,
+           "hb": 1
+          },
+          {
+           "k": "zkw",
+           "l": "Zweikämpfe gewonnen",
+           "w": "2,11",
+           "p": 14,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "63 %",
+           "p": 72,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "DISZIPLIN",
+         "z": [
+          {
+           "k": "foul",
+           "l": "Fouls",
+           "w": "0,22",
+           "p": 97,
+           "hb": 0
+          },
+          {
+           "k": "gelb",
+           "l": "Gelbe Karten",
+           "w": "0,11",
+           "p": 55,
+           "hb": 0
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "0,56",
+           "p": 48,
+           "hb": 1
+          },
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "6,8",
+           "p": 83,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Schlüsselpässe (0,56 pro 90, Perzentil 90), wenige Fouls (0,22 pro 90, Perzentil 97) und Note (6,8, Perzentil 83). Luft nach oben hat sie bei der Zahl gewonnener Zweikämpfe."
+      ]
+     },
+     {
+      "h": "Klassisch verteidigen: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "STÄRKEN IN DER ABWEHR",
+       "ecke": "VIEL UND SICHER",
+       "x": "Ballgewinne pro 90 Min.",
+       "y": "Zweikampfquote in %",
+       "chips": [
+        "FBL 2026/27",
+        "IV",
+        "pro 90 Min.",
+        "30 Spielerinnen"
+       ],
+       "lab": [
+        "Svea Stoldt",
+        "Marina Hegering",
+        "Celina Degen",
+        "Glódís Viggósdóttir"
+       ],
+       "mx": 2.84,
+       "my": 59.46,
+       "p": [
+        {
+         "n": "Amber Tysiak",
+         "k": "FCU",
+         "x": 2.3,
+         "y": 57.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Samantha Steuerwald",
+         "k": "FCU",
+         "x": 3.39,
+         "y": 63.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Stine Ballisager",
+         "k": "FCB",
+         "x": 3.3,
+         "y": 47.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Glódís Viggósdóttir",
+         "k": "FCB",
+         "x": 3.17,
+         "y": 68.9,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Alina Axtmann",
+         "k": "SCF",
+         "x": 2.22,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svea Stoldt",
+         "k": "HSV",
+         "x": 2.44,
+         "y": 63.3,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Annaleen Böhler",
+         "k": "HSV",
+         "x": 2.56,
+         "y": 67.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nikoline Dudek",
+         "k": "RBL",
+         "x": 1.22,
+         "y": 47.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Zenia Mertens",
+         "k": "RBL",
+         "x": 3.0,
+         "y": 65.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Andrea Norheim",
+         "k": "RBL",
+         "x": 2.67,
+         "y": 48.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Selina Ostermeier",
+         "k": "B04",
+         "x": 3.17,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lilla Turányi",
+         "k": "B04",
+         "x": 2.13,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Johanna Berg",
+         "k": "M05",
+         "x": 3.5,
+         "y": 49.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Julia Stierli",
+         "k": "SCF",
+         "x": 2.69,
+         "y": 56.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Celina Degen",
+         "k": "KOE",
+         "x": 3.62,
+         "y": 62.5,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Marina Hegering",
+         "k": "KOE",
+         "x": 4.4,
+         "y": 68.3,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Amelie Bohnen",
+         "k": "KOE",
+         "x": 3.97,
+         "y": 42.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Jonna van de Velde",
+         "k": "TSG",
+         "x": 3.1,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lisa Doorn",
+         "k": "TSG",
+         "x": 2.22,
+         "y": 60.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Greta Stegemann",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 67.5,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Luzie Zähringer",
+         "k": "VFB",
+         "x": 1.9,
+         "y": 52.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Janina Hechler",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 65.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Michelle Ulbrich",
+         "k": "SVW",
+         "x": 2.3,
+         "y": 58.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Alexsandra Lobanova",
+         "k": "FCN",
+         "x": 3.29,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Leia Varley",
+         "k": "FCN",
+         "x": 2.8,
+         "y": 43.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lieske Carleer",
+         "k": "WOB",
+         "x": 1.51,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Camilla Küver",
+         "k": "WOB",
+         "x": 2.87,
+         "y": 60.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Sarah Gutmann",
+         "k": "SVW",
+         "x": 2.91,
+         "y": 71.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Marthine Østenstad",
+         "k": "SGE",
+         "x": 1.69,
+         "y": 41.7,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Amanda Ilestedt",
+         "k": "SGE",
+         "x": 2.37,
+         "y": 61.5,
+         "l": 0,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Stoldt unter dem Median bei den Ballgewinnen, über dem Median bei der Zweikampfquote. Oben rechts stehen Marina Hegering und Celina Degen (beide 1. FC Köln)."
+      ]
+     }
+    ],
+    "fazit": [
+     "Stoldt ist eine Innenverteidigerin mit Ideen im Spielaufbau, fairem Zweikampfverhalten und konstant guten Noten. Zulegen kann sie noch bei der Zahl gewonnener Zweikämpfe."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Innenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "11 von 11 Ligaspielen in der Startelf. Sie ist Elfmeterschützin und tritt Ecken und Freistöße. Für den 12. Spieltag: gesetzt. Die Länderspiele fallen in die Pause. Zwei Einsätze in fünf Tagen, danach eine Woche Pause: kein Grund, sie aufzustellen oder zu verkaufen, nur weil sie unterwegs ist. Das nächste Ligaspiel ist am 12.12. in Hoffenheim.",
+   "quellen": [
+    {
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    },
+    {
+     "name": "DFB U23",
+     "url": "https://www.dfb.de/frauen/nationalmannschaften/u-23"
+    }
+   ],
+   "moment": {
+    "art": "nachnominierung",
+    "modus": "positiv"
+   }
+  },
+  {
+   "id": "freigang-sperre-2611",
+   "pid": "00077",
+   "zeit": "2026-11-26T13:42",
+   "spielerin": "Laura Freigang",
+   "verein": "Eintracht Frankfurt",
+   "nr": "10",
+   "pos": "ST",
+   "tags": [
+    "TOP",
+    "SPERRE"
+   ],
+   "status": "gesperrt",
+   "headline": "Freigang bis Oktober 2027 gesperrt",
+   "kurz": "Freigang bis Oktober 2027 gesperrt",
+   "text": [
+    "Laura Freigang ist wegen verpasster Dopingkontrollen bis zum 7. Oktober 2027 gesperrt. Darauf haben sich die Anti-Doping-Agenturen Wada und Nada, der DFB und die Stürmerin von Eintracht Frankfurt laut Nada in einem Vergleich geeinigt.",
+    "Sie soll innerhalb von zwölf Monaten dreimal nicht am angegebenen Ort für eine Kontrolle gewesen sein. Unter Dopingverdacht steht sie nicht, laut Medien waren alle bisherigen Proben negativ.",
+    "Update 16:19: Auch die DW berichtet darüber. Sie nennt die Sperre von 16 Monaten und schreibt, dass Freigang die WM 2027 in Brasilien verpasst und ihr Verbleib in Frankfurt ungewiss ist.",
+    "Update 18:30: Auch RND berichtet darüber und nennt die Sperre bis Oktober 2027."
+   ],
+   "kickbase": "Freigang fällt für den Rest der Saison aus und taucht in keiner Aufstellung mehr auf. Wer sie im Kader hat, plant ohne sie und kann sie nur noch verkaufen.",
+   "quellen": [
+    {
+     "name": "FOCUS online",
+     "url": "https://www.focus.de/sport/nationalspielerin-laura-freigang-fuer-fast-ein-jahr-gesperrt_39695439-e002-4195-853d-b79f7421b0ec.html"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/de/16-monate-gesperrt-laura-freigang-verpasst-fu%C3%9Fball-wm-in-brasilien/a-80064996"
+    },
+    {
+     "name": "RND",
+     "url": "https://www.rnd.de/sport/verpasste-dopingtests-nationalspielerin-laura-freigang-verpasst-wm-52VFCQ77JNDNFDITUM4QPKCE2Q.html"
+    }
+   ],
+   "foto": "fotos/sge-laura-freigang.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "id": "leverkusen-nationalteam-2511",
+   "zeit": "2026-11-25T01:00",
+   "spielerin": "Spielansetzung",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Acht Leverkusenerinnen auf Länderspielreise",
+   "kurz": "Acht Leverkusenerinnen auf Länderspielreise",
+   "text": [
+    "Acht Spielerinnen von Bayer Leverkusen sind bei Nationalteams. Maja Sternad (Slowenien), Paulina Tomasiak (Polen), Claudia Wenger und Valentina Mädl (beide Österreich) stehen in der zweiten WM-Playoff-Runde am 1. und 5. Dezember. Mädl ist erstmals seit Dezember 2025 wieder im österreichischen Kader. Lumbardha Misini spielt mit dem Kosovo zwei Tests gegen Malta und Israel.",
+    "Estrella Merino, Loreen Bender und Sofie Zdebel sind bei der deutschen U23. Cornelia Kramer wurde laut Verein aus Gründen der Belastungssteuerung nicht für Dänemark nominiert. Die übrigen Spielerinnen haben bis zum 30. November frei, am 3. Dezember testet Leverkusen gegen AZ Alkmaar."
+   ],
+   "kickbase": "Die Länderspielpause gibt es für die Liga ohnehin. Kramer bleibt ohne Länderspielreise geschont, was für die Frische nach der Pause spricht. Bei den Reisenden zählt, ob sich jemand verletzt zurückmeldet.",
+   "quellen": [
+    {
+     "name": "Bayer 04 Leverkusen",
+     "url": "https://www.bayer04.de/de-de/news/frauen/maedl-feiert-oesterreich-comeback-acht-bayer-04-frauen-auf-laenderspiel-reisen"
+    }
+   ]
+  },
+  {
+   "id": "freiburg-nationalteam-2511",
+   "zeit": "2026-11-25T10:17",
+   "spielerin": "Spielansetzung",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Zehn Freiburgerinnen bei Nationalteams",
+   "kurz": "Zehn Freiburgerinnen bei Nationalteams",
+   "text": [
+    "Zehn Spielerinnen des SC Freiburg sind derzeit mit ihren Nationalteams unterwegs.",
+    "Alena Bienz und Julia Stierli treffen mit der Schweiz in der WM-Qualifikation auf Nicole Ojukwu und Österreich. Borbála Vincze spielt mit Ungarn gegen Serbien, Sabah Seghir mit Marokko gegen Venezuela und Frankreich. Ilayda Acikgöz, Luca Birkholz und Emma Memminger sind bei der deutschen U23, Mia-Lena Maas und Anna Reimann bei der U19."
+   ],
+   "kickbase": "Für die Aufstellung ändert sich nichts. Wichtig ist nur, wer gesund zurückkommt.",
+   "quellen": [
+    {
+     "name": "Wochenblatt Reporter",
+     "url": "https://www.wochenblatt-reporter.de/c-sport/sc-freiburg-zehn-spielerinnen-fuer-nationalteams-nominiert_a952109"
+    }
+   ],
+   "grafik": {
+    "typ": "nationalteams",
+    "k": "SCF",
+    "laender": [
+     {
+      "land": "Deutschland",
+      "gegner": "U23 und U19",
+      "sp": [
+       {
+        "n": "Ilayda Acikgöz",
+        "team": "U23"
+       },
+       {
+        "n": "Luca Birkholz",
+        "team": "U23"
+       },
+       {
+        "n": "Emma Memminger",
+        "team": "U23"
+       },
+       {
+        "n": "Mia-Lena Maas",
+        "team": "U19"
+       },
+       {
+        "n": "Anna Reimann",
+        "team": "U19"
+       }
+      ]
+     },
+     {
+      "land": "Schweiz",
+      "gegner": "gegen Österreich",
+      "sp": [
+       {
+        "n": "Alena Bienz"
+       },
+       {
+        "n": "Julia Stierli"
+       }
+      ]
+     },
+     {
+      "land": "Österreich",
+      "gegner": "gegen die Schweiz",
+      "sp": [
+       {
+        "n": "Nicole Ojukwu"
+       }
+      ]
+     },
+     {
+      "land": "Ungarn",
+      "gegner": "gegen Serbien",
+      "sp": [
+       {
+        "n": "Borbála Vincze"
+       }
+      ]
+     },
+     {
+      "land": "Marokko",
+      "gegner": "Venezuela, Frankreich",
+      "sp": [
+       {
+        "n": "Sabah Seghir"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "redzepi-2411",
+   "pid": "00347",
+   "zeit": "2026-11-24T13:51",
+   "spielerin": "Dafina Redzepi",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Redzepi fällt mit Nasenbeinbruch aus",
+   "kurz": "Redzepi fällt mit Nasenbeinbruch aus",
+   "text": [
+    "Dafina Redzepi hat sich beim 0:2 in Freiburg eine leichte Gehirnerschütterung und einen Nasenbeinbruch zugezogen. In der 76. Minute wurde sie für Muriel Dürr ausgewechselt.",
+    "Die 21-Jährige wird operiert und fehlt laut VfB voraussichtlich ein bis zwei Wochen. Ihre Reise zur deutschen U23 sagt sie ab. Auch Tamar Dongus hatte sich im Training an der Nase verletzt, sie soll nächste Woche wieder trainieren und mit Schutzmaske spielen.",
+    "Update 16:21: Auch das Wochenblatt Reporter berichtet darüber."
+   ],
+   "kickbase": "Das nächste Ligaspiel ist erst am 13. Dezember gegen RB Leipzig. Nach ein bis zwei Wochen sollte Redzepi dann wieder eine Option sein, sie führt beim VfB die Ecken an.",
+   "quellen": [
+    {
+     "name": "VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/dafina-redzepi-faellt-aus/"
+    },
+    {
+     "name": "Wochenblatt Reporter",
+     "url": "https://www.wochenblatt-reporter.de/c-sport/vfb-stuttgart-muss-auf-dafina-redzepi-verzichten_a951434"
+    }
+   ],
+   "foto": "fotos/vfb-dafina-redzepi.webp",
+   "foto_credit": {
+    "autor": "VfB Stuttgart",
+    "lizenz": "mit Genehmigung: VfB Stuttgart",
+    "url": "https://www.vfb.de/de/1893/frauen/frauen/kader/saisonen/2026-2027/kader/?data=&mobile="
+   }
+  },
+  {
+   "id": "freigang-infekt-2411",
+   "pid": "00077",
+   "zeit": "2026-11-24T13:33",
+   "spielerin": "Laura Freigang",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "ABWESEND",
+    "NATIONALTEAM"
+   ],
+   "status": "abwesend",
+   "headline": "Freigang fehlt der DFB-Elf wegen Infekt",
+   "kurz": "Freigang sagt DFB-Reise mit Infekt ab",
+   "text": [
+    "Laura Freigang reist nicht mit der Nationalmannschaft nach Südamerika. Grund ist laut DFB ein grippaler Infekt. Für sie rückt Shekiera Martinez von Tottenham Hotspur nach.",
+    "Es ist die dritte Absage vor den Länderspielen gegen Argentinien und Peru. Das Verfahren wegen verpasster Dopingkontrollen ist weiter offen."
+   ],
+   "kickbase": "Der Infekt kostet Freigang die Länderspiele, nicht ein Bundesligaspiel. Das nächste Ligaspiel folgt erst nach der Pause, bis dahin bleibt Zeit zur Genesung.",
+   "quellen": [
+    {
+     "name": "SPORT1",
+     "url": "https://www.sport1.de/news/fussball/dfb-frauen/2026/11/dritter-ausfall-auch-freigang-fehlt-den-dfb-frauen"
+    }
+   ],
+   "foto": "fotos/sge-laura-freigang.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "id": "kleinherne-2411",
+   "pid": "00395",
+   "zeit": "2026-11-24T12:17",
+   "spielerin": "Sophia Kleinherne",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "VERLETZUNG",
+    "NATIONALTEAM"
+   ],
+   "status": "fraglich",
+   "headline": "Kleinherne sagt DFB-Reise mit Muskelproblemen ab",
+   "kurz": "Kleinherne fällt für DFB-Reise aus",
+   "text": [
+    "Sophia Kleinherne fällt für die Südamerika-Reise der deutschen Nationalmannschaft aus. Laut DFB hat die Wolfsburgerin muskuläre Probleme. Für sie rückt Alara Sehitler vom FC Bayern nach.",
+    "Wie schwer die Verletzung ist und wie lange sie dauert, wurde nicht genannt. Gespielt wird am 30. November gegen Argentinien und am 4. Dezember gegen Peru."
+   ],
+   "kickbase": "Die Länderspiele sind ohnehin Pause für die Liga. Ob Kleinherne zum nächsten Bundesligaspiel fit ist, ist offen, bis zu einer Klärung als fraglich führen.",
+   "quellen": [
+    {
+     "name": "Rhein-Neckar-Zeitung (dpa)",
+     "url": "https://www.rnz.de/sport/fussball_artikel,-Deutsche-Fussballerinnen-Wueck-muss-umplanen-Sehitler-rueckt-fuer-Kleinherne-nach-_arid,2493112.html"
+    }
+   ],
+   "foto": "fotos/wob-sophia-kleinherne.webp",
+   "foto_credit": {
+    "autor": "VfL Wolfsburg",
+    "lizenz": "mit Genehmigung: VfL Wolfsburg",
+    "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
+   }
+  },
+  {
+   "id": "altenburg-2411",
+   "pid": "00056",
+   "zeit": "2026-11-24T11:00",
+   "spielerin": "Lina Altenburg",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "VORBERICHT"
+   ],
+   "status": "fit",
+   "headline": "Altenburg bleibt bis zur Winterpause Nummer eins",
+   "kurz": "Altenburg bleibt im Tor bis zur Winterpause",
+   "text": [
+    "Eintracht Frankfurt ändert an der Torhüterinnen-Hierarchie bis zur Winterpause nichts. Cheftrainer Niko Arnautis sagt, Lina Altenburg habe sich ihre Spielzeit durch Leistungen verdient. Im Januar will er die Lage neu bewerten.",
+    "Sophia Winkler wird nach ihrer langen Verletzungspause behutsam aufgebaut, auch über Spielzeit. Sie stand zuletzt in den beiden Pokalspielen gegen Karlsruhe und Nürnberg im Tor. Janne Krumme gilt als Toptalent und wird weiter gefördert."
+   ],
+   "kickbase": "Altenburg ist in der Liga weiter gesetzt, Winkler bekommt höchstens im Pokal Einsätze. Ein Torwartwechsel in der Startelf ist bis Jahresende nicht zu erwarten.",
+   "quellen": [
+    {
+     "name": "Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/status-quo-und-ausblick-eintrachts-torhueterinnentrio-im-fokus-180524"
+    }
+   ],
+   "foto": "fotos/sge-lina-altenburg.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "id": "endstand-fcb-2311",
+   "zeit": "2026-11-23T19:58",
+   "spielerin": "FC Bayern gegen TSG Hoffenheim",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "FC Bayern gewinnt 1:0 gegen die TSG Hoffenheim, Imade trifft",
+   "kurz": "FC Bayern schlägt Hoffenheim 1:0",
+   "text": [
+    "FC Bayern gewinnt gegen die TSG Hoffenheim mit 1:0.",
+    "Tore: 1:0 Imade (8., Vorlage Proost).",
+    "Gelb: Doorn, Mattner-Trembleau.",
+    "Beste Note im Spiel: Mahmutovic (9,4).",
+    "Statistik (FC Bayern zuerst): Torschüsse 16:13 (aufs Tor 8:8), Ballbesitz 62:38 %, Expected Goals 1,79:1,20, Ecken 5:6.",
+    "Beste Noten FC Bayern: Mahmutovic 9,4, Imade 7,8, Proost 7,7.",
+    "Beste Noten TSG Hoffenheim: Dick 8,2, Velde 7,1, Steiner 6,8."
+   ],
+   "kickbase": "Herausragend: Mahmutovic (9,4), Dick (8,2), Imade (7,8).",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/liveticker"
+    },
+    {
+     "name": "API-Football (Noten, Statistik)",
+     "url": "https://www.api-football.com"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306337",
+   "noten": true
+  },
+  {
+   "id": "fehlt-eriksson-fcb-2311",
+   "pid": "00007",
+   "zeit": "2026-11-23T16:54",
+   "spielerin": "Magdalena Eriksson",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Eriksson nicht im Kader gegen TSG Hoffenheim",
+   "text": [
+    "Magdalena Eriksson steht in der Liga gegen TSG Hoffenheim weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 2-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-natter-tsg-2311",
+   "pid": "00144",
+   "zeit": "2026-11-23T16:54",
+   "spielerin": "Linda Natter",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Natter nicht im Kader gegen FC Bayern",
+   "text": [
+    "Linda Natter steht in der Liga gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 3-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-fcb-2311",
+   "zeit": "2026-11-23T16:54",
+   "spielerin": "Spielansetzung",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: FC Bayern gegen TSG Hoffenheim",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Dallmann, Eriksson, Gwinn, Harder, Naschenweng, Tanikawa.",
+    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Eriksson. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "TSG Hoffenheim",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Mahmutovic",
+      "p": "TW",
+      "pid": "00003"
+     },
+     {
+      "n": "Mattner-Trembleau",
+      "p": "ABW",
+      "pid": "00027",
+      "f": "neu"
+     },
+     {
+      "n": "Ballisager",
+      "p": "ABW",
+      "pid": "00005"
+     },
+     {
+      "n": "Viggósdóttir",
+      "p": "ABW",
+      "pid": "00013",
+      "f": "neu"
+     },
+     {
+      "n": "Kett",
+      "p": "ABW",
+      "pid": "00011",
+      "f": "neu"
+     },
+     {
+      "n": "Alara",
+      "p": "DM",
+      "pid": "00015",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Amani",
+      "p": "DM",
+      "pid": "00016",
+      "kp": "MF"
+     },
+     {
+      "n": "Proost",
+      "p": "OM",
+      "pid": "00020",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Imade",
+      "p": "OM",
+      "pid": "00026",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Bühl",
+      "p": "OM",
+      "pid": "00023",
+      "kp": "ST"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024"
+     }
+    ],
+    "bank": [
+     {
+      "n": "van Eijk",
+      "p": "TW",
+      "pid": "00004"
+     },
+     {
+      "n": "Gwinn",
+      "p": "ABW",
+      "pid": "00009",
+      "f": "raus"
+     },
+     {
+      "n": "Naschenweng",
+      "p": "ABW",
+      "pid": "00012",
+      "f": "raus"
+     },
+     {
+      "n": "Oberdorf",
+      "p": "MF",
+      "pid": "00019"
+     },
+     {
+      "n": "Dallmann",
+      "p": "MF",
+      "pid": "00017",
+      "f": "raus"
+     },
+     {
+      "n": "Dunst",
+      "p": "MF",
+      "pid": "00018"
+     },
+     {
+      "n": "Zadrazil",
+      "p": "MF",
+      "pid": "00022"
+     },
+     {
+      "n": "Tanikawa",
+      "p": "MF",
+      "pid": "00021",
+      "f": "raus"
+     },
+     {
+      "n": "Harder",
+      "p": "MF",
+      "pid": "00025",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Eriksson",
+      "p": "ABW",
+      "pid": "00007",
+      "f": "raus",
+      "war": "Startelf"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-tsg-2311",
+   "zeit": "2026-11-23T16:54",
+   "spielerin": "Spielansetzung",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: TSG Hoffenheim gegen FC Bayern",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Grimm, Natter, Vöhringer.",
+    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Natter. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "FC Bayern",
+    "formation": "4-1-2-3",
+    "startelf": [
+     {
+      "n": "Dick",
+      "p": "TW",
+      "pid": "00119"
+     },
+     {
+      "n": "Gloning",
+      "p": "ABW",
+      "pid": "00131"
+     },
+     {
+      "n": "van de Velde",
+      "p": "ABW",
+      "pid": "00127"
+     },
+     {
+      "n": "Doorn",
+      "p": "ABW",
+      "pid": "00123"
+     },
+     {
+      "n": "Kaut",
+      "p": "ABW",
+      "pid": "00125",
+      "f": "neu"
+     },
+     {
+      "n": "Diehm",
+      "p": "DM",
+      "pid": "00122",
+      "kp": "MF"
+     },
+     {
+      "n": "Steiner",
+      "p": "OM",
+      "pid": "00145",
+      "kp": "MF"
+     },
+     {
+      "n": "Ampoorter",
+      "p": "OM",
+      "pid": "00129",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Fenger",
+      "p": "ST",
+      "pid": "00140",
+      "f": "neu"
+     },
+     {
+      "n": "Fölmli",
+      "p": "ST",
+      "pid": "00141"
+     },
+     {
+      "n": "Hahn",
+      "p": "ST",
+      "pid": "00133",
+      "kp": "MF"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Lichtfus",
+      "p": "TW",
+      "pid": "00120"
+     },
+     {
+      "n": "Douma",
+      "p": "ABW",
+      "pid": "00124"
+     },
+     {
+      "n": "Kemper",
+      "p": "MF",
+      "pid": "00135"
+     },
+     {
+      "n": "Harsch",
+      "p": "MF",
+      "pid": "00134"
+     },
+     {
+      "n": "Vöhringer",
+      "p": "ABW",
+      "pid": "00139",
+      "f": "raus"
+     },
+     {
+      "n": "Grimm",
+      "p": "MF",
+      "pid": "00132",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Natter",
+      "p": "ST",
+      "pid": "00144",
+      "f": "raus",
+      "war": "Startelf"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "natter-2311",
+   "pid": "00144",
+   "zeit": "2026-11-23T21:00",
+   "spielerin": "Linda Natter",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "UPDATE"
+   ],
+   "status": "fraglich",
+   "headline": "Natter fehlte gegen Bayern angeschlagen",
+   "kurz": "Natter fehlte gegen Bayern angeschlagen",
+   "text": [
+    "Linda Natter stand beim 0:1 der TSG Hoffenheim gegen den FC Bayern nicht im Kader. Laut Rhein-Neckar-Zeitung war sie angeschlagen, für sie begann Martine Fenger.",
+    "Eine genaue Verletzung oder Ausfallzeit nennt der Bericht nicht. Der Verein hat sich dazu bisher nicht geäußert."
+   ],
+   "kickbase": "Der Grund ist damit bekannt, aber nicht die Dauer. Bis zum nächsten Spieltag nach der Länderspielpause bleibt sie fraglich, Fenger ist die Alternative im Angriff.",
+   "quellen": [
+    {
+     "name": "Rhein-Neckar-Zeitung",
+     "url": "https://www.rnz.de/sport/sportregional_artikel,-Frauenfussball-Bundesliga-Hoffenheim-liefert-den-Bayern-einen-grossen-Kampf-_arid,2492806.html"
+    }
+   ],
+   "foto": "fotos/tsg-linda-natter.webp",
+   "foto_credit": {
+    "autor": "WOSOINSIDER",
+    "lizenz": "Platzhalter (kein Vereinsfoto)",
+    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
+   }
+  },
+  {
+   "id": "oberdorf-2311",
+   "pid": "00019",
+   "zeit": "2026-11-23T20:30",
+   "spielerin": "Lena Oberdorf",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "RÜCKKEHR",
+    "TOP"
+   ],
+   "status": "fit",
+   "headline": "Oberdorf spielt nach fünf Wochen wieder",
+   "kurz": "Oberdorf spielt wieder, 8 Minuten als Jokerin",
+   "text": [
+    "Lena Oberdorf stand beim 1:0 des FC Bayern gegen die TSG Hoffenheim wieder im Kader und wurde in der 82. Minute eingewechselt.",
+    "Seit Mitte Oktober fehlte die Mittelfeldspielerin wegen einer Reaktion im rechten Kniegelenk."
+   ],
+   "kickbase": "Fit gehört sie zu den Besten der Liga, in dieser Saison kam sie aber erst auf drei Joker-Einsätze. Jetzt zählt, wie schnell die Minuten kommen. Wer sie holt, kauft vor der ersten Startelf und braucht Geduld.",
+   "quellen": [
+    {
+     "name": "BR24 Sport",
+     "url": "https://www.sportschau.de/regional/br/br-fc-bayern-frauen-knapper-sieg-bei-oberdorf-comeback-102.html"
+    }
+   ],
+   "foto": "fotos/fcb-lena-oberdorf.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6658_by_Stepro-2.jpg"
+   }
+  },
+  {
+   "id": "berger-2311",
+   "zeit": "2026-11-23T16:00",
+   "spielerin": "Ann-Katrin Berger",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Berger wechselt im Januar zu Union Berlin",
+   "kurz": "Berger wechselt im Januar zu Union",
+   "text": [
+    "Torhüterin Ann-Katrin Berger schließt sich ab Januar 2027 dem 1. FC Union Berlin an. Die 36-Jährige kommt von Gotham FC aus der amerikanischen NWSL zurück in die Bundesliga.",
+    "Berger ist Stammtorhüterin der deutschen Nationalmannschaft und wurde zuletzt zur besten Torhüterin der NWSL gewählt.",
+    "Update 15:45: Laut 90min.de, die sich auf Bild und Sport Bild berufen, will Union im Winter auch Nationalspielerin Lea Schüller verpflichten. Das ist unbestätigt."
+   ],
+   "kickbase": "Berger ist erst ab Januar spielberechtigt und bis dahin kein Thema für die Aufstellung. Danach kann sie im Union-Tor zur Option werden, sobald sie im Kader steht.",
+   "quellen": [
+    {
+     "name": "1. FC Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/ann-katrin-berger-wird-unionerin-W100j0"
+    },
+    {
+     "name": "90min.de",
+     "url": "https://www.90min.de/nach-berger-coup-union-berlin-baggert-an-nachster-nationalspielerin"
+    }
+   ]
+  },
+  {
+   "id": "huth-bandriss-2311",
+   "pid": "00402",
+   "zeit": "2026-11-23T16:39",
+   "spielerin": "Svenja Huth",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE",
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "ausfall": "bis Jahresende",
+   "headline": "Huth hat Bänderverletzung und fällt bis Jahresende aus",
+   "kurz": "Huth fällt mit Bänderverletzung bis Jahresende aus",
+   "text": [
+    "Svenja Huth hat sich beim 2:1 in Leipzig eine Bänderverletzung zugezogen. Laut Kicker und WAZ muss der VfL Wolfsburg bis zum Jahresende auf die Kapitänin verzichten.",
+    "Am Sonntag war die Art der Verletzung noch offen, Huth stand als fraglich in der Meldung."
+   ],
+   "kickbase": "Huth fällt für alle Ligaspiele bis zum Jahresende aus. Als Standardschützin und Stammkraft im Mittelfeld ist sie in dieser Zeit nicht einplanbar.",
+   "quellen": [
+    {
+     "name": "Kicker",
+     "url": "https://www.kicker.de/wolfsburg-muss-bis-jahresende-auf-kapitaenin-huth-verzichten-1274366/artikel"
+    },
+    {
+     "name": "WAZ",
+     "url": "https://www.waz-online.de/sport/regional/baenderverletzung-fuer-svenja-huth-vom-vfl-wolfsburg-ist-das-fussball-jahr-gelaufen-B5ITJTFBBVEHRNJLFGIUUYIQGM.html"
+    }
+   ],
+   "foto": "fotos/wob-svenja-huth.webp",
+   "foto_credit": {
+    "autor": "VfL Wolfsburg",
+    "lizenz": "mit Genehmigung: VfL Wolfsburg",
+    "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
+   }
+  },
+  {
+   "id": "huth-2211",
+   "pid": "00402",
+   "zeit": "2026-11-22T17:10",
+   "spielerin": "Svenja Huth",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Huth muss in Leipzig verletzt vom Platz",
+   "kurz": "Huth verletzt ausgewechselt",
+   "text": [
+    "Svenja Huth musste beim 2:1 des VfL Wolfsburg bei RB Leipzig nach einem Zweikampf verletzt vom Feld (67.). Für sie kam Cora Zicai.",
+    "Art und Dauer der Verletzung nannte der Verein in seinem Spielbericht nicht."
+   ],
+   "kickbase": "Huth ist Standardschützin und Stammkraft im Mittelfeld, ihr Status ist bis zur nächsten Diagnose fraglich. Die Länderspielpause gibt Zeit, das nächste Ligaspiel folgt erst im Dezember.",
+   "quellen": [
+    {
+     "name": "VfL Wolfsburg",
+     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/doppelschlag-bringt-auswaertssieg"
+    }
+   ],
+   "foto": "fotos/wob-svenja-huth.webp",
+   "foto_credit": {
+    "autor": "VfL Wolfsburg",
+    "lizenz": "mit Genehmigung: VfL Wolfsburg",
+    "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
+   }
+  },
+  {
+   "id": "marti-comeback-2211",
+   "pid": "00218",
+   "zeit": "2026-11-22T17:35",
+   "spielerin": "Lara Marti",
+   "verein": "RB Leipzig",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Marti feiert nach Kreuzbandriss ihr Comeback",
+   "kurz": "Marti nach Kreuzbandriss zurück im Einsatz",
+   "text": [
+    "Lara Marti hat anderthalb Jahre nach ihrem Kreuzbandriss ihr Comeback gegeben. Beim 1:2 gegen den VfL Wolfsburg wurde die Schweizerin in der 84. Minute eingewechselt.",
+    "Eine Woche zuvor saß sie gegen Eintracht Frankfurt noch ohne Einsatz auf der Bank."
+   ],
+   "kickbase": "Erster Einsatz nach langer Pause, aber nur als Einwechslerin. Für die Startelf nach der Länderspielpause ist sie noch kein Thema.",
+   "quellen": [
+    {
+     "name": "SRF",
+     "url": "https://www.srf.ch/sport/fussball/frauen-fussball/schweizerinnen-im-ausland-marti-mit-emotionalem-comeback-pilgrim-setzt-lauf-fort"
+    },
+    {
+     "name": "VfL Wolfsburg",
+     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/doppelschlag-bringt-auswaertssieg"
+    }
+   ],
+   "comeback": {
+    "art": "comeback",
+    "stufe": "einsatz"
+   },
+   "foto": "fotos/rbl-lara-marti.webp",
+   "foto_credit": {
+    "autor": "RB Leipzig",
+    "lizenz": "mit Genehmigung: RB Leipzig",
+    "url": "https://rbleipzig.com/de/teams-frauen"
+   }
+  },
+  {
+   "id": "hausicke-sperre-2311",
+   "pid": "00373",
+   "zeit": "2026-11-23",
+   "spielerin": "Lina Hausicke",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "SPERRE"
+   ],
+   "headline": "Hausicke nach fünfter Gelber Karte gesperrt",
+   "kurz": "Hausicke nach fünfter Gelber gesperrt",
+   "text": [
+    "Lina Hausicke vom 1. FC Union Berlin ist nach ihrer fünften Gelben Karte der Saison für ein Meisterschaftsspiel gesperrt. Das führt die DFB-Sperrenliste vom 23. November.",
+    "Sie sieht die Karte beim 0:3 gegen Bayer Leverkusen am 20. November. Der nächste Ligatermin ist das Heimspiel gegen Mainz 05 am 13. Dezember."
+   ],
+   "kickbase": "Hausicke stand in allen letzten Ligaspielen in der Startelf und fehlt gegen Mainz. Das lässt sich in der Aufstellung einplanen.",
+   "status": "gesperrt",
+   "quellen": [
+    {
+     "name": "DFB Sperrenliste",
+     "url": "https://www.dfb.de/ueber-uns/verbandsrecht/sperren"
+    }
+   ],
+   "foto": "fotos/fcu-lina-hausicke.webp",
+   "foto_credit": {
+    "autor": "Union Berlin",
+    "lizenz": "mit Genehmigung: 1. FC Union Berlin",
+    "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
+   }
+  },
+  {
+   "id": "varley-sperre-2311",
+   "pid": "00307",
+   "zeit": "2026-11-23",
+   "spielerin": "Leia Varley",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "SPERRE",
+    "UPDATE"
+   ],
+   "headline": "Varley fehlte gesperrt, noch ein Spiel offen",
+   "kurz": "Varley fehlte gesperrt, noch ein Spiel offen",
+   "text": [
+    "Der Grund für das Fehlen von Leia Varley im Kader gegen Mainz 05 ist bekannt: Sie war nach ihrer Roten Karte gegen den 1. FC Köln (Notbremse) gesperrt.",
+    "Die DFB-Sperrenliste vom 23. November führt sie weiterhin mit \"noch ein Meisterschaftsspiel\". Damit fehlt sie nach aktuellem Stand auch im nächsten Ligaspiel gegen den FC Bayern."
+   ],
+   "kickbase": "Varley ist bis zum nächsten Ligaspiel nicht einzuplanen. Danach spricht nichts gegen die Rückkehr der Stammspielerin in die Startelf.",
+   "status": "gesperrt",
+   "quellen": [
+    {
+     "name": "DFB Sperrenliste",
+     "url": "https://www.dfb.de/ueber-uns/verbandsrecht/sperren"
+    }
+   ],
+   "foto": "fotos/fcn-leia-varley.webp",
+   "foto_credit": {
+    "autor": "1. FC Nürnberg",
+    "lizenz": "mit Genehmigung: 1. FC Nürnberg",
+    "url": "https://www.fcn.de/clubfrauen/spielerinnen/"
+   }
+  },
+  {
+   "id": "endstand-m05-2211",
+   "zeit": "2026-11-22T20:30",
+   "spielerin": "Mainz 05 gegen 1. FC Nürnberg",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Mainz 05 gewinnt 1:0 gegen den 1. FC Nürnberg, Bathmann trifft",
+   "kurz": "Mainz schlägt Nürnberg 1:0",
+   "text": [
+    "Mainz 05 gewinnt gegen den 1. FC Nürnberg mit 1:0.",
+    "Tore: 1:0 Bathmann (34., Vorlage Anstatt).",
+    "Gelb: Georgieva, Martin, Kats.",
+    "Beste Note im Spiel: Schön (8,0).",
+    "Statistik (Mainz 05 zuerst): Torschüsse 5:19 (aufs Tor 1:6), Ballbesitz 37:63 %, Expected Goals 0,46:1,77, Ecken 1:11.",
+    "Beste Noten Mainz 05: Schön 8,0, Bathmann 7,1, Anstatt 6,8.",
+    "Beste Noten 1. FC Nürnberg: Pápai 6,9, Lein 6,8, Lobanova 6,6."
+   ],
+   "kickbase": "Herausragend: Schön (8,0).",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/liveticker"
+    },
+    {
+     "name": "API-Football (Noten, Statistik)",
+     "url": "https://www.api-football.com"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306322",
+   "noten": true
+  },
+  {
+   "id": "blomqvist-2211",
+   "pid": "00070",
+   "zeit": "2026-11-22T18:30",
+   "spielerin": "Rebecka Blomqvist",
+   "verein": "Eintracht Frankfurt",
+   "nr": "28",
+   "pos": "ST",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "status": "fit",
+   "headline": "Blomqvist rückt in Schwedens Kader nach",
+   "kurz": "Blomqvist rückt in Schwedens Kader nach",
+   "text": [
+    "Der schwedische Verband hat Rebecka Blomqvist von Eintracht Frankfurt nachnominiert. Sie ersetzt Monica Jusu Bah, die wegen einer Verletzung die kommende Länderspielphase verpasst.",
+    "Der Lehrgang beginnt am Dienstag. Auf dem Programm stehen die letzten beiden Playoff-Spiele auf dem Weg zur WM in Brasilien, Gegner ist Schottland."
+   ],
+   "kickbase": "Blomqvist reist zu den Länderspielen und fehlt Frankfurt damit im Training. Für den nächsten Spieltag ist das bei zwei Einsätzen eine Belastung, die man bei der Startelf-Prognose im Blick behalten sollte.",
+   "quellen": [
+    {
+     "name": "Svenska Fotbollförbundet (Original: Rebecka Blomqvist ersätter Monica Jusu Bah)",
+     "url": "https://www.svenskfotboll.se/nyheter/landslag/2026/11/aterbud-dam/"
+    }
+   ],
+   "foto": "fotos/sge-rebecka-blomqvist.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "id": "endstand-rbl-2211",
+   "zeit": "2026-11-22T18:01",
+   "spielerin": "RB Leipzig gegen VfL Wolfsburg",
+   "verein": "RB Leipzig",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "VfL Wolfsburg gewinnt 2:1 bei RB Leipzig, Fløe und Vallotto treffen",
+   "kurz": "Wolfsburg siegt 2:1 in Leipzig",
+   "text": [
+    "VfL Wolfsburg gewinnt bei RB Leipzig mit 2:1.",
+    "Tore: 0:1 Fløe (46.), 0:2 Vallotto (48., Vorlage Fløe), 1:2 Boboy (62., Vorlage Simonsson).",
+    "Gelb: Linder, Schimmer.",
+    "Beste Note im Spiel: Herzog (7,9).",
+    "Statistik (RB Leipzig zuerst): Torschüsse 5:23 (aufs Tor 3:10), Ballbesitz 31:69 %, Expected Goals 0,42:3,31, Ecken 0:10.",
+    "Beste Noten RB Leipzig: Herzog 7,9, Boboy 7,5, Dijk 6,7.",
+    "Beste Noten VfL Wolfsburg: Vallotto 7,9, Küver 7,4, Johannes 7,3.",
+    "Schwächste Note in der Startelf: Tuin (5,5)."
+   ],
+   "kickbase": "Herausragend: Herzog (7,9), Vallotto (7,9), Boboy (7,5).",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306334/rb-leipzig_vfl-wolfsburg/liveticker"
+    },
+    {
+     "name": "API-Football (Noten, Statistik)",
+     "url": "https://www.api-football.com"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306334",
+   "noten": true
+  },
+  {
+   "id": "fehlt-varley-fcn-2211",
+   "pid": "00307",
+   "zeit": "2026-11-22T17:38",
+   "spielerin": "Leia Varley",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Varley nicht im Kader gegen Mainz 05",
+   "text": [
+    "Leia Varley steht in der Liga gegen Mainz 05 weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "hechler-2211",
+   "pid": "00333",
+   "zeit": "2026-11-22T17:01",
+   "spielerin": "Janina Hechler",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE",
+    "ABWESEND"
+   ],
+   "status": "abwesend",
+   "headline": "Hechler fehlt in Freiburg krank",
+   "text": [
+    "Janina Hechler stand beim 0:2 in Freiburg nicht im Kader. Laut VfB war sie kurzfristig erkrankt, für sie rückte Greta Stegemann in die Startelf.",
+    "Wie lange die Erkrankung dauert, nannte der Verein nicht."
+   ],
+   "kickbase": "Der Grund ist damit bekannt: Krankheit, keine Verletzung. Nach der Länderspielpause folgt das nächste Ligaspiel erst am 13. Dezember gegen RB Leipzig, bis dahin bleibt Zeit für die Genesung.",
+   "quellen": [
+    {
+     "name": "VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/frauen/vfb-frauen-i/frauen-bundesliga/2627/11-freiburg-frauen---vfb-stuttgart-frauen-i/"
+    }
+   ],
+   "foto": "fotos/vfb-janina-hechler.webp",
+   "foto_credit": {
+    "autor": "VfB Stuttgart",
+    "lizenz": "mit Genehmigung: VfB Stuttgart",
+    "url": "https://www.vfb.de/de/1893/frauen/frauen/kader/saisonen/2026-2027/kader/?data=&mobile="
+   }
+  },
+  {
+   "id": "stegemann-2211",
+   "pid": "00339",
+   "zeit": "2026-11-22T17:01",
+   "spielerin": "Greta Stegemann",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Stegemann steht wieder in der Startelf",
+   "text": [
+    "Greta Stegemann stand beim VfB in Freiburg in der Startelf und spielte in der Dreierkette. Der Verein nennt sie wieder genesen, zuvor hatte sie wegen einer Verletzung gefehlt.",
+    "Der VfB verlor 0:2, Stegemann spielte durch."
+   ],
+   "kickbase": "Stegemann ist zurück im Stammplatz. Für den nächsten Spieltag nach der Länderspielpause kann sie wieder als Startelf-Kandidatin eingeplant werden.",
+   "quellen": [
+    {
+     "name": "VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/frauen/vfb-frauen-i/frauen-bundesliga/2627/11-freiburg-frauen---vfb-stuttgart-frauen-i/"
+    }
+   ],
+   "foto": "fotos/vfb-greta-stegemann.webp",
+   "foto_credit": {
+    "autor": "VfB Stuttgart",
+    "lizenz": "mit Genehmigung: VfB Stuttgart",
+    "url": "https://www.vfb.de/de/1893/frauen/frauen/kader/saisonen/2026-2027/kader/?data=&mobile="
+   }
+  },
+  {
+   "id": "aufstellung-m05-2211",
+   "zeit": "2026-11-22T17:38",
+   "spielerin": "Spielansetzung",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Mainz 05 gegen 1. FC Nürnberg",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "1. FC Nürnberg",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Schön",
+      "p": "TW",
+      "pid": "00270"
+     },
+     {
+      "n": "Berg",
+      "p": "ABW",
+      "pid": "00279"
+     },
+     {
+      "n": "Georgieva",
+      "p": "ABW",
+      "pid": "00274"
+     },
+     {
+      "n": "Jackson",
+      "p": "ABW",
+      "pid": "00283",
+      "f": "neu"
+     },
+     {
+      "n": "Flach",
+      "p": "ABW",
+      "pid": "00273",
+      "f": "neu"
+     },
+     {
+      "n": "Martin",
+      "p": "DM",
+      "pid": "00286",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Imai",
+      "p": "DM",
+      "pid": "00282",
+      "kp": "MF"
+     },
+     {
+      "n": "Bathmann",
+      "p": "OM",
+      "pid": "00278",
+      "kp": "ABW"
+     },
+     {
+      "n": "Anstatt",
+      "p": "OM",
+      "pid": "00291",
+      "kp": "ST"
+     },
+     {
+      "n": "Kats",
+      "p": "OM",
+      "pid": "00292",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Strickler",
+      "p": "ST",
+      "pid": "00295"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Pawlowski",
+      "p": "TW",
+      "pid": "00269"
+     },
+     {
+      "n": "Hashitani",
+      "p": "ABW",
+      "pid": "00275",
+      "f": "raus"
+     },
+     {
+      "n": "Junold",
+      "p": "MF",
+      "pid": "00284",
+      "f": "raus"
+     },
+     {
+      "n": "Bouziane",
+      "p": "ST",
+      "pid": "00280",
+      "f": "neu"
+     },
+     {
+      "n": "Takizawa",
+      "p": "MF",
+      "pid": "00289"
+     },
+     {
+      "n": "Kurishima",
+      "p": "MF",
+      "pid": "00285"
+     },
+     {
+      "n": "Fetaj",
+      "p": "MF",
+      "pid": "00281",
+      "f": "raus"
+     },
+     {
+      "n": "Stöhr",
+      "p": "ST",
+      "pid": "00294"
+     },
+     {
+      "n": "Pageler",
+      "p": "ABW",
+      "pid": "00293",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Bukowski",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Gonzalez",
+      "p": "TW"
+     },
+     {
+      "n": "Matsumoto",
+      "p": "TW"
+     },
+     {
+      "n": "Donner",
+      "p": "ABW"
+     },
+     {
+      "n": "Hauk",
+      "p": "ABW"
+     },
+     {
+      "n": "Kilian",
+      "p": "ABW"
+     },
+     {
+      "n": "Matheis",
+      "p": "ABW"
+     },
+     {
+      "n": "Slipčević",
+      "p": "MF"
+     },
+     {
+      "n": "Voth",
+      "p": "MF"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-fcn-2211",
+   "zeit": "2026-11-22T17:38",
+   "spielerin": "Spielansetzung",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: 1. FC Nürnberg gegen Mainz 05",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Varley. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Mainz 05",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Romero",
+      "p": "TW",
+      "pid": "00298"
+     },
+     {
+      "n": "Bleil",
+      "p": "ABW",
+      "pid": "00321"
+     },
+     {
+      "n": "Lobanova",
+      "p": "ABW",
+      "pid": "00304"
+     },
+     {
+      "n": "Pollak",
+      "p": "ABW",
+      "pid": "00305",
+      "f": "neu"
+     },
+     {
+      "n": "Homann",
+      "p": "ABW",
+      "pid": "00313"
+     },
+     {
+      "n": "Pápai",
+      "p": "DM",
+      "pid": "00325",
+      "kp": "ST"
+     },
+     {
+      "n": "Miller",
+      "p": "DM",
+      "pid": "00316",
+      "kp": "MF"
+     },
+     {
+      "n": "Proniez",
+      "p": "OM",
+      "pid": "00317",
+      "kp": "MF"
+     },
+     {
+      "n": "Meroni",
+      "p": "OM",
+      "pid": "00324",
+      "kp": "ST"
+     },
+     {
+      "n": "Lein",
+      "p": "ST",
+      "pid": "00323"
+     },
+     {
+      "n": "Lapassouse",
+      "p": "ST",
+      "pid": "00322"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Adamczyk",
+      "p": "TW",
+      "pid": "00296"
+     },
+     {
+      "n": "Fröhlich",
+      "p": "ABW",
+      "pid": "00302"
+     },
+     {
+      "n": "Barboz",
+      "p": "ABW",
+      "pid": "00300"
+     },
+     {
+      "n": "Brengel",
+      "p": "MF",
+      "pid": "00308"
+     },
+     {
+      "n": "Ličina",
+      "p": "MF",
+      "pid": "00314"
+     },
+     {
+      "n": "Mai",
+      "p": "MF",
+      "pid": "00315"
+     },
+     {
+      "n": "Baumgärtel",
+      "p": "ST",
+      "pid": "00320"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Coutel",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Varley",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Richter",
+      "p": "TW"
+     },
+     {
+      "n": "Tölzel",
+      "p": "TW"
+     },
+     {
+      "n": "Bednorz",
+      "p": "ABW"
+     },
+     {
+      "n": "Lindner",
+      "p": "ABW"
+     },
+     {
+      "n": "Thöle",
+      "p": "ABW"
+     },
+     {
+      "n": "Büttner",
+      "p": "MF"
+     },
+     {
+      "n": "Deuber",
+      "p": "MF"
+     },
+     {
+      "n": "Grzywińska",
+      "p": "MF"
+     },
+     {
+      "n": "Seguin",
+      "p": "MF"
+     },
+     {
+      "n": "Wedler",
+      "p": "MF"
+     },
+     {
+      "n": "Turi",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "1. FC Nürnberg",
+     "n": "Varley",
+     "spielerin": "Leia Varley",
+     "war": "Startelf",
+     "zeit": "2026-11-22T18:30",
+     "gegner": "Mainz 05",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-02",
+     "grund": "stand am 22.11. gegen Mainz 05 nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
+  },
+  {
+   "id": "endstand-scf-2211",
+   "zeit": "2026-11-22T15:57",
+   "spielerin": "SC Freiburg gegen VfB Stuttgart",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "SC Freiburg gewinnt 2:0 gegen den VfB Stuttgart, Vobian und Birkholz treffen",
+   "kurz": "Freiburg schlägt Stuttgart 2:0",
+   "text": [
+    "SC Freiburg gewinnt gegen den VfB Stuttgart mit 2:0.",
+    "Tore: 1:0 Vobian (86.), 2:0 Birkholz (88., Vorlage Memminger).",
+    "Gelb: Achcińska, Birkholz, Hecke.",
+    "Beste Note im Spiel: Birkholz (8,2).",
+    "Statistik (SC Freiburg zuerst): Torschüsse 28:12 (aufs Tor 9:3), Ballbesitz 48:52 %, Expected Goals 2,32:0,99, Ecken 8:6.",
+    "Beste Noten SC Freiburg: Birkholz 8,2, Memminger 7,6, Reimann 7,4.",
+    "Beste Noten VfB Stuttgart: Giuliani 7,5, Billa 6,9, Stegemann 6,5.",
+    "Schwächste Note in der Startelf: Rall (5,5)."
+   ],
+   "kickbase": "Herausragend: Birkholz (8,2), Memminger (7,6), Giuliani (7,5).",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/liveticker"
+    },
+    {
+     "name": "API-Football (Noten, Statistik)",
+     "url": "https://www.api-football.com"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306325",
+   "noten": true
+  },
+  {
+   "id": "fehlt-mathys-rbl-2211",
+   "pid": "00219",
+   "zeit": "2026-11-22T14:58",
+   "spielerin": "Jasmien Mathys",
+   "verein": "RB Leipzig",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Mathys nicht im Kader gegen VfL Wolfsburg",
+   "text": [
+    "Jasmien Mathys steht in der Liga gegen VfL Wolfsburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306334/rb-leipzig_vfl-wolfsburg/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-rbl-2211",
+   "zeit": "2026-11-22T14:58",
+   "spielerin": "Spielansetzung",
+   "verein": "RB Leipzig",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: RB Leipzig gegen VfL Wolfsburg",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Mathys, Pfister, Veefkind.",
+    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Mathys. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306334/rb-leipzig_vfl-wolfsburg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "VfL Wolfsburg",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Herzog",
+      "p": "TW",
+      "pid": "00213"
+     },
+     {
+      "n": "Hulst",
+      "p": "ABW",
+      "pid": "00231",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Norheim",
+      "p": "ABW",
+      "pid": "00226",
+      "f": "neu"
+     },
+     {
+      "n": "Mertens",
+      "p": "ABW",
+      "pid": "00225"
+     },
+     {
+      "n": "Tuin",
+      "p": "ABW",
+      "pid": "00221"
+     },
+     {
+      "n": "Dudek",
+      "p": "DM",
+      "pid": "00217",
+      "kp": "ABW"
+     },
+     {
+      "n": "Pusztai",
+      "p": "DM",
+      "pid": "00227",
+      "kp": "MF"
+     },
+     {
+      "n": "van Dijk",
+      "p": "OM",
+      "pid": "00237",
+      "kp": "ST"
+     },
+     {
+      "n": "Simonsson",
+      "p": "OM",
+      "pid": "00235",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Schimmer",
+      "p": "OM",
+      "pid": "00234",
+      "kp": "ST"
+     },
+     {
+      "n": "Boboy",
+      "p": "ST",
+      "pid": "00230"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Waldbillig",
+      "p": "TW",
+      "pid": "00216"
+     },
+     {
+      "n": "Marti",
+      "p": "ABW",
+      "pid": "00218"
+     },
+     {
+      "n": "Veefkind",
+      "p": "ABW",
+      "pid": "00222",
+      "f": "raus"
+     },
+     {
+      "n": "Kramer",
+      "p": "MF",
+      "pid": "00224"
+     },
+     {
+      "n": "Pfister",
+      "p": "ST",
+      "pid": "00233",
+      "f": "raus"
+     },
+     {
+      "n": "Kleemann",
+      "p": "ST",
+      "pid": "00232"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Mathys",
+      "p": "ABW",
+      "pid": "00219",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Starke",
+      "p": "ST",
+      "pid": "00236",
+      "f": "raus",
+      "war": "Bank",
+      "i": "verletzt"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-wob-2211",
+   "zeit": "2026-11-22T14:58",
+   "spielerin": "Spielansetzung",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: VfL Wolfsburg gegen RB Leipzig",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Carleer, Prašnikar, Zicai."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306334/rb-leipzig_vfl-wolfsburg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "RB Leipzig",
+    "formation": "4-1-2-2-1",
+    "startelf": [
+     {
+      "n": "Johannes",
+      "p": "TW",
+      "pid": "00389"
+     },
+     {
+      "n": "Bjelde",
+      "p": "ABW",
+      "pid": "00392"
+     },
+     {
+      "n": "Kleinherne",
+      "p": "ABW",
+      "pid": "00395",
+      "f": "neu"
+     },
+     {
+      "n": "Küver",
+      "p": "ABW",
+      "pid": "00396"
+     },
+     {
+      "n": "Linder",
+      "p": "ABW",
+      "pid": "00398"
+     },
+     {
+      "n": "Minge",
+      "p": "DM",
+      "pid": "00404",
+      "kp": "MF"
+     },
+     {
+      "n": "Vallotto",
+      "p": "MF",
+      "pid": "00407"
+     },
+     {
+      "n": "Peddemors",
+      "p": "MF",
+      "pid": "00405"
+     },
+     {
+      "n": "Huth",
+      "p": "OM",
+      "pid": "00402",
+      "kp": "MF"
+     },
+     {
+      "n": "Bussy",
+      "p": "OM",
+      "pid": "00408",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Fløe",
+      "p": "ST",
+      "pid": "00409",
+      "f": "neu"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Tufeković",
+      "p": "TW",
+      "pid": "00391"
+     },
+     {
+      "n": "Wedemeyer",
+      "p": "ABW",
+      "pid": "00399"
+     },
+     {
+      "n": "Bogaert",
+      "p": "ABW",
+      "pid": "00393"
+     },
+     {
+      "n": "Carleer",
+      "p": "ABW",
+      "pid": "00394",
+      "f": "raus"
+     },
+     {
+      "n": "Piljic",
+      "p": "MF",
+      "pid": "00406"
+     },
+     {
+      "n": "Alber",
+      "p": "MF",
+      "pid": "00400"
+     },
+     {
+      "n": "Zicai",
+      "p": "ST",
+      "pid": "00414",
+      "f": "raus"
+     },
+     {
+      "n": "Kerim-Lindland",
+      "p": "ST",
+      "pid": "00411"
+     },
+     {
+      "n": "Prašnikar",
+      "p": "ST",
+      "pid": "00412",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Lattwein",
+      "p": "MF",
+      "pid": "00403",
+      "f": "raus",
+      "war": "Bank",
+      "i": "abwesend"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-vfb-2211",
+   "zeit": "2026-11-22T13:00",
+   "spielerin": "Spielansetzung",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: VfB Stuttgart gegen SC Freiburg",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Hechler. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "SC Freiburg",
+    "formation": "3-4-1-2",
+    "startelf": [
+     {
+      "n": "Giuliani",
+      "p": "TW",
+      "pid": "00329"
+     },
+     {
+      "n": "Norman",
+      "p": "ABW",
+      "pid": "00336"
+     },
+     {
+      "n": "Zähringer",
+      "p": "ABW",
+      "pid": "00340"
+     },
+     {
+      "n": "Stegemann",
+      "p": "ABW",
+      "pid": "00339",
+      "f": "neu"
+     },
+     {
+      "n": "Rall",
+      "p": "DM",
+      "pid": "00337",
+      "kp": "MF"
+     },
+     {
+      "n": "Achcińska",
+      "p": "DM",
+      "pid": "00341",
+      "kp": "MF"
+     },
+     {
+      "n": "Hirano",
+      "p": "DM",
+      "pid": "00345",
+      "kp": "MF"
+     },
+     {
+      "n": "Müller",
+      "p": "DM",
+      "pid": "00346",
+      "kp": "MF"
+     },
+     {
+      "n": "Redzepi",
+      "p": "OM",
+      "pid": "00347",
+      "kp": "MF"
+     },
+     {
+      "n": "Billa",
+      "p": "ST",
+      "pid": "00351"
+     },
+     {
+      "n": "Wieder",
+      "p": "ST",
+      "pid": "00356"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Beck",
+      "p": "TW",
+      "pid": "00327"
+     },
+     {
+      "n": "Dürr",
+      "p": "ABW",
+      "pid": "00332"
+     },
+     {
+      "n": "T. Dongus",
+      "p": "ABW",
+      "pid": ""
+     },
+     {
+      "n": "Hagel",
+      "p": "MF",
+      "pid": "00343"
+     },
+     {
+      "n": "Hecke",
+      "p": "MF",
+      "pid": "00344",
+      "f": "neu"
+     },
+     {
+      "n": "Schetter",
+      "p": "ST",
+      "pid": "00355"
+     },
+     {
+      "n": "Rückert",
+      "p": "ST",
+      "pid": "00354"
+     },
+     {
+      "n": "Arouna",
+      "p": "ST",
+      "pid": "00349"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Beuschlein",
+      "p": "ST",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "F. Dongus",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Hechler",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Böttcher",
+      "p": "TW"
+     },
+     {
+      "n": "Carollo",
+      "p": "ABW"
+     },
+     {
+      "n": "Hofmann",
+      "p": "ABW"
+     },
+     {
+      "n": "Mickenhagen",
+      "p": "ABW"
+     },
+     {
+      "n": "Schäfer",
+      "p": "ABW"
+     },
+     {
+      "n": "Wichmann",
+      "p": "MF"
+     },
+     {
+      "n": "Glaser",
+      "p": "ST"
+     },
+     {
+      "n": "Osawa",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "VfB Stuttgart",
+     "n": "Hechler",
+     "spielerin": "Janina Hechler",
+     "war": "Startelf",
+     "zeit": "2026-11-22T14:00",
+     "gegner": "SC Freiburg",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-02",
+     "grund": "stand am 22.11. gegen SC Freiburg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
+  },
+  {
+   "id": "aufstellung-scf-2211",
+   "zeit": "2026-11-22T13:00",
+   "spielerin": "Spielansetzung",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: SC Freiburg gegen VfB Stuttgart",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "VfB Stuttgart",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Reimann",
+      "p": "TW",
+      "pid": "00085"
+     },
+     {
+      "n": "Karl",
+      "p": "ABW",
+      "pid": "00091"
+     },
+     {
+      "n": "Axtmann",
+      "p": "ABW",
+      "pid": "00087",
+      "f": "neu"
+     },
+     {
+      "n": "Stierli",
+      "p": "ABW",
+      "pid": "00095"
+     },
+     {
+      "n": "Memminger",
+      "p": "ABW",
+      "pid": "00093"
+     },
+     {
+      "n": "Acikgöz",
+      "p": "DM",
+      "pid": "00098",
+      "kp": "MF"
+     },
+     {
+      "n": "Schneider",
+      "p": "DM",
+      "pid": "00108",
+      "kp": "MF"
+     },
+     {
+      "n": "Kolb",
+      "p": "OM",
+      "pid": "00113",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Vincze",
+      "p": "OM",
+      "pid": "00117",
+      "kp": "ST"
+     },
+     {
+      "n": "Birkholz",
+      "p": "ST",
+      "pid": "00101",
+      "f": "neu"
+     },
+     {
+      "n": "Brunold",
+      "p": "ST",
+      "pid": "00112"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Barth",
+      "p": "TW",
+      "pid": "00083"
+     },
+     {
+      "n": "Maas",
+      "p": "ABW",
+      "pid": "00092",
+      "f": "raus"
+     },
+     {
+      "n": "Vobian",
+      "p": "MF",
+      "pid": "00111",
+      "f": "raus"
+     },
+     {
+      "n": "Bienz",
+      "p": "MF",
+      "pid": "00100",
+      "f": "raus"
+     },
+     {
+      "n": "Ojukwu",
+      "p": "MF",
+      "pid": "00106"
+     },
+     {
+      "n": "Seghir",
+      "p": "MF",
+      "pid": "00109"
+     },
+     {
+      "n": "Arfaoui",
+      "p": "MF",
+      "pid": "00099"
+     },
+     {
+      "n": "Hebben",
+      "p": "MF",
+      "pid": "00105",
+      "f": "neu"
+     },
+     {
+      "n": "Simmen",
+      "p": "MF",
+      "pid": "00110"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "von Schrader",
+      "p": "TW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Benkarth",
+      "p": "TW"
+     },
+     {
+      "n": "Ernst",
+      "p": "ABW"
+     },
+     {
+      "n": "Ihme",
+      "p": "ABW"
+     },
+     {
+      "n": "Jansen",
+      "p": "ABW"
+     },
+     {
+      "n": "Sigurðardóttir",
+      "p": "ABW"
+     },
+     {
+      "n": "Szenk",
+      "p": "ABW"
+     },
+     {
+      "n": "Vojteková",
+      "p": "ABW"
+     },
+     {
+      "n": "Blumenberg",
+      "p": "MF"
+     },
+     {
+      "n": "Felde",
+      "p": "MF"
+     },
+     {
+      "n": "Grund",
+      "p": "MF"
+     },
+     {
+      "n": "Schick",
+      "p": "MF"
+     },
+     {
+      "n": "Putzer",
+      "p": "ST"
+     },
+     {
+      "n": "Scherer",
+      "p": "ST",
+      "i": "Saisonaus"
+     },
+     {
+      "n": "Schmitz",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-hechler-vfb-2211",
+   "pid": "00333",
+   "zeit": "2026-11-22T13:00",
+   "spielerin": "Janina Hechler",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Hechler nicht im Kader gegen SC Freiburg",
+   "text": [
+    "Janina Hechler steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "endstand-koe-2111",
+   "zeit": "2026-11-21T16:04",
+   "spielerin": "1. FC Köln gegen Werder Bremen",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "1. FC Köln und Werder Bremen 2:2 mit vier verschiedenen Torschützinnen",
+   "kurz": "Köln und Werder 2:2",
+   "text": [
+    "1. FC Köln und Werder Bremen trennen sich 2:2.",
+    "Tore: 1:0 Vogt (26., Elfmeter), 1:1 Vanzeir (56.), 2:1 Andrade (74., Vorlage Hegering), 2:2 Shimada (78., Vorlage Hipp).",
+    "Gelb: Mahmoud, Andrade, Ulbrich, Kromp, Wirtz, Leimenstoll.",
+    "Beste Note im Spiel: Andrade (7,4).",
+    "Statistik (1. FC Köln zuerst): Torschüsse 12:11 (aufs Tor 4:3), Ballbesitz 55:45 %, Expected Goals 1,70:0,91, Ecken 6:10.",
+    "Beste Noten 1. FC Köln: Andrade 7,4, Bremer 6,5, Hegering 6,3.",
+    "Beste Noten Werder Bremen: Hipp 7,2, Vanzeir 7,1, Mahmoud 6,9.",
+    "Schwächste Note in der Startelf: Zieniewicz (5,5)."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/liveticker"
+    },
+    {
+     "name": "API-Football (Noten, Statistik)",
+     "url": "https://www.api-football.com"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306328",
+   "noten": true
+  },
+  {
+   "id": "endstand-sge-2111",
+   "zeit": "2026-11-21T14:02",
+   "spielerin": "Eintracht Frankfurt gegen Hamburger SV",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Eintracht Frankfurt gewinnt 2:0 gegen den Hamburger SV, Raso trifft",
+   "kurz": "Frankfurt schlägt den HSV 2:0",
+   "text": [
+    "Eintracht Frankfurt gewinnt gegen den Hamburger SV mit 2:0.",
+    "Tore: 1:0 Raso (81., Vorlage Lührßen), 2:0 Doucouré (90+6., Eigentor).",
+    "Beste Note im Spiel: Lührßen (8,0).",
+    "Statistik (Eintracht Frankfurt zuerst): Torschüsse 18:12 (aufs Tor 8:2), Ballbesitz 59:41 %, Expected Goals 3,34:0,64, Ecken 10:0.",
+    "Beste Noten Eintracht Frankfurt: Lührßen 8,0, Østenstad 7,0, Altenburg 6,9.",
+    "Beste Noten Hamburger SV: Szemik 7,5, Karczewska 6,6, Stoldt 6,5.",
+    "Schwächste Note in der Startelf: Doucouré (5,2)."
+   ],
+   "kickbase": "Herausragend: Lührßen (8,0), Szemik (7,5).",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306331/eintracht-frankfurt_hamburger-sv/liveticker"
+    },
+    {
+     "name": "API-Football (Noten, Statistik)",
+     "url": "https://www.api-football.com"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306331",
+   "noten": true
+  },
+  {
+   "id": "fehlt-bohnen-koe-2111",
+   "pid": "00184",
+   "zeit": "2026-11-21T13:20",
+   "spielerin": "Amelie Bohnen",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Bohnen nicht im Kader gegen Werder Bremen",
+   "text": [
+    "Amelie Bohnen steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-koe-2111",
+   "zeit": "2026-11-21T13:20",
+   "spielerin": "Spielansetzung",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: 1. FC Köln gegen Werder Bremen",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Bohnen. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Werder Bremen",
+    "formation": "3-3-2-2",
+    "startelf": [
+     {
+      "n": "Schmitz",
+      "p": "TW",
+      "pid": "00181"
+     },
+     {
+      "n": "Degen",
+      "p": "ABW",
+      "pid": "00185"
+     },
+     {
+      "n": "Vogt",
+      "p": "ABW",
+      "pid": "00203",
+      "kp": "MF"
+     },
+     {
+      "n": "Hegering",
+      "p": "ABW",
+      "pid": "00188"
+     },
+     {
+      "n": "Imping",
+      "p": "DM",
+      "pid": "00191",
+      "kp": "ABW"
+     },
+     {
+      "n": "Feiersinger",
+      "p": "DM",
+      "pid": "00196",
+      "kp": "MF"
+     },
+     {
+      "n": "Leimenstoll",
+      "p": "DM",
+      "pid": "00209",
+      "kp": "MF"
+     },
+     {
+      "n": "Donhauser",
+      "p": "OM",
+      "pid": "00186",
+      "kp": "ABW",
+      "f": "neu"
+     },
+     {
+      "n": "Elsen",
+      "p": "OM",
+      "pid": "00208",
+      "kp": "MF"
+     },
+     {
+      "n": "Bremer",
+      "p": "ST",
+      "pid": "00206"
+     },
+     {
+      "n": "Andrade",
+      "p": "ST",
+      "pid": "00205"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Fuchs",
+      "p": "TW",
+      "pid": "00178"
+     },
+     {
+      "n": "Sterner",
+      "p": "MF",
+      "pid": "00193",
+      "f": "neu"
+     },
+     {
+      "n": "Stenevik",
+      "p": "ABW",
+      "pid": "00192"
+     },
+     {
+      "n": "Weber",
+      "p": "ABW",
+      "pid": "00195",
+      "f": "neu"
+     },
+     {
+      "n": "Schiffarth",
+      "p": "MF",
+      "pid": "00202"
+     },
+     {
+      "n": "Heiðarsdóttir",
+      "p": "MF",
+      "pid": "00197"
+     },
+     {
+      "n": "Zawistowska",
+      "p": "ST",
+      "pid": "00211"
+     },
+     {
+      "n": "Zeller",
+      "p": "ST",
+      "pid": "00212"
+     },
+     {
+      "n": "Stolze",
+      "p": "ST",
+      "pid": "00210"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Bohnen",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Hendrich",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Dübel",
+      "p": "TW"
+     },
+     {
+      "n": "Hoppe",
+      "p": "TW"
+     },
+     {
+      "n": "Nelles",
+      "p": "TW"
+     },
+     {
+      "n": "Schuldt",
+      "p": "TW"
+     },
+     {
+      "n": "Treede",
+      "p": "TW"
+     },
+     {
+      "n": "Gerhardt",
+      "p": "ABW"
+     },
+     {
+      "n": "Hokamp",
+      "p": "ABW"
+     },
+     {
+      "n": "Szaraz",
+      "p": "ABW"
+     },
+     {
+      "n": "Jessen",
+      "p": "MF"
+     },
+     {
+      "n": "Kerschbaumer",
+      "p": "MF"
+     },
+     {
+      "n": "Nachtigall",
+      "p": "MF"
+     },
+     {
+      "n": "Schäfer",
+      "p": "MF"
+     },
+     {
+      "n": "Ziemer",
+      "p": "ST"
+     },
+     {
+      "n": "Elmazi",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "1. FC Köln",
+     "n": "Bohnen",
+     "spielerin": "Amelie Bohnen",
+     "war": "Startelf",
+     "zeit": "2026-11-21T14:00",
+     "gegner": "Werder Bremen",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-01",
+     "grund": "stand am 21.11. gegen Werder Bremen nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
+  },
+  {
+   "id": "aufstellung-svw-2111",
+   "zeit": "2026-11-21T13:20",
+   "spielerin": "Spielansetzung",
+   "verein": "Werder Bremen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Werder Bremen gegen 1. FC Köln",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "1. FC Köln",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "El Sherif",
+      "p": "TW",
+      "pid": "00030"
+     },
+     {
+      "n": "Weiß",
+      "p": "ABW",
+      "pid": "00041"
+     },
+     {
+      "n": "Ulbrich",
+      "p": "ABW",
+      "pid": "00040"
+     },
+     {
+      "n": "Gutmann",
+      "p": "ABW",
+      "pid": "00035"
+     },
+     {
+      "n": "Zieniewicz",
+      "p": "ABW",
+      "pid": "00042"
+     },
+     {
+      "n": "Hipp",
+      "p": "DM",
+      "pid": "00045",
+      "kp": "MF"
+     },
+     {
+      "n": "Wirtz",
+      "p": "DM",
+      "pid": "00048",
+      "kp": "MF"
+     },
+     {
+      "n": "Purtscheller",
+      "p": "OM",
+      "pid": "00047",
+      "kp": "MF"
+     },
+     {
+      "n": "Vanzeir",
+      "p": "OM",
+      "pid": "00055",
+      "kp": "MF"
+     },
+     {
+      "n": "Jaron",
+      "p": "OM",
+      "pid": "00051",
+      "kp": "ST"
+     },
+     {
+      "n": "Mahmoud",
+      "p": "ST",
+      "pid": "00052"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Fischer",
+      "p": "TW",
+      "pid": "00032"
+     },
+     {
+      "n": "Sträßer",
+      "p": "ABW",
+      "pid": "00039"
+     },
+     {
+      "n": "Penner",
+      "p": "ABW",
+      "pid": "00037"
+     },
+     {
+      "n": "Gmeineder",
+      "p": "MF",
+      "pid": "00044"
+     },
+     {
+      "n": "Ernst",
+      "p": "MF",
+      "pid": "00043"
+     },
+     {
+      "n": "Dhont",
+      "p": "ST",
+      "pid": "00050"
+     },
+     {
+      "n": "Shimada",
+      "p": "ST",
+      "pid": "00054"
+     },
+     {
+      "n": "Dešić",
+      "p": "ST",
+      "pid": "00049"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Mühlemann",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Farwick",
+      "p": "TW"
+     },
+     {
+      "n": "Özdemir",
+      "p": "TW"
+     },
+     {
+      "n": "D'Angelo",
+      "p": "ABW"
+     },
+     {
+      "n": "Magerl",
+      "p": "ABW"
+     },
+     {
+      "n": "Siems",
+      "p": "ABW"
+     },
+     {
+      "n": "Petermann",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-hsv-2111",
+   "zeit": "2026-11-21T10:56",
+   "spielerin": "Spielansetzung",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Hamburger SV gegen Eintracht Frankfurt",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Wrede.",
+    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Dönges. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306331/eintracht-frankfurt_hamburger-sv/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Eintracht Frankfurt",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Szemik",
+      "p": "TW",
+      "pid": "00151"
+     },
+     {
+      "n": "Doucouré",
+      "p": "ABW",
+      "pid": "00154"
+     },
+     {
+      "n": "Stoldt",
+      "p": "ABW",
+      "pid": "00167"
+     },
+     {
+      "n": "Böhler",
+      "p": "ABW",
+      "pid": "00152"
+     },
+     {
+      "n": "Matysik",
+      "p": "ABW",
+      "pid": "00156",
+      "f": "neu"
+     },
+     {
+      "n": "Machtens",
+      "p": "DM",
+      "pid": "00163",
+      "kp": "MF"
+     },
+     {
+      "n": "Peneau",
+      "p": "DM",
+      "pid": "00165",
+      "kp": "MF"
+     },
+     {
+      "n": "Linberg",
+      "p": "OM",
+      "pid": "00173",
+      "kp": "ST"
+     },
+     {
+      "n": "Bartz",
+      "p": "OM",
+      "pid": "00160",
+      "kp": "MF"
+     },
+     {
+      "n": "Morich",
+      "p": "OM",
+      "pid": "00164",
+      "kp": "MF"
+     },
+     {
+      "n": "Karczewska",
+      "p": "ST",
+      "pid": "00171"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Sieger",
+      "p": "TW",
+      "pid": "00150"
+     },
+     {
+      "n": "Martens",
+      "p": "ABW",
+      "pid": "00155"
+     },
+     {
+      "n": "Räcke",
+      "p": "ABW",
+      "pid": "00159"
+     },
+     {
+      "n": "Mirzaliyeva",
+      "p": "ABW",
+      "pid": "00157"
+     },
+     {
+      "n": "Obispo",
+      "p": "ABW",
+      "pid": "00158"
+     },
+     {
+      "n": "Eggert",
+      "p": "MF",
+      "pid": "00162"
+     },
+     {
+      "n": "Wrede",
+      "p": "ABW",
+      "pid": "",
+      "f": "raus"
+     },
+     {
+      "n": "Schwalm",
+      "p": "ST",
+      "pid": "00174"
+     },
+     {
+      "n": "Brunnthaler",
+      "p": "ST",
+      "pid": "00169"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Dönges",
+      "p": "ABW",
+      "pid": "00153",
+      "f": "raus",
+      "war": "Bank"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-sge-2111",
+   "zeit": "2026-11-21T10:56",
+   "spielerin": "Spielansetzung",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Eintracht Frankfurt gegen Hamburger SV",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Acikgöz, Krumbiegel."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306331/eintracht-frankfurt_hamburger-sv/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Hamburger SV",
+    "formation": "4-1-2-1-2",
+    "startelf": [
+     {
+      "n": "Altenburg",
+      "p": "TW",
+      "pid": "00056"
+     },
+     {
+      "n": "Wolter",
+      "p": "ABW",
+      "pid": "00075",
+      "f": "neu"
+     },
+     {
+      "n": "Ilestedt",
+      "p": "ABW",
+      "pid": "00062"
+     },
+     {
+      "n": "Østenstad",
+      "p": "ABW",
+      "pid": "00066"
+     },
+     {
+      "n": "Lührßen",
+      "p": "ABW",
+      "pid": "00064"
+     },
+     {
+      "n": "Bennison",
+      "p": "DM",
+      "pid": "00069",
+      "kp": "MF"
+     },
+     {
+      "n": "Memeti",
+      "p": "MF",
+      "pid": "00079"
+     },
+     {
+      "n": "Ivelj",
+      "p": "MF",
+      "pid": "00063",
+      "f": "neu"
+     },
+     {
+      "n": "Mühlhaus",
+      "p": "OM",
+      "pid": "00080",
+      "kp": "MF"
+     },
+     {
+      "n": "Freigang",
+      "p": "ST",
+      "pid": "00077"
+     },
+     {
+      "n": "Blomqvist",
+      "p": "ST",
+      "pid": "00070"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Winkler",
+      "p": "TW",
+      "pid": "00059"
+     },
+     {
+      "n": "Doorsoun",
+      "p": "ABW",
+      "pid": "00061"
+     },
+     {
+      "n": "Acikgöz",
+      "p": "MF",
+      "pid": "00060",
+      "f": "raus"
+     },
+     {
+      "n": "Ainhoa Alguacil",
+      "p": "MF",
+      "pid": "00068"
+     },
+     {
+      "n": "Teulings",
+      "p": "MF",
+      "pid": "00074"
+     },
+     {
+      "n": "Krumbiegel",
+      "p": "ABW",
+      "pid": "00072",
+      "f": "raus"
+     },
+     {
+      "n": "Lundgaard",
+      "p": "MF",
+      "pid": "00073"
+     },
+     {
+      "n": "Raso",
+      "p": "ST",
+      "pid": "00081"
+     },
+     {
+      "n": "Tolhoek",
+      "p": "ST",
+      "pid": "00082"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Rankin",
+      "p": "ABW",
+      "pid": "00067",
+      "f": "raus",
+      "war": "Bank",
+      "i": "verletzt"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-donges-hsv-2111",
+   "pid": "00153",
+   "zeit": "2026-11-21T10:56",
+   "spielerin": "Jaqueline Dönges",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Dönges nicht im Kader gegen Eintracht Frankfurt",
+   "text": [
+    "Jaqueline Dönges steht in der Liga gegen Eintracht Frankfurt weder in der Startelf noch auf der Bank. Im letzten Ligaspiel saß sie auf der Bank, in den letzten 5 Ligaspielen begann sie 3-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306331/eintracht-frankfurt_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Dönges nicht im Kader"
+  },
+  {
+   "id": "cl-austria-fcb-1911",
+   "pid": "00015",
+   "zeit": "2026-11-19T20:45",
+   "spielerin": "Alara",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "SPIELBERICHT",
+    "EUROPAPOKAL"
+   ],
+   "status": "fit",
+   "headline": "FC Bayern gewinnt 4:0 bei Austria Wien, Alara trifft",
+   "kurz": "FC Bayern siegt 4:0 in Wien, Alara trifft",
+   "text": [
+    "Der FC Bayern gewinnt in der Champions League 4:0 bei Austria Wien. Die Tore erzielen Bühl (27.), Harder (45.+1), Alara (75.) und Proost (90.+2). Alara kam zur zweiten Halbzeit und traf nach Vorlage von Bühl. Laut Bericht steht der FC Bayern damit sicher in der Play-off-Runde.",
+    "Viggósdóttir kehrte in die Startelf zurück, Gwinn spielte 78 Minuten. Amani fehlte im Kader, sie war gelbgesperrt."
+   ],
+   "kickbase": "Alara ist als Joker in Form, für die Startelf am Wochenende ist das aber kein Hinweis. Wie viele der Stammkräfte in der Liga wieder beginnen, zeigt erst die offizielle Aufstellung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537093/austria-wien_bayern-muenchen/aufstellung"
+    },
+    {
+     "name": "WEB.DE",
+     "url": "https://web.de/magazine/sport/videos/fussball/bayern-fertigt-austria-wien-alara-traumtor-42966142"
+    }
+   ],
+   "spiel_aufstellung": [
+    {
+     "verein": "FC Bayern",
+     "k": "FCB",
+     "gegner": "Austria Wien",
+     "wettbewerb": "Champions League",
+     "ergebnis": "4:0",
+     "tore": [
+      {
+       "min": "27",
+       "n": "Bühl",
+       "eigen": true,
+       "vorlage": "Imade"
+      },
+      {
+       "min": "45+1",
+       "n": "Harder",
+       "eigen": true,
+       "vorlage": "Dallmann"
+      },
+      {
+       "min": "75",
+       "n": "Alara",
+       "eigen": true,
+       "vorlage": "Bühl"
+      },
+      {
+       "min": "90+3",
+       "n": "Proost",
+       "eigen": true,
+       "vorlage": "Damnjanović"
+      }
+     ],
+     "vergleich": "10. Spieltag",
+     "startelf": [
+      {
+       "n": "Mahmutovic",
+       "p": "TW"
+      },
+      {
+       "n": "Kett",
+       "p": "ABW",
+       "f": "neu"
+      },
+      {
+       "n": "Eriksson",
+       "p": "ABW",
+       "aus": "46"
+      },
+      {
+       "n": "Viggósdóttir",
+       "p": "ABW",
+       "f": "neu",
+       "aus": "57"
+      },
+      {
+       "n": "Gwinn",
+       "p": "ABW",
+       "aus": "78"
+      },
+      {
+       "n": "Tanikawa",
+       "p": "DM"
+      },
+      {
+       "n": "Zadrazil",
+       "p": "MF",
+       "f": "neu"
+      },
+      {
+       "n": "Harder",
+       "p": "OM",
+       "aus": "64",
+       "tore": 1
+      },
+      {
+       "n": "Bühl",
+       "p": "OM",
+       "tore": 1,
+       "vorl": 1
+      },
+      {
+       "n": "Dallmann",
+       "p": "OM",
+       "vorl": 1
+      },
+      {
+       "n": "Imade",
+       "p": "ST",
+       "f": "neu",
+       "aus": "78",
+       "vorl": 1
+      }
+     ],
+     "eingewechselt": [
+      {
+       "n": "Alara",
+       "p": "MF",
+       "ein_min": "46",
+       "tore": 1
+      },
+      {
+       "n": "Ballisager",
+       "p": "ABW",
+       "ein_min": "57"
+      },
+      {
+       "n": "Damnjanović",
+       "p": "ST",
+       "ein_min": "64",
+       "vorl": 1
+      },
+      {
+       "n": "Proost",
+       "p": "MF",
+       "ein_min": "78",
+       "tore": 1
+      },
+      {
+       "n": "Mattner-Trembleau",
+       "p": "ABW",
+       "ein_min": "78"
+      }
+     ],
+     "raus": [
+      {
+       "n": "Ballisager",
+       "p": "ABW",
+       "wo": "Bank"
+      },
+      {
+       "n": "Naschenweng",
+       "p": "ABW",
+       "wo": "Bank"
+      },
+      {
+       "n": "Amani",
+       "p": "DM",
+       "wo": "nicht im Kader"
+      },
+      {
+       "n": "Damnjanović",
+       "p": "ST",
+       "wo": "Bank"
+      }
+     ],
+     "ohne_einsatz": [
+      "Klink",
+      "van Eijk",
+      "Naschenweng",
+      "Dunst"
+     ]
+    }
+   ],
+   "foto": "fotos/fcb-alara-sehitler.webp",
+   "foto_credit": {
+    "autor": "MichaelEmilio",
+    "lizenz": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_Fotball_Damer_v_FC_Bayern_M%C3%BCnchen_Frauen,_21_November_2024_08_(cropped).jpg"
+   }
+  },
+  {
+   "id": "endstand-fcu-2011",
+   "zeit": "2026-11-20T20:29",
+   "spielerin": "Union Berlin gegen Bayer Leverkusen",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Bayer Leverkusen gewinnt 3:0 bei Union Berlin, Sternad, Müller und Mädl treffen",
+   "kurz": "Leverkusen siegt 3:0 in Union",
+   "text": [
+    "Bayer Leverkusen gewinnt bei Union Berlin mit 3:0.",
+    "Tore: 0:1 Sternad (9., Vorlage Kramer), 0:2 Müller (11., Vorlage Sternad), 0:3 Mädl (60.).",
+    "Gelb: Hausicke.",
+    "Beste Note im Spiel: Sternad (8,5).",
+    "Statistik (Union Berlin zuerst): Torschüsse 9:15 (aufs Tor 5:7), Ballbesitz 44:56 %, Expected Goals 0,92:1,09, Ecken 5:10.",
+    "Beste Noten Union Berlin: Böhi 6,5, Bauereisen 6,5, Gräwe 6,4.",
+    "Beste Noten Bayer Leverkusen: Sternad 8,5, Borggräfe 8,2, Mädl 8,2.",
+    "Schwächste Note in der Startelf: Janssens (5,2)."
+   ],
+   "kickbase": "Herausragend: Sternad (8,5), Borggräfe (8,2), Mädl (8,2). Bei Union Berlin kam niemand über 6,5.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306319/1-fc-union-berlin_bayer-leverkusen/liveticker"
+    },
+    {
+     "name": "API-Football (Noten, Statistik)",
+     "url": "https://www.api-football.com"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306319",
+   "noten": true
+  },
+  {
+   "id": "aufstellung-b04-2011",
+   "zeit": "2026-11-20T17:37",
+   "spielerin": "Spielansetzung",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Bayer Leverkusen gegen Union Berlin",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Wenger."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306319/1-fc-union-berlin_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Union Berlin",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Borggräfe",
+      "p": "TW",
+      "pid": "00238"
+     },
+     {
+      "n": "Merino",
+      "p": "ABW",
+      "pid": "00245"
+     },
+     {
+      "n": "Turányi",
+      "p": "ABW",
+      "pid": "00248"
+     },
+     {
+      "n": "Ostermeier",
+      "p": "ABW",
+      "pid": "00246"
+     },
+     {
+      "n": "Simon",
+      "p": "ABW",
+      "pid": "00247"
+     },
+     {
+      "n": "Mädl",
+      "p": "DM",
+      "pid": "00263",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Zdebel",
+      "p": "DM",
+      "pid": "00256",
+      "kp": "MF"
+     },
+     {
+      "n": "Bender",
+      "p": "OM",
+      "pid": "00257",
+      "kp": "ST"
+     },
+     {
+      "n": "Müller",
+      "p": "OM",
+      "pid": "00253",
+      "kp": "MF"
+     },
+     {
+      "n": "Sternad",
+      "p": "ST",
+      "pid": "00265"
+     },
+     {
+      "n": "Kramer",
+      "p": "ST",
+      "pid": "00260"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Voll",
+      "p": "TW",
+      "pid": "00240"
+     },
+     {
+      "n": "Brandau",
+      "p": "ABW",
+      "pid": "00241"
+     },
+     {
+      "n": "Wenger",
+      "p": "MF",
+      "pid": "00250",
+      "f": "raus"
+     },
+     {
+      "n": "Platner",
+      "p": "MF",
+      "pid": "00254"
+     },
+     {
+      "n": "Misini",
+      "p": "MF",
+      "pid": "00252"
+     },
+     {
+      "n": "Fudalla",
+      "p": "ST",
+      "pid": "00258"
+     },
+     {
+      "n": "Kehrer",
+      "p": "ST",
+      "pid": "00259"
+     },
+     {
+      "n": "Loonen",
+      "p": "ST",
+      "pid": "00262"
+     },
+     {
+      "n": "Tomasiak",
+      "p": "ST",
+      "pid": "00266"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Wallrabenstein",
+      "p": "ABW",
+      "pid": "00249",
+      "f": "raus",
+      "war": "Bank"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-fcu-2011",
+   "zeit": "2026-11-20T17:37",
+   "spielerin": "Spielansetzung",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Union Berlin gegen Bayer Leverkusen",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Veit."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306319/1-fc-union-berlin_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Bayer Leverkusen",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Böhi",
+      "p": "TW",
+      "pid": "00357"
+     },
+     {
+      "n": "Schneider",
+      "p": "ABW",
+      "pid": "00366"
+     },
+     {
+      "n": "Tysiak",
+      "p": "ABW",
+      "pid": "00369"
+     },
+     {
+      "n": "Steuerwald",
+      "p": "ABW",
+      "pid": "00368"
+     },
+     {
+      "n": "Judit Pujols",
+      "p": "ABW",
+      "pid": "00364"
+     },
+     {
+      "n": "Gräwe",
+      "p": "DM",
+      "pid": "00372",
+      "kp": "MF"
+     },
+     {
+      "n": "Hausicke",
+      "p": "DM",
+      "pid": "00373",
+      "kp": "MF"
+     },
+     {
+      "n": "Janssens",
+      "p": "OM",
+      "pid": "00363",
+      "kp": "ABW"
+     },
+     {
+      "n": "Kamber",
+      "p": "OM",
+      "pid": "00376",
+      "kp": "MF"
+     },
+     {
+      "n": "Campbell",
+      "p": "ST",
+      "pid": "00382",
+      "f": "neu"
+     },
+     {
+      "n": "Bauereisen",
+      "p": "ST",
+      "pid": "00381"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Bösl",
+      "p": "TW",
+      "pid": "00358"
+     },
+     {
+      "n": "Veit",
+      "p": "ABW",
+      "pid": "00370",
+      "f": "raus"
+     },
+     {
+      "n": "Weiß",
+      "p": "ABW",
+      "pid": "00371"
+     },
+     {
+      "n": "Pawollek",
+      "p": "MF",
+      "pid": "00378"
+     },
+     {
+      "n": "Heiseler",
+      "p": "ST",
+      "pid": "00374"
+     },
+     {
+      "n": "Weidauer",
+      "p": "ST",
+      "pid": "00387"
+     },
+     {
+      "n": "Egli",
+      "p": "ST",
+      "pid": "00383"
+     },
+     {
+      "n": "Reissner",
+      "p": "ST",
+      "pid": "00386"
+     },
+     {
+      "n": "Orschmann",
+      "p": "ST",
+      "pid": "00385"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Steinert",
+      "p": "ABW",
+      "pid": "00367",
+      "f": "raus",
+      "war": "Bank"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "alara-2011",
+   "pid": "00015",
+   "zeit": "2026-11-20T14:49",
+   "spielerin": "Alara",
+   "verein": "FC Bayern",
+   "nr": "14",
+   "pos": "MF",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Alara fehlt im DFB-Kader, Ärger bleibt",
+   "kurz": "Alara nicht im DFB-Kader der Länderspielpause",
+   "text": [
+    "Bundestrainer Christian Wück hat die 19-jährige Alara nicht für die Länderspielpause der deutschen Frauen-Nationalmannschaft nominiert. Nach dem 4:0 des FC Bayern gegen Austria Wien, in dem sie zur zweiten Halbzeit eingewechselt wurde, sagte sie im ZDF kurz: \"Die Nominierung war da und wurde so entschieden.\"",
+    "Die Entscheidung des Bundestrainers sorgt laut BR für Schlagzeilen. Alara bleibt damit während der Länderspielpause bei ihrem Verein."
+   ],
+   "kickbase": "Für die Kickbase-Aufstellung ändert die Nicht-Nominierung nichts. Alara steht dem FC Bayern in der Pause zur Verfügung und ist nach der Pause normal einzuplanen.",
+   "status": "fit",
+   "quellen": [
+    {
+     "name": "BR24Sport",
+     "url": "https://www.br.de/nachrichten/sport/fussball-fc-bayern-frauen-alara-zeigt-s-dfb-coach-christian-wueck-antwort-auf-und-neben-dem-platz,VbWAo2x"
+    }
+   ],
+   "foto": "fotos/fcb-alara-sehitler.webp",
+   "foto_credit": {
+    "autor": "MichaelEmilio",
+    "lizenz": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_Fotball_Damer_v_FC_Bayern_M%C3%BCnchen_Frauen,_21_November_2024_08_(cropped).jpg"
+   }
+  },
+  {
+   "id": "lattwein-2011",
+   "pid": "00403",
+   "zeit": "2026-11-20T15:18",
+   "spielerin": "Lena Lattwein",
+   "verein": "VfL Wolfsburg",
+   "nr": "8",
+   "pos": "MF",
+   "tags": [
+    "TOP",
+    "ABWESEND"
+   ],
+   "status": "abwesend",
+   "headline": "Lattwein fehlt in Leipzig wegen Suspendierung",
+   "kurz": "Lattwein fehlt in Leipzig suspendiert",
+   "text": [
+    "Der VfL Wolfsburg setzt Mittelfeldspielerin Lena Lattwein für das Bundesligaspiel am Sonntag bei RB Leipzig aus. Nach ihrer öffentlichen Kritik an der Spielweise nach dem 1:4 gegen den FC Bayern wurde sie laut BILD für ein Spiel suspendiert.",
+    "Trainer Stephan Lerch sagte, man habe ihr mitgeteilt, dass sie in Leipzig nicht im Kader steht. Für den Verein sei die Sache damit aufgearbeitet. Lattwein hat sich laut BILD entschuldigt.",
+    "Update 17:08: Auch Sportschau und n-tv berichten darüber. Lerch sagte auf der Pressekonferenz, nicht das Ob, sondern die Form der Kritik habe den Ausschlag gegeben.",
+    "Update 18:14: Auch SPORT1 und die dpa berichten darüber. Lerch verwies auf ein Gespräch mit Direktorin Vanessa Bernauer am Anfang der Woche, in dem sich Lattwein entschuldigt habe."
+   ],
+   "kickbase": "Lattwein fällt für Sonntag aus und steht in der Aufstellung nicht zur Verfügung. Die Aufstellung ist ab dem Anpfiff des ersten Spiels des Spieltags gesperrt. Für den Spieltag danach ist ein Einsatz nach Vereinsangaben wieder möglich.",
+   "quellen": [
+    {
+     "name": "BILD",
+     "url": "https://www.bild.de/sport/fussball/nach-wut-rede-vfl-wolfsburg-suspendiert-kritische-lena-lattwein-6b004bae5842ff528b9e1c71"
+    },
+    {
+     "name": "Sportschau (NDR)",
+     "url": "https://www.sportschau.de/regional/ndr/VfL-Wolfsburg-Frauen,wolfsburg-frauen-190.html"
+    },
+    {
+     "name": "n-tv",
+     "url": "https://www.n-tv.de/sport/fussball/Rekordmeister-verbannt-Ex-DFB-Nationalspielerin-fuer-ein-Spiel-id31560010.html"
+    },
+    {
+     "name": "SPORT1",
+     "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/11/nach-trainerkritik-lattwein-aus-wolfsburgs-kader-gestrichen"
+    },
+    {
+     "name": "dpa (Rhein-Neckar-Zeitung)",
+     "url": "https://www.rnz.de/sport/fussball_artikel,-Krach-beim-VfL-Wolfsburg-Kritik-am-Trainer-Nationalspielerin-ein-Spiel-suspendiert-_arid,2489423.html"
+    }
+   ],
+   "foto": "fotos/wob-lena-lattwein.webp",
+   "foto_credit": {
+    "autor": "VfL Wolfsburg",
+    "lizenz": "mit Genehmigung: VfL Wolfsburg",
+    "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
+   }
+  },
+  {
+   "id": "rankin-2011",
+   "pid": "00067",
+   "zeit": "2026-11-20T12:09",
+   "spielerin": "Jamilla Rankin",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Rankin fällt monatelang aus",
+   "kurz": "Rankin fällt mit Sprunggelenk monatelang aus",
+   "text": [
+    "Eintracht Frankfurt meldet, dass sich Abwehrspielerin Jamilla Rankin eine Verletzung im linken Sprunggelenk zugezogen hat. Die 23-Jährige wird der Eintracht in den kommenden Monaten fehlen.",
+    "Einen genauen Zeitpunkt für die Rückkehr nennt der Verein nicht.",
+    "Update 13:19: Auch FAZ (dpa) berichtet darüber. Rankin zog sich die Verletzung im Training zu und wurde bereits operiert.",
+    "Update 15:45: Auch kicker berichtet darüber."
+   ],
+   "kickbase": "Rankin war zuletzt Einwechselspielerin und stand in den letzten Wochen nicht in der Startelf. Für die Aufstellung spielt sie über Monate keine Rolle.",
+   "quellen": [
+    {
+     "name": "Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/ausfall-jamilla-rankin-180519/"
+    },
+    {
+     "name": "FAZ (dpa)",
+     "url": "https://www.faz.net/agenturmeldungen/dpa/eintracht-frankfurts-jamilla-rankin-faellt-aus-201702169.html"
+    },
+    {
+     "name": "kicker",
+     "url": "https://www.kicker.at/eintracht-frankfurt-rankin-faellt-monatelang-aus-1273249/artikel"
+    }
+   ],
+   "foto": "fotos/sge-jamilla-rankin.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "typ": "punkt",
+   "id": "punkt-md11",
+   "md": 11,
+   "zeit": "2026-11-19T19:02",
+   "lebt_bis": "2026-11-20T18:30",
+   "headline": "Spieltag 11 auf den Punkt · Update 17:37",
+   "sicher": [
+    {
+     "n": "Ella Peddemors",
+     "k": "WOB",
+     "warum": "Alle zehn Ligaspiele über 90 Minuten, 11 Tore, dazu Ecken und Freistöße, und Leipzig kassiert 2,2 Tore pro Spiel."
+    },
+    {
+     "n": "Fany Proniez",
+     "k": "FCN",
+     "warum": "Seit Spieltag 8 dreimal in der Startelf und drei Tore, Mainz kassiert 3,6 Tore pro Spiel und spielt nach der Trennung von Trainer Yamashita mit Interimstrainern."
+    },
+    {
+     "n": "Cornelia Kramer",
+     "k": "B04",
+     "warum": "Zehnmal in der Startelf, nie unter 78 Minuten, 5 Ligatore und erste Wahl beim Elfmeter, Union kassiert 1,9 Tore pro Spiel."
+    },
+    {
+     "n": "Svea Stoldt",
+     "k": "HSV",
+     "warum": "Alle zehn Ligaspiele über 90 Minuten, gegen Mainz trat sie alle drei Hamburger Ecken und traf per Freistoß, in Frankfurt (1,1 Gegentore pro Spiel) wird es schwerer."
+    }
+   ],
+   "finger_weg": [
+    {
+     "n": "Sandra Starke",
+     "k": "RBL",
+     "warum": "Riss der Achillessehne beim Aufwärmen gegen Frankfurt, RB Leipzig bestätigt die Verletzung, sie wurde bereits operiert."
+    },
+    {
+     "n": "Leia Varley",
+     "k": "FCN",
+     "warum": "Rote Karte wegen Notbremse gegen Köln, eine Sperre ist wahrscheinlich, die offizielle Mitteilung zur Länge steht aus."
+    },
+    {
+     "n": "Vanessa Gilles",
+     "k": "FCB",
+     "warum": "Fällt laut Kicker und SPORT1 mit einer Muskelverletzung mehrere Wochen aus."
+    },
+    {
+     "n": "Sana Coşkun",
+     "k": "B04",
+     "warum": "Fehlt Leverkusen in Berlin laut Verein weiter mit einer Muskel-Sehnen-Verletzung."
+    }
+   ],
+   "tipp": [
+    {
+     "n": "Camilla Linberg",
+     "k": "HSV",
+     "warum": "Bis Spieltag 7 ohne Ligaminute, seitdem dreimal in der Startelf und drei Tore, das 1:0 gegen Mainz köpfte sie nach Stoldts Ecke."
+    },
+    {
+     "n": "Carlotta Imping",
+     "k": "KOE",
+     "warum": "Vor Spieltag 8 nur 36 Ligaminuten, seitdem 81, 90 und 90 Minuten in einer Kölner Elf, die dreimal unverändert blieb, Köln holte zu Hause 12 Punkte aus 5 Spielen."
+    },
+    {
+     "n": "Chantal Hagel",
+     "k": "VFB",
+     "warum": "Tritt bei Stuttgart die Ecken von rechts, auch wenn Redzepi spielt, Freiburg kassiert 1,9 Tore pro Spiel."
+    }
+   ],
+   "achtung": [
+    {
+     "n": "Lobke Loonen",
+     "k": "B04",
+     "warum": "Fehlte in Stuttgart angeschlagen und steht laut Verein vor der Rückkehr in den Kader, ob sie in Berlin beginnt, zeigt erst die Aufstellung."
+    },
+    {
+     "n": "Glódís Viggósdóttir",
+     "k": "FCB",
+     "warum": "In den letzten beiden Ligaspielen ohne Minute, stand heute in Wien in der Startelf, ob sie vier Tage später gegen Hoffenheim beginnt, ist offen."
+    },
+    {
+     "n": "Greta Stegemann",
+     "k": "VFB",
+     "warum": "Fehlte gegen Leverkusen ohne genannten Grund im Kader, nachdem sie die fünf Ligaspiele davor alle begonnen hatte."
+    },
+    {
+     "n": "Lisann Kaut",
+     "k": "TSG",
+     "warum": "Fehlte gegen Freiburg ohne genannten Grund im Kader, davor begann sie vier der letzten fünf Ligaspiele."
+    }
+   ],
+   "analyse_link": true,
+   "titel_basis": "Spieltag 11 auf den Punkt",
+   "updates": [
+    {
+     "zeit": "2026-11-20T17:37",
+     "k": "FCU",
+     "text": "Offizielle Aufstellung: Union gegen Leverkusen",
+     "art": "aufstellung",
+     "partie": "12306319"
+    },
+    {
+     "zeit": "2026-11-20T15:18",
+     "k": "WOB",
+     "text": "Lattwein fehlt in Leipzig suspendiert",
+     "art": "meldung",
+     "id": "lattwein-2011"
+    },
+    {
+     "zeit": "2026-11-20T12:09",
+     "k": "SGE",
+     "text": "Rankin fällt mit Sprunggelenk monatelang aus",
+     "art": "meldung",
+     "id": "rankin-2011"
+    },
+    {
+     "zeit": "2026-11-19T22:45",
+     "k": "FCB",
+     "text": "Naschenweng startet statt Kett",
+     "art": "prognose"
+    }
+   ],
+   "wackel": [
+    {
+     "k": "FCN",
+     "p": "ABW",
+     "a": "Pollak",
+     "b": "Fröhlich",
+     "anstoss": "2026-11-22T18:30"
+    }
+   ],
+   "aktualisiert": "2026-11-20T17:37",
+   "fertig": true
+  },
+  {
+   "id": "aufstellung-cl-fcb-1911",
+   "zeit": "2026-11-19T17:44",
+   "spielerin": "Spielansetzung",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "EUROPAPOKAL"
+   ],
+   "headline": "Offizielle Aufstellung: FC Bayern gegen Austria Wien",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Amani, Ballisager, Damnjanović, Naschenweng.",
+    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Amani. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537093/austria-wien_bayern-muenchen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Austria Wien",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Mahmutovic",
+      "p": "TW",
+      "pid": "00003"
+     },
+     {
+      "n": "Gwinn",
+      "p": "ABW",
+      "pid": "00009"
+     },
+     {
+      "n": "Viggósdóttir",
+      "p": "ABW",
+      "pid": "00013",
+      "f": "neu"
+     },
+     {
+      "n": "Eriksson",
+      "p": "ABW",
+      "pid": "00007"
+     },
+     {
+      "n": "Kett",
+      "p": "ABW",
+      "pid": "00011",
+      "f": "neu"
+     },
+     {
+      "n": "Tanikawa",
+      "p": "DM",
+      "pid": "00021",
+      "kp": "MF"
+     },
+     {
+      "n": "Zadrazil",
+      "p": "DM",
+      "pid": "00022",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Dallmann",
+      "p": "OM",
+      "pid": "00017",
+      "kp": "MF"
+     },
+     {
+      "n": "Harder",
+      "p": "OM",
+      "pid": "00025",
+      "kp": "MF"
+     },
+     {
+      "n": "Bühl",
+      "p": "OM",
+      "pid": "00023",
+      "kp": "ST"
+     },
+     {
+      "n": "Imade",
+      "p": "ST",
+      "pid": "00026",
+      "f": "neu"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Klink",
+      "p": "TW",
+      "pid": "00002"
+     },
+     {
+      "n": "van Eijk",
+      "p": "TW",
+      "pid": "00004"
+     },
+     {
+      "n": "Ballisager",
+      "p": "ABW",
+      "pid": "00005",
+      "f": "raus"
+     },
+     {
+      "n": "Naschenweng",
+      "p": "ABW",
+      "pid": "00012",
+      "f": "raus"
+     },
+     {
+      "n": "Mattner-Trembleau",
+      "p": "ABW",
+      "pid": "00027"
+     },
+     {
+      "n": "Alara",
+      "p": "MF",
+      "pid": "00015"
+     },
+     {
+      "n": "Dunst",
+      "p": "MF",
+      "pid": "00018"
+     },
+     {
+      "n": "Proost",
+      "p": "MF",
+      "pid": "00020"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Amani",
+      "p": "MF",
+      "pid": "00016",
+      "f": "raus",
+      "war": "Startelf",
+      "i": "fraglich"
+     }
+    ],
+    "wettbewerb": "Champions League"
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "schneider-vertrag-1911",
+   "pid": "00366",
+   "zeit": "2026-11-19T10:00",
+   "spielerin": "Tomke Schneider",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Schneider verlängert bei Union Berlin",
+   "text": [
+    "Tomke Schneider und Union Berlin haben sich auf eine Vertragsverlängerung geeinigt. Die 22-jährige Verteidigerin kam im Januar 2025 aus der zweiten Mannschaft von Eintracht Frankfurt und stand in dieser Saison in elf von zwölf Pflichtspielen in der Startelf.",
+    "Schneider spielt sowohl in der Innen- als auch in der Außenverteidigung. Im November 2025 hatte sie ein operativer Eingriff gestoppt, seit Saisonbeginn ist sie wieder fester Bestandteil der Anfangsformation."
+   ],
+   "kickbase": "Für die nächsten Spieltage ändert sich nichts, Schneider gehört weiter zur Union-Startelf. Die Vertragsverlängerung sichert ihre Rolle langfristig ab.",
+   "status": "fit",
+   "quellen": [
+    {
+     "name": "1. FC Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/union-setzt-weiter-auf-tomke-schneider-kQK09S"
+    }
+   ],
+   "foto": "fotos/fcu-tomke-schneider.webp",
+   "foto_credit": {
+    "autor": "Union Berlin",
+    "lizenz": "mit Genehmigung: 1. FC Union Berlin",
+    "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
+   }
+  },
+  {
+   "id": "buehl-vertrag-1911",
+   "pid": "00023",
+   "zeit": "2026-11-19T08:20",
+   "spielerin": "Klara Bühl",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Hainer will Bühl und Kett halten",
+   "kurz": "Bayern-Boss will Bühl und Kett halten",
+   "text": [
+    "Bayern-Präsident Herbert Hainer wünscht sich eine Vertragsverlängerung mit Klara Bühl und Franziska Kett. Im Interview mit t-online kündigte er an, bei der Jahreshauptversammlung am Samstag einen entsprechenden Appell an beide zu richten.",
+    "Hainer nannte die beiden das beste Duo auf der linken Seite im internationalen Frauenfußball. Den ebenfalls auslaufenden Vertrag von Giulia Gwinn erwähnte er laut t-online nicht. Eine Einigung ist bisher nicht gemeldet.",
+    "Update 13:40: Hainer richtete den Appell auf der Jahreshauptversammlung öffentlich an Giulia Gwinn, Klara Bühl und Franziska Kett. Zu Gwinn und Bühl sagte er laut Absolut Fussball: „Ihr könnt hier Legenden werden.“ Die Mitglieder applaudierten, eine Einigung ist weiter nicht gemeldet.",
+    "Update 10:17: Laut 90min.de lässt Bühl ihre Zukunft offen. Barça-Star Aitana Bonmati sagte der Sport Bild, sie würde Bühl gern in Barcelona sehen. Bühls Vertrag in München läuft zum Saisonende aus, eine Einigung ist weiter nicht gemeldet.",
+    "Update 17:01: Laut Merkur will Bühl in der Winterpause entscheiden, weil sie bei Spielen alle drei Tage kaum Raum dafür sieht. Im Oktober gab es laut ihrem Berater keine Gespräche mit dem FC Bayern, offenbar stehen ihr Optionen bei Barcelona und englischen Topklubs offen."
+   ],
+   "kickbase": "Für die nächsten Spieltage ändert sich nichts, Gwinn, Bühl und Kett gehören zur Stammelf. Es bleibt bei einem öffentlichen Wunsch des Präsidenten, eine Verlängerung ist nicht gemeldet.",
+   "quellen": [
+    {
+     "name": "T-Online",
+     "url": "https://www.t-online.de/sport/fussball/frauenfussball/id_101526166/fc-bayern-hainer-wuenscht-sich-vertragsverlaengerung-mit-buehl-und-kett.html"
+    },
+    {
+     "name": "BILD",
+     "url": "https://www.bild.de/sport/fussball/bayern-boss-hainer-ich-schaue-auf-giulia-gwinn-6b017b3c45d8681e4fca3bdf"
+    },
+    {
+     "name": "Absolut Fussball",
+     "url": "https://www.absolutfussball.com/deutschland/fc-bayern-muenchen/bayern-boss-sendet-im-vertragspoker-klare-worte-an-gwinn-94601514.html"
+    },
+    {
+     "name": "90min.de",
+     "url": "https://www.90min.de/klara-buhl-gibt-kleinen-hinweis-zu-ihrer-zukunft"
+    },
+    {
+     "name": "Merkur",
+     "url": "https://www.merkur.de/sport/fc-bayern/klara-buehl-fc-bayern-wirbt-um-verbleib-entscheidung-offen-94608197.html"
+    }
+   ],
+   "foto": "fotos/fcb-klara-buhl.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg"
+   }
+  },
+  {
+   "id": "loonen-1911",
+   "pid": "00262",
+   "zeit": "2026-11-19T01:00",
+   "spielerin": "Lobke Loonen",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "headline": "Loonen vor der Rückkehr in den Kader",
+   "kurz": "Loonen steht vor der Kaderrückkehr",
+   "text": [
+    "Lobke Loonen, die in Stuttgart angeschlagen fehlte, steht bei Bayer Leverkusen vor der Rückkehr in den Kader. Das schreibt der Verein vor dem Freitagsspiel bei Union Berlin (18:30 Uhr).",
+    "Weiterhin fehlen Sana Coşkun mit einer Muskel-Sehnen-Verletzung, Melissa Friedrich im Aufbautraining und Amy Wrigge mit Kreuzbandriss."
+   ],
+   "kickbase": "Loonen kam zuletzt nur als Einwechslerin zum Einsatz und wird auch jetzt eher auf der Bank als in der Startelf erwartet.",
+   "status": "fraglich",
+   "quellen": [
+    {
+     "name": "Bayer 04 Leverkusen",
+     "url": "https://www.bayer04.de/de-de/news/frauen/in-den-sphaeren-in-denen-wir-sein-wollen-frauen-nach-kurzer-pause-zu-gast-in-berlin"
+    }
+   ],
+   "foto": "fotos/b04-lobke-loonen.webp",
+   "foto_credit": {
+    "autor": "Bayer 04",
+    "lizenz": "mit Genehmigung: Bayer 04 Leverkusen",
+    "url": "https://www.bayer04.de/de-de/team/frauen/frauen"
+   }
+  },
+  {
+   "id": "amani-1811",
+   "pid": "00016",
+   "zeit": "2026-11-18T15:31",
+   "spielerin": "Bernadette Amani",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "SPERRE",
+    "EUROPAPOKAL"
+   ],
+   "headline": "Amani fehlt gegen Austria Wien gelbgesperrt",
+   "kurz": "Amani fehlt in Wien gelbgesperrt",
+   "text": [
+    "Bernadette Amani fehlt dem FC Bayern am Donnerstag (18:45 Uhr) im Champions-League-Spiel bei Austria Wien wegen einer Gelbsperre. Das berichtet Sky Sport Austria vor dem Spiel.",
+    "Weiterhin fehlen Vanessa Gilles und Kassandra Potsi verletzt. Amani hatte zuletzt beim 4:1 in Wolfsburg zweimal getroffen."
+   ],
+   "kickbase": "Die Sperre gilt für das Champions-League-Spiel, über eine Liga-Sperre ist nichts gemeldet. Für den nächsten Bundesliga-Spieltag ist Amani damit nach aktuellem Stand nicht betroffen.",
+   "status": "fit",
+   "quellen": [
+    {
+     "name": "Sky Sport Austria",
+     "url": "https://www.skysportaustria.at/starke-bayern-frauen-bei-der-wiener-austria-gefordert/"
+    }
+   ],
+   "foto": "fotos/fcb-bernadette-amani.webp",
+   "foto_credit": {
+    "autor": "WOSOINSIDER",
+    "lizenz": "Platzhalter (kein Vereinsfoto)",
+    "url": "https://fcbayern.com/frauen/de/teams/1.-mannschaft"
+   }
+  },
+  {
+   "id": "hsv-comeback-1811",
+   "pid": "00175",
+   "zeit": "2026-11-18",
+   "spielerin": "Andrea Švíbková",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "VERLETZUNG",
+    "VORBERICHT"
+   ],
+   "headline": "HSV: fünf Spielerinnen weiter im Aufbautraining",
+   "kurz": "HSV: fünf weiter im Aufbautraining",
+   "status": "verletzt",
+   "text": [
+    "Vor dem Auswärtsspiel bei Eintracht Frankfurt am Samstag um 12 Uhr trainierten beim HSV Andrea Švíbková, Melina Krüger, Victoria Schulz, Sophie Hillebrand und Lotta Wrede weiter individuell an ihren Comebacks. Der Verein nennt keine Rückkehrtermine.",
+    "Švíbková, Krüger und Schulz stehen schon länger wegen Verletzungen auf der Ausfallliste. Bei Hillebrand und Wrede nennt der HSV keinen Grund. Der Rest des Kaders trainierte laut Verein in voller Gruppenstärke."
+   ],
+   "kickbase": "Alle fünf gelten für Frankfurt nicht als Option. Nach dem Spiel folgt die dreiwöchige Länderspielpause, danach sind Fortschritte bei den Rückkehrerinnen ein Thema für die Aufstellung.",
+   "quellen": [
+    {
+     "name": "Hamburger SV",
+     "url": "https://www.hsv.de/news/gegen-wind-und-wetter-hsv-frauen-bereit-fuer-frankfurt"
+    }
+   ],
+   "foto": "fotos/hsv-17-svibkova.webp",
+   "foto_credit": {
+    "autor": "HSV",
+    "lizenz": "mit Genehmigung des Hamburger SV",
+    "url": "Pressepaket Hamburger SV, Freigabe per Mail 10/2026"
+   }
+  },
+  {
+   "id": "freigang-dfb-1711",
+   "pid": "00077",
+   "zeit": "2026-11-17T14:58",
+   "spielerin": "Laura Freigang",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "NATIONALTEAM",
+    "SPERRE"
+   ],
+   "status": "fit",
+   "headline": "Freigang im DFB-Kader trotz drohender Sperre",
+   "kurz": "Freigang trotz drohender Sperre nominiert",
+   "text": [
+    "Bundestrainer Christian Wück hat Laura Freigang für die Länderspiele gegen Argentinien und Peru nominiert. Gegen die Frankfurter Stürmerin läuft seit Monaten ein Verfahren der NADA, weil sie innerhalb von zwölf Monaten dreimal bei einer Dopingkontrolle nicht am angegebenen Ort gewesen sein soll.",
+    "Eine lange Sperre droht, der Fall liegt beim Deutschen Fußball-Bund. Ein Urteil ist nach den vorliegenden Angaben noch offen."
+   ],
+   "kickbase": "Eine Sperre ist nicht verhängt, bis zum Urteil kann Freigang normal eingeplant werden. Sie fehlt Frankfurt nur wegen der Länderspielreise, nicht wegen des Verfahrens.",
+   "quellen": [
+    {
+     "name": "ad-hoc-news.de",
+     "url": "https://www.ad-hoc-news.de/sport/fussball/dfb-frauen-wueck-nominiert-gwinn-und-berger-streicht-schueller/70527245"
+    }
+   ],
+   "foto": "fotos/sge-laura-freigang.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "id": "gwinn-1711",
+   "pid": "00009",
+   "zeit": "2026-11-17T12:38",
+   "spielerin": "Giulia Gwinn",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "status": "fit",
+   "headline": "Gwinn wieder im DFB-Kader für Argentinien und Peru",
+   "text": [
+    "Bundestrainer Christian Wück hat seinen Kader für die Länderspiele gegen Argentinien und Peru benannt. Die Reise nach Südamerika gilt als Test mit Blick auf die WM 2027 in Brasilien.",
+    "Laut NDR ist Giulia Gwinn vom FC Bayern wieder dabei, ebenso Ann-Katrin Berger und Lohmann. Wück verzichtet weitgehend auf Experimente."
+   ],
+   "kickbase": "Gwinn ist nominiert. Beim FC Bayern hat sie ihren Stammplatz zurück: Startelf gegen PSG und in Wolfsburg. Für Hoffenheim, Nürnberg und den HSV fest mit ihr rechnen, sofern sie fit von der Reise zurückkommt.",
+   "quellen": [
+    {
+     "name": "NDR",
+     "url": "https://www.ndr.de/sport/fussball/dfb-frauen-mnit-gwinn-und-berger-anch-suedamerika,audio-3601564.html"
+    }
+   ],
+   "foto": "fotos/fcb-giulia-gwinn.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0722_by_Stepro.jpg"
+   }
+  },
+  {
+   "id": "mainz-trainer-1711",
+   "zeit": "2026-11-17",
+   "spielerin": "Takashi Yamashita",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Trainer",
+   "tags": [
+    "TOP",
+    "UPDATE"
+   ],
+   "headline": "Mainz trennt sich von Trainer Yamashita",
+   "text": [
+    "Mainz 05 hat Trainer Takashi Yamashita am Dienstag freigestellt. Der Verein steht als Tabellenletzter ohne Punkt da und verlor zuletzt hoch beim HSV.",
+    "Die Co-Trainer Marcel Kostadinov und Sho Chikaraishi übernehmen bis auf Weiteres und betreuen das Team auch im Spiel am Sonntag gegen den 1. FC Nürnberg."
+   ],
+   "kickbase": "Ein Trainerwechsel kann die Startelf verändern. Wir beobachten, ob Kostadinov und Chikaraishi die Aufstellung am Sonntag umbauen.",
+   "quellen": [
+    {
+     "name": "1. FSV Mainz 05",
+     "url": "https://www.mainz05.de/news/yamashita-nicht-mehr-trainer-der-05-frauen"
+    }
+   ]
+  }
+ ]
+}
