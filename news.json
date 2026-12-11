@@ -1,6 +1,1717 @@
 {
- "stand": "2026-12-11T22:47",
+ "stand": "2026-12-11T23:51",
  "meldungen": [
+  {
+   "id": "erstmals-schuster-fcn-1112",
+   "pid": "",
+   "zeit": "2026-12-11T20:13",
+   "spielerin": "Anna Schuster",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Schuster feiert Saisondebüt",
+   "text": [
+    "Anna Schuster steht gegen FC Bayern zum ersten Mal in dieser Saison im Spieltagskader des 1. FC Nürnberg.",
+    "Gegen FC Bayern kam sie in der 88. Minute ins Spiel. Insgesamt spielte sie rund 2 Minuten."
+   ],
+   "kickbase": "Erste Einsatzminuten der Saison. Für Kickbase vorerst eine Ergänzung, keine feste Größe.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306358",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "einsatz"
+   }
+  },
+  {
+   "id": "fehlt-amani-fcb-1112",
+   "pid": "00016",
+   "zeit": "2026-12-11T17:32",
+   "spielerin": "Bernadette Amani",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Amani und Damnjanović nicht im Kader gegen 1. FC Nürnberg",
+   "text": [
+    "In der Liga gegen 1. FC Nürnberg stehen weder in der Startelf noch auf der Bank: Bernadette Amani (4 von 5 Ligaspielen in der Startelf), Jovana Damnjanović (2 von 5 Ligaspielen in der Startelf).",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie alle als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Amani und Damnjanović nicht im Kader"
+  },
+  {
+   "id": "aufstellung-fcn-1112",
+   "zeit": "2026-12-11T17:32",
+   "spielerin": "Spielansetzung",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: 1. FC Nürnberg gegen FC Bayern",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "FC Bayern",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Romero",
+      "p": "TW",
+      "pid": "00298"
+     },
+     {
+      "n": "Bleil",
+      "p": "ABW",
+      "pid": "00321"
+     },
+     {
+      "n": "Lobanova",
+      "p": "ABW",
+      "pid": "00304"
+     },
+     {
+      "n": "Miller",
+      "p": "ABW",
+      "pid": "00316",
+      "kp": "MF"
+     },
+     {
+      "n": "Homann",
+      "p": "ABW",
+      "pid": "00313"
+     },
+     {
+      "n": "Pápai",
+      "p": "DM",
+      "pid": "00325",
+      "kp": "ST"
+     },
+     {
+      "n": "Pollak",
+      "p": "DM",
+      "pid": "00305",
+      "kp": "ABW"
+     },
+     {
+      "n": "Proniez",
+      "p": "OM",
+      "pid": "00317",
+      "kp": "MF"
+     },
+     {
+      "n": "Meroni",
+      "p": "OM",
+      "pid": "00324",
+      "kp": "ST"
+     },
+     {
+      "n": "Lein",
+      "p": "ST",
+      "pid": "00323"
+     },
+     {
+      "n": "Lapassouse",
+      "p": "ST",
+      "pid": "00322"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Adamczyk",
+      "p": "TW",
+      "pid": "00296"
+     },
+     {
+      "n": "Fröhlich",
+      "p": "ABW",
+      "pid": "00302"
+     },
+     {
+      "n": "Barboz",
+      "p": "ABW",
+      "pid": "00300"
+     },
+     {
+      "n": "Brengel",
+      "p": "MF",
+      "pid": "00308"
+     },
+     {
+      "n": "Coutel",
+      "p": "MF",
+      "pid": "00310"
+     },
+     {
+      "n": "Ličina",
+      "p": "MF",
+      "pid": "00314"
+     },
+     {
+      "n": "Seguin",
+      "p": "MF",
+      "pid": "00318"
+     },
+     {
+      "n": "Schuster",
+      "p": "MF",
+      "pid": ""
+     },
+     {
+      "n": "Baumgärtel",
+      "p": "ST",
+      "pid": "00320"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Mai",
+      "p": "MF",
+      "pid": "00315",
+      "f": "raus",
+      "war": "Bank"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-fcb-1112",
+   "zeit": "2026-12-11T17:32",
+   "spielerin": "Spielansetzung",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: FC Bayern gegen 1. FC Nürnberg",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alara, Amani, Damnjanović, Mattner-Trembleau.",
+    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Amani, Damnjanović. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "1. FC Nürnberg",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Mahmutovic",
+      "p": "TW",
+      "pid": "00003"
+     },
+     {
+      "n": "Gwinn",
+      "p": "ABW",
+      "pid": "00009",
+      "f": "neu"
+     },
+     {
+      "n": "Viggósdóttir",
+      "p": "ABW",
+      "pid": "00013"
+     },
+     {
+      "n": "Ballisager",
+      "p": "ABW",
+      "pid": "00005"
+     },
+     {
+      "n": "Kett",
+      "p": "ABW",
+      "pid": "00011"
+     },
+     {
+      "n": "Tanikawa",
+      "p": "DM",
+      "pid": "00021",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Dallmann",
+      "p": "DM",
+      "pid": "00017",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Proost",
+      "p": "OM",
+      "pid": "00020",
+      "kp": "MF"
+     },
+     {
+      "n": "Zadrazil",
+      "p": "OM",
+      "pid": "00022",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Bühl",
+      "p": "OM",
+      "pid": "00023",
+      "kp": "ST"
+     },
+     {
+      "n": "Imade",
+      "p": "ST",
+      "pid": "00026"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Klink",
+      "p": "TW",
+      "pid": "00002"
+     },
+     {
+      "n": "Eriksson",
+      "p": "ABW",
+      "pid": "00007"
+     },
+     {
+      "n": "Naschenweng",
+      "p": "ABW",
+      "pid": "00012"
+     },
+     {
+      "n": "Oberdorf",
+      "p": "MF",
+      "pid": "00019"
+     },
+     {
+      "n": "Alara",
+      "p": "MF",
+      "pid": "00015",
+      "f": "raus"
+     },
+     {
+      "n": "Dunst",
+      "p": "MF",
+      "pid": "00018"
+     },
+     {
+      "n": "Harder",
+      "p": "MF",
+      "pid": "00025"
+     },
+     {
+      "n": "Mattner-Trembleau",
+      "p": "ABW",
+      "pid": "00027",
+      "f": "raus"
+     },
+     {
+      "n": "Potsi",
+      "p": "ST",
+      "pid": "00028"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Amani",
+      "p": "MF",
+      "pid": "00016",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "van Eijk",
+      "p": "TW",
+      "pid": "00004",
+      "f": "raus",
+      "war": "Bank"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "natter-1012",
+   "pid": "00144",
+   "zeit": "2026-12-10T16:29",
+   "spielerin": "Linda Natter",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "VORBERICHT",
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Natter wieder im Kader gegen den HSV",
+   "kurz": "Natter wieder im Kader gegen den HSV",
+   "text": [
+    "Linda Natter steht im Heimspiel der TSG Hoffenheim gegen den Hamburger SV am Samstag um 14 Uhr wieder im Kader. Das geht aus dem Vorbericht des Vereins zum 12. Spieltag hervor. Zuletzt hatte die Stürmerin beim Spiel gegen den FC Bayern gefehlt, die Art ihrer Beschwerden blieb offen.",
+    "Auch Nadine Bitzer kehrt in den Kader zurück. Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig. Weiterhin fehlen Féli Delacauw, Naomi Luyet und Laia Martret."
+   ],
+   "kickbase": "Vor ihrem Ausfall stand Natter dreimal in Folge in der Startelf (8. bis 10. Spieltag). Ob sie nach der Pause sofort wieder beginnt, sagt der Vorbericht nicht, deshalb planen wir sie nicht sicher in der Startelf ein.",
+   "quellen": [
+    {
+     "name": "TSG Hoffenheim, Vorbericht Virsinger",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+    }
+   ],
+   "foto": "fotos/tsg-linda-natter.webp",
+   "foto_credit": {
+    "autor": "WOSOINSIDER",
+    "lizenz": "Platzhalter (kein Vereinsfoto)",
+    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
+   }
+  },
+  {
+   "id": "oberdorf-1012",
+   "pid": "00019",
+   "zeit": "2026-12-10T15:05",
+   "spielerin": "Lena Oberdorf",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "VORBERICHT"
+   ],
+   "status": "fit",
+   "headline": "Oberdorf soll weiter nur kurz spielen",
+   "kurz": "Oberdorf bleibt bei Kurzeinsätzen",
+   "text": [
+    "FC Bayern setzt den Aufbau von Lena Oberdorf mit kurzen Einsätzen fort. Trainer Jose Barcala nannte vor dem Heimspiel gegen den 1. FC Nürnberg am Freitag um 18.30 Uhr 10, 15 oder 20 Minuten als Idee. Die Entwicklung sei positiv.",
+    "Nach ihren zwei Kreuzbandrissen will der Verein geduldig und vorsichtig bleiben. Zuletzt hatte die Mittelfeldspielerin eine Reizung im Knie gebremst."
+   ],
+   "kickbase": "Wir erwarten Oberdorf nicht in der Startelf. Sie kommt voraussichtlich als Joker für 10 bis 20 Minuten, die Punkte bleiben daher überschaubar.",
+   "quellen": [
+    {
+     "name": "SPORT1",
+     "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/12/fc-bayern-oberdorf-soll-weiter-geduldig-aufgebaut-werden"
+    }
+   ],
+   "foto": "fotos/fcb-lena-oberdorf.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6658_by_Stepro-2.jpg"
+   }
+  },
+  {
+   "id": "moment-00026-20261208",
+   "pid": "00026",
+   "zeit": "2026-12-08T00:51",
+   "spielerin": "Edna Imade",
+   "verein": "FC Bayern",
+   "nr": "29",
+   "pos": "ST",
+   "tags": [
+    "INSIDER"
+   ],
+   "headline": "Imade im Daten-Check: Was sie so stark macht",
+   "kurz": "Imade im Daten-Check: Was sie so stark macht",
+   "text": [
+    "Am 11. Spieltag holte Edna Imade die Note 7,8. Zeit für den Blick auf ihre ganze Saison. Imade stand in 5 von 11 Ligaspielen in der Startelf, mit 7 Toren und 1 Vorlage.",
+    "Verglichen wird sie mit den anderen 16 Stürmerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
+   ],
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Gefahr nach vorn",
+      "g": {
+       "typ": "perzentil",
+       "n": "Edna Imade",
+       "k": "FCB",
+       "verein": "FC Bayern",
+       "posname": "Stürmerin",
+       "gruppe": "Stürmerinnen",
+       "pos": "ST",
+       "min": 483,
+       "vgl": 17,
+       "hinweis": "",
+       "bl": [
+        {
+         "t": "OFFENSIVE",
+         "z": [
+          {
+           "k": "tb",
+           "l": "Torbeteiligungen",
+           "w": "1,49",
+           "p": 100,
+           "r": 1,
+           "hb": 1
+          },
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "2,98",
+           "p": 56,
+           "r": 8,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "0,37",
+           "p": 0,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "drib",
+           "l": "Dribblings erfolgreich",
+           "w": "0,19",
+           "p": 31,
+           "r": 12,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "77 %",
+           "p": 94,
+           "r": 2,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "0,56",
+           "p": 6,
+           "r": 16,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "45 %",
+           "p": 62,
+           "r": 7,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "7,7",
+           "p": 100,
+           "r": 1,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Torbeteiligungen (1,49 pro 90, Platz 1 von 17), Passquote (77 %, Platz 2 von 17) und Note (7,7, Platz 1 von 17). Luft nach oben hat sie bei den Schlüsselpässen."
+      ]
+     },
+     {
+      "h": "Gefahr vor dem Tor: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "GEFAHR VOR DEM TOR",
+       "ecke": "BEIDES STARK",
+       "x": "Torschüsse pro 90 Min.",
+       "y": "Torbeteiligungen pro 90 Min.",
+       "chips": [
+        "FBL 2026/27",
+        "ST",
+        "pro 90 Min.",
+        "17 Spielerinnen"
+       ],
+       "lab": [
+        "Edna Imade",
+        "Laura Freigang",
+        "Nastassja Lein",
+        "Mei Shimada"
+       ],
+       "mx": 2.76,
+       "my": 0.57,
+       "p": [
+        {
+         "n": "Nele Bauereisen",
+         "k": "FCU",
+         "x": 3.11,
+         "y": 0.59,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Edna Imade",
+         "k": "FCB",
+         "x": 2.98,
+         "y": 1.49,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Luca-Emily Birkholz",
+         "k": "SCF",
+         "x": 2.76,
+         "y": 0.34,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nikola Karczewska",
+         "k": "HSV",
+         "x": 1.99,
+         "y": 0.66,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Delice Boboy",
+         "k": "RBL",
+         "x": 3.29,
+         "y": 0.38,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Maja Sternad",
+         "k": "B04",
+         "x": 0.93,
+         "y": 0.63,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Cornelia Kramer",
+         "k": "B04",
+         "x": 3.07,
+         "y": 0.67,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lydia Andrade",
+         "k": "KOE",
+         "x": 3.17,
+         "y": 0.57,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Pauline Bremer",
+         "k": "KOE",
+         "x": 2.33,
+         "y": 0.73,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svenja Fölmli",
+         "k": "TSG",
+         "x": 3.82,
+         "y": 0.41,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nicole Billa",
+         "k": "VFB",
+         "x": 2.32,
+         "y": 0.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Mei Shimada",
+         "k": "SVW",
+         "x": 2.62,
+         "y": 0.8,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Louna Lapassouse",
+         "k": "FCN",
+         "x": 2.25,
+         "y": 0.49,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lara Prašnikar",
+         "k": "WOB",
+         "x": 1.96,
+         "y": 0.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Rebecka Blomqvist",
+         "k": "SGE",
+         "x": 2.3,
+         "y": 0.47,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nastassja Lein",
+         "k": "FCN",
+         "x": 4.27,
+         "y": 0.29,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Laura Freigang",
+         "k": "SGE",
+         "x": 3.64,
+         "y": 0.75,
+         "l": 1,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Imade über dem Median bei den Abschlüssen, über dem Median bei den Torbeteiligungen."
+      ]
+     }
+    ],
+    "fazit": [
+     "Imade ist eine Stürmerin mit vielen Torbeteiligungen, sauberem Passspiel und konstant guten Noten. Zulegen kann sie noch bei den Schlüsselpässen."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Stürmerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: erwartet in der Startelf. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
+   "quellen": [
+    {
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    }
+   ],
+   "moment": {
+    "art": "daten",
+    "modus": "positiv"
+   }
+  },
+  {
+   "id": "pk-md12",
+   "zeit": "2026-12-07T18:45",
+   "spielerin": "Pressekonferenzen",
+   "verein": "",
+   "nr": "",
+   "pos": "12. Spieltag",
+   "symbol": "pk",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Vor dem 12. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
+   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (8 von 14 Vorberichten da)",
+   "text": [
+    "Vor dem 12. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
+    "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Die Pressekonferenz ist gelaufen (Do 10.12.). Was zum Personal gesagt wurde, steht in unseren News: „Oberdorf soll weiter nur kurz spielen“.",
+    "Keine Pressekonferenz vor dem Spiel bekannt: 1. FC Nürnberg, Werder Bremen, Eintracht Frankfurt, TSG Hoffenheim, Hamburger SV, Union Berlin, Mainz 05, SC Freiburg, VfL Wolfsburg, VfB Stuttgart, RB Leipzig, Bayer Leverkusen, 1. FC Köln. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
+    "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
+    "FC Bayern gegen 1. FC Nürnberg (Fr 11.12., 18:30 Uhr): FC Bayern seit Do 10.12., 16:00 Uhr: „Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg“; 1. FC Nürnberg ohne Vorbericht.",
+    "Werder Bremen gegen Eintracht Frankfurt (Sa 12.12., 12:00 Uhr): Werder Bremen seit Fr 11.12., 17:02 Uhr: „Der Vorbericht zum Heimspiel der WERDERFRAUEN gegen Eintracht Frankfurt“; Eintracht Frankfurt seit Do 10.12., 16:00 Uhr: „Jahresendspurt an der Weser“.",
+    "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim seit Do 10.12., 16:29 Uhr: Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“; Hamburger SV seit Fr 11.12., 12:18 Uhr: „Vor dem bayern kracher hsv frauen gastieren in hoffenheim“.",
+    "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin seit Do 10.12., 15:00 Uhr: „Unionerinnen wollen Heimspieljahr erfolgreich abschließen“; Mainz 05 noch nicht da, meist zwei Tage vorher.",
+    "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg seit Fr 11.12.: „Weihnachtsmatch unter Flutlicht“; VfL Wolfsburg noch nicht da, meist am Vortag.",
+    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart seit Do 10.12., 19:57 Uhr: „Matchfacts: VfB-Frauen – RB Leipzig“; RB Leipzig noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
+    "Bayer Leverkusen gegen 1. FC Köln (Mo 14.12., 18:00 Uhr): Bayer Leverkusen noch nicht da, meist am Vortag; 1. FC Köln noch nicht da, meist zwei Tage vorher, gegen 12 Uhr.",
+    "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
+   ],
+   "kickbase": "Die Pressekonferenzen sind gelaufen, die Infos daraus stehen in den News. Die nächste sichere Info ist die offizielle Aufstellung etwa eine Stunde vor Anpfiff.",
+   "quellen": [
+    {
+     "name": "Vorbericht FC Bayern",
+     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+    },
+    {
+     "name": "Vorbericht Werder Bremen",
+     "url": "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026"
+    },
+    {
+     "name": "Vorbericht Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+    },
+    {
+     "name": "Vorbericht TSG Hoffenheim",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+    },
+    {
+     "name": "Vorbericht Hamburger SV",
+     "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+    },
+    {
+     "name": "Vorbericht Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+    },
+    {
+     "name": "Vorbericht SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+    },
+    {
+     "name": "Vorbericht VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+    },
+    {
+     "name": "SPORT1",
+     "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/12/fc-bayern-oberdorf-soll-weiter-geduldig-aufgebaut-werden"
+    },
+    {
+     "name": "FC Bayern Frauen",
+     "url": "https://fcbayern.com/frauen/de"
+    }
+   ],
+   "fahrplan": {
+    "md": 12,
+    "pin_bis": "2026-12-11T18:30",
+    "vereine": [
+     {
+      "k": "FCB",
+      "name": "FC Bayern",
+      "anstoss": "2026-12-11T18:30",
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg",
+       "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+      },
+      "erwartet": null,
+      "seite": "https://fcbayern.com/frauen/de",
+      "pk": {
+       "tag": "Do 10.12.",
+       "bestaetigt": true,
+       "kurz": "Do 10.12., gelaufen",
+       "gelaufen": true
+      }
+     },
+     {
+      "k": "FCN",
+      "name": "1. FC Nürnberg",
+      "anstoss": "2026-12-11T18:30",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-10",
+       "uhr": false
+      },
+      "seite": "https://www.fcn.de/",
+      "pk": null
+     },
+     {
+      "k": "SVW",
+      "name": "Werder Bremen",
+      "anstoss": "2026-12-12T12:00",
+      "vb": {
+       "zeit": "2026-12-11T17:02",
+       "titel": "Der Vorbericht zum Heimspiel der WERDERFRAUEN gegen Eintracht Frankfurt",
+       "url": "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026"
+      },
+      "erwartet": null,
+      "seite": "https://www.werder.de/",
+      "pk": null
+     },
+     {
+      "k": "SGE",
+      "name": "Eintracht Frankfurt",
+      "anstoss": "2026-12-12T12:00",
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Jahresendspurt an der Weser",
+       "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+      },
+      "erwartet": null,
+      "seite": "https://frauen.eintracht.de/",
+      "pk": null
+     },
+     {
+      "k": "TSG",
+      "name": "TSG Hoffenheim",
+      "anstoss": "2026-12-12T14:00",
+      "vb": {
+       "zeit": "2026-12-10T16:29",
+       "titel": "Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+       "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+      },
+      "erwartet": null,
+      "seite": "https://www.tsg-hoffenheim.de/",
+      "pk": null
+     },
+     {
+      "k": "HSV",
+      "name": "Hamburger SV",
+      "anstoss": "2026-12-12T14:00",
+      "vb": {
+       "zeit": "2026-12-11T12:18",
+       "titel": "Vor dem bayern kracher hsv frauen gastieren in hoffenheim",
+       "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+      },
+      "erwartet": null,
+      "seite": "https://www.hsv.de/",
+      "pk": null
+     },
+     {
+      "k": "FCU",
+      "name": "Union Berlin",
+      "anstoss": "2026-12-13T14:00",
+      "vb": {
+       "zeit": "2026-12-10T15:00",
+       "titel": "Unionerinnen wollen Heimspieljahr erfolgreich abschließen",
+       "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+      },
+      "erwartet": null,
+      "seite": "https://www.fc-union-berlin.de/",
+      "pk": null
+     },
+     {
+      "k": "M05",
+      "name": "Mainz 05",
+      "anstoss": "2026-12-13T14:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12T13:00",
+       "uhr": true
+      },
+      "seite": "https://www.mainz05.de/",
+      "pk": null
+     },
+     {
+      "k": "SCF",
+      "name": "SC Freiburg",
+      "anstoss": "2026-12-13T16:00",
+      "vb": {
+       "zeit": "2026-12-11T00:00",
+       "titel": "Weihnachtsmatch unter Flutlicht",
+       "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+      },
+      "erwartet": null,
+      "seite": "https://www.scfreiburg.com/",
+      "pk": null
+     },
+     {
+      "k": "WOB",
+      "name": "VfL Wolfsburg",
+      "anstoss": "2026-12-13T16:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12",
+       "uhr": false
+      },
+      "seite": "https://www.vfl-wolfsburg.de/",
+      "pk": null
+     },
+     {
+      "k": "VFB",
+      "name": "VfB Stuttgart",
+      "anstoss": "2026-12-13T18:30",
+      "vb": {
+       "zeit": "2026-12-10T19:57",
+       "titel": "Matchfacts: VfB-Frauen – RB Leipzig",
+       "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+      },
+      "erwartet": null,
+      "seite": "https://www.vfb.de/",
+      "pk": null
+     },
+     {
+      "k": "RBL",
+      "name": "RB Leipzig",
+      "anstoss": "2026-12-13T18:30",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-11T16:30",
+       "uhr": true
+      },
+      "seite": "https://rbleipzig.com/",
+      "pk": null
+     },
+     {
+      "k": "B04",
+      "name": "Bayer Leverkusen",
+      "anstoss": "2026-12-14T18:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-13",
+       "uhr": false
+      },
+      "seite": "https://www.bayer04.de/",
+      "pk": null
+     },
+     {
+      "k": "KOE",
+      "name": "1. FC Köln",
+      "anstoss": "2026-12-14T18:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12T12:00",
+       "uhr": true
+      },
+      "seite": "https://fc.de/",
+      "pk": null
+     }
+    ],
+    "stand": "2026-12-11T23:51"
+   }
+  },
+  {
+   "id": "kats-0712",
+   "pid": "00292",
+   "zeit": "2026-12-07T17:33",
+   "spielerin": "Vital Kats",
+   "verein": "Mainz 05",
+   "nr": "30",
+   "pos": "ST",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Kats trifft per Elfmeter für Israel",
+   "kurz": "Kats trifft per Elfmeter für Israel",
+   "text": [
+    "Vital Kats stand für Israel im Test gegen Kosovo über 90 Minuten auf dem Platz, Mainz-Kollegin Gentiana Fetaj traf dabei für den Kosovo zum 1:0 beim 2:1 und spielte ebenfalls durch. Im zweiten Spiel gegen Malta begann Kats, wurde in der 65. Minute ausgewechselt und traf per Strafstoß zum 1:0 beim 2:1-Sieg, dazu bereitete sie das zweite Tor vor.",
+    "Fetaj spielte beim 2:2 des Kosovo in Malta die erste Halbzeit. Verletzungen werden in dem Bericht nicht erwähnt."
+   ],
+   "kickbase": "Beide kommen ohne bekannte Blessuren und mit Spielpraxis zurück. Kats ist beim 1. FSV Mainz 05 als Elfmeter- und Eckenschützin gesetzt und startet vermutlich wieder, bei Fetaj ist ebenfalls kein Ausfall bekannt.",
+   "quellen": [
+    {
+     "name": "Wochenblatt Reporter",
+     "url": "https://www.wochenblatt-reporter.de/rheinhessen/c-sport/mainz-05-frauen-kats-und-fetaj-zurueck-von-laenderspielen_a964969"
+    }
+   ],
+   "foto": "fotos/m05-vital-kats.webp",
+   "foto_credit": {
+    "autor": "Mainz 05",
+    "lizenz": "mit Genehmigung: 1. FSV Mainz 05",
+    "url": "https://www.mainz05.de/Tab/Kader-Frauen"
+   }
+  },
+  {
+   "id": "eurlings-0712",
+   "pid": "00384",
+   "zeit": "2026-12-07T11:00",
+   "spielerin": "Hannah Eurlings",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Eurlings feiert Comeback im Länderspiel",
+   "text": [
+    "Hannah Eurlings ist nach ihrer Verletzung auf den Platz zurückgekehrt. Beim 3:1 der belgischen Nationalmannschaft im Testspiel gegen Südkorea wurde die Stürmerin von Union Berlin nach 77 Minuten eingewechselt.",
+    "Der Verein hatte sie seit Mitte Oktober als verletzt geführt, eine Diagnose wurde nicht veröffentlicht. Ein Einsatz im Ligaspiel steht noch aus."
+   ],
+   "kickbase": "Für Kickbase vermutlich ohne Bedeutung: Eurlings stand in dieser Saison noch in keinem Spieltagskader von Union. Ein Startelf-Einsatz ist zum Auftakt nach der Pause nicht zu erwarten.",
+   "quellen": [
+    {
+     "name": "1. FC Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/aus-fuer-kamber-und-pawollek-in-den-play-offs-campbell-und-reissner-traeumen-weiter-von-der-wm-2027-ARs6gN"
+    }
+   ],
+   "foto": "fotos/fcu-hannah-eurlings.webp",
+   "foto_credit": {
+    "autor": "Union Berlin",
+    "lizenz": "mit Genehmigung: 1. FC Union Berlin",
+    "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
+   }
+  },
+  {
+   "id": "eriksson-0712",
+   "pid": "00007",
+   "zeit": "2026-12-06T08:10",
+   "spielerin": "Magdalena Eriksson",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
+   "text": [
+    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
+    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
+   ],
+   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
+   "status": "fit",
+   "quellen": [
+    {
+     "name": "TV4 (Schweden)",
+     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
+    }
+   ],
+   "foto": "fotos/fcb-magdalena-eriksson.webp",
+   "foto_credit": {
+    "autor": "Mikael Hervestad",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
+   }
+  },
+  {
+   "id": "redzepi-0512",
+   "pid": "00347",
+   "zeit": "2026-12-05T18:16",
+   "spielerin": "Dafina Redzepi",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Redzepi und Hechler spielen im Test wieder",
+   "kurz": "Redzepi und Hechler wieder im Test dabei",
+   "text": [
+    "Dafina Redzepi stand im Testspiel des VfB bei Eintracht Frankfurt (2:1) in der Startformation und hatte nach 14 Minuten die erste gute Chance. Elf Tage zuvor war bekannt geworden, dass sie wegen eines Nasenbeinbruchs und einer leichten Gehirnerschütterung ein bis zwei Wochen fehlt.",
+    "Auch Janina Hechler, zuletzt wegen Krankheit raus, steht im Aufgebot des Tests, ebenso Tamar Dongus nach ihrer Nasenverletzung. Chantal Hagel erzielte das 2:0 (65.)."
+   ],
+   "kickbase": "Redzepi ist zum Ligaspiel gegen RB Leipzig am 13. Dezember voraussichtlich wieder eine Option und führt beim VfB die Ecken an. Ein Testspiel ist kein Beleg für Startelf-Fitness, die Ausfälle gelten aber als erledigt.",
+   "quellen": [
+    {
+     "name": "Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/testspielniederlage-gegen-stuttgart-180832"
+    }
+   ],
+   "foto": "fotos/vfb-dafina-redzepi.webp",
+   "foto_credit": {
+    "autor": "VfB Stuttgart",
+    "lizenz": "mit Genehmigung: VfB Stuttgart",
+    "url": "https://www.vfb.de/de/1893/frauen/frauen/kader/saisonen/2026-2027/kader/?data=&mobile="
+   }
+  },
+  {
+   "id": "alara-0512",
+   "pid": "00015",
+   "zeit": "2026-12-05T00:19",
+   "spielerin": "Alara",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "status": "fit",
+   "headline": "Alara trifft dreimal beim 10:0 gegen Peru",
+   "text": [
+    "Die FC-Bayern-Mittelfeldspielerin hat beim 10:0 der DFB-Frauen in Peru ihre ersten Länderspieltore erzielt, gleich drei. Alara war erst nachnominiert worden, nachdem mehrere Spielerinnen die Südamerika-Reise absagen mussten.",
+    "Es war das Ende der Testspielreise der deutschen Mannschaft. Auch Giulia Gwinn gehörte laut Medienberichten zu den auffälligen Spielerinnen."
+   ],
+   "kickbase": "Das Länderspiel bringt keine Kickbase-Punkte, es zeigt aber gute Form und Selbstvertrauen bei einer Spielerin, die beim FC Bayern zuletzt zur Startelf zählte.",
+   "quellen": [
+    {
+     "name": "BR24",
+     "url": "https://www.br.de/nachrichten/sport/fussball-laenderspiel-deutschland-dfb-frauen-zerlegen-peru-alara-sehitler-mit-dreierpack,VcuSux6"
+    },
+    {
+     "name": "Ligaportal",
+     "url": "https://www.ligaportal.at/international/frauenfussball/96060-gwinn-und-alara-glaenzen-dfb-frauen-ueberrollen-peru"
+    }
+   ],
+   "foto": "fotos/fcb-alara-sehitler.webp",
+   "foto_credit": {
+    "autor": "MichaelEmilio",
+    "lizenz": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_Fotball_Damer_v_FC_Bayern_M%C3%BCnchen_Frauen,_21_November_2024_08_(cropped).jpg"
+   }
+  },
+  {
+   "id": "scherer-0412",
+   "pid": "00115",
+   "zeit": "2026-12-04T12:09",
+   "spielerin": "Nora Scherer",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Scherer verlängert in Freiburg trotz Kreuzbandriss",
+   "kurz": "Scherer verlängert beim SC trotz Kreuzbandriss",
+   "text": [
+    "Der SC Freiburg hat den Vertrag mit Angreiferin Nora Scherer verlängert. Sie fällt nach einem Kreuzbandriss aus, die Laufzeit des neuen Vertrags nennt die Quelle nicht.",
+    "Scherer spielt seit 2019 für den Sport-Club und gab im August 2024 ihr Bundesliga-Debüt. Im Sommer 2025 rückte sie fest in den Bundesligakader auf."
+   ],
+   "kickbase": "Für diese Saison spielt Scherer wegen des Kreuzbandrisses keine Rolle mehr, an ihrem Ausfall ändert die Verlängerung nichts.",
+   "quellen": [
+    {
+     "name": "n-tv.de",
+     "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SC-Freiburg-verlaengert-Vertrag-mit-Nora-Scherer-id31610794.html"
+    }
+   ],
+   "foto": "fotos/scf-nora-scherer.webp",
+   "foto_credit": {
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
+   }
+  },
+  {
+   "id": "altenburg-0212",
+   "pid": "00056",
+   "zeit": "2026-12-02T16:41",
+   "spielerin": "Lina Altenburg",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "TOP",
+    "VERLETZUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Altenburg muss bei der U23 nach Kopfschlag raus",
+   "kurz": "Altenburg raus nach Schlag gegen den Kopf",
+   "text": [
+    "Frankfurts Stammtorhüterin Lina Altenburg wurde im U23-Länderspiel gegen die USA (4:3) in der zweiten Halbzeit nach einem Schlag gegen den Kopf ausgewechselt. Für sie kam Janne Krumme zu ihrem Debüt in der deutschen U23.",
+    "Wie schwer die Folgen sind, nennt Eintracht Frankfurt nicht. Ob sie für das nächste Ligaspiel zur Verfügung steht, ist offen."
+   ],
+   "kickbase": "Altenburg ist bei Frankfurt gesetzt, ihr Einsatz im nächsten Ligaspiel ist wegen der Kopfverletzung fraglich. Eine Kopfverletzung kann Pausen nach sich ziehen. Sophia Winkler wäre die erste Vertretung.",
+   "quellen": [
+    {
+     "name": "Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/nationalspielerinnen-im-einsatz-180748"
+    }
+   ],
+   "foto": "fotos/sge-lina-altenburg.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "id": "touon-0212",
+   "zeit": "2026-12-02T12:29",
+   "spielerin": "Ella Touon",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
+   "text": [
+    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
+    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
+   ],
+   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
+   "quellen": [
+    {
+     "name": "1. FC Köln",
+     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
+    }
+   ]
+  },
+  {
+   "id": "moment-00009-20261202",
+   "pid": "00009",
+   "zeit": "2026-12-02T09:01",
+   "spielerin": "Giulia Gwinn",
+   "verein": "FC Bayern",
+   "nr": "7",
+   "pos": "ABW",
+   "tags": [
+    "INSIDER",
+    "NATIONALTEAM"
+   ],
+   "headline": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
+   "kurz": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
+   "text": [
+    "Bundestrainer Christian Wück hat Giulia Gwinn für die Südamerikareise nominiert: Argentinien in La Plata (30.11.) und Peru in Rio (4.12.). Nach ihrem Außenbandriss im linken Sprunggelenk ist die Kapitänin wieder dabei. Gwinn stand in 5 von 11 Ligaspielen in der Startelf, mit 1 Tor und 2 Vorlagen.",
+    "Verglichen wird sie mit den anderen 26 Außenverteidigerinnen der Liga, die mindestens 300 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
+   ],
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Wie viel spielt sie schon?",
+      "g": {
+       "typ": "verlauf",
+       "titel": "DER WEG ZURÜCK",
+       "s": [
+        {
+         "md": 1,
+         "gk": "FCU",
+         "min": 0,
+         "art": "X"
+        },
+        {
+         "md": 2,
+         "gk": "M05",
+         "min": 64,
+         "art": "S"
+        },
+        {
+         "md": 3,
+         "gk": "SCF",
+         "min": 90,
+         "art": "S"
+        },
+        {
+         "md": 4,
+         "gk": "B04",
+         "min": 90,
+         "art": "S"
+        },
+        {
+         "md": 5,
+         "gk": "KOE",
+         "min": 0,
+         "art": "B"
+        },
+        {
+         "md": 6,
+         "gk": "SGE",
+         "min": 86,
+         "art": "S"
+        },
+        {
+         "md": 7,
+         "gk": "VFB",
+         "min": 0,
+         "art": "X"
+        },
+        {
+         "md": 8,
+         "gk": "RBL",
+         "min": 0,
+         "art": "X"
+        },
+        {
+         "md": 9,
+         "gk": "SVW",
+         "min": 27,
+         "art": "E"
+        },
+        {
+         "md": 10,
+         "gk": "WOB",
+         "min": 62,
+         "art": "S"
+        },
+        {
+         "md": 11,
+         "gk": "TSG",
+         "min": 0,
+         "art": "B"
+        }
+       ],
+       "ausfall": [
+        7,
+        8,
+        "Außenbandriss"
+       ]
+      },
+      "text": [
+       "Gwinn fehlte am 7. und 8. Spieltag. Gegen Werder kam sie für 27 Minuten, in Wolfsburg stand sie 62 Minuten in der Startelf, gegen Hoffenheim saß sie 90 Minuten auf der Bank. In der Champions League gegen Austria Wien spielte sie 78 Minuten. Die Minuten kommen, ein Selbstläufer ist der Platz rechts hinten aber noch nicht."
+      ]
+     },
+     {
+      "h": "Wenn sie spielt, gehört sie zu den Besten ihrer Position",
+      "g": {
+       "typ": "strahl",
+       "titel": "WO STEHT SIE UNTER DEN AUSSENVERTEIDIGERINNEN?",
+       "n": "Giulia Gwinn",
+       "k": "FCB",
+       "z": [
+        {
+         "k": "note",
+         "l": "Note Ø",
+         "w": "7,5",
+         "rang": 1,
+         "von": 27,
+         "alle": [
+          6.14,
+          6.71,
+          5.97,
+          6.59,
+          6.27,
+          6.43,
+          6.35,
+          5.85,
+          6.97,
+          5.89,
+          6.38,
+          6.23,
+          6.56,
+          5.82,
+          5.95,
+          6.4,
+          6.25,
+          6.96,
+          6.99,
+          6.44,
+          6.59,
+          6.76,
+          6.2,
+          6.89,
+          5.35,
+          6.43
+         ],
+         "ich": 7.53,
+         "hb": 1
+        },
+        {
+         "k": "tb",
+         "l": "Torbeteiligungen",
+         "w": "0,64",
+         "rang": 1,
+         "von": 27,
+         "alle": [
+          0.0,
+          0.0,
+          0.1,
+          0.41,
+          0.22,
+          0.17,
+          0.38,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.11,
+          0.3,
+          0.0,
+          0.18,
+          0.0,
+          0.2,
+          0.12,
+          0.0,
+          0.34,
+          0.0,
+          0.0,
+          0.58,
+          0.0,
+          0.41
+         ],
+         "ich": 0.64,
+         "hb": 1
+        },
+        {
+         "k": "kp",
+         "l": "Schlüsselpässe",
+         "w": "1,29",
+         "rang": 8,
+         "von": 27,
+         "alle": [
+          0.63,
+          0.64,
+          0.4,
+          0.94,
+          0.54,
+          0.68,
+          1.41,
+          0.61,
+          2.65,
+          1.3,
+          0.28,
+          0.5,
+          1.04,
+          0.59,
+          0.32,
+          0.61,
+          0.8,
+          0.97,
+          1.03,
+          1.62,
+          1.3,
+          0.68,
+          1.6,
+          1.35,
+          0.24,
+          0.42
+         ],
+         "ich": 1.29,
+         "hb": 1
+        },
+        {
+         "k": "zq",
+         "l": "Zweikampfquote %",
+         "w": "62 %",
+         "rang": 4,
+         "von": 27,
+         "alle": [
+          48.94,
+          59.26,
+          53.06,
+          72.06,
+          59.05,
+          54.29,
+          59.09,
+          52.0,
+          55.26,
+          60.83,
+          60.0,
+          57.47,
+          62.5,
+          46.15,
+          52.5,
+          54.67,
+          59.72,
+          66.67,
+          54.05,
+          51.06,
+          38.1,
+          51.06,
+          57.5,
+          51.61,
+          46.15,
+          59.32
+         ],
+         "ich": 62.16,
+         "hb": 1
+        },
+        {
+         "k": "pq",
+         "l": "Passquote %",
+         "w": "86 %",
+         "rang": 4,
+         "von": 27,
+         "alle": [
+          75.45,
+          85.92,
+          68.97,
+          69.59,
+          75.65,
+          62.8,
+          56.2,
+          71.43,
+          74.09,
+          64.62,
+          68.18,
+          82.61,
+          77.5,
+          63.41,
+          65.29,
+          73.08,
+          71.58,
+          83.11,
+          88.57,
+          80.0,
+          79.73,
+          88.98,
+          73.33,
+          88.11,
+          65.41,
+          66.92
+         ],
+         "ich": 86.31,
+         "hb": 1
+        },
+        {
+         "k": "bg",
+         "l": "Ballgewinne",
+         "w": "2,79",
+         "rang": 14,
+         "von": 27,
+         "alle": [
+          2.63,
+          2.09,
+          3.7,
+          5.77,
+          5.11,
+          2.25,
+          3.28,
+          4.68,
+          2.96,
+          7.45,
+          2.75,
+          3.22,
+          2.72,
+          2.36,
+          2.7,
+          4.26,
+          5.26,
+          2.79,
+          2.2,
+          2.7,
+          2.16,
+          4.95,
+          5.25,
+          2.16,
+          1.22,
+          4.39
+         ],
+         "ich": 2.79,
+         "hb": 1
+        }
+       ],
+       "chips": [
+        "FBL 2026/27",
+        "ab 300 Min.",
+        "27 Spielerinnen",
+        "pro 90 Min."
+       ],
+       "hinweis": "Wenig Spielzeit: erst 419 Minuten, die Werte schwanken noch stärker."
+      },
+      "text": [
+       "Unter 27 Außenverteidigerinnen ist sie stark bei Torbeteiligungen (0,64 pro 90, Platz 1 von 27), Zweikampfquote (62 %, Platz 4 von 27) und Passquote (86 %, Platz 4 von 27). Die Werte stehen auf nur 419 Minuten."
+      ]
+     }
+    ],
+    "fazit": [
+     "Gwinn ist eine Außenverteidigerin mit vielen Torbeteiligungen, sicheren Zweikämpfen und sauberem Passspiel."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Außenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: unsicher. Die Reise ist lang: Nachtspiel in La Plata, dann Rio am 4.12. um 22.15 Uhr. Zuletzt saß sie 90 Minuten auf der Bank. Spielt sie, gehört sie zu den Besten ihrer Position. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
+   "quellen": [
+    {
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    },
+    {
+     "name": "DFB",
+     "url": "https://www.dfb.de/news/aufgebot-fuer-suedamerikareise-lohmann-zurueck-im-dfb-kader"
+    }
+   ],
+   "moment": {
+    "art": "rueckkehr",
+    "modus": "positiv"
+   }
+  },
+  {
+   "id": "kaestner-0112",
+   "zeit": "2026-12-01T01:00",
+   "spielerin": "Florian Kästner",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Trainer",
+   "tags": [
+    "TOP",
+    "UPDATE"
+   ],
+   "headline": "Kästner wird neuer Mainz-Trainer",
+   "text": [
+    "Mainz 05 hat Florian Kästner als neuen Cheftrainer der Frauen vorgestellt. Der 27-Jährige kommt mit sofortiger Wirkung vom Zweitligisten Carl Zeiss Jena, den er 2023 übernommen und ein Jahr später in die Bundesliga geführt hatte.",
+    "Die Co-Trainer Marcel Kostadinov und Sho Chikaraishi, die das Team seit der Trennung von Takashi Yamashita am 17. November interimsweise betreut hatten, bleiben an seiner Seite. Kästner leitet am Dienstagnachmittag erstmals das Training."
+   ],
+   "kickbase": "Ein neuer Trainer kann die Startelf verändern. Wir beobachten im Training und beim nächsten Spiel, ob Kästner die Aufstellung umbaut.",
+   "quellen": [
+    {
+     "name": "1. FSV Mainz 05",
+     "url": "https://www.mainz05.de/news/florian-kaestner-wird-neuer-trainer-der-frauen"
+    }
+   ]
+  },
+  {
+   "id": "maas-2711",
+   "pid": "00092",
+   "zeit": "2026-11-27T16:15",
+   "spielerin": "Mia-Lena Maas",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Maas verlängert beim SC Freiburg",
+   "kurz": "Maas verlängert beim SC Freiburg",
+   "text": [
+    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
+    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
+   ],
+   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
+   "quellen": [
+    {
+     "name": "SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
+    }
+   ],
+   "foto": "fotos/scf-mia-lena-maas.webp",
+   "foto_credit": {
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
+   }
+  },
+  {
+   "id": "lichtfus-2711",
+   "pid": "00120",
+   "zeit": "2026-11-27T16:10",
+   "spielerin": "Lisa Lichtfus",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Lichtfus erleidet Kreuzbandriss",
+   "kurz": "Lichtfus fällt mit Kreuzbandriss aus",
+   "text": [
+    "Torhüterin Lisa Lichtfus von der TSG Hoffenheim hat sich einen Kreuzbandriss zugezogen. Das meldet der Verein auf seiner Webseite.",
+    "Zu Operation und Ausfallzeit lag beim Lauf noch keine Angabe vor. Ein Kreuzbandriss bedeutet in der Regel eine Pause von mehreren Monaten."
+   ],
+   "kickbase": "Lichtfus stand in dieser Saison in keinem Ligaspiel auf dem Platz und saß seit dem 3. Spieltag auf der Bank. Für Kickbase vermutlich ohne Bedeutung.",
+   "quellen": [
+    {
+     "name": "TSG Hoffenheim",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/11/kreuzbandriss-bei-lisa-lichtfus"
+    }
+   ],
+   "foto": "fotos/tsg-lisa-lichtfus.webp",
+   "foto_credit": {
+    "autor": "WOSOINSIDER",
+    "lizenz": "Platzhalter (kein Vereinsfoto)",
+    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
+   }
+  },
   {
    "id": "moment-00167-20261126",
    "pid": "00167",
@@ -462,1458 +2173,6 @@
    "moment": {
     "art": "nachnominierung",
     "modus": "positiv"
-   }
-  },
-  {
-   "id": "natter-1012",
-   "pid": "00144",
-   "zeit": "2026-12-10T16:29",
-   "spielerin": "Linda Natter",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "VORBERICHT",
-    "RÜCKKEHR"
-   ],
-   "status": "fit",
-   "headline": "Natter wieder im Kader gegen den HSV",
-   "kurz": "Natter wieder im Kader gegen den HSV",
-   "text": [
-    "Linda Natter steht im Heimspiel der TSG Hoffenheim gegen den Hamburger SV am Samstag um 14 Uhr wieder im Kader. Das geht aus dem Vorbericht des Vereins zum 12. Spieltag hervor. Zuletzt hatte die Stürmerin beim Spiel gegen den FC Bayern gefehlt, die Art ihrer Beschwerden blieb offen.",
-    "Auch Nadine Bitzer kehrt in den Kader zurück. Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig. Weiterhin fehlen Féli Delacauw, Naomi Luyet und Laia Martret."
-   ],
-   "kickbase": "Vor ihrem Ausfall stand Natter dreimal in Folge in der Startelf (8. bis 10. Spieltag). Ob sie nach der Pause sofort wieder beginnt, sagt der Vorbericht nicht, deshalb planen wir sie nicht sicher in der Startelf ein.",
-   "quellen": [
-    {
-     "name": "TSG Hoffenheim, Vorbericht Virsinger",
-     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-    }
-   ],
-   "foto": "fotos/tsg-linda-natter.webp",
-   "foto_credit": {
-    "autor": "WOSOINSIDER",
-    "lizenz": "Platzhalter (kein Vereinsfoto)",
-    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
-   }
-  },
-  {
-   "id": "erstmals-schuster-fcn-1112",
-   "pid": "",
-   "zeit": "2026-12-11T20:13",
-   "spielerin": "Anna Schuster",
-   "verein": "1. FC Nürnberg",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Schuster feiert Saisondebüt",
-   "text": [
-    "Anna Schuster steht gegen FC Bayern zum ersten Mal in dieser Saison im Spieltagskader des 1. FC Nürnberg.",
-    "Gegen FC Bayern kam sie in der 88. Minute ins Spiel. Insgesamt spielte sie rund 2 Minuten."
-   ],
-   "kickbase": "Erste Einsatzminuten der Saison. Für Kickbase vorerst eine Ergänzung, keine feste Größe.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306358",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "einsatz"
-   }
-  },
-  {
-   "id": "fehlt-amani-fcb-1112",
-   "pid": "00016",
-   "zeit": "2026-12-11T17:32",
-   "spielerin": "Bernadette Amani",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Amani und Damnjanović nicht im Kader gegen 1. FC Nürnberg",
-   "text": [
-    "In der Liga gegen 1. FC Nürnberg stehen weder in der Startelf noch auf der Bank: Bernadette Amani (4 von 5 Ligaspielen in der Startelf), Jovana Damnjanović (2 von 5 Ligaspielen in der Startelf).",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie alle als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Amani und Damnjanović nicht im Kader"
-  },
-  {
-   "id": "aufstellung-fcn-1112",
-   "zeit": "2026-12-11T17:32",
-   "spielerin": "Spielansetzung",
-   "verein": "1. FC Nürnberg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: 1. FC Nürnberg gegen FC Bayern",
-   "text": [],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "FC Bayern",
-    "formation": "4-2-2-2",
-    "startelf": [
-     {
-      "n": "Romero",
-      "p": "TW",
-      "pid": "00298"
-     },
-     {
-      "n": "Bleil",
-      "p": "ABW",
-      "pid": "00321"
-     },
-     {
-      "n": "Lobanova",
-      "p": "ABW",
-      "pid": "00304"
-     },
-     {
-      "n": "Miller",
-      "p": "ABW",
-      "pid": "00316",
-      "kp": "MF"
-     },
-     {
-      "n": "Homann",
-      "p": "ABW",
-      "pid": "00313"
-     },
-     {
-      "n": "Pápai",
-      "p": "DM",
-      "pid": "00325",
-      "kp": "ST"
-     },
-     {
-      "n": "Pollak",
-      "p": "DM",
-      "pid": "00305",
-      "kp": "ABW"
-     },
-     {
-      "n": "Proniez",
-      "p": "OM",
-      "pid": "00317",
-      "kp": "MF"
-     },
-     {
-      "n": "Meroni",
-      "p": "OM",
-      "pid": "00324",
-      "kp": "ST"
-     },
-     {
-      "n": "Lein",
-      "p": "ST",
-      "pid": "00323"
-     },
-     {
-      "n": "Lapassouse",
-      "p": "ST",
-      "pid": "00322"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Adamczyk",
-      "p": "TW",
-      "pid": "00296"
-     },
-     {
-      "n": "Fröhlich",
-      "p": "ABW",
-      "pid": "00302"
-     },
-     {
-      "n": "Barboz",
-      "p": "ABW",
-      "pid": "00300"
-     },
-     {
-      "n": "Brengel",
-      "p": "MF",
-      "pid": "00308"
-     },
-     {
-      "n": "Coutel",
-      "p": "MF",
-      "pid": "00310"
-     },
-     {
-      "n": "Ličina",
-      "p": "MF",
-      "pid": "00314"
-     },
-     {
-      "n": "Seguin",
-      "p": "MF",
-      "pid": "00318"
-     },
-     {
-      "n": "Schuster",
-      "p": "MF",
-      "pid": ""
-     },
-     {
-      "n": "Baumgärtel",
-      "p": "ST",
-      "pid": "00320"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Mai",
-      "p": "MF",
-      "pid": "00315",
-      "f": "raus",
-      "war": "Bank"
-     }
-    ]
-   },
-   "quelle_live": true
-  },
-  {
-   "id": "aufstellung-fcb-1112",
-   "zeit": "2026-12-11T17:32",
-   "spielerin": "Spielansetzung",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: FC Bayern gegen 1. FC Nürnberg",
-   "text": [
-    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alara, Amani, Damnjanović, Mattner-Trembleau.",
-    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Amani, Damnjanović. Einen Grund nennt bisher keine Quelle."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "1. FC Nürnberg",
-    "formation": "4-2-3-1",
-    "startelf": [
-     {
-      "n": "Mahmutovic",
-      "p": "TW",
-      "pid": "00003"
-     },
-     {
-      "n": "Gwinn",
-      "p": "ABW",
-      "pid": "00009",
-      "f": "neu"
-     },
-     {
-      "n": "Viggósdóttir",
-      "p": "ABW",
-      "pid": "00013"
-     },
-     {
-      "n": "Ballisager",
-      "p": "ABW",
-      "pid": "00005"
-     },
-     {
-      "n": "Kett",
-      "p": "ABW",
-      "pid": "00011"
-     },
-     {
-      "n": "Tanikawa",
-      "p": "DM",
-      "pid": "00021",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Dallmann",
-      "p": "DM",
-      "pid": "00017",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Proost",
-      "p": "OM",
-      "pid": "00020",
-      "kp": "MF"
-     },
-     {
-      "n": "Zadrazil",
-      "p": "OM",
-      "pid": "00022",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Bühl",
-      "p": "OM",
-      "pid": "00023",
-      "kp": "ST"
-     },
-     {
-      "n": "Imade",
-      "p": "ST",
-      "pid": "00026"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Klink",
-      "p": "TW",
-      "pid": "00002"
-     },
-     {
-      "n": "Eriksson",
-      "p": "ABW",
-      "pid": "00007"
-     },
-     {
-      "n": "Naschenweng",
-      "p": "ABW",
-      "pid": "00012"
-     },
-     {
-      "n": "Oberdorf",
-      "p": "MF",
-      "pid": "00019"
-     },
-     {
-      "n": "Alara",
-      "p": "MF",
-      "pid": "00015",
-      "f": "raus"
-     },
-     {
-      "n": "Dunst",
-      "p": "MF",
-      "pid": "00018"
-     },
-     {
-      "n": "Harder",
-      "p": "MF",
-      "pid": "00025"
-     },
-     {
-      "n": "Mattner-Trembleau",
-      "p": "ABW",
-      "pid": "00027",
-      "f": "raus"
-     },
-     {
-      "n": "Potsi",
-      "p": "ST",
-      "pid": "00028"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Amani",
-      "p": "MF",
-      "pid": "00016",
-      "f": "raus",
-      "war": "Startelf"
-     },
-     {
-      "n": "Damnjanović",
-      "p": "ST",
-      "pid": "00024",
-      "f": "raus",
-      "war": "Startelf"
-     },
-     {
-      "n": "van Eijk",
-      "p": "TW",
-      "pid": "00004",
-      "f": "raus",
-      "war": "Bank"
-     }
-    ]
-   },
-   "quelle_live": true
-  },
-  {
-   "id": "oberdorf-1012",
-   "pid": "00019",
-   "zeit": "2026-12-10T15:05",
-   "spielerin": "Lena Oberdorf",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "VORBERICHT"
-   ],
-   "status": "fit",
-   "headline": "Oberdorf soll weiter nur kurz spielen",
-   "kurz": "Oberdorf bleibt bei Kurzeinsätzen",
-   "text": [
-    "FC Bayern setzt den Aufbau von Lena Oberdorf mit kurzen Einsätzen fort. Trainer Jose Barcala nannte vor dem Heimspiel gegen den 1. FC Nürnberg am Freitag um 18.30 Uhr 10, 15 oder 20 Minuten als Idee. Die Entwicklung sei positiv.",
-    "Nach ihren zwei Kreuzbandrissen will der Verein geduldig und vorsichtig bleiben. Zuletzt hatte die Mittelfeldspielerin eine Reizung im Knie gebremst."
-   ],
-   "kickbase": "Wir erwarten Oberdorf nicht in der Startelf. Sie kommt voraussichtlich als Joker für 10 bis 20 Minuten, die Punkte bleiben daher überschaubar.",
-   "quellen": [
-    {
-     "name": "SPORT1",
-     "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/12/fc-bayern-oberdorf-soll-weiter-geduldig-aufgebaut-werden"
-    }
-   ],
-   "foto": "fotos/fcb-lena-oberdorf.webp",
-   "foto_credit": {
-    "autor": "Steffen Prößdorf",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6658_by_Stepro-2.jpg"
-   }
-  },
-  {
-   "id": "moment-00026-20261208",
-   "pid": "00026",
-   "zeit": "2026-12-08T00:51",
-   "spielerin": "Edna Imade",
-   "verein": "FC Bayern",
-   "nr": "29",
-   "pos": "ST",
-   "tags": [
-    "INSIDER"
-   ],
-   "headline": "Imade im Daten-Check: Was sie so stark macht",
-   "kurz": "Imade im Daten-Check: Was sie so stark macht",
-   "text": [
-    "Am 11. Spieltag holte Edna Imade die Note 7,8. Zeit für den Blick auf ihre ganze Saison. Imade stand in 5 von 11 Ligaspielen in der Startelf, mit 7 Toren und 1 Vorlage.",
-    "Verglichen wird sie mit den anderen 16 Stürmerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
-   ],
-   "grafik": {
-    "typ": "analyse",
-    "modus": "positiv",
-    "abschnitte": [
-     {
-      "h": "Gefahr nach vorn",
-      "g": {
-       "typ": "perzentil",
-       "n": "Edna Imade",
-       "k": "FCB",
-       "verein": "FC Bayern",
-       "posname": "Stürmerin",
-       "gruppe": "Stürmerinnen",
-       "pos": "ST",
-       "min": 483,
-       "vgl": 17,
-       "hinweis": "",
-       "bl": [
-        {
-         "t": "OFFENSIVE",
-         "z": [
-          {
-           "k": "tb",
-           "l": "Torbeteiligungen",
-           "w": "1,49",
-           "p": 100,
-           "r": 1,
-           "hb": 1
-          },
-          {
-           "k": "shot",
-           "l": "Torschüsse",
-           "w": "2,98",
-           "p": 56,
-           "r": 8,
-           "hb": 1
-          },
-          {
-           "k": "kp",
-           "l": "Schlüsselpässe",
-           "w": "0,37",
-           "p": 0,
-           "r": 17,
-           "hb": 1
-          },
-          {
-           "k": "drib",
-           "l": "Dribblings erfolgreich",
-           "w": "0,19",
-           "p": 31,
-           "r": 12,
-           "hb": 1
-          }
-         ]
-        },
-        {
-         "t": "SPIELAUFBAU",
-         "z": [
-          {
-           "k": "pq",
-           "l": "Passquote %",
-           "w": "77 %",
-           "p": 94,
-           "r": 2,
-           "hb": 1
-          }
-         ]
-        },
-        {
-         "t": "ABWEHR",
-         "z": [
-          {
-           "k": "bg",
-           "l": "Ballgewinne",
-           "w": "0,56",
-           "p": 6,
-           "r": 16,
-           "hb": 1
-          },
-          {
-           "k": "zq",
-           "l": "Zweikampfquote %",
-           "w": "45 %",
-           "p": 62,
-           "r": 7,
-           "hb": 1
-          }
-         ]
-        },
-        {
-         "t": "SONSTIGES",
-         "z": [
-          {
-           "k": "note",
-           "l": "Note Ø",
-           "w": "7,7",
-           "p": 100,
-           "r": 1,
-           "hb": 1
-          }
-         ]
-        }
-       ]
-      },
-      "text": [
-       "Ihre Stärken: Torbeteiligungen (1,49 pro 90, Platz 1 von 17), Passquote (77 %, Platz 2 von 17) und Note (7,7, Platz 1 von 17). Luft nach oben hat sie bei den Schlüsselpässen."
-      ]
-     },
-     {
-      "h": "Gefahr vor dem Tor: Wo steht sie?",
-      "g": {
-       "typ": "streu",
-       "titel": "GEFAHR VOR DEM TOR",
-       "ecke": "BEIDES STARK",
-       "x": "Torschüsse pro 90 Min.",
-       "y": "Torbeteiligungen pro 90 Min.",
-       "chips": [
-        "FBL 2026/27",
-        "ST",
-        "pro 90 Min.",
-        "17 Spielerinnen"
-       ],
-       "lab": [
-        "Edna Imade",
-        "Laura Freigang",
-        "Nastassja Lein",
-        "Mei Shimada"
-       ],
-       "mx": 2.76,
-       "my": 0.57,
-       "p": [
-        {
-         "n": "Nele Bauereisen",
-         "k": "FCU",
-         "x": 3.11,
-         "y": 0.59,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Edna Imade",
-         "k": "FCB",
-         "x": 2.98,
-         "y": 1.49,
-         "l": 1,
-         "ich": 1
-        },
-        {
-         "n": "Luca-Emily Birkholz",
-         "k": "SCF",
-         "x": 2.76,
-         "y": 0.34,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Nikola Karczewska",
-         "k": "HSV",
-         "x": 1.99,
-         "y": 0.66,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Delice Boboy",
-         "k": "RBL",
-         "x": 3.29,
-         "y": 0.38,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Maja Sternad",
-         "k": "B04",
-         "x": 0.93,
-         "y": 0.63,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Cornelia Kramer",
-         "k": "B04",
-         "x": 3.07,
-         "y": 0.67,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lydia Andrade",
-         "k": "KOE",
-         "x": 3.17,
-         "y": 0.57,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Pauline Bremer",
-         "k": "KOE",
-         "x": 2.33,
-         "y": 0.73,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Svenja Fölmli",
-         "k": "TSG",
-         "x": 3.82,
-         "y": 0.41,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Nicole Billa",
-         "k": "VFB",
-         "x": 2.32,
-         "y": 0.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Mei Shimada",
-         "k": "SVW",
-         "x": 2.62,
-         "y": 0.8,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Louna Lapassouse",
-         "k": "FCN",
-         "x": 2.25,
-         "y": 0.49,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lara Prašnikar",
-         "k": "WOB",
-         "x": 1.96,
-         "y": 0.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Rebecka Blomqvist",
-         "k": "SGE",
-         "x": 2.3,
-         "y": 0.47,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Nastassja Lein",
-         "k": "FCN",
-         "x": 4.27,
-         "y": 0.29,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Laura Freigang",
-         "k": "SGE",
-         "x": 3.64,
-         "y": 0.75,
-         "l": 1,
-         "ich": 0
-        }
-       ]
-      },
-      "text": [
-       "Im Streudiagramm liegt Imade über dem Median bei den Abschlüssen, über dem Median bei den Torbeteiligungen."
-      ]
-     }
-    ],
-    "fazit": [
-     "Imade ist eine Stürmerin mit vielen Torbeteiligungen, sauberem Passspiel und konstant guten Noten. Zulegen kann sie noch bei den Schlüsselpässen."
-    ],
-    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Stürmerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
-   },
-   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: erwartet in der Startelf. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
-   "quellen": [
-    {
-     "name": "API-Football (Werte pro 90)",
-     "url": "https://www.api-football.com"
-    },
-    {
-     "name": "Sportschau (Minuten, Tore)",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
-    }
-   ],
-   "moment": {
-    "art": "daten",
-    "modus": "positiv"
-   }
-  },
-  {
-   "id": "eriksson-0712",
-   "pid": "00007",
-   "zeit": "2026-12-06T08:10",
-   "spielerin": "Magdalena Eriksson",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "NATIONALTEAM"
-   ],
-   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
-   "text": [
-    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
-    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
-   ],
-   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
-   "status": "fit",
-   "quellen": [
-    {
-     "name": "TV4 (Schweden)",
-     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
-    }
-   ],
-   "foto": "fotos/fcb-magdalena-eriksson.webp",
-   "foto_credit": {
-    "autor": "Mikael Hervestad",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
-   }
-  },
-  {
-   "id": "kats-0712",
-   "pid": "00292",
-   "zeit": "2026-12-07T17:33",
-   "spielerin": "Vital Kats",
-   "verein": "Mainz 05",
-   "nr": "30",
-   "pos": "ST",
-   "tags": [
-    "NATIONALTEAM"
-   ],
-   "headline": "Kats trifft per Elfmeter für Israel",
-   "kurz": "Kats trifft per Elfmeter für Israel",
-   "text": [
-    "Vital Kats stand für Israel im Test gegen Kosovo über 90 Minuten auf dem Platz, Mainz-Kollegin Gentiana Fetaj traf dabei für den Kosovo zum 1:0 beim 2:1 und spielte ebenfalls durch. Im zweiten Spiel gegen Malta begann Kats, wurde in der 65. Minute ausgewechselt und traf per Strafstoß zum 1:0 beim 2:1-Sieg, dazu bereitete sie das zweite Tor vor.",
-    "Fetaj spielte beim 2:2 des Kosovo in Malta die erste Halbzeit. Verletzungen werden in dem Bericht nicht erwähnt."
-   ],
-   "kickbase": "Beide kommen ohne bekannte Blessuren und mit Spielpraxis zurück. Kats ist beim 1. FSV Mainz 05 als Elfmeter- und Eckenschützin gesetzt und startet vermutlich wieder, bei Fetaj ist ebenfalls kein Ausfall bekannt.",
-   "quellen": [
-    {
-     "name": "Wochenblatt Reporter",
-     "url": "https://www.wochenblatt-reporter.de/rheinhessen/c-sport/mainz-05-frauen-kats-und-fetaj-zurueck-von-laenderspielen_a964969"
-    }
-   ],
-   "foto": "fotos/m05-vital-kats.webp",
-   "foto_credit": {
-    "autor": "Mainz 05",
-    "lizenz": "mit Genehmigung: 1. FSV Mainz 05",
-    "url": "https://www.mainz05.de/Tab/Kader-Frauen"
-   }
-  },
-  {
-   "id": "eurlings-0712",
-   "pid": "00384",
-   "zeit": "2026-12-07T11:00",
-   "spielerin": "Hannah Eurlings",
-   "verein": "Union Berlin",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "RÜCKKEHR"
-   ],
-   "status": "fit",
-   "headline": "Eurlings feiert Comeback im Länderspiel",
-   "text": [
-    "Hannah Eurlings ist nach ihrer Verletzung auf den Platz zurückgekehrt. Beim 3:1 der belgischen Nationalmannschaft im Testspiel gegen Südkorea wurde die Stürmerin von Union Berlin nach 77 Minuten eingewechselt.",
-    "Der Verein hatte sie seit Mitte Oktober als verletzt geführt, eine Diagnose wurde nicht veröffentlicht. Ein Einsatz im Ligaspiel steht noch aus."
-   ],
-   "kickbase": "Für Kickbase vermutlich ohne Bedeutung: Eurlings stand in dieser Saison noch in keinem Spieltagskader von Union. Ein Startelf-Einsatz ist zum Auftakt nach der Pause nicht zu erwarten.",
-   "quellen": [
-    {
-     "name": "1. FC Union Berlin",
-     "url": "https://www.fc-union-berlin.de/de/meldungen/aus-fuer-kamber-und-pawollek-in-den-play-offs-campbell-und-reissner-traeumen-weiter-von-der-wm-2027-ARs6gN"
-    }
-   ],
-   "foto": "fotos/fcu-hannah-eurlings.webp",
-   "foto_credit": {
-    "autor": "Union Berlin",
-    "lizenz": "mit Genehmigung: 1. FC Union Berlin",
-    "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
-   }
-  },
-  {
-   "id": "redzepi-0512",
-   "pid": "00347",
-   "zeit": "2026-12-05T18:16",
-   "spielerin": "Dafina Redzepi",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "RÜCKKEHR"
-   ],
-   "status": "fit",
-   "headline": "Redzepi und Hechler spielen im Test wieder",
-   "kurz": "Redzepi und Hechler wieder im Test dabei",
-   "text": [
-    "Dafina Redzepi stand im Testspiel des VfB bei Eintracht Frankfurt (2:1) in der Startformation und hatte nach 14 Minuten die erste gute Chance. Elf Tage zuvor war bekannt geworden, dass sie wegen eines Nasenbeinbruchs und einer leichten Gehirnerschütterung ein bis zwei Wochen fehlt.",
-    "Auch Janina Hechler, zuletzt wegen Krankheit raus, steht im Aufgebot des Tests, ebenso Tamar Dongus nach ihrer Nasenverletzung. Chantal Hagel erzielte das 2:0 (65.)."
-   ],
-   "kickbase": "Redzepi ist zum Ligaspiel gegen RB Leipzig am 13. Dezember voraussichtlich wieder eine Option und führt beim VfB die Ecken an. Ein Testspiel ist kein Beleg für Startelf-Fitness, die Ausfälle gelten aber als erledigt.",
-   "quellen": [
-    {
-     "name": "Eintracht Frankfurt",
-     "url": "https://frauen.eintracht.de/news/testspielniederlage-gegen-stuttgart-180832"
-    }
-   ],
-   "foto": "fotos/vfb-dafina-redzepi.webp",
-   "foto_credit": {
-    "autor": "VfB Stuttgart",
-    "lizenz": "mit Genehmigung: VfB Stuttgart",
-    "url": "https://www.vfb.de/de/1893/frauen/frauen/kader/saisonen/2026-2027/kader/?data=&mobile="
-   }
-  },
-  {
-   "id": "alara-0512",
-   "pid": "00015",
-   "zeit": "2026-12-05T00:19",
-   "spielerin": "Alara",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "NATIONALTEAM"
-   ],
-   "status": "fit",
-   "headline": "Alara trifft dreimal beim 10:0 gegen Peru",
-   "text": [
-    "Die FC-Bayern-Mittelfeldspielerin hat beim 10:0 der DFB-Frauen in Peru ihre ersten Länderspieltore erzielt, gleich drei. Alara war erst nachnominiert worden, nachdem mehrere Spielerinnen die Südamerika-Reise absagen mussten.",
-    "Es war das Ende der Testspielreise der deutschen Mannschaft. Auch Giulia Gwinn gehörte laut Medienberichten zu den auffälligen Spielerinnen."
-   ],
-   "kickbase": "Das Länderspiel bringt keine Kickbase-Punkte, es zeigt aber gute Form und Selbstvertrauen bei einer Spielerin, die beim FC Bayern zuletzt zur Startelf zählte.",
-   "quellen": [
-    {
-     "name": "BR24",
-     "url": "https://www.br.de/nachrichten/sport/fussball-laenderspiel-deutschland-dfb-frauen-zerlegen-peru-alara-sehitler-mit-dreierpack,VcuSux6"
-    },
-    {
-     "name": "Ligaportal",
-     "url": "https://www.ligaportal.at/international/frauenfussball/96060-gwinn-und-alara-glaenzen-dfb-frauen-ueberrollen-peru"
-    }
-   ],
-   "foto": "fotos/fcb-alara-sehitler.webp",
-   "foto_credit": {
-    "autor": "MichaelEmilio",
-    "lizenz": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_Fotball_Damer_v_FC_Bayern_M%C3%BCnchen_Frauen,_21_November_2024_08_(cropped).jpg"
-   }
-  },
-  {
-   "id": "scherer-0412",
-   "pid": "00115",
-   "zeit": "2026-12-04T12:09",
-   "spielerin": "Nora Scherer",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Scherer verlängert in Freiburg trotz Kreuzbandriss",
-   "kurz": "Scherer verlängert beim SC trotz Kreuzbandriss",
-   "text": [
-    "Der SC Freiburg hat den Vertrag mit Angreiferin Nora Scherer verlängert. Sie fällt nach einem Kreuzbandriss aus, die Laufzeit des neuen Vertrags nennt die Quelle nicht.",
-    "Scherer spielt seit 2019 für den Sport-Club und gab im August 2024 ihr Bundesliga-Debüt. Im Sommer 2025 rückte sie fest in den Bundesligakader auf."
-   ],
-   "kickbase": "Für diese Saison spielt Scherer wegen des Kreuzbandrisses keine Rolle mehr, an ihrem Ausfall ändert die Verlängerung nichts.",
-   "quellen": [
-    {
-     "name": "n-tv.de",
-     "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SC-Freiburg-verlaengert-Vertrag-mit-Nora-Scherer-id31610794.html"
-    }
-   ],
-   "foto": "fotos/scf-nora-scherer.webp",
-   "foto_credit": {
-    "autor": "SC Freiburg",
-    "lizenz": "mit Genehmigung: SC Freiburg",
-    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
-   }
-  },
-  {
-   "id": "touon-0212",
-   "zeit": "2026-12-02T12:29",
-   "spielerin": "Ella Touon",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
-   "text": [
-    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
-    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
-   ],
-   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
-   "quellen": [
-    {
-     "name": "1. FC Köln",
-     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
-    }
-   ]
-  },
-  {
-   "id": "altenburg-0212",
-   "pid": "00056",
-   "zeit": "2026-12-02T16:41",
-   "spielerin": "Lina Altenburg",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "TOP",
-    "VERLETZUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Altenburg muss bei der U23 nach Kopfschlag raus",
-   "kurz": "Altenburg raus nach Schlag gegen den Kopf",
-   "text": [
-    "Frankfurts Stammtorhüterin Lina Altenburg wurde im U23-Länderspiel gegen die USA (4:3) in der zweiten Halbzeit nach einem Schlag gegen den Kopf ausgewechselt. Für sie kam Janne Krumme zu ihrem Debüt in der deutschen U23.",
-    "Wie schwer die Folgen sind, nennt Eintracht Frankfurt nicht. Ob sie für das nächste Ligaspiel zur Verfügung steht, ist offen."
-   ],
-   "kickbase": "Altenburg ist bei Frankfurt gesetzt, ihr Einsatz im nächsten Ligaspiel ist wegen der Kopfverletzung fraglich. Eine Kopfverletzung kann Pausen nach sich ziehen. Sophia Winkler wäre die erste Vertretung.",
-   "quellen": [
-    {
-     "name": "Eintracht Frankfurt",
-     "url": "https://frauen.eintracht.de/news/nationalspielerinnen-im-einsatz-180748"
-    }
-   ],
-   "foto": "fotos/sge-lina-altenburg.webp",
-   "foto_credit": {
-    "autor": "Eintracht Frankfurt",
-    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
-    "url": "https://frauen.eintracht.de/kader/"
-   }
-  },
-  {
-   "id": "moment-00009-20261202",
-   "pid": "00009",
-   "zeit": "2026-12-02T09:01",
-   "spielerin": "Giulia Gwinn",
-   "verein": "FC Bayern",
-   "nr": "7",
-   "pos": "ABW",
-   "tags": [
-    "INSIDER",
-    "NATIONALTEAM"
-   ],
-   "headline": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
-   "kurz": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
-   "text": [
-    "Bundestrainer Christian Wück hat Giulia Gwinn für die Südamerikareise nominiert: Argentinien in La Plata (30.11.) und Peru in Rio (4.12.). Nach ihrem Außenbandriss im linken Sprunggelenk ist die Kapitänin wieder dabei. Gwinn stand in 5 von 11 Ligaspielen in der Startelf, mit 1 Tor und 2 Vorlagen.",
-    "Verglichen wird sie mit den anderen 26 Außenverteidigerinnen der Liga, die mindestens 300 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
-   ],
-   "grafik": {
-    "typ": "analyse",
-    "modus": "positiv",
-    "abschnitte": [
-     {
-      "h": "Wie viel spielt sie schon?",
-      "g": {
-       "typ": "verlauf",
-       "titel": "DER WEG ZURÜCK",
-       "s": [
-        {
-         "md": 1,
-         "gk": "FCU",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 2,
-         "gk": "M05",
-         "min": 64,
-         "art": "S"
-        },
-        {
-         "md": 3,
-         "gk": "SCF",
-         "min": 90,
-         "art": "S"
-        },
-        {
-         "md": 4,
-         "gk": "B04",
-         "min": 90,
-         "art": "S"
-        },
-        {
-         "md": 5,
-         "gk": "KOE",
-         "min": 0,
-         "art": "B"
-        },
-        {
-         "md": 6,
-         "gk": "SGE",
-         "min": 86,
-         "art": "S"
-        },
-        {
-         "md": 7,
-         "gk": "VFB",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 8,
-         "gk": "RBL",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 9,
-         "gk": "SVW",
-         "min": 27,
-         "art": "E"
-        },
-        {
-         "md": 10,
-         "gk": "WOB",
-         "min": 62,
-         "art": "S"
-        },
-        {
-         "md": 11,
-         "gk": "TSG",
-         "min": 0,
-         "art": "B"
-        }
-       ],
-       "ausfall": [
-        7,
-        8,
-        "Außenbandriss"
-       ]
-      },
-      "text": [
-       "Gwinn fehlte am 7. und 8. Spieltag. Gegen Werder kam sie für 27 Minuten, in Wolfsburg stand sie 62 Minuten in der Startelf, gegen Hoffenheim saß sie 90 Minuten auf der Bank. In der Champions League gegen Austria Wien spielte sie 78 Minuten. Die Minuten kommen, ein Selbstläufer ist der Platz rechts hinten aber noch nicht."
-      ]
-     },
-     {
-      "h": "Wenn sie spielt, gehört sie zu den Besten ihrer Position",
-      "g": {
-       "typ": "strahl",
-       "titel": "WO STEHT SIE UNTER DEN AUSSENVERTEIDIGERINNEN?",
-       "n": "Giulia Gwinn",
-       "k": "FCB",
-       "z": [
-        {
-         "k": "note",
-         "l": "Note Ø",
-         "w": "7,5",
-         "rang": 1,
-         "von": 27,
-         "alle": [
-          6.14,
-          6.71,
-          5.97,
-          6.59,
-          6.27,
-          6.43,
-          6.35,
-          5.85,
-          6.97,
-          5.89,
-          6.38,
-          6.23,
-          6.56,
-          5.82,
-          5.95,
-          6.4,
-          6.25,
-          6.96,
-          6.99,
-          6.44,
-          6.59,
-          6.76,
-          6.2,
-          6.89,
-          5.35,
-          6.43
-         ],
-         "ich": 7.53,
-         "hb": 1
-        },
-        {
-         "k": "tb",
-         "l": "Torbeteiligungen",
-         "w": "0,64",
-         "rang": 1,
-         "von": 27,
-         "alle": [
-          0.0,
-          0.0,
-          0.1,
-          0.41,
-          0.22,
-          0.17,
-          0.38,
-          0.0,
-          0.0,
-          0.2,
-          0.0,
-          0.0,
-          0.11,
-          0.3,
-          0.0,
-          0.18,
-          0.0,
-          0.2,
-          0.12,
-          0.0,
-          0.34,
-          0.0,
-          0.0,
-          0.58,
-          0.0,
-          0.41
-         ],
-         "ich": 0.64,
-         "hb": 1
-        },
-        {
-         "k": "kp",
-         "l": "Schlüsselpässe",
-         "w": "1,29",
-         "rang": 8,
-         "von": 27,
-         "alle": [
-          0.63,
-          0.64,
-          0.4,
-          0.94,
-          0.54,
-          0.68,
-          1.41,
-          0.61,
-          2.65,
-          1.3,
-          0.28,
-          0.5,
-          1.04,
-          0.59,
-          0.32,
-          0.61,
-          0.8,
-          0.97,
-          1.03,
-          1.62,
-          1.3,
-          0.68,
-          1.6,
-          1.35,
-          0.24,
-          0.42
-         ],
-         "ich": 1.29,
-         "hb": 1
-        },
-        {
-         "k": "zq",
-         "l": "Zweikampfquote %",
-         "w": "62 %",
-         "rang": 4,
-         "von": 27,
-         "alle": [
-          48.94,
-          59.26,
-          53.06,
-          72.06,
-          59.05,
-          54.29,
-          59.09,
-          52.0,
-          55.26,
-          60.83,
-          60.0,
-          57.47,
-          62.5,
-          46.15,
-          52.5,
-          54.67,
-          59.72,
-          66.67,
-          54.05,
-          51.06,
-          38.1,
-          51.06,
-          57.5,
-          51.61,
-          46.15,
-          59.32
-         ],
-         "ich": 62.16,
-         "hb": 1
-        },
-        {
-         "k": "pq",
-         "l": "Passquote %",
-         "w": "86 %",
-         "rang": 4,
-         "von": 27,
-         "alle": [
-          75.45,
-          85.92,
-          68.97,
-          69.59,
-          75.65,
-          62.8,
-          56.2,
-          71.43,
-          74.09,
-          64.62,
-          68.18,
-          82.61,
-          77.5,
-          63.41,
-          65.29,
-          73.08,
-          71.58,
-          83.11,
-          88.57,
-          80.0,
-          79.73,
-          88.98,
-          73.33,
-          88.11,
-          65.41,
-          66.92
-         ],
-         "ich": 86.31,
-         "hb": 1
-        },
-        {
-         "k": "bg",
-         "l": "Ballgewinne",
-         "w": "2,79",
-         "rang": 14,
-         "von": 27,
-         "alle": [
-          2.63,
-          2.09,
-          3.7,
-          5.77,
-          5.11,
-          2.25,
-          3.28,
-          4.68,
-          2.96,
-          7.45,
-          2.75,
-          3.22,
-          2.72,
-          2.36,
-          2.7,
-          4.26,
-          5.26,
-          2.79,
-          2.2,
-          2.7,
-          2.16,
-          4.95,
-          5.25,
-          2.16,
-          1.22,
-          4.39
-         ],
-         "ich": 2.79,
-         "hb": 1
-        }
-       ],
-       "chips": [
-        "FBL 2026/27",
-        "ab 300 Min.",
-        "27 Spielerinnen",
-        "pro 90 Min."
-       ],
-       "hinweis": "Wenig Spielzeit: erst 419 Minuten, die Werte schwanken noch stärker."
-      },
-      "text": [
-       "Unter 27 Außenverteidigerinnen ist sie stark bei Torbeteiligungen (0,64 pro 90, Platz 1 von 27), Zweikampfquote (62 %, Platz 4 von 27) und Passquote (86 %, Platz 4 von 27). Die Werte stehen auf nur 419 Minuten."
-      ]
-     }
-    ],
-    "fazit": [
-     "Gwinn ist eine Außenverteidigerin mit vielen Torbeteiligungen, sicheren Zweikämpfen und sauberem Passspiel."
-    ],
-    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Außenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
-   },
-   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: unsicher. Die Reise ist lang: Nachtspiel in La Plata, dann Rio am 4.12. um 22.15 Uhr. Zuletzt saß sie 90 Minuten auf der Bank. Spielt sie, gehört sie zu den Besten ihrer Position. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
-   "quellen": [
-    {
-     "name": "API-Football (Werte pro 90)",
-     "url": "https://www.api-football.com"
-    },
-    {
-     "name": "Sportschau (Minuten, Tore)",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
-    },
-    {
-     "name": "DFB",
-     "url": "https://www.dfb.de/news/aufgebot-fuer-suedamerikareise-lohmann-zurueck-im-dfb-kader"
-    }
-   ],
-   "moment": {
-    "art": "rueckkehr",
-    "modus": "positiv"
-   }
-  },
-  {
-   "id": "kaestner-0112",
-   "zeit": "2026-12-01T01:00",
-   "spielerin": "Florian Kästner",
-   "verein": "Mainz 05",
-   "nr": "",
-   "pos": "Trainer",
-   "tags": [
-    "TOP",
-    "UPDATE"
-   ],
-   "headline": "Kästner wird neuer Mainz-Trainer",
-   "text": [
-    "Mainz 05 hat Florian Kästner als neuen Cheftrainer der Frauen vorgestellt. Der 27-Jährige kommt mit sofortiger Wirkung vom Zweitligisten Carl Zeiss Jena, den er 2023 übernommen und ein Jahr später in die Bundesliga geführt hatte.",
-    "Die Co-Trainer Marcel Kostadinov und Sho Chikaraishi, die das Team seit der Trennung von Takashi Yamashita am 17. November interimsweise betreut hatten, bleiben an seiner Seite. Kästner leitet am Dienstagnachmittag erstmals das Training."
-   ],
-   "kickbase": "Ein neuer Trainer kann die Startelf verändern. Wir beobachten im Training und beim nächsten Spiel, ob Kästner die Aufstellung umbaut.",
-   "quellen": [
-    {
-     "name": "1. FSV Mainz 05",
-     "url": "https://www.mainz05.de/news/florian-kaestner-wird-neuer-trainer-der-frauen"
-    }
-   ]
-  },
-  {
-   "id": "lichtfus-2711",
-   "pid": "00120",
-   "zeit": "2026-11-27T16:10",
-   "spielerin": "Lisa Lichtfus",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "VERLETZUNG"
-   ],
-   "status": "verletzt",
-   "headline": "Lichtfus erleidet Kreuzbandriss",
-   "kurz": "Lichtfus fällt mit Kreuzbandriss aus",
-   "text": [
-    "Torhüterin Lisa Lichtfus von der TSG Hoffenheim hat sich einen Kreuzbandriss zugezogen. Das meldet der Verein auf seiner Webseite.",
-    "Zu Operation und Ausfallzeit lag beim Lauf noch keine Angabe vor. Ein Kreuzbandriss bedeutet in der Regel eine Pause von mehreren Monaten."
-   ],
-   "kickbase": "Lichtfus stand in dieser Saison in keinem Ligaspiel auf dem Platz und saß seit dem 3. Spieltag auf der Bank. Für Kickbase vermutlich ohne Bedeutung.",
-   "quellen": [
-    {
-     "name": "TSG Hoffenheim",
-     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/11/kreuzbandriss-bei-lisa-lichtfus"
-    }
-   ],
-   "foto": "fotos/tsg-lisa-lichtfus.webp",
-   "foto_credit": {
-    "autor": "WOSOINSIDER",
-    "lizenz": "Platzhalter (kein Vereinsfoto)",
-    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
-   }
-  },
-  {
-   "id": "maas-2711",
-   "pid": "00092",
-   "zeit": "2026-11-27T16:15",
-   "spielerin": "Mia-Lena Maas",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Maas verlängert beim SC Freiburg",
-   "kurz": "Maas verlängert beim SC Freiburg",
-   "text": [
-    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
-    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
-   ],
-   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
-   "quellen": [
-    {
-     "name": "SC Freiburg",
-     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
-    }
-   ],
-   "foto": "fotos/scf-mia-lena-maas.webp",
-   "foto_credit": {
-    "autor": "SC Freiburg",
-    "lizenz": "mit Genehmigung: SC Freiburg",
-    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
    }
   }
  ]
