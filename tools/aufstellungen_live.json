@@ -1,6 +1,33 @@
 {
  "meldungen": [
   {
+   "id": "fehlt-amani-fcb-1112",
+   "pid": "00016",
+   "zeit": "2026-12-11T17:32",
+   "spielerin": "Bernadette Amani",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Amani und Damnjanović nicht im Kader gegen 1. FC Nürnberg",
+   "text": [
+    "In der Liga gegen 1. FC Nürnberg stehen weder in der Startelf noch auf der Bank: Bernadette Amani (4 von 5 Ligaspielen in der Startelf), Jovana Damnjanović (2 von 5 Ligaspielen in der Startelf).",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie alle als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Amani und Damnjanović nicht im Kader"
+  },
+  {
    "id": "aufstellung-fcb-1112",
    "zeit": "2026-12-11T17:32",
    "spielerin": "Spielansetzung",
