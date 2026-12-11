@@ -619,7 +619,8 @@
    ],
    "headline": "Offizielle Aufstellung: FC Bayern gegen 1. FC Nürnberg",
    "text": [
-    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alara, Amani, Damnjanović, Mattner-Trembleau. Die Bank folgt, sobald sie veröffentlicht ist."
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alara, Amani, Damnjanović, Mattner-Trembleau.",
+    "Nicht im Spieltagskader (laut Sportschau), obwohl im letzten Ligaspiel dabei: Amani, Damnjanović. Einen Grund nennt bisher keine Quelle."
    ],
    "kickbase": "",
    "quellen": [
@@ -697,29 +698,76 @@
       "pid": "00026"
      }
     ],
-    "bank": [],
-    "fehlt": [],
-    "bank_offen": true,
-    "nicht_startelf": [
+    "bank": [
+     {
+      "n": "Klink",
+      "p": "TW",
+      "pid": "00002"
+     },
+     {
+      "n": "Eriksson",
+      "p": "ABW",
+      "pid": "00007"
+     },
+     {
+      "n": "Naschenweng",
+      "p": "ABW",
+      "pid": "00012"
+     },
+     {
+      "n": "Oberdorf",
+      "p": "MF",
+      "pid": "00019"
+     },
      {
       "n": "Alara",
       "p": "MF",
-      "pid": "00015"
+      "pid": "00015",
+      "f": "raus"
      },
      {
-      "n": "Amani",
+      "n": "Dunst",
       "p": "MF",
-      "pid": "00016"
+      "pid": "00018"
      },
      {
-      "n": "Damnjanović",
-      "p": "ST",
-      "pid": "00024"
+      "n": "Harder",
+      "p": "MF",
+      "pid": "00025"
      },
      {
       "n": "Mattner-Trembleau",
       "p": "ABW",
-      "pid": "00027"
+      "pid": "00027",
+      "f": "raus"
+     },
+     {
+      "n": "Potsi",
+      "p": "ST",
+      "pid": "00028"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Amani",
+      "p": "MF",
+      "pid": "00016",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "van Eijk",
+      "p": "TW",
+      "pid": "00004",
+      "f": "raus",
+      "war": "Bank"
      }
     ]
    },
