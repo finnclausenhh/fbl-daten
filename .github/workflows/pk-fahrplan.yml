@@ -37,6 +37,11 @@ jobs:
         # am 11.12. lief bis Mittag kein einziger, die Suche stand seit Montag still.
         continue-on-error: true
         run: python3 tools/vorberichte.py --repo .
+      - name: Ausfälle aus den Vorberichten
+        # Finn 11.12.2026: Aus Vorberichten News machen, wenn es etwas Neues zu Ausfällen gibt. Das Skript liefert die
+        # Pflichtliste tools/vorbericht_ausfaelle.json, der nächste Claude-Lauf schreibt daraus die Meldungen.
+        continue-on-error: true
+        run: python3 tools/vorbericht_ausfaelle.py --repo .
       - name: News bauen oder auffrischen
         run: python3 tools/pk_fahrplan.py --repo . --auffrischen
       - name: Speichern
@@ -45,8 +50,10 @@ jobs:
         run: |
           git config user.name "WOSOINSIDER"; git config user.email "finnclausenhh@users.noreply.github.com"
           cp tools/vorberichte.json "$RUNNER_TEMP/vorberichte.json"
+          cp tools/vorbericht_ausfaelle.json "$RUNNER_TEMP/vorbericht_ausfaelle.json" 2>/dev/null || true
           for i in 1 2 3 4 5 6; do
             git add news.json tools/vorberichte.json
+            git add tools/vorbericht_ausfaelle.json 2>/dev/null || true
             if git diff --cached --quiet; then echo "keine Änderung"; exit 0; fi
             git commit -qm "PK-Fahrplan vor dem Spieltag"
             if git push -q origin HEAD:main; then exit 0; fi
@@ -55,6 +62,7 @@ jobs:
             git fetch -q origin main
             git reset -q --hard FETCH_HEAD
             cp "$RUNNER_TEMP/vorberichte.json" tools/vorberichte.json
+            cp "$RUNNER_TEMP/vorbericht_ausfaelle.json" tools/vorbericht_ausfaelle.json 2>/dev/null || true
             python3 tools/pk_fahrplan.py --repo . --auffrischen
           done
           exit 1
