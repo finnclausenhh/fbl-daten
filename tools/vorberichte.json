@@ -129,6 +129,43 @@
     "titel": "Bilder: Spiel der Wölfinnen in Leipzig",
     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/bilder-spiel-der-woelfinnen-in-leipzig-2"
    }
+  },
+  "12": {
+   "FCB": {
+    "zeit": "2026-12-10T16:00",
+    "titel": "Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg",
+    "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+   },
+   "SGE": {
+    "zeit": "2026-12-10T16:00",
+    "titel": "Jahresendspurt an der Weser",
+    "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+   },
+   "SCF": {
+    "zeit": "2026-12-11T00:00",
+    "titel": "Weihnachtsmatch unter Flutlicht",
+    "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+   },
+   "FCU": {
+    "zeit": "2026-12-10T15:00",
+    "titel": "Unionerinnen wollen Heimspieljahr erfolgreich abschließen",
+    "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+   },
+   "VFB": {
+    "zeit": "2026-12-10T19:57",
+    "titel": "Matchfacts: VfB-Frauen – RB Leipzig",
+    "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+   },
+   "TSG": {
+    "zeit": "2026-12-10T16:29",
+    "titel": "Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "HSV": {
+    "zeit": "2026-12-11T12:18",
+    "titel": "Vor dem bayern kracher hsv frauen gastieren in hoffenheim",
+    "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+   }
   }
  },
  "verlauf": {
@@ -147,6 +184,11 @@
     "md": 11,
     "tage_vorher": 1,
     "uhr": "14:21"
+   },
+   {
+    "md": 12,
+    "tage_vorher": 1,
+    "uhr": "16:00"
    }
   ],
   "SVW": [
@@ -239,11 +281,21 @@
     "md": 11,
     "tage_vorher": 2,
     "uhr": "15:19"
+   },
+   {
+    "md": 12,
+    "tage_vorher": 3,
+    "uhr": "19:57"
    }
   ],
   "SCF": [
    {
     "md": 10,
+    "tage_vorher": 2,
+    "uhr": null
+   },
+   {
+    "md": 12,
     "tage_vorher": 2,
     "uhr": null
    }
@@ -258,6 +310,11 @@
     "md": 11,
     "tage_vorher": 3,
     "uhr": "15:42"
+   },
+   {
+    "md": 12,
+    "tage_vorher": 2,
+    "uhr": "16:29"
    }
   ],
   "FCU": [
@@ -270,6 +327,11 @@
     "md": 11,
     "tage_vorher": 2,
     "uhr": "17:30"
+   },
+   {
+    "md": 12,
+    "tage_vorher": 3,
+    "uhr": "15:00"
    }
   ],
   "KOE": [
@@ -294,6 +356,11 @@
     "md": 11,
     "tage_vorher": 2,
     "uhr": "16:00"
+   },
+   {
+    "md": 12,
+    "tage_vorher": 2,
+    "uhr": "16:00"
    }
   ],
   "WOB": [
@@ -313,10 +380,15 @@
     "md": 11,
     "tage_vorher": 1,
     "uhr": null
+   },
+   {
+    "md": 12,
+    "tage_vorher": 1,
+    "uhr": null
    }
   ]
  },
- "stand": "2026-12-08T06:47",
+ "stand": "2026-12-11T12:18",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45"

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T11:51",
+ "stand": "2026-12-11T12:18",
  "meldungen": [
   {
    "id": "oberdorf-1012",
@@ -357,23 +357,55 @@
     "UPDATE"
    ],
    "headline": "Vor dem 12. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
-   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (0 von 14 Vorberichten da)",
+   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (7 von 14 Vorberichten da)",
    "text": [
     "Vor dem 12. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
-    "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Vor solchen Spielen gibt es üblicherweise eine Pressekonferenz mit Trainer José Barcala, meist am Vortag (Do 10.12.). Einen Termin hat der Verein noch nicht genannt, danach FC Bayern TV, Aussagen meist auch auf fcbayern.com.",
+    "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Die Pressekonferenz ist gelaufen (Do 10.12.). Was zum Personal gesagt wurde, steht in unseren News: „Oberdorf soll weiter nur kurz spielen“.",
     "Keine Pressekonferenz vor dem Spiel bekannt: 1. FC Nürnberg, Werder Bremen, Eintracht Frankfurt, TSG Hoffenheim, Hamburger SV, Union Berlin, Mainz 05, SC Freiburg, VfL Wolfsburg, VfB Stuttgart, RB Leipzig, Bayer Leverkusen, 1. FC Köln. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
     "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
-    "FC Bayern gegen 1. FC Nürnberg (Fr 11.12., 18:30 Uhr): FC Bayern noch nicht da, meist am Vortag, gegen 14 Uhr; 1. FC Nürnberg noch nicht da, meist zwei Tage vorher.",
-    "Werder Bremen gegen Eintracht Frankfurt (Sa 12.12., 12:00 Uhr): Werder Bremen noch nicht da, meist am Vortag, gegen 16 Uhr; Eintracht Frankfurt noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
-    "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim noch nicht da, meist zwei Tage vorher, gegen 17 Uhr; Hamburger SV noch nicht da, zuletzt am Vortag.",
-    "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin noch nicht da, meist am Vortag, gegen 9 Uhr; Mainz 05 noch nicht da, meist zwei Tage vorher.",
-    "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg noch nicht da, zuletzt zwei Tage vorher; VfL Wolfsburg noch nicht da, meist am Vortag.",
-    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart noch nicht da, meist zwei Tage vorher, gegen 15 Uhr; RB Leipzig noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
+    "FC Bayern gegen 1. FC Nürnberg (Fr 11.12., 18:30 Uhr): FC Bayern seit Do 10.12., 16:00 Uhr: „Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg“; 1. FC Nürnberg noch nicht da, meist zwei Tage vorher.",
+    "Werder Bremen gegen Eintracht Frankfurt (Sa 12.12., 12:00 Uhr): Werder Bremen noch nicht da, meist am Vortag, gegen 16 Uhr; Eintracht Frankfurt seit Do 10.12., 16:00 Uhr: „Jahresendspurt an der Weser“.",
+    "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim seit Do 10.12., 16:29 Uhr: Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“; Hamburger SV seit Fr 11.12., 12:18 Uhr: „Vor dem bayern kracher hsv frauen gastieren in hoffenheim“.",
+    "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin seit Do 10.12., 15:00 Uhr: „Unionerinnen wollen Heimspieljahr erfolgreich abschließen“; Mainz 05 noch nicht da, meist zwei Tage vorher.",
+    "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg seit Fr 11.12.: „Weihnachtsmatch unter Flutlicht“; VfL Wolfsburg noch nicht da, meist am Vortag.",
+    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart seit Do 10.12., 19:57 Uhr: „Matchfacts: VfB-Frauen – RB Leipzig“; RB Leipzig noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
     "Bayer Leverkusen gegen 1. FC Köln (Mo 14.12., 18:00 Uhr): Bayer Leverkusen noch nicht da, meist am Vortag; 1. FC Köln noch nicht da, meist zwei Tage vorher, gegen 12 Uhr.",
     "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
    ],
-   "kickbase": "Aufstellung erst nach den Pressekonferenzen festzurren (FC Bayern). Bei allen anderen ist die offizielle Aufstellung vor Anpfiff die erste sichere Info.",
+   "kickbase": "Die Pressekonferenzen sind gelaufen, die Infos daraus stehen in den News. Die nächste sichere Info ist die offizielle Aufstellung etwa eine Stunde vor Anpfiff.",
    "quellen": [
+    {
+     "name": "Vorbericht FC Bayern",
+     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+    },
+    {
+     "name": "Vorbericht Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+    },
+    {
+     "name": "Vorbericht TSG Hoffenheim",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+    },
+    {
+     "name": "Vorbericht Hamburger SV",
+     "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+    },
+    {
+     "name": "Vorbericht Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+    },
+    {
+     "name": "Vorbericht SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+    },
+    {
+     "name": "Vorbericht VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+    },
+    {
+     "name": "SPORT1",
+     "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/12/fc-bayern-oberdorf-soll-weiter-geduldig-aufgebaut-werden"
+    },
     {
      "name": "FC Bayern Frauen",
      "url": "https://fcbayern.com/frauen/de"
@@ -387,16 +419,18 @@
       "k": "FCB",
       "name": "FC Bayern",
       "anstoss": "2026-12-11T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T17:15",
-       "uhr": true
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg",
+       "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
       },
+      "erwartet": null,
       "seite": "https://fcbayern.com/frauen/de",
       "pk": {
        "tag": "Do 10.12.",
-       "bestaetigt": false,
-       "kurz": null
+       "bestaetigt": true,
+       "kurz": "Do 10.12., gelaufen",
+       "gelaufen": true
       }
      },
      {
@@ -427,11 +461,12 @@
       "k": "SGE",
       "name": "Eintracht Frankfurt",
       "anstoss": "2026-12-12T12:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T16:00",
-       "uhr": true
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Jahresendspurt an der Weser",
+       "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
       },
+      "erwartet": null,
       "seite": "https://frauen.eintracht.de/",
       "pk": null
      },
@@ -439,11 +474,12 @@
       "k": "TSG",
       "name": "TSG Hoffenheim",
       "anstoss": "2026-12-12T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T17:15",
-       "uhr": true
+      "vb": {
+       "zeit": "2026-12-10T16:29",
+       "titel": "Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+       "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
       },
+      "erwartet": null,
       "seite": "https://www.tsg-hoffenheim.de/",
       "pk": null
      },
@@ -451,11 +487,12 @@
       "k": "HSV",
       "name": "Hamburger SV",
       "anstoss": "2026-12-12T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11",
-       "uhr": false
+      "vb": {
+       "zeit": "2026-12-11T12:18",
+       "titel": "Vor dem bayern kracher hsv frauen gastieren in hoffenheim",
+       "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
       },
+      "erwartet": null,
       "seite": "https://www.hsv.de/",
       "pk": null
      },
@@ -463,11 +500,12 @@
       "k": "FCU",
       "name": "Union Berlin",
       "anstoss": "2026-12-13T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12T09:00",
-       "uhr": true
+      "vb": {
+       "zeit": "2026-12-10T15:00",
+       "titel": "Unionerinnen wollen Heimspieljahr erfolgreich abschließen",
+       "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
       },
+      "erwartet": null,
       "seite": "https://www.fc-union-berlin.de/",
       "pk": null
      },
@@ -487,11 +525,12 @@
       "k": "SCF",
       "name": "SC Freiburg",
       "anstoss": "2026-12-13T16:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11",
-       "uhr": false
+      "vb": {
+       "zeit": "2026-12-11T00:00",
+       "titel": "Weihnachtsmatch unter Flutlicht",
+       "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
       },
+      "erwartet": null,
       "seite": "https://www.scfreiburg.com/",
       "pk": null
      },
@@ -511,11 +550,12 @@
       "k": "VFB",
       "name": "VfB Stuttgart",
       "anstoss": "2026-12-13T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T15:15",
-       "uhr": true
+      "vb": {
+       "zeit": "2026-12-10T19:57",
+       "titel": "Matchfacts: VfB-Frauen – RB Leipzig",
+       "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
       },
+      "erwartet": null,
       "seite": "https://www.vfb.de/",
       "pk": null
      },
@@ -556,7 +596,7 @@
       "pk": null
      }
     ],
-    "stand": "2026-12-11T11:51"
+    "stand": "2026-12-11T12:18"
    }
   },
   {
