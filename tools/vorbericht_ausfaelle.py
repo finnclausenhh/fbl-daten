@@ -27,9 +27,12 @@ TZ = ZoneInfo("Europe/Berlin")
 RAUS = re.compile(r"\b(fehl(t|en|te|ten)|fällt\b.*\baus|fallen\b.*\baus|ausfall|ausfällt|ausfallen|verletz\w*|kreuzband\w*|"
                   r"muskel\w*|bänder\w*|sehne\w*|\w*bruch\b|gehirnerschütterung|krank\w*|infekt\w*|grippe\w*|"
                   r"nicht zur verfügung|nicht dabei|passen müssen|muss passen|müssen passen|gesperrt|\w*sperre\b|"
-                  r"reha\w*|operiert|operation|zwangspause|außer gefecht|nicht im kader|kader nicht|verzichten)", re.I)
+                  r"reha\w*|operiert|operation|zwangspause|außer gefecht|nicht im kader|kader nicht|verzichten|individuell\w*|"
+                  r"aufbautraining|an (ihrem|ihren) comebacks?)", re.I)
+# "arbeitet individuell an ihrem Comeback" heißt: noch nicht dabei (HSV-Vorbericht 20.11.2026)
+NOCH_NICHT = re.compile(r"an (ihrem|ihren) comebacks?|individuell\w*|aufbautraining", re.I)
 FRAGLICH = re.compile(r"\b(fraglich|angeschlagen|einsatz (ist )?offen|kurzfristig entschieden|entscheidet sich kurzfristig|"
-                      r"fragezeichen|wackelt|steht auf der kippe|nicht sicher|abwarten|individuell|belastungssteuerung|"
+                      r"fragezeichen|wackelt|steht auf der kippe|nicht sicher|abwarten|belastungssteuerung|"
                       r"leicht(e|en)? beschwerden|blessur\w*)", re.I)
 ZURUECK = re.compile(r"\b(zurück\b|zurückkehr\w*|rückkehr\w*|comeback|wieder (dabei|fit|im training|einsatzbereit|an bord|"
                      r"zur verfügung|spielberechtigt|eine option|im kader|mit dabei)|steht wieder|einsatzbereit|"
@@ -44,6 +47,11 @@ def jetzt():
 def saetze(text):
     text = re.sub(r"\s+", " ", text or "")
     return [s.strip() for s in re.split(r"(?<=[.!?“\"])\s+(?=[A-ZÄÖÜ„\"])", text) if len(s.strip()) > 20]
+
+
+GEWOEHNLICH = {"voll", "grund", "klein", "lang", "wolf", "kraft", "hahn", "fuchs", "jung", "alt", "neu", "frei", "weiss", "schwarz",
+               "braun", "stark", "rose", "winter", "sommer", "berg", "busch", "keller", "koch", "meyer", "becker", "wagner",
+               "baum", "stein", "vogel", "fischer", "kaiser", "konig", "graf", "huber", "lange", "ende", "mai", "weber"}
 
 
 def namen_index(spielerinnen):
@@ -64,9 +72,15 @@ def finde(satz, spielerinnen, nach, k_verein):
     for nn, ps in nach.items():
         if len(nn) < 4 or " " + nn + " " not in t:
             continue
+        # Nachname allein nur für den eigenen Verein, groß geschrieben und kein gewöhnliches Wort
+        # (Test Spieltag 10: "voll im Training" traf Charlotte Voll, "auf Grund von" traf Emilia Grund)
+        if nn in GEWOEHNLICH:
+            continue
         eigene = [p for p in ps if p["k"] == k_verein]
-        kandid = eigene if len(eigene) == 1 else (ps if len(ps) == 1 else [])
+        kandid = eigene if len(eigene) == 1 else []
         for p in kandid:
+            if not re.search(r"(?<![\wÄÖÜäöüß])" + re.escape(p["n"].split()[-1]) + r"(?![\wäöüß])", satz):
+                continue
             if p not in out:
                 out.append(p)
     return out
@@ -76,6 +90,8 @@ def art(satz):
     r, f, z = bool(RAUS.search(satz)), bool(FRAGLICH.search(satz)), bool(ZURUECK.search(satz))
     if NEGIERT.search(satz):
         f = False
+    if NOCH_NICHT.search(satz):
+        z = False
     if z and not r and not f:
         return "zurueck"
     if f:
@@ -113,6 +129,7 @@ def lange_raus(st):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", default=".")
+    ap.add_argument("--md", help="nur zum Testen: anderer Spieltag, schreibt nach /tmp")
     a = ap.parse_args()
     pv = os.path.join(a.repo, "tools/vorberichte.json")
     po = os.path.join(a.repo, "tools/vorbericht_ausfaelle.json")
@@ -123,7 +140,9 @@ def main():
     nach = namen_index(sp)
     nun = jetzt()
 
-    md = max(vb.get("spieltage", {}), key=int, default=None)
+    md = a.md or max(vb.get("spieltage", {}), key=int, default=None)
+    if a.md:
+        po, alt = "/tmp/vorbericht_ausfaelle_test.json", {}
     if not md:
         print("kein Spieltag"); return
     if alt.get("md") != md:
@@ -135,7 +154,10 @@ def main():
     offen, bekannt, erledigt, ohne_text = [], [], [], []
     for k, e in vb["spieltage"][md].items():
         url = e["url"]
-        if url not in texte or not texte[url]:
+        leer = alt.get("leer_versuch", {})
+        if url not in texte or (not texte[url] and leer.get(url, "") < (nun - timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M")):
+            leer[url] = nun.strftime("%Y-%m-%dT%H:%M")
+            alt["leer_versuch"] = leer
             try:
                 texte[url] = F.auszug(url, 8000) or ""
             except Exception as ex:  # noqa: BLE001
@@ -175,7 +197,7 @@ def main():
 
     out = {"_hinweis": __doc__.strip().splitlines()[0], "stand": nun.strftime("%Y-%m-%dT%H:%M"), "md": md,
            "offen": offen, "bekannt": bekannt, "erledigt": erledigt, "ohne_text": ohne_text,
-           "texte": texte}
+           "texte": texte, "leer_versuch": alt.get("leer_versuch", {})}
     json.dump(out, open(po, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Spieltag {md}: {len(offen)} offen, {len(bekannt)} bekannt, {len(erledigt)} erledigt, {len(ohne_text)} ohne Text")
     for i in offen:
