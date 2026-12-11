@@ -6,8 +6,9 @@ name: PK-Fahrplan
 # Montag alle 3 Stunden aufgefrischt (Zeit bleibt, nicht angeheftet), der Verlauf in tools/vorberichte.json lernt die Gewohnheit.
 on:
   schedule:
-    - cron: "5 7 * * 5"          # Freitag 08:05 (MEZ): News anlegen
-    - cron: "35 5-20/3 * * 5,6,0,1"  # Fr bis Mo alle 3 Stunden: neue Vorberichte nachtragen
+    # Seit 11.12.2026 täglich (Finn: Fahrplan zeigte freitags "0 von 14 Vorberichten", obwohl die Vereine sie Mi/Do bringen).
+    # Die News entsteht automatisch, sobald der erste Anstoß höchstens 4 Tage entfernt ist, egal an welchem Wochentag.
+    - cron: "35 5-21/2 * * *"    # täglich 06:35 bis 22:35 (MEZ) alle 2 Stunden: Vorberichte suchen, News anlegen/auffrischen
   # Seit 21.11.2026: nach jedem fremden Push auf news.json (z. B. Spiegel aus dem Artifact) die News sofort wieder einbauen,
   # sonst fehlt sie bis zum nächsten Lauf. Pushes dieser Action lösen sie nicht erneut aus.
   push:
@@ -32,7 +33,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Vorberichte suchen
-        if: github.event_name != 'push'
+        # Seit 11.12.2026 auch nach jedem fremden Push (dauert rund 15 s): GitHub lässt geplante Läufe oft ausfallen,
+        # am 11.12. lief bis Mittag kein einziger, die Suche stand seit Montag still.
         continue-on-error: true
         run: python3 tools/vorberichte.py --repo .
       - name: News bauen oder auffrischen

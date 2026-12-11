@@ -114,6 +114,19 @@ def vb_zeit(z):
     return f"seit {WT[d.weekday()]} {d.day}.{d.month}." + ("" if z.endswith("T00:00") else f", {d:%H:%M} Uhr")
 
 
+def aus_news(news, name, an, jetzt):
+    """Finn 11.12.2026: Der Fahrplan zeigte "0 von 14 Vorberichten" und "Bayern-PK noch nicht terminiert", obwohl im Feed schon
+    die Oberdorf-Meldung aus der Bayern-PK stand. Eigene Meldungen mit Tag VORBERICHT (Vorbericht, Pressekonferenz,
+    Trainerstimme vor dem Spiel) zählen jetzt als Beleg: höchstens 4 Tage vor Anstoß und vor dem Anstoß erschienen."""
+    von = (an - timedelta(days=4)).strftime("%Y-%m-%dT%H:%M")
+    bis = min(an, jetzt).strftime("%Y-%m-%dT%H:%M")
+    treffer = [m for m in news.get("meldungen", [])
+               if m.get("verein") == name and "VORBERICHT" in (m.get("tags") or [])
+               and not m.get("id", "").startswith(("pk-", "fehlt-", "aufstellung-", "endstand-"))
+               and von <= (m.get("zeit") or "") <= bis]
+    return sorted(treffer, key=lambda m: m["zeit"])
+
+
 def bauen(repo, jetzt, neu=False, auffrischen=False):
     sp = json.load(open(os.path.join(repo, "spielplan.json"), encoding="utf-8"))
     pfad_news = os.path.join(repo, "news.json")
@@ -175,8 +188,23 @@ def bauen(repo, jetzt, neu=False, auffrischen=False):
                 zeilen.append(f"{name} (gegen {gname}, {zeit_txt(an)}): Pressekonferenz {wann}, mit {wer}" + (f", {wo}" if wo else "") + ".")
             else:  # nur Gewohnheit, Termin nicht bestätigt
                 zeilen.append(f"{name} (gegen {gname}, {zeit_txt(an)}): Vor solchen Spielen gibt es üblicherweise eine Pressekonferenz mit {wer}, meist am Vortag ({tag_vorher(an)}). Einen Termin hat der Verein noch nicht genannt" + (f", danach {wo}" if wo else "") + ".")
-            mit_pk.append(name)
-            pk_k[k] = {"tag": tag_vorher(an), "bestaetigt": bool(wann), "kurz": (t or {}).get("kurz")}
+            # PK schon gelaufen? Belegt durch eine eigene Vorbericht-Meldung ab dem Vortag, oder der Vortag ist vorbei.
+            belege = [m for m in aus_news(news, name, an, jetzt) if m["zeit"][:10] >= (an.date() - timedelta(days=1)).isoformat()]
+            vortag_vorbei = jetzt.date() >= an.date()
+            if belege or vortag_vorbei:
+                zeilen.pop()
+                if belege:
+                    zeilen.append(f"{name} (gegen {gname}, {zeit_txt(an)}): Die Pressekonferenz ist gelaufen ({tag_vorher(an)}). Was zum Personal gesagt wurde, steht in unseren News: "
+                                  + "; ".join(f"„{m['headline']}“" for m in belege[:3]) + ".")
+                else:
+                    zeilen.append(f"{name} (gegen {gname}, {zeit_txt(an)}): Die Pressekonferenz war üblicherweise am Vortag ({tag_vorher(an)}). Neue Personalinfos daraus haben wir nicht gefunden.")
+                pk_k[k] = {"tag": tag_vorher(an), "bestaetigt": True, "kurz": f"{tag_vorher(an)}, gelaufen", "gelaufen": True}
+                for m in belege[:2]:
+                    for q in m.get("quellen", [])[:1]:
+                        quellen.append(q)
+            else:
+                mit_pk.append(name)
+                pk_k[k] = {"tag": tag_vorher(an), "bestaetigt": bool(wann), "kurz": (t or {}).get("kurz")}
             q = (t or {}).get("quelle")
             if q and isinstance(q, dict):
                 quellen.append(q)
@@ -184,9 +212,10 @@ def bauen(repo, jetzt, neu=False, auffrischen=False):
                 quellen.append({"name": g["quelle"][0], "url": g["quelle"][1]})
     ohne = [p for p in partien]
     ohne_namen = []
+    gelaufen = {n for p in partien for k, n in ((p["heim_k"], p["heim"]), (p["gast_k"], p["gast"])) if (pk_k.get(k) or {}).get("gelaufen")}
     for p in ohne:
         for n in (p["heim"], p["gast"]):
-            if n not in mit_pk:
+            if n not in mit_pk and n not in gelaufen:
                 ohne_namen.append(n)
 
     text = [f"Vor dem {md}. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung."]
@@ -202,8 +231,14 @@ def bauen(repo, jetzt, neu=False, auffrischen=False):
         teile = []
         for k, name in ((p["heim_k"], p["heim"]), (p["gast_k"], p["gast"])):
             e = vb_md.get(k)
+            if not e:
+                hn = aus_news(news, name, an, jetzt)
+                if hn:
+                    m0 = hn[0]
+                    e = {"zeit": m0["zeit"], "titel": m0["headline"], "url": (m0.get("quellen") or [{}])[0].get("url") or VEREINSSEITE.get(k, ""),
+                         "news_id": m0["id"]}
             vereine.append({"k": k, "name": name, "anstoss": p["anstoss"],
-                            "vb": {"zeit": e.get("zeit"), "titel": e["titel"].strip(), "url": e["url"]} if e else None,
+                            "vb": ({"zeit": e.get("zeit"), "titel": e["titel"].strip(), "url": e["url"]} | ({"news_id": e["news_id"]} if e.get("news_id") else {})) if e else None,
                             "erwartet": None if e else erwartet_bis(vb.get("verlauf", {}).get(k, []), an, md),
                             "seite": VEREINSSEITE.get(k), "pk": pk_k.get(k)})
             if e:
@@ -220,9 +255,12 @@ def bauen(repo, jetzt, neu=False, auffrischen=False):
                     teile.append(f"{name} noch nicht da" + (f", {g}" if g else ", noch kein fester Rhythmus bekannt"))
         text.append(f"{p['heim']} gegen {p['gast']} ({zeit_txt(an)}): " + "; ".join(teile) + ".")
     text.append("Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben.")
-    kick = ("Aufstellung erst nach den Pressekonferenzen festzurren"
-            + (f" ({', '.join(dict.fromkeys(mit_pk))})" if mit_pk else "")
-            + ". Bei allen anderen ist die offizielle Aufstellung vor Anpfiff die erste sichere Info.")
+    if mit_pk:
+        kick = (f"Aufstellung erst nach den Pressekonferenzen festzurren ({', '.join(dict.fromkeys(mit_pk))})."
+                " Bei allen anderen ist die offizielle Aufstellung vor Anpfiff die erste sichere Info.")
+    else:
+        kick = ("Die Pressekonferenzen sind gelaufen, die Infos daraus stehen in den News." if gelaufen else "Diesmal gibt es keine Pressekonferenz.") + \
+               " Die nächste sichere Info ist die offizielle Aufstellung etwa eine Stunde vor Anpfiff."
     seen, qn = set(), []
     for q in quellen:
         if q["url"] not in seen:

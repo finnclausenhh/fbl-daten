@@ -563,11 +563,37 @@ def weiterhin(m, news, spielplan):
     return f"Wie angekündigt fehlen außerdem {', '.join(namen[:-1])} und {namen[-1]}."
 
 
+ALTER_TAGE = 14  # wie die Claude-Läufe: Meldungen älter als 14 Tage fliegen raus
+
+
+def ohne_alte(news, live):
+    """Finn 11.12.2026: Im Feed standen "nicht im Kader"-Meldungen vom 01.11., weil sie aus den Ableitungen stündlich neu
+    gebaut und wieder eingefügt wurden, obwohl die Läufe sie nach 14 Tagen entfernen. Alte Live-Meldungen (fehlt-,
+    aufstellung-) und Ableitungen werden jetzt hier gelöscht, damit sie niemand mehr zurückholt."""
+    grenze = (datetime.now(TZ) - timedelta(days=ALTER_TAGE)).strftime("%Y-%m-%d")
+    alt = lambda m: (m.get("zeit") or "9999")[:10] < grenze
+    weg = [m["id"] for m in live.get("meldungen", []) if alt(m)]
+    weg += [m["id"] for m in news["meldungen"] if m["id"].startswith(("fehlt-", "aufstellung-")) and alt(m) and m["id"] not in weg]
+    n_ab = len(live.get("ableitungen", []))
+    live["ableitungen"] = [x for x in live.get("ableitungen", []) if not alt(x)]
+    if weg:
+        live["meldungen"] = [m for m in live.get("meldungen", []) if m["id"] not in weg]
+        news["meldungen"] = [m for m in news["meldungen"] if m["id"] not in weg]
+    return weg if (weg or n_ab != len(live["ableitungen"])) else []
+
+
 def fehlt_meldungen(a, pn, pl, news, live, spielplan):
     """Eine Meldung je Verein und Spiel, Aufmacher nur mit Stammspielerin; Ergänzungsspielerinnen stehen im Text."""
+    weg = ohne_alte(news, live)
+    if weg:
+        print(f"älter als {ALTER_TAGE} Tage entfernt: {weg}")
+        speichern(a, pn, pl, news, live, f"Aufstellungen live: alte Meldungen entfernt ({len(weg)})")
     ids = {m["id"] for m in news["meldungen"]} | set(live.get("entfernt", []))
     gruppen = {}
+    grenze_alt = (datetime.now(TZ) - timedelta(days=ALTER_TAGE)).strftime("%Y-%m-%d")
     for x in live.get("ableitungen", []):
+        if (x.get("zeit") or "")[:10] < grenze_alt:
+            continue
         if x.get("spielerin") and x["verein"] in AB.KURZ:
             gruppen.setdefault((x["verein"], x["zeit"][:10], x["gegner"]), []).append(x)
     neu, ersetzt = [], []

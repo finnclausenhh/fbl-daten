@@ -40,7 +40,15 @@ GEGNER = {"FCB": ["bayern", "fcb", "münchen", "muenchen", "meister"], "WOB": ["
 VOR = re.compile(r"vorbericht|vorschau|preview|matchfacts|zahlen\s*&\s*fakten|faktenlage|spielinfo|vor dem spiel|"
                  r"zu gast|gastier|empfang|heimspiel|auswärts|auswaerts|duell|punktejagd|flutlicht|wollen|gegen |vs\.?|an die |nach ", re.I)
 ERGEBNIS = re.compile(r"\b\d+\s*:\s*\d+\b|sieg\b|siegen|gewinn|niederlage|verlier|remis|unentschieden|punkt geholt|nachbericht|"
-                      r"spielbericht|stimmen zum|ticket|vorverkauf|fanbus|trikot|gewinnspiel|dauerkarte|highlights|zweite mannschaft|u\d\d|juniorinnen|frauen ii|ii\b", re.I)
+                      r"spielbericht|stimmen zum|ticket|vorverkauf|fanbus|trikot|gewinnspiel|dauerkarte|highlights|zweite mannschaft|u\d\d|juniorinnen|frauen ii|ii\b|"
+                      r"fan-?infos?|faninfos?|anreise", re.I)
+# Finn 11.12.2026: "Pokalduell mit der Eintracht" (SC Freiburg U17) und "Fan-Infos ... gegen Eintracht" (Werder) galten als
+# Vorbericht. Auch der Link wird jetzt geprüft, und ein Artikel, der einen anderen Bundesligisten als den Gegner nennt, zählt nicht.
+LINK_AUS = re.compile(r"juniorinnen|u1\d|u2\d|trikot|ticket|fan-?info|anreise", re.I)
+# Eindeutige Vereinsnamen für "nennt einen anderen Bundesligisten" (nur ganze Wörter, keine Kürzel wie bayer/club/meister)
+NAME = {"FCB": r"bayern|münchen", "WOB": r"wolfsburg|wölfinnen", "SGE": r"frankfurt|eintracht", "B04": r"leverkusen",
+        "KOE": r"köln", "RBL": r"leipzig", "SVW": r"werder|bremen", "SCF": r"freiburg", "FCU": r"union|unionerinnen",
+        "VFB": r"stuttgart", "TSG": r"hoffenheim", "HSV": r"hsv|hamburg", "FCN": r"nürnberg", "M05": r"mainz"}
 
 
 def gewohnheit(verlauf):
@@ -115,9 +123,12 @@ def suchen(repo, jetzt):
         for i in items:
             titel = re.sub(r"\s+-\s+[^-]+$", "", i["titel"]) if q["typ"] == "googlenews" else i["titel"]
             text = (titel + " " + i["url"]).lower()
-            if ERGEBNIS.search(titel) or i["url"] in bekannt:
+            if ERGEBNIS.search(titel) or LINK_AUS.search(i["url"]) or i["url"] in bekannt:
                 continue
             treffer_geg = any(w in text for w in GEGNER[geg])
+            andere = [kk for kk, rx in NAME.items() if kk not in (k, geg) and re.search(rf"\b(?:{rx})\b", titel, re.I)]
+            if andere and not treffer_geg:
+                continue
             if not (treffer_geg or re.search(r"vorbericht|vorschau|matchfacts|zahlen\s*&\s*fakten|faktenlage", text)):
                 continue
             if not (treffer_geg or VOR.search(titel)):
