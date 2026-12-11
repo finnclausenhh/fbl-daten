@@ -1,6 +1,6 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-11T18:51",
+ "stand": "2026-12-11T19:46",
  "md": "12",
  "offen": [
   {
@@ -116,26 +116,6 @@
    "grund_bisher": "Kaderplatz gegen Freiburg entscheidet sich kurzfristig",
    "status_stand": "2026-11-12",
    "prognose": "unwahrscheinlich",
-   "quelle": {
-    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-   },
-   "vorbericht_zeit": "2026-12-10T16:29",
-   "vorbericht_verein": "TSG"
-  },
-  {
-   "id": "TSG-natter-md12",
-   "spielerin": "Linda Natter",
-   "pid": "00144",
-   "verein": "TSG Hoffenheim",
-   "k": "TSG",
-   "pos": "ST",
-   "art": "zurueck",
-   "satz": "Nadine Bitzer und Linda Natter kehren nach ihren Ausfällen beim Spiel gegen München zurück in den Kader.",
-   "status_bisher": "fraglich",
-   "grund_bisher": "angeschlagen, Art nicht genannt",
-   "status_stand": "2026-11-23",
-   "prognose": "unsicher",
    "quelle": {
     "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
@@ -446,7 +426,29 @@
    "vorbericht_verein": "TSG"
   }
  ],
- "erledigt": [],
+ "erledigt": [
+  {
+   "id": "TSG-natter-md12",
+   "spielerin": "Linda Natter",
+   "pid": "00144",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "ST",
+   "art": "zurueck",
+   "satz": "Nadine Bitzer und Linda Natter kehren nach ihren Ausfällen beim Spiel gegen München zurück in den Kader.",
+   "status_bisher": "zurueck",
+   "grund_bisher": "wieder im Kader gegen den HSV (Vorbericht)",
+   "status_stand": "2026-12-10",
+   "prognose": "unsicher",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG",
+   "ergebnis": "meldung natter-1012"
+  }
+ ],
  "ohne_text": [
   {
    "verein": "FCB",
