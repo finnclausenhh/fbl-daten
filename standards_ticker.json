@@ -1,5 +1,5 @@
 {
-"spiele": 76,
+"spiele": 78,
 "teams": {
 "FCB": [
 {
@@ -69,7 +69,7 @@
 {
 "k": "FCB",
 "n": "Edna Imade",
-"kopf": 4,
+"kopf": 5,
 "std_kopf": 1,
 "std_tore": 0,
 "ecke_tritt": 0,
@@ -171,7 +171,7 @@
 "ecke_tritt": 3,
 "fs_tritt": 6,
 "std_kopftore": 0,
-"ecke_l": 0,
+"ecke_l": 1,
 "ecke_r": 3,
 "fs_l": 3,
 "fs_r": 1,
@@ -952,7 +952,7 @@
 "ecke_tritt": 0,
 "fs_tritt": 1,
 "std_kopftore": 0,
-"ecke_l": 2,
+"ecke_l": 3,
 "ecke_r": 1,
 "fs_l": 1,
 "fs_r": 0,
@@ -1030,6 +1030,22 @@
 },
 {
 "k": "TSG",
+"n": "Vanessa Diehm",
+"kopf": 1,
+"std_kopf": 1,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 0,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 0
+},
+{
+"k": "TSG",
 "n": "Lisa Doorn",
 "kopf": 1,
 "std_kopf": 1,
@@ -1083,14 +1099,14 @@
 "std_kopf": 0,
 "std_tore": 0,
 "ecke_tritt": 0,
-"fs_tritt": 0,
+"fs_tritt": 1,
 "std_kopftore": 0,
-"ecke_l": 0,
+"ecke_l": 1,
 "ecke_r": 2,
 "fs_l": 1,
-"fs_r": 0,
+"fs_r": 1,
 "fs_direkt": 0,
-"fs_flanke": 3
+"fs_flanke": 4
 },
 {
 "k": "TSG",
@@ -1374,7 +1390,7 @@
 {
 "k": "B04",
 "n": "Paulina Tomasiak",
-"kopf": 1,
+"kopf": 2,
 "std_kopf": 0,
 "std_tore": 0,
 "ecke_tritt": 0,
