@@ -1,129 +1,8 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-11T19:51",
+ "stand": "2026-12-11T20:49",
  "md": "12",
- "offen": [
-  {
-   "id": "TSG-harsch-md12",
-   "spielerin": "Franziska Harsch",
-   "pid": "00134",
-   "verein": "TSG Hoffenheim",
-   "k": "TSG",
-   "pos": "MF",
-   "art": "fraglich",
-   "satz": "Es gab auch einige Trainingseinheiten gemeinsam mit der U20 sowie das Testspiel mit einem gemischten Team gegen Nürnberg, damit die daheimgebliebenen Akteurinnen im Spielrhythmus bleiben und um zuvor angeschlagenen Spielerinnen wie Franziska Harsch weitere Matchpraxis zu geben.“",
-   "status_bisher": "zurueck",
-   "grund_bisher": "zurück im Kader",
-   "status_stand": "2026-11-05",
-   "prognose": "unsicher",
-   "quelle": {
-    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-   },
-   "vorbericht_zeit": "2026-12-10T16:29",
-   "vorbericht_verein": "TSG"
-  },
-  {
-   "id": "TSG-brautigam-md12",
-   "spielerin": "Romy Bräutigam",
-   "pid": "00118",
-   "verein": "TSG Hoffenheim",
-   "k": "TSG",
-   "pos": "TW",
-   "art": "fraglich",
-   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
-   "status_bisher": "fit",
-   "grund_bisher": "",
-   "status_stand": "",
-   "prognose": "unwahrscheinlich",
-   "quelle": {
-    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-   },
-   "vorbericht_zeit": "2026-12-10T16:29",
-   "vorbericht_verein": "TSG"
-  },
-  {
-   "id": "TSG-dick-md12",
-   "spielerin": "Laura Dick",
-   "pid": "00119",
-   "verein": "TSG Hoffenheim",
-   "k": "TSG",
-   "pos": "TW",
-   "art": "fraglich",
-   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
-   "status_bisher": "fit",
-   "grund_bisher": "",
-   "status_stand": "",
-   "prognose": "sicher",
-   "quelle": {
-    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-   },
-   "vorbericht_zeit": "2026-12-10T16:29",
-   "vorbericht_verein": "TSG"
-  },
-  {
-   "id": "TSG-lichtfus-md12",
-   "spielerin": "Lisa Lichtfus",
-   "pid": "00120",
-   "verein": "TSG Hoffenheim",
-   "k": "TSG",
-   "pos": "TW",
-   "art": "fraglich",
-   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
-   "status_bisher": "raus",
-   "grund_bisher": "Kreuzbandriss",
-   "status_stand": "2026-11-27",
-   "prognose": "ausgeschlossen",
-   "quelle": {
-    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-   },
-   "vorbericht_zeit": "2026-12-10T16:29",
-   "vorbericht_verein": "TSG"
-  },
-  {
-   "id": "TSG-delacauw-md12",
-   "spielerin": "Féli Delacauw",
-   "pid": "00130",
-   "verein": "TSG Hoffenheim",
-   "k": "TSG",
-   "pos": "MF",
-   "art": "raus",
-   "satz": "Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht.",
-   "status_bisher": "fit",
-   "grund_bisher": "",
-   "status_stand": "",
-   "prognose": null,
-   "quelle": {
-    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-   },
-   "vorbericht_zeit": "2026-12-10T16:29",
-   "vorbericht_verein": "TSG"
-  },
-  {
-   "id": "TSG-martret-md12",
-   "spielerin": "Laia Martret",
-   "pid": "00142",
-   "verein": "TSG Hoffenheim",
-   "k": "TSG",
-   "pos": "ST",
-   "art": "raus",
-   "satz": "Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht.",
-   "status_bisher": "fraglich",
-   "grund_bisher": "Kaderplatz gegen Freiburg entscheidet sich kurzfristig",
-   "status_stand": "2026-11-12",
-   "prognose": "unwahrscheinlich",
-   "quelle": {
-    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
-   },
-   "vorbericht_zeit": "2026-12-10T16:29",
-   "vorbericht_verein": "TSG"
-  }
- ],
+ "offen": [],
  "bekannt": [
   {
    "id": "SCF-benkarth-md12",
@@ -428,6 +307,132 @@
  ],
  "erledigt": [
   {
+   "id": "TSG-harsch-md12",
+   "spielerin": "Franziska Harsch",
+   "pid": "00134",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "MF",
+   "art": "fraglich",
+   "satz": "Es gab auch einige Trainingseinheiten gemeinsam mit der U20 sowie das Testspiel mit einem gemischten Team gegen Nürnberg, damit die daheimgebliebenen Akteurinnen im Spielrhythmus bleiben und um zuvor angeschlagenen Spielerinnen wie Franziska Harsch weitere Matchpraxis zu geben.“",
+   "status_bisher": "zurueck",
+   "grund_bisher": "zurück im Kader",
+   "status_stand": "2026-11-05",
+   "prognose": "unsicher",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG",
+   "ergebnis": "verworfen: Satz meint Testspiel und Matchpraxis, Rückkehr bereits am 05.11. gemeldet"
+  },
+  {
+   "id": "TSG-brautigam-md12",
+   "spielerin": "Romy Bräutigam",
+   "pid": "00118",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "TW",
+   "art": "fraglich",
+   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": "unwahrscheinlich",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG",
+   "ergebnis": "verworfen: Ersatztorhüterin ohne Startelfeinsatz, Relevanz-Regel"
+  },
+  {
+   "id": "TSG-dick-md12",
+   "spielerin": "Laura Dick",
+   "pid": "00119",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "TW",
+   "art": "fraglich",
+   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": "sicher",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG",
+   "ergebnis": "verworfen: Einsatzfähigkeit steht bereits in natter-1012"
+  },
+  {
+   "id": "TSG-lichtfus-md12",
+   "spielerin": "Lisa Lichtfus",
+   "pid": "00120",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "TW",
+   "art": "fraglich",
+   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
+   "status_bisher": "raus",
+   "grund_bisher": "Kreuzbandriss",
+   "status_stand": "2026-11-27",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG",
+   "ergebnis": "verworfen: Kreuzbandriss bekannt, Langzeitverletzte"
+  },
+  {
+   "id": "TSG-delacauw-md12",
+   "spielerin": "Féli Delacauw",
+   "pid": "00130",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "MF",
+   "art": "raus",
+   "satz": "Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": null,
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG",
+   "ergebnis": "verworfen: nie im Spieltagskader, Relevanz-Regel"
+  },
+  {
+   "id": "TSG-martret-md12",
+   "spielerin": "Laia Martret",
+   "pid": "00142",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "ST",
+   "art": "raus",
+   "satz": "Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht.",
+   "status_bisher": "fraglich",
+   "grund_bisher": "Kaderplatz gegen Freiburg entscheidet sich kurzfristig",
+   "status_stand": "2026-11-12",
+   "prognose": "unwahrscheinlich",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG",
+   "ergebnis": "verworfen: nie im Spieltagskader, Relevanz-Regel"
+  },
+  {
    "id": "TSG-natter-md12",
    "spielerin": "Linda Natter",
    "pid": "00144",
@@ -476,6 +481,6 @@
  "leer_versuch": {
   "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg": "2026-12-11T18:51",
   "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten": "2026-12-11T18:51",
-  "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026": "2026-12-11T17:45"
+  "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026": "2026-12-11T20:49"
  }
 }
