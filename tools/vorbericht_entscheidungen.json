@@ -1,1 +1,26 @@
-{}
+{
+ "TSG-harsch-md12": {
+  "ergebnis": "verworfen: Satz meint Testspiel und Matchpraxis, Rückkehr bereits am 05.11. gemeldet",
+  "zeit": "2026-12-11T20:48"
+ },
+ "TSG-brautigam-md12": {
+  "ergebnis": "verworfen: Ersatztorhüterin ohne Startelfeinsatz, Relevanz-Regel",
+  "zeit": "2026-12-11T20:48"
+ },
+ "TSG-dick-md12": {
+  "ergebnis": "verworfen: Einsatzfähigkeit steht bereits in natter-1012",
+  "zeit": "2026-12-11T20:48"
+ },
+ "TSG-lichtfus-md12": {
+  "ergebnis": "verworfen: Kreuzbandriss bekannt, Langzeitverletzte",
+  "zeit": "2026-12-11T20:48"
+ },
+ "TSG-delacauw-md12": {
+  "ergebnis": "verworfen: nie im Spieltagskader, Relevanz-Regel",
+  "zeit": "2026-12-11T20:48"
+ },
+ "TSG-martret-md12": {
+  "ergebnis": "verworfen: nie im Spieltagskader, Relevanz-Regel",
+  "zeit": "2026-12-11T20:48"
+ }
+}
