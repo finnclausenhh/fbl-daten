@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T20:48",
+ "stand": "2026-12-11T20:50",
  "meldungen": [
   {
    "id": "natter-1012",
@@ -37,21 +37,22 @@
   {
    "id": "erstmals-schuster-fcn-1112",
    "pid": "",
-   "zeit": "2026-12-11T17:32",
+   "zeit": "2026-12-11T20:13",
    "spielerin": "Anna Schuster",
    "verein": "1. FC Nürnberg",
    "nr": "",
    "pos": "MF",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "UPDATE"
    ],
    "status": "fit",
-   "headline": "Schuster erstmals im Kader",
+   "headline": "Schuster feiert Saisondebüt",
    "text": [
     "Anna Schuster steht gegen FC Bayern zum ersten Mal in dieser Saison im Spieltagskader des 1. FC Nürnberg.",
-    "Gegen FC Bayern sitzt sie zunächst auf der Bank."
+    "Gegen FC Bayern kam sie in der 88. Minute ins Spiel. Insgesamt spielte sie rund 2 Minuten."
    ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "kickbase": "Erste Einsatzminuten der Saison. Für Kickbase vorerst eine Ergänzung, keine feste Größe.",
    "quellen": [
     {
      "name": "Sportschau",
@@ -62,7 +63,7 @@
    "partie_id": "12306358",
    "comeback": {
     "art": "erstmals",
-    "stufe": "kader"
+    "stufe": "einsatz"
    }
   },
   {
