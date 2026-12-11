@@ -1,112 +1,779 @@
 {
- "stand": "2026-12-11T07:51",
+ "stand": "2026-12-11T08:48",
  "meldungen": [
   {
-   "id": "fehlt-reimann-scf-0111",
-   "pid": "00085",
-   "zeit": "2026-11-01T14:08",
-   "spielerin": "Anna Reimann",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
-   ],
-   "status": "fraglich",
-   "headline": "Reimann nicht im Kader gegen FC Carl Zeiss Jena",
-   "text": [
-    "Anna Reimann steht im DFB-Pokal gegen FC Carl Zeiss Jena weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "DFB-Datencenter",
-     "url": "https://datencenter.dfb.de/matches/sc-freiburg-fc-carl-zeiss-jena-2431333"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Reimann nicht im Kader"
-  },
-  {
-   "id": "fehlt-viggosdottir-fcb-0111",
-   "pid": "00013",
-   "zeit": "2026-11-01T13:53",
-   "spielerin": "Glódís Viggósdóttir",
-   "verein": "FC Bayern",
-   "nr": "",
+   "id": "moment-00167-20261126",
+   "pid": "00167",
+   "zeit": "2026-11-26T21:03",
+   "spielerin": "Svea Stoldt",
+   "verein": "Hamburger SV",
+   "nr": "8",
    "pos": "ABW",
    "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
+    "INSIDER",
+    "NATIONALTEAM"
    ],
-   "status": "fraglich",
-   "headline": "Viggósdóttir nicht im Kader gegen Bayer Leverkusen",
+   "headline": "U23-Ruf für die Torjägerin aus der Abwehr",
+   "kurz": "U23-Ruf für die Torjägerin aus der Abwehr",
    "text": [
-    "Glódís Viggósdóttir steht im DFB-Pokal gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+    "Svea Stoldt ist für die U23-Länderspiele gegen die USA (30.11. in Worms) und Frankreich (4.12.) nachnominiert. Stoldt stand in 11 von 11 Ligaspielen in der Startelf, mit 5 Toren und 1 Vorlage.",
+    "Wichtig für die Einordnung: Innenverteidigerin war sie in 9 von 11 Spielen. Gegen Union Berlin und Bayer Leverkusen spielte sie im Mittelfeld, dort fielen 3 ihrer Tore. Für den Vergleich zählen deshalb nur ihre 810 Minuten als Innenverteidigerin.",
+    "Verglichen wird sie mit den anderen 29 Innenverteidigerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
    ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Im Aufbau mit Ideen",
+      "g": {
+       "typ": "perzentil",
+       "n": "Svea Stoldt",
+       "k": "HSV",
+       "verein": "Hamburger SV",
+       "posname": "Innenverteidigerin",
+       "gruppe": "Innenverteidigerinnen",
+       "pos": "IV",
+       "min": 810,
+       "vgl": 30,
+       "hinweis": "nur Spiele als Innenverteidigerin",
+       "bl": [
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pass",
+           "l": "Pässe",
+           "w": "48,8",
+           "p": 45,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "pass_ok",
+           "l": "Angekommene Pässe",
+           "w": "39,1",
+           "p": 41,
+           "r": 18,
+           "hb": 1
+          },
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "80 %",
+           "p": 34,
+           "r": 20,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "0,56",
+           "p": 90,
+           "r": 4,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "2,44",
+           "p": 34,
+           "r": 20,
+           "hb": 1
+          },
+          {
+           "k": "tkl",
+           "l": "Tacklings",
+           "w": "1,33",
+           "p": 38,
+           "r": 19,
+           "hb": 1
+          },
+          {
+           "k": "int",
+           "l": "Interceptions",
+           "w": "1,11",
+           "p": 45,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "zkw",
+           "l": "Zweikämpfe gewonnen",
+           "w": "2,11",
+           "p": 14,
+           "r": 26,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "63 %",
+           "p": 72,
+           "r": 9,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "DISZIPLIN",
+         "z": [
+          {
+           "k": "foul",
+           "l": "Fouls",
+           "w": "0,22",
+           "p": 97,
+           "r": 2,
+           "hb": 0
+          },
+          {
+           "k": "gelb",
+           "l": "Gelbe Karten",
+           "w": "0,11",
+           "p": 55,
+           "r": 14,
+           "hb": 0
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "0,56",
+           "p": 48,
+           "r": 16,
+           "hb": 1
+          },
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "6,8",
+           "p": 83,
+           "r": 6,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Schlüsselpässe (0,56 pro 90, Platz 4 von 30), wenige Fouls (0,22 pro 90, Platz 2 von 30) und Note (6,8, Platz 6 von 30). Luft nach oben hat sie bei der Zahl gewonnener Zweikämpfe.",
+       "Zur Einordnung: Der Hamburger SV steht auf Platz 12, gibt 12,2 Schüsse pro Spiel ab (Platz 12 der Liga) und muss 18,6 Schüsse pro Spiel verteidigen, die zweitmeisten der Liga. Spitzenteams wie Bayern und Köln kommen auf deutlich mehr Abschlüsse. Dass Stoldt trotzdem bei Ideen im Spielaufbau vorne liegt, ist deshalb umso höher einzuordnen. Hinten steht sie fast jedes Spiel unter Druck: Zweikampfquote 63 %, besser als 72 % der Innenverteidigerinnen, und das bei so vielen Schüssen gegen ihr Team."
+      ]
+     },
+     {
+      "h": "Klassisch verteidigen: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "STÄRKEN IN DER ABWEHR",
+       "ecke": "VIEL UND SICHER",
+       "x": "Ballgewinne pro 90 Min.",
+       "y": "Zweikampfquote in %",
+       "chips": [
+        "FBL 2026/27",
+        "IV",
+        "pro 90 Min.",
+        "30 Spielerinnen"
+       ],
+       "lab": [
+        "Svea Stoldt",
+        "Marina Hegering",
+        "Celina Degen",
+        "Glódís Viggósdóttir"
+       ],
+       "mx": 2.84,
+       "my": 59.46,
+       "p": [
+        {
+         "n": "Amber Tysiak",
+         "k": "FCU",
+         "x": 2.3,
+         "y": 57.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Samantha Steuerwald",
+         "k": "FCU",
+         "x": 3.39,
+         "y": 63.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Stine Ballisager",
+         "k": "FCB",
+         "x": 3.3,
+         "y": 47.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Glódís Viggósdóttir",
+         "k": "FCB",
+         "x": 3.17,
+         "y": 68.9,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Alina Axtmann",
+         "k": "SCF",
+         "x": 2.22,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svea Stoldt",
+         "k": "HSV",
+         "x": 2.44,
+         "y": 63.3,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Annaleen Böhler",
+         "k": "HSV",
+         "x": 2.56,
+         "y": 67.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nikoline Dudek",
+         "k": "RBL",
+         "x": 1.22,
+         "y": 47.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Zenia Mertens",
+         "k": "RBL",
+         "x": 3.0,
+         "y": 65.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Andrea Norheim",
+         "k": "RBL",
+         "x": 2.67,
+         "y": 48.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Selina Ostermeier",
+         "k": "B04",
+         "x": 3.17,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lilla Turányi",
+         "k": "B04",
+         "x": 2.13,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Johanna Berg",
+         "k": "M05",
+         "x": 3.5,
+         "y": 49.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Julia Stierli",
+         "k": "SCF",
+         "x": 2.69,
+         "y": 56.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Celina Degen",
+         "k": "KOE",
+         "x": 3.62,
+         "y": 62.5,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Marina Hegering",
+         "k": "KOE",
+         "x": 4.4,
+         "y": 68.3,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Amelie Bohnen",
+         "k": "KOE",
+         "x": 3.97,
+         "y": 42.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Jonna van de Velde",
+         "k": "TSG",
+         "x": 3.1,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lisa Doorn",
+         "k": "TSG",
+         "x": 2.22,
+         "y": 60.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Greta Stegemann",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 67.5,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Luzie Zähringer",
+         "k": "VFB",
+         "x": 1.9,
+         "y": 52.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Janina Hechler",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 65.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Michelle Ulbrich",
+         "k": "SVW",
+         "x": 2.3,
+         "y": 58.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Alexsandra Lobanova",
+         "k": "FCN",
+         "x": 3.29,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Leia Varley",
+         "k": "FCN",
+         "x": 2.8,
+         "y": 43.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lieske Carleer",
+         "k": "WOB",
+         "x": 1.51,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Camilla Küver",
+         "k": "WOB",
+         "x": 2.87,
+         "y": 60.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Sarah Gutmann",
+         "k": "SVW",
+         "x": 2.91,
+         "y": 71.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Marthine Østenstad",
+         "k": "SGE",
+         "x": 1.69,
+         "y": 41.7,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Amanda Ilestedt",
+         "k": "SGE",
+         "x": 2.37,
+         "y": 61.5,
+         "l": 0,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Stoldt unter dem Median bei den Ballgewinnen, über dem Median bei der Zweikampfquote. Oben rechts stehen Marina Hegering und Celina Degen (beide 1. FC Köln)."
+      ]
+     }
+    ],
+    "fazit": [
+     "Stoldt ist eine Innenverteidigerin mit Ideen im Spielaufbau, fairem Zweikampfverhalten und konstant guten Noten. Zulegen kann sie noch bei der Zahl gewonnener Zweikämpfe."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Innenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "11 von 11 Ligaspielen in der Startelf. Sie ist Elfmeterschützin und tritt Ecken und Freistöße. Für den 12. Spieltag: gesetzt. Die Länderspiele fallen in die Pause. Zwei Einsätze in fünf Tagen, danach eine Woche Pause: kein Grund, sie aufzustellen oder zu verkaufen, nur weil sie unterwegs ist. Das nächste Ligaspiel ist am 12.12. in Hoffenheim.",
    "quellen": [
     {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    },
+    {
+     "name": "DFB U23",
+     "url": "https://www.dfb.de/frauen/nationalmannschaften/u-23"
     }
    ],
-   "quelle_live": true,
-   "kurz": "Viggósdóttir nicht im Kader"
+   "moment": {
+    "art": "nachnominierung",
+    "modus": "positiv"
+   }
   },
   {
-   "id": "fehlt-bender-b04-0111",
-   "pid": "00257",
-   "zeit": "2026-11-01T13:53",
-   "spielerin": "Loreen Bender",
-   "verein": "Bayer Leverkusen",
+   "id": "fehlt-natter-tsg-2311",
+   "pid": "00144",
+   "zeit": "2026-11-23T16:54",
+   "spielerin": "Linda Natter",
+   "verein": "TSG Hoffenheim",
    "nr": "",
    "pos": "ST",
    "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
+    "AUFSTELLUNG"
    ],
    "status": "fraglich",
-   "headline": "Bender nicht im Kader gegen FC Bayern",
+   "headline": "Natter nicht im Kader gegen FC Bayern",
    "text": [
-    "Loreen Bender steht im DFB-Pokal gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
+    "Linda Natter steht in der Liga gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 3-mal.",
     "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
    ],
    "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
     }
    ],
    "quelle_live": true
   },
   {
-   "id": "fehlt-altenburg-sge-0111",
-   "pid": "00056",
-   "zeit": "2026-11-01T13:12",
-   "spielerin": "Lina Altenburg",
-   "verein": "Eintracht Frankfurt",
+   "id": "fehlt-eriksson-fcb-2311",
+   "pid": "00007",
+   "zeit": "2026-11-23T16:54",
+   "spielerin": "Magdalena Eriksson",
+   "verein": "FC Bayern",
    "nr": "",
-   "pos": "TW",
+   "pos": "ABW",
    "tags": [
-    "AUFSTELLUNG",
-    "POKAL"
+    "AUFSTELLUNG"
    ],
    "status": "fraglich",
-   "headline": "Altenburg nicht im Kader gegen 1. FC Nürnberg",
+   "headline": "Eriksson nicht im Kader gegen TSG Hoffenheim",
    "text": [
-    "Lina Altenburg steht im DFB-Pokal gegen 1. FC Nürnberg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Magdalena Eriksson steht in der Liga gegen TSG Hoffenheim weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 2-mal.",
     "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
    ],
    "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
    "quellen": [
     {
-     "name": "DFB-Datencenter",
-     "url": "https://datencenter.dfb.de/matches/1-fc-nuernberg-eintracht-frankfurt-2431335"
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-varley-fcn-2211",
+   "pid": "00307",
+   "zeit": "2026-11-22T18:30",
+   "spielerin": "Leia Varley",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Varley nicht im Kader gegen Mainz 05",
+   "text": [
+    "Leia Varley steht in der Liga gegen Mainz 05 weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-mathys-rbl-2211",
+   "pid": "00219",
+   "zeit": "2026-11-22T14:58",
+   "spielerin": "Jasmien Mathys",
+   "verein": "RB Leipzig",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Mathys nicht im Kader gegen VfL Wolfsburg",
+   "text": [
+    "Jasmien Mathys steht in der Liga gegen VfL Wolfsburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306334/rb-leipzig_vfl-wolfsburg/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-hechler-vfb-2211",
+   "pid": "00333",
+   "zeit": "2026-11-22T14:00",
+   "spielerin": "Janina Hechler",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Hechler nicht im Kader gegen SC Freiburg",
+   "text": [
+    "Janina Hechler steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-bohnen-koe-2111",
+   "pid": "00184",
+   "zeit": "2026-11-21T14:00",
+   "spielerin": "Amelie Bohnen",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Bohnen nicht im Kader gegen Werder Bremen",
+   "text": [
+    "Amelie Bohnen steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-donges-hsv-2111",
+   "pid": "00153",
+   "zeit": "2026-11-21T10:56",
+   "spielerin": "Jaqueline Dönges",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Dönges nicht im Kader gegen Eintracht Frankfurt",
+   "text": [
+    "Jaqueline Dönges steht in der Liga gegen Eintracht Frankfurt weder in der Startelf noch auf der Bank. Im letzten Ligaspiel saß sie auf der Bank, in den letzten 5 Ligaspielen begann sie 3-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306331/eintracht-frankfurt_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Dönges nicht im Kader"
+  },
+  {
+   "id": "fehlt-stegemann-vfb-1611",
+   "pid": "00339",
+   "zeit": "2026-11-16T17:03",
+   "spielerin": "Greta Stegemann",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Stegemann nicht im Kader gegen Bayer Leverkusen",
+   "text": [
+    "Greta Stegemann steht in der Liga gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306304/vfb-stuttgart_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Stegemann nicht im Kader"
+  },
+  {
+   "id": "fehlt-kaut-tsg-1411",
+   "pid": "00125",
+   "zeit": "2026-11-14T12:00",
+   "spielerin": "Lisann Kaut",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Kaut nicht im Kader gegen SC Freiburg",
+   "text": [
+    "Lisann Kaut steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306301/tsg-hoffenheim_sc-freiburg/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-martret-tsg-0811",
+   "pid": "00142",
+   "zeit": "2026-11-08T13:01",
+   "spielerin": "Laia Martret",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Martret nicht im Kader gegen Union Berlin",
+   "text": [
+    "Laia Martret steht in der Liga gegen Union Berlin weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306286/1-fc-union-berlin_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-fudalla-b04-0711",
+   "pid": "00258",
+   "zeit": "2026-11-07T14:00",
+   "spielerin": "Vanessa Fudalla",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Fudalla nicht im Kader gegen Hamburger SV",
+   "text": [
+    "Vanessa Fudalla steht in der Liga gegen Hamburger SV weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 2-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306280/bayer-leverkusen_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-proost-fcb-0611",
+   "pid": "00020",
+   "zeit": "2026-11-06T18:30",
+   "spielerin": "Sophie Proost",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Proost nicht im Kader gegen Werder Bremen",
+   "text": [
+    "Sophie Proost steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 3-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306283/bayern-muenchen_werder-bremen/aufstellung"
     }
    ],
    "quelle_live": true
@@ -139,318 +806,114 @@
    "kurz": "Lattwein nicht im Kader"
   },
   {
-   "id": "fehlt-proost-fcb-0611",
-   "pid": "00020",
-   "zeit": "2026-11-06T18:30",
-   "spielerin": "Sophie Proost",
-   "verein": "FC Bayern",
+   "id": "fehlt-altenburg-sge-0111",
+   "pid": "00056",
+   "zeit": "2026-11-01T13:12",
+   "spielerin": "Lina Altenburg",
+   "verein": "Eintracht Frankfurt",
    "nr": "",
-   "pos": "MF",
+   "pos": "TW",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "POKAL"
    ],
    "status": "fraglich",
-   "headline": "Proost nicht im Kader gegen Werder Bremen",
+   "headline": "Altenburg nicht im Kader gegen 1. FC Nürnberg",
    "text": [
-    "Sophie Proost steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 3-mal.",
+    "Lina Altenburg steht im DFB-Pokal gegen 1. FC Nürnberg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
     "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
    ],
    "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
    "quellen": [
     {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306283/bayern-muenchen_werder-bremen/aufstellung"
+     "name": "DFB-Datencenter",
+     "url": "https://datencenter.dfb.de/matches/1-fc-nuernberg-eintracht-frankfurt-2431335"
     }
    ],
    "quelle_live": true
   },
   {
-   "id": "fehlt-fudalla-b04-0711",
-   "pid": "00258",
-   "zeit": "2026-11-07T14:00",
-   "spielerin": "Vanessa Fudalla",
+   "id": "fehlt-bender-b04-0111",
+   "pid": "00257",
+   "zeit": "2026-11-01T13:53",
+   "spielerin": "Loreen Bender",
    "verein": "Bayer Leverkusen",
    "nr": "",
    "pos": "ST",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "POKAL"
    ],
    "status": "fraglich",
-   "headline": "Fudalla nicht im Kader gegen Hamburger SV",
+   "headline": "Bender nicht im Kader gegen FC Bayern",
    "text": [
-    "Vanessa Fudalla steht in der Liga gegen Hamburger SV weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 2-mal.",
+    "Loreen Bender steht im DFB-Pokal gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
     "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
    ],
    "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306280/bayer-leverkusen_hamburger-sv/aufstellung"
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
     }
    ],
    "quelle_live": true
   },
   {
-   "id": "fehlt-martret-tsg-0811",
-   "pid": "00142",
-   "zeit": "2026-11-08T13:01",
-   "spielerin": "Laia Martret",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Martret nicht im Kader gegen Union Berlin",
-   "text": [
-    "Laia Martret steht in der Liga gegen Union Berlin weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306286/1-fc-union-berlin_tsg-hoffenheim/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-kaut-tsg-1411",
-   "pid": "00125",
-   "zeit": "2026-11-14T12:00",
-   "spielerin": "Lisann Kaut",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Kaut nicht im Kader gegen SC Freiburg",
-   "text": [
-    "Lisann Kaut steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306301/tsg-hoffenheim_sc-freiburg/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-stegemann-vfb-1611",
-   "pid": "00339",
-   "zeit": "2026-11-16T17:03",
-   "spielerin": "Greta Stegemann",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Stegemann nicht im Kader gegen Bayer Leverkusen",
-   "text": [
-    "Greta Stegemann steht in der Liga gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306304/vfb-stuttgart_bayer-leverkusen/aufstellung"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Stegemann nicht im Kader"
-  },
-  {
-   "id": "fehlt-donges-hsv-2111",
-   "pid": "00153",
-   "zeit": "2026-11-21T10:56",
-   "spielerin": "Jaqueline Dönges",
-   "verein": "Hamburger SV",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Dönges nicht im Kader gegen Eintracht Frankfurt",
-   "text": [
-    "Jaqueline Dönges steht in der Liga gegen Eintracht Frankfurt weder in der Startelf noch auf der Bank. Im letzten Ligaspiel saß sie auf der Bank, in den letzten 5 Ligaspielen begann sie 3-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306331/eintracht-frankfurt_hamburger-sv/aufstellung"
-    }
-   ],
-   "quelle_live": true,
-   "kurz": "Dönges nicht im Kader"
-  },
-  {
-   "id": "fehlt-bohnen-koe-2111",
-   "pid": "00184",
-   "zeit": "2026-11-21T14:00",
-   "spielerin": "Amelie Bohnen",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Bohnen nicht im Kader gegen Werder Bremen",
-   "text": [
-    "Amelie Bohnen steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 4-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306328/1-fc-koeln_werder-bremen/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-hechler-vfb-2211",
-   "pid": "00333",
-   "zeit": "2026-11-22T14:00",
-   "spielerin": "Janina Hechler",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Hechler nicht im Kader gegen SC Freiburg",
-   "text": [
-    "Janina Hechler steht in der Liga gegen SC Freiburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306325/sc-freiburg_vfb-stuttgart/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-mathys-rbl-2211",
-   "pid": "00219",
-   "zeit": "2026-11-22T14:58",
-   "spielerin": "Jasmien Mathys",
-   "verein": "RB Leipzig",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Mathys nicht im Kader gegen VfL Wolfsburg",
-   "text": [
-    "Jasmien Mathys steht in der Liga gegen VfL Wolfsburg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306334/rb-leipzig_vfl-wolfsburg/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-varley-fcn-2211",
-   "pid": "00307",
-   "zeit": "2026-11-22T18:30",
-   "spielerin": "Leia Varley",
-   "verein": "1. FC Nürnberg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Varley nicht im Kader gegen Mainz 05",
-   "text": [
-    "Leia Varley steht in der Liga gegen Mainz 05 weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306322/1-fsv-mainz-05_1-fc-nuernberg/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "fehlt-eriksson-fcb-2311",
-   "pid": "00007",
-   "zeit": "2026-11-23T16:54",
-   "spielerin": "Magdalena Eriksson",
+   "id": "fehlt-viggosdottir-fcb-0111",
+   "pid": "00013",
+   "zeit": "2026-11-01T13:53",
+   "spielerin": "Glódís Viggósdóttir",
    "verein": "FC Bayern",
    "nr": "",
    "pos": "ABW",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "POKAL"
    ],
    "status": "fraglich",
-   "headline": "Eriksson nicht im Kader gegen TSG Hoffenheim",
+   "headline": "Viggósdóttir nicht im Kader gegen Bayer Leverkusen",
    "text": [
-    "Magdalena Eriksson steht in der Liga gegen TSG Hoffenheim weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 2-mal.",
+    "Glódís Viggósdóttir steht im DFB-Pokal gegen Bayer Leverkusen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
     "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
    ],
    "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal-frauen/ma12165391/bayern-muenchen_bayer-leverkusen/aufstellung"
     }
    ],
-   "quelle_live": true
+   "quelle_live": true,
+   "kurz": "Viggósdóttir nicht im Kader"
   },
   {
-   "id": "fehlt-natter-tsg-2311",
-   "pid": "00144",
-   "zeit": "2026-11-23T16:54",
-   "spielerin": "Linda Natter",
-   "verein": "TSG Hoffenheim",
+   "id": "fehlt-reimann-scf-0111",
+   "pid": "00085",
+   "zeit": "2026-11-01T14:08",
+   "spielerin": "Anna Reimann",
+   "verein": "SC Freiburg",
    "nr": "",
-   "pos": "ST",
+   "pos": "TW",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "POKAL"
    ],
    "status": "fraglich",
-   "headline": "Natter nicht im Kader gegen FC Bayern",
+   "headline": "Reimann nicht im Kader gegen FC Carl Zeiss Jena",
    "text": [
-    "Linda Natter steht in der Liga gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 3-mal.",
+    "Anna Reimann steht im DFB-Pokal gegen FC Carl Zeiss Jena weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
     "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
    ],
    "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
    "quellen": [
     {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306337/bayern-muenchen_tsg-hoffenheim/aufstellung"
+     "name": "DFB-Datencenter",
+     "url": "https://datencenter.dfb.de/matches/sc-freiburg-fc-carl-zeiss-jena-2431333"
     }
    ],
-   "quelle_live": true
+   "quelle_live": true,
+   "kurz": "Reimann nicht im Kader"
   },
   {
    "id": "oberdorf-1012",
@@ -797,217 +1260,34 @@
    }
   },
   {
-   "id": "pk-md12",
-   "zeit": "2026-12-07T18:45",
-   "spielerin": "Pressekonferenzen",
-   "verein": "",
+   "id": "eriksson-0712",
+   "pid": "00007",
+   "zeit": "2026-12-06T08:10",
+   "spielerin": "Magdalena Eriksson",
+   "verein": "FC Bayern",
    "nr": "",
-   "pos": "12. Spieltag",
-   "symbol": "pk",
+   "pos": "ABW",
    "tags": [
-    "UPDATE"
+    "NATIONALTEAM"
    ],
-   "headline": "Vor dem 12. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
-   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (0 von 14 Vorberichten da)",
+   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
    "text": [
-    "Vor dem 12. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
-    "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Vor solchen Spielen gibt es üblicherweise eine Pressekonferenz mit Trainer José Barcala, meist am Vortag (Do 10.12.). Einen Termin hat der Verein noch nicht genannt, danach FC Bayern TV, Aussagen meist auch auf fcbayern.com.",
-    "Keine Pressekonferenz vor dem Spiel bekannt: 1. FC Nürnberg, Werder Bremen, Eintracht Frankfurt, TSG Hoffenheim, Hamburger SV, Union Berlin, Mainz 05, SC Freiburg, VfL Wolfsburg, VfB Stuttgart, RB Leipzig, Bayer Leverkusen, 1. FC Köln. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
-    "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
-    "FC Bayern gegen 1. FC Nürnberg (Fr 11.12., 18:30 Uhr): FC Bayern noch nicht da, meist am Vortag, gegen 14 Uhr; 1. FC Nürnberg noch nicht da, meist zwei Tage vorher.",
-    "Werder Bremen gegen Eintracht Frankfurt (Sa 12.12., 12:00 Uhr): Werder Bremen noch nicht da, meist am Vortag, gegen 16 Uhr; Eintracht Frankfurt noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
-    "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim noch nicht da, meist zwei Tage vorher, gegen 17 Uhr; Hamburger SV noch nicht da, zuletzt am Vortag.",
-    "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin noch nicht da, meist am Vortag, gegen 9 Uhr; Mainz 05 noch nicht da, meist zwei Tage vorher.",
-    "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg noch nicht da, zuletzt zwei Tage vorher; VfL Wolfsburg noch nicht da, meist am Vortag.",
-    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart noch nicht da, meist zwei Tage vorher, gegen 15 Uhr; RB Leipzig noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
-    "Bayer Leverkusen gegen 1. FC Köln (Mo 14.12., 18:00 Uhr): Bayer Leverkusen noch nicht da, meist am Vortag; 1. FC Köln noch nicht da, meist zwei Tage vorher, gegen 12 Uhr.",
-    "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
+    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
+    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
    ],
-   "kickbase": "Aufstellung erst nach den Pressekonferenzen festzurren (FC Bayern). Bei allen anderen ist die offizielle Aufstellung vor Anpfiff die erste sichere Info.",
+   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
+   "status": "fit",
    "quellen": [
     {
-     "name": "FC Bayern Frauen",
-     "url": "https://fcbayern.com/frauen/de"
+     "name": "TV4 (Schweden)",
+     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
     }
    ],
-   "fahrplan": {
-    "md": 12,
-    "pin_bis": "2026-12-11T18:30",
-    "vereine": [
-     {
-      "k": "FCB",
-      "name": "FC Bayern",
-      "anstoss": "2026-12-11T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T17:15",
-       "uhr": true
-      },
-      "seite": "https://fcbayern.com/frauen/de",
-      "pk": {
-       "tag": "Do 10.12.",
-       "bestaetigt": false,
-       "kurz": null
-      }
-     },
-     {
-      "k": "FCN",
-      "name": "1. FC Nürnberg",
-      "anstoss": "2026-12-11T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10",
-       "uhr": false
-      },
-      "seite": "https://www.fcn.de/",
-      "pk": null
-     },
-     {
-      "k": "SVW",
-      "name": "Werder Bremen",
-      "anstoss": "2026-12-12T12:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T16:00",
-       "uhr": true
-      },
-      "seite": "https://www.werder.de/",
-      "pk": null
-     },
-     {
-      "k": "SGE",
-      "name": "Eintracht Frankfurt",
-      "anstoss": "2026-12-12T12:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T16:00",
-       "uhr": true
-      },
-      "seite": "https://frauen.eintracht.de/",
-      "pk": null
-     },
-     {
-      "k": "TSG",
-      "name": "TSG Hoffenheim",
-      "anstoss": "2026-12-12T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-10T17:15",
-       "uhr": true
-      },
-      "seite": "https://www.tsg-hoffenheim.de/",
-      "pk": null
-     },
-     {
-      "k": "HSV",
-      "name": "Hamburger SV",
-      "anstoss": "2026-12-12T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11",
-       "uhr": false
-      },
-      "seite": "https://www.hsv.de/",
-      "pk": null
-     },
-     {
-      "k": "FCU",
-      "name": "Union Berlin",
-      "anstoss": "2026-12-13T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12T09:00",
-       "uhr": true
-      },
-      "seite": "https://www.fc-union-berlin.de/",
-      "pk": null
-     },
-     {
-      "k": "M05",
-      "name": "Mainz 05",
-      "anstoss": "2026-12-13T14:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12T13:00",
-       "uhr": true
-      },
-      "seite": "https://www.mainz05.de/",
-      "pk": null
-     },
-     {
-      "k": "SCF",
-      "name": "SC Freiburg",
-      "anstoss": "2026-12-13T16:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11",
-       "uhr": false
-      },
-      "seite": "https://www.scfreiburg.com/",
-      "pk": null
-     },
-     {
-      "k": "WOB",
-      "name": "VfL Wolfsburg",
-      "anstoss": "2026-12-13T16:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12",
-       "uhr": false
-      },
-      "seite": "https://www.vfl-wolfsburg.de/",
-      "pk": null
-     },
-     {
-      "k": "VFB",
-      "name": "VfB Stuttgart",
-      "anstoss": "2026-12-13T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T15:15",
-       "uhr": true
-      },
-      "seite": "https://www.vfb.de/",
-      "pk": null
-     },
-     {
-      "k": "RBL",
-      "name": "RB Leipzig",
-      "anstoss": "2026-12-13T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T16:30",
-       "uhr": true
-      },
-      "seite": "https://rbleipzig.com/",
-      "pk": null
-     },
-     {
-      "k": "B04",
-      "name": "Bayer Leverkusen",
-      "anstoss": "2026-12-14T18:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-13",
-       "uhr": false
-      },
-      "seite": "https://www.bayer04.de/",
-      "pk": null
-     },
-     {
-      "k": "KOE",
-      "name": "1. FC Köln",
-      "anstoss": "2026-12-14T18:00",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-12T12:00",
-       "uhr": true
-      },
-      "seite": "https://fc.de/",
-      "pk": null
-     }
-    ],
-    "stand": "2026-12-11T07:51"
+   "foto": "fotos/fcb-magdalena-eriksson.webp",
+   "foto_credit": {
+    "autor": "Mikael Hervestad",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
    }
   },
   {
@@ -1070,37 +1350,6 @@
     "autor": "Union Berlin",
     "lizenz": "mit Genehmigung: 1. FC Union Berlin",
     "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
-   }
-  },
-  {
-   "id": "eriksson-0712",
-   "pid": "00007",
-   "zeit": "2026-12-06T08:10",
-   "spielerin": "Magdalena Eriksson",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "NATIONALTEAM"
-   ],
-   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
-   "text": [
-    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
-    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
-   ],
-   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
-   "status": "fit",
-   "quellen": [
-    {
-     "name": "TV4 (Schweden)",
-     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
-    }
-   ],
-   "foto": "fotos/fcb-magdalena-eriksson.webp",
-   "foto_credit": {
-    "autor": "Mikael Hervestad",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
    }
   },
   {
@@ -1202,6 +1451,29 @@
    }
   },
   {
+   "id": "touon-0212",
+   "zeit": "2026-12-02T12:29",
+   "spielerin": "Ella Touon",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
+   "text": [
+    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
+    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
+   ],
+   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
+   "quellen": [
+    {
+     "name": "1. FC Köln",
+     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
+    }
+   ]
+  },
+  {
    "id": "altenburg-0212",
    "pid": "00056",
    "zeit": "2026-12-02T16:41",
@@ -1233,29 +1505,6 @@
     "lizenz": "mit Genehmigung: Eintracht Frankfurt",
     "url": "https://frauen.eintracht.de/kader/"
    }
-  },
-  {
-   "id": "touon-0212",
-   "zeit": "2026-12-02T12:29",
-   "spielerin": "Ella Touon",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
-   "text": [
-    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
-    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
-   ],
-   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
-   "quellen": [
-    {
-     "name": "1. FC Köln",
-     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
-    }
-   ]
   },
   {
    "id": "moment-00009-20261202",
@@ -1656,37 +1905,6 @@
    ]
   },
   {
-   "id": "maas-2711",
-   "pid": "00092",
-   "zeit": "2026-11-27T16:15",
-   "spielerin": "Mia-Lena Maas",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Maas verlängert beim SC Freiburg",
-   "kurz": "Maas verlängert beim SC Freiburg",
-   "text": [
-    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
-    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
-   ],
-   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
-   "quellen": [
-    {
-     "name": "SC Freiburg",
-     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
-    }
-   ],
-   "foto": "fotos/scf-mia-lena-maas.webp",
-   "foto_credit": {
-    "autor": "SC Freiburg",
-    "lizenz": "mit Genehmigung: SC Freiburg",
-    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
-   }
-  },
-  {
    "id": "lichtfus-2711",
    "pid": "00120",
    "zeit": "2026-11-27T16:10",
@@ -1719,480 +1937,34 @@
    }
   },
   {
-   "id": "gwinn-2711",
-   "pid": "00009",
-   "zeit": "2026-11-27T05:40",
-   "spielerin": "Giulia Gwinn",
-   "verein": "FC Bayern",
+   "id": "maas-2711",
+   "pid": "00092",
+   "zeit": "2026-11-27T16:15",
+   "spielerin": "Mia-Lena Maas",
+   "verein": "SC Freiburg",
    "nr": "",
    "pos": "ABW",
    "tags": [
-    "NATIONALTEAM"
+    "UPDATE"
    ],
-   "status": "fit",
-   "headline": "Gwinn lässt Zukunft beim FC Bayern offen",
+   "headline": "Maas verlängert beim SC Freiburg",
+   "kurz": "Maas verlängert beim SC Freiburg",
    "text": [
-    "Giulia Gwinn hat über eine Vertragsverlängerung beim FC Bayern noch nicht entschieden. Ihr Vertrag läuft bis zum 30. Juni 2027. Auf einer Pressekonferenz der DFB-Frauen in Südamerika sagte sie, sie wolle sich Zeit nehmen und werde \"keine zehn Verträge mehr\" unterschreiben.",
-    "Gleichzeitig betonte die Rechtsverteidigerin, dass sie sich in München sehr wohlfühle. Auch der Vertrag von Klara Bühl läuft im Sommer aus."
+    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
+    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
    ],
-   "kickbase": "Für die Aufstellung ändert das nichts: Gwinn ist beim FC Bayern gesetzt, die Vertragsfrage betrifft erst die Zeit nach der Saison.",
+   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
    "quellen": [
     {
-     "name": "Saarbrücker Zeitung",
-     "url": "https://www.saarbruecker-zeitung.de/sport/fussball/frauenfussball/gwinn-laesst-zukunft-beim-fc-bayern-offen_aid-159093285"
+     "name": "SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
     }
    ],
-   "foto": "fotos/fcb-giulia-gwinn.webp",
+   "foto": "fotos/scf-mia-lena-maas.webp",
    "foto_credit": {
-    "autor": "Steffen Prößdorf",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0722_by_Stepro.jpg"
-   }
-  },
-  {
-   "id": "moment-00167-20261126",
-   "pid": "00167",
-   "zeit": "2026-11-26T21:03",
-   "spielerin": "Svea Stoldt",
-   "verein": "Hamburger SV",
-   "nr": "8",
-   "pos": "ABW",
-   "tags": [
-    "INSIDER",
-    "NATIONALTEAM"
-   ],
-   "headline": "U23-Ruf für die Torjägerin aus der Abwehr",
-   "kurz": "U23-Ruf für die Torjägerin aus der Abwehr",
-   "text": [
-    "Svea Stoldt ist für die U23-Länderspiele gegen die USA (30.11. in Worms) und Frankreich (4.12.) nachnominiert. Stoldt stand in 11 von 11 Ligaspielen in der Startelf, mit 5 Toren und 1 Vorlage.",
-    "Wichtig für die Einordnung: Innenverteidigerin war sie in 9 von 11 Spielen. Gegen Union Berlin und Bayer Leverkusen spielte sie im Mittelfeld, dort fielen 3 ihrer Tore. Für den Vergleich zählen deshalb nur ihre 810 Minuten als Innenverteidigerin.",
-    "Verglichen wird sie mit 29 Innenverteidigerinnen mit mindestens 450 Minuten. Ein Perzentil von 90 heißt: 90 Prozent der Vergleichsspielerinnen liegen darunter."
-   ],
-   "grafik": {
-    "typ": "analyse",
-    "modus": "positiv",
-    "abschnitte": [
-     {
-      "h": "Im Aufbau mit Ideen",
-      "g": {
-       "typ": "perzentil",
-       "n": "Svea Stoldt",
-       "k": "HSV",
-       "pos": "IV",
-       "min": 810,
-       "vgl": 30,
-       "hinweis": "nur Spiele als Innenverteidigerin",
-       "bl": [
-        {
-         "t": "SPIELAUFBAU",
-         "z": [
-          {
-           "k": "pass",
-           "l": "Pässe",
-           "w": "48,8",
-           "p": 45,
-           "hb": 1
-          },
-          {
-           "k": "pass_ok",
-           "l": "Angekommene Pässe",
-           "w": "39,1",
-           "p": 41,
-           "hb": 1
-          },
-          {
-           "k": "pq",
-           "l": "Passquote %",
-           "w": "80 %",
-           "p": 34,
-           "hb": 1
-          },
-          {
-           "k": "kp",
-           "l": "Schlüsselpässe",
-           "w": "0,56",
-           "p": 90,
-           "hb": 1
-          }
-         ]
-        },
-        {
-         "t": "ABWEHR",
-         "z": [
-          {
-           "k": "bg",
-           "l": "Ballgewinne",
-           "w": "2,44",
-           "p": 34,
-           "hb": 1
-          },
-          {
-           "k": "tkl",
-           "l": "Tacklings",
-           "w": "1,33",
-           "p": 38,
-           "hb": 1
-          },
-          {
-           "k": "int",
-           "l": "Interceptions",
-           "w": "1,11",
-           "p": 45,
-           "hb": 1
-          },
-          {
-           "k": "zkw",
-           "l": "Zweikämpfe gewonnen",
-           "w": "2,11",
-           "p": 14,
-           "hb": 1
-          },
-          {
-           "k": "zq",
-           "l": "Zweikampfquote %",
-           "w": "63 %",
-           "p": 72,
-           "hb": 1
-          }
-         ]
-        },
-        {
-         "t": "DISZIPLIN",
-         "z": [
-          {
-           "k": "foul",
-           "l": "Fouls",
-           "w": "0,22",
-           "p": 97,
-           "hb": 0
-          },
-          {
-           "k": "gelb",
-           "l": "Gelbe Karten",
-           "w": "0,11",
-           "p": 55,
-           "hb": 0
-          }
-         ]
-        },
-        {
-         "t": "SONSTIGES",
-         "z": [
-          {
-           "k": "shot",
-           "l": "Torschüsse",
-           "w": "0,56",
-           "p": 48,
-           "hb": 1
-          },
-          {
-           "k": "note",
-           "l": "Note Ø",
-           "w": "6,8",
-           "p": 83,
-           "hb": 1
-          }
-         ]
-        }
-       ]
-      },
-      "text": [
-       "Ihre Stärken: Schlüsselpässe (0,56 pro 90, Perzentil 90), wenige Fouls (0,22 pro 90, Perzentil 97) und Note (6,8, Perzentil 83). Luft nach oben hat sie bei der Zahl gewonnener Zweikämpfe."
-      ]
-     },
-     {
-      "h": "Klassisch verteidigen: Wo steht sie?",
-      "g": {
-       "typ": "streu",
-       "titel": "STÄRKEN IN DER ABWEHR",
-       "ecke": "VIEL UND SICHER",
-       "x": "Ballgewinne pro 90 Min.",
-       "y": "Zweikampfquote in %",
-       "chips": [
-        "FBL 2026/27",
-        "IV",
-        "pro 90 Min.",
-        "30 Spielerinnen"
-       ],
-       "lab": [
-        "Svea Stoldt",
-        "Marina Hegering",
-        "Celina Degen",
-        "Glódís Viggósdóttir"
-       ],
-       "mx": 2.84,
-       "my": 59.46,
-       "p": [
-        {
-         "n": "Amber Tysiak",
-         "k": "FCU",
-         "x": 2.3,
-         "y": 57.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Samantha Steuerwald",
-         "k": "FCU",
-         "x": 3.39,
-         "y": 63.8,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Stine Ballisager",
-         "k": "FCB",
-         "x": 3.3,
-         "y": 47.8,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Glódís Viggósdóttir",
-         "k": "FCB",
-         "x": 3.17,
-         "y": 68.9,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Alina Axtmann",
-         "k": "SCF",
-         "x": 2.22,
-         "y": 55.6,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Svea Stoldt",
-         "k": "HSV",
-         "x": 2.44,
-         "y": 63.3,
-         "l": 1,
-         "ich": 1
-        },
-        {
-         "n": "Annaleen Böhler",
-         "k": "HSV",
-         "x": 2.56,
-         "y": 67.3,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Nikoline Dudek",
-         "k": "RBL",
-         "x": 1.22,
-         "y": 47.2,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Zenia Mertens",
-         "k": "RBL",
-         "x": 3.0,
-         "y": 65.3,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Andrea Norheim",
-         "k": "RBL",
-         "x": 2.67,
-         "y": 48.1,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Selina Ostermeier",
-         "k": "B04",
-         "x": 3.17,
-         "y": 60.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lilla Turányi",
-         "k": "B04",
-         "x": 2.13,
-         "y": 55.6,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Johanna Berg",
-         "k": "M05",
-         "x": 3.5,
-         "y": 49.2,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Julia Stierli",
-         "k": "SCF",
-         "x": 2.69,
-         "y": 56.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Celina Degen",
-         "k": "KOE",
-         "x": 3.62,
-         "y": 62.5,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Marina Hegering",
-         "k": "KOE",
-         "x": 4.4,
-         "y": 68.3,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Amelie Bohnen",
-         "k": "KOE",
-         "x": 3.97,
-         "y": 42.9,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Jonna van de Velde",
-         "k": "TSG",
-         "x": 3.1,
-         "y": 50.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lisa Doorn",
-         "k": "TSG",
-         "x": 2.22,
-         "y": 60.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Greta Stegemann",
-         "k": "VFB",
-         "x": 4.35,
-         "y": 67.5,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Luzie Zähringer",
-         "k": "VFB",
-         "x": 1.9,
-         "y": 52.8,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Janina Hechler",
-         "k": "VFB",
-         "x": 4.35,
-         "y": 65.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Michelle Ulbrich",
-         "k": "SVW",
-         "x": 2.3,
-         "y": 58.9,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Alexsandra Lobanova",
-         "k": "FCN",
-         "x": 3.29,
-         "y": 60.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Leia Varley",
-         "k": "FCN",
-         "x": 2.8,
-         "y": 43.1,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lieske Carleer",
-         "k": "WOB",
-         "x": 1.51,
-         "y": 50.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Camilla Küver",
-         "k": "WOB",
-         "x": 2.87,
-         "y": 60.3,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Sarah Gutmann",
-         "k": "SVW",
-         "x": 2.91,
-         "y": 71.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Marthine Østenstad",
-         "k": "SGE",
-         "x": 1.69,
-         "y": 41.7,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Amanda Ilestedt",
-         "k": "SGE",
-         "x": 2.37,
-         "y": 61.5,
-         "l": 0,
-         "ich": 0
-        }
-       ]
-      },
-      "text": [
-       "Im Streudiagramm liegt Stoldt unter dem Median bei den Ballgewinnen, über dem Median bei der Zweikampfquote. Oben rechts stehen Marina Hegering und Celina Degen (beide 1. FC Köln)."
-      ]
-     }
-    ],
-    "fazit": [
-     "Stoldt ist eine Innenverteidigerin mit Ideen im Spielaufbau, fairem Zweikampfverhalten und konstant guten Noten. Zulegen kann sie noch bei der Zahl gewonnener Zweikämpfe."
-    ],
-    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Innenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
-   },
-   "kickbase": "11 von 11 Ligaspielen in der Startelf. Sie ist Elfmeterschützin und tritt Ecken und Freistöße. Für den 12. Spieltag: gesetzt. Die Länderspiele fallen in die Pause. Zwei Einsätze in fünf Tagen, danach eine Woche Pause: kein Grund, sie aufzustellen oder zu verkaufen, nur weil sie unterwegs ist. Das nächste Ligaspiel ist am 12.12. in Hoffenheim.",
-   "quellen": [
-    {
-     "name": "API-Football (Werte pro 90)",
-     "url": "https://www.api-football.com"
-    },
-    {
-     "name": "Sportschau (Minuten, Tore)",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
-    },
-    {
-     "name": "DFB U23",
-     "url": "https://www.dfb.de/frauen/nationalmannschaften/u-23"
-    }
-   ],
-   "moment": {
-    "art": "nachnominierung",
-    "modus": "positiv"
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
    }
   }
  ]
