@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T18:45",
+ "stand": "2026-12-11T18:51",
  "meldungen": [
   {
    "id": "erstmals-schuster-fcn-1112",
@@ -713,34 +713,262 @@
    }
   },
   {
-   "id": "eriksson-0712",
-   "pid": "00007",
-   "zeit": "2026-12-06T08:10",
-   "spielerin": "Magdalena Eriksson",
-   "verein": "FC Bayern",
+   "id": "pk-md12",
+   "zeit": "2026-12-07T18:45",
+   "spielerin": "Pressekonferenzen",
+   "verein": "",
    "nr": "",
-   "pos": "ABW",
+   "pos": "12. Spieltag",
+   "symbol": "pk",
    "tags": [
-    "NATIONALTEAM"
+    "UPDATE"
    ],
-   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
+   "headline": "Vor dem 12. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
+   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (8 von 14 Vorberichten da)",
    "text": [
-    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
-    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
+    "Vor dem 12. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
+    "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Die Pressekonferenz ist gelaufen (Do 10.12.). Was zum Personal gesagt wurde, steht in unseren News: „Oberdorf soll weiter nur kurz spielen“.",
+    "Keine Pressekonferenz vor dem Spiel bekannt: 1. FC Nürnberg, Werder Bremen, Eintracht Frankfurt, TSG Hoffenheim, Hamburger SV, Union Berlin, Mainz 05, SC Freiburg, VfL Wolfsburg, VfB Stuttgart, RB Leipzig, Bayer Leverkusen, 1. FC Köln. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
+    "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
+    "FC Bayern gegen 1. FC Nürnberg (Fr 11.12., 18:30 Uhr): FC Bayern seit Do 10.12., 16:00 Uhr: „Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg“; 1. FC Nürnberg ohne Vorbericht.",
+    "Werder Bremen gegen Eintracht Frankfurt (Sa 12.12., 12:00 Uhr): Werder Bremen seit Fr 11.12., 17:02 Uhr: „Der Vorbericht zum Heimspiel der WERDERFRAUEN gegen Eintracht Frankfurt“; Eintracht Frankfurt seit Do 10.12., 16:00 Uhr: „Jahresendspurt an der Weser“.",
+    "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim seit Do 10.12., 16:29 Uhr: Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“; Hamburger SV seit Fr 11.12., 12:18 Uhr: „Vor dem bayern kracher hsv frauen gastieren in hoffenheim“.",
+    "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin seit Do 10.12., 15:00 Uhr: „Unionerinnen wollen Heimspieljahr erfolgreich abschließen“; Mainz 05 noch nicht da, meist zwei Tage vorher.",
+    "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg seit Fr 11.12.: „Weihnachtsmatch unter Flutlicht“; VfL Wolfsburg noch nicht da, meist am Vortag.",
+    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart seit Do 10.12., 19:57 Uhr: „Matchfacts: VfB-Frauen – RB Leipzig“; RB Leipzig noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
+    "Bayer Leverkusen gegen 1. FC Köln (Mo 14.12., 18:00 Uhr): Bayer Leverkusen noch nicht da, meist am Vortag; 1. FC Köln noch nicht da, meist zwei Tage vorher, gegen 12 Uhr.",
+    "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
    ],
-   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
-   "status": "fit",
+   "kickbase": "Die Pressekonferenzen sind gelaufen, die Infos daraus stehen in den News. Die nächste sichere Info ist die offizielle Aufstellung etwa eine Stunde vor Anpfiff.",
    "quellen": [
     {
-     "name": "TV4 (Schweden)",
-     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
+     "name": "Vorbericht FC Bayern",
+     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+    },
+    {
+     "name": "Vorbericht Werder Bremen",
+     "url": "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026"
+    },
+    {
+     "name": "Vorbericht Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+    },
+    {
+     "name": "Vorbericht TSG Hoffenheim",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+    },
+    {
+     "name": "Vorbericht Hamburger SV",
+     "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+    },
+    {
+     "name": "Vorbericht Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+    },
+    {
+     "name": "Vorbericht SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+    },
+    {
+     "name": "Vorbericht VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+    },
+    {
+     "name": "SPORT1",
+     "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/12/fc-bayern-oberdorf-soll-weiter-geduldig-aufgebaut-werden"
+    },
+    {
+     "name": "FC Bayern Frauen",
+     "url": "https://fcbayern.com/frauen/de"
     }
    ],
-   "foto": "fotos/fcb-magdalena-eriksson.webp",
-   "foto_credit": {
-    "autor": "Mikael Hervestad",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
+   "fahrplan": {
+    "md": 12,
+    "pin_bis": "2026-12-11T18:30",
+    "vereine": [
+     {
+      "k": "FCB",
+      "name": "FC Bayern",
+      "anstoss": "2026-12-11T18:30",
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg",
+       "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+      },
+      "erwartet": null,
+      "seite": "https://fcbayern.com/frauen/de",
+      "pk": {
+       "tag": "Do 10.12.",
+       "bestaetigt": true,
+       "kurz": "Do 10.12., gelaufen",
+       "gelaufen": true
+      }
+     },
+     {
+      "k": "FCN",
+      "name": "1. FC Nürnberg",
+      "anstoss": "2026-12-11T18:30",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-10",
+       "uhr": false
+      },
+      "seite": "https://www.fcn.de/",
+      "pk": null
+     },
+     {
+      "k": "SVW",
+      "name": "Werder Bremen",
+      "anstoss": "2026-12-12T12:00",
+      "vb": {
+       "zeit": "2026-12-11T17:02",
+       "titel": "Der Vorbericht zum Heimspiel der WERDERFRAUEN gegen Eintracht Frankfurt",
+       "url": "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026"
+      },
+      "erwartet": null,
+      "seite": "https://www.werder.de/",
+      "pk": null
+     },
+     {
+      "k": "SGE",
+      "name": "Eintracht Frankfurt",
+      "anstoss": "2026-12-12T12:00",
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Jahresendspurt an der Weser",
+       "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+      },
+      "erwartet": null,
+      "seite": "https://frauen.eintracht.de/",
+      "pk": null
+     },
+     {
+      "k": "TSG",
+      "name": "TSG Hoffenheim",
+      "anstoss": "2026-12-12T14:00",
+      "vb": {
+       "zeit": "2026-12-10T16:29",
+       "titel": "Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+       "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+      },
+      "erwartet": null,
+      "seite": "https://www.tsg-hoffenheim.de/",
+      "pk": null
+     },
+     {
+      "k": "HSV",
+      "name": "Hamburger SV",
+      "anstoss": "2026-12-12T14:00",
+      "vb": {
+       "zeit": "2026-12-11T12:18",
+       "titel": "Vor dem bayern kracher hsv frauen gastieren in hoffenheim",
+       "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+      },
+      "erwartet": null,
+      "seite": "https://www.hsv.de/",
+      "pk": null
+     },
+     {
+      "k": "FCU",
+      "name": "Union Berlin",
+      "anstoss": "2026-12-13T14:00",
+      "vb": {
+       "zeit": "2026-12-10T15:00",
+       "titel": "Unionerinnen wollen Heimspieljahr erfolgreich abschließen",
+       "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+      },
+      "erwartet": null,
+      "seite": "https://www.fc-union-berlin.de/",
+      "pk": null
+     },
+     {
+      "k": "M05",
+      "name": "Mainz 05",
+      "anstoss": "2026-12-13T14:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12T13:00",
+       "uhr": true
+      },
+      "seite": "https://www.mainz05.de/",
+      "pk": null
+     },
+     {
+      "k": "SCF",
+      "name": "SC Freiburg",
+      "anstoss": "2026-12-13T16:00",
+      "vb": {
+       "zeit": "2026-12-11T00:00",
+       "titel": "Weihnachtsmatch unter Flutlicht",
+       "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+      },
+      "erwartet": null,
+      "seite": "https://www.scfreiburg.com/",
+      "pk": null
+     },
+     {
+      "k": "WOB",
+      "name": "VfL Wolfsburg",
+      "anstoss": "2026-12-13T16:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12",
+       "uhr": false
+      },
+      "seite": "https://www.vfl-wolfsburg.de/",
+      "pk": null
+     },
+     {
+      "k": "VFB",
+      "name": "VfB Stuttgart",
+      "anstoss": "2026-12-13T18:30",
+      "vb": {
+       "zeit": "2026-12-10T19:57",
+       "titel": "Matchfacts: VfB-Frauen – RB Leipzig",
+       "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+      },
+      "erwartet": null,
+      "seite": "https://www.vfb.de/",
+      "pk": null
+     },
+     {
+      "k": "RBL",
+      "name": "RB Leipzig",
+      "anstoss": "2026-12-13T18:30",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-11T16:30",
+       "uhr": true
+      },
+      "seite": "https://rbleipzig.com/",
+      "pk": null
+     },
+     {
+      "k": "B04",
+      "name": "Bayer Leverkusen",
+      "anstoss": "2026-12-14T18:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-13",
+       "uhr": false
+      },
+      "seite": "https://www.bayer04.de/",
+      "pk": null
+     },
+     {
+      "k": "KOE",
+      "name": "1. FC Köln",
+      "anstoss": "2026-12-14T18:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12T12:00",
+       "uhr": true
+      },
+      "seite": "https://fc.de/",
+      "pk": null
+     }
+    ],
+    "stand": "2026-12-11T18:51"
    }
   },
   {
@@ -803,6 +1031,37 @@
     "autor": "Union Berlin",
     "lizenz": "mit Genehmigung: 1. FC Union Berlin",
     "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
+   }
+  },
+  {
+   "id": "eriksson-0712",
+   "pid": "00007",
+   "zeit": "2026-12-06T08:10",
+   "spielerin": "Magdalena Eriksson",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
+   "text": [
+    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
+    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
+   ],
+   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
+   "status": "fit",
+   "quellen": [
+    {
+     "name": "TV4 (Schweden)",
+     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
+    }
+   ],
+   "foto": "fotos/fcb-magdalena-eriksson.webp",
+   "foto_credit": {
+    "autor": "Mikael Hervestad",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
    }
   },
   {
@@ -904,29 +1163,6 @@
    }
   },
   {
-   "id": "touon-0212",
-   "zeit": "2026-12-02T12:29",
-   "spielerin": "Ella Touon",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
-   "text": [
-    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
-    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
-   ],
-   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
-   "quellen": [
-    {
-     "name": "1. FC Köln",
-     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
-    }
-   ]
-  },
-  {
    "id": "altenburg-0212",
    "pid": "00056",
    "zeit": "2026-12-02T16:41",
@@ -958,6 +1194,29 @@
     "lizenz": "mit Genehmigung: Eintracht Frankfurt",
     "url": "https://frauen.eintracht.de/kader/"
    }
+  },
+  {
+   "id": "touon-0212",
+   "zeit": "2026-12-02T12:29",
+   "spielerin": "Ella Touon",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
+   "text": [
+    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
+    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
+   ],
+   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
+   "quellen": [
+    {
+     "name": "1. FC Köln",
+     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
+    }
+   ]
   },
   {
    "id": "moment-00009-20261202",
@@ -1358,6 +1617,37 @@
    ]
   },
   {
+   "id": "maas-2711",
+   "pid": "00092",
+   "zeit": "2026-11-27T16:15",
+   "spielerin": "Mia-Lena Maas",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Maas verlängert beim SC Freiburg",
+   "kurz": "Maas verlängert beim SC Freiburg",
+   "text": [
+    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
+    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
+   ],
+   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
+   "quellen": [
+    {
+     "name": "SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
+    }
+   ],
+   "foto": "fotos/scf-mia-lena-maas.webp",
+   "foto_credit": {
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
+   }
+  },
+  {
    "id": "lichtfus-2711",
    "pid": "00120",
    "zeit": "2026-11-27T16:10",
@@ -1387,37 +1677,6 @@
     "autor": "WOSOINSIDER",
     "lizenz": "Platzhalter (kein Vereinsfoto)",
     "url": "https://www.tsg-hoffenheim.de/teams/frauen"
-   }
-  },
-  {
-   "id": "maas-2711",
-   "pid": "00092",
-   "zeit": "2026-11-27T16:15",
-   "spielerin": "Mia-Lena Maas",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Maas verlängert beim SC Freiburg",
-   "kurz": "Maas verlängert beim SC Freiburg",
-   "text": [
-    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
-    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
-   ],
-   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
-   "quellen": [
-    {
-     "name": "SC Freiburg",
-     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
-    }
-   ],
-   "foto": "fotos/scf-mia-lena-maas.webp",
-   "foto_credit": {
-    "autor": "SC Freiburg",
-    "lizenz": "mit Genehmigung: SC Freiburg",
-    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
    }
   }
  ]

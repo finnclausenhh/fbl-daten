@@ -1,8 +1,149 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-11T18:46",
+ "stand": "2026-12-11T18:51",
  "md": "12",
- "offen": [],
+ "offen": [
+  {
+   "id": "TSG-harsch-md12",
+   "spielerin": "Franziska Harsch",
+   "pid": "00134",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "MF",
+   "art": "fraglich",
+   "satz": "Es gab auch einige Trainingseinheiten gemeinsam mit der U20 sowie das Testspiel mit einem gemischten Team gegen Nürnberg, damit die daheimgebliebenen Akteurinnen im Spielrhythmus bleiben und um zuvor angeschlagenen Spielerinnen wie Franziska Harsch weitere Matchpraxis zu geben.“",
+   "status_bisher": "zurueck",
+   "grund_bisher": "zurück im Kader",
+   "status_stand": "2026-11-05",
+   "prognose": "unsicher",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "TSG-brautigam-md12",
+   "spielerin": "Romy Bräutigam",
+   "pid": "00118",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "TW",
+   "art": "fraglich",
+   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": "unwahrscheinlich",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "TSG-dick-md12",
+   "spielerin": "Laura Dick",
+   "pid": "00119",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "TW",
+   "art": "fraglich",
+   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": "sicher",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "TSG-lichtfus-md12",
+   "spielerin": "Lisa Lichtfus",
+   "pid": "00120",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "TW",
+   "art": "fraglich",
+   "satz": "Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig.",
+   "status_bisher": "raus",
+   "grund_bisher": "Kreuzbandriss",
+   "status_stand": "2026-11-27",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "TSG-delacauw-md12",
+   "spielerin": "Féli Delacauw",
+   "pid": "00130",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "MF",
+   "art": "raus",
+   "satz": "Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": null,
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "TSG-martret-md12",
+   "spielerin": "Laia Martret",
+   "pid": "00142",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "ST",
+   "art": "raus",
+   "satz": "Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht.",
+   "status_bisher": "fraglich",
+   "grund_bisher": "Kaderplatz gegen Freiburg entscheidet sich kurzfristig",
+   "status_stand": "2026-11-12",
+   "prognose": "unwahrscheinlich",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "TSG-natter-md12",
+   "spielerin": "Linda Natter",
+   "pid": "00144",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "ST",
+   "art": "zurueck",
+   "satz": "Nadine Bitzer und Linda Natter kehren nach ihren Ausfällen beim Spiel gegen München zurück in den Kader.",
+   "status_bisher": "fraglich",
+   "grund_bisher": "angeschlagen, Art nicht genannt",
+   "status_stand": "2026-11-23",
+   "prognose": "unsicher",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  }
+ ],
  "bekannt": [
   {
    "id": "SCF-benkarth-md12",
@@ -263,6 +404,46 @@
    },
    "vorbericht_zeit": "2026-12-10T15:00",
    "vorbericht_verein": "FCU"
+  },
+  {
+   "id": "TSG-luyet-md12",
+   "spielerin": "Naomi Luyet",
+   "pid": "00136",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "MF",
+   "art": "raus",
+   "satz": "Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht.",
+   "status_bisher": "raus",
+   "grund_bisher": "Verletzungspause seit Juli",
+   "status_stand": "2026-10-22",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "TSG-bitzer-md12",
+   "spielerin": "Nadine Bitzer",
+   "pid": "00121",
+   "verein": "TSG Hoffenheim",
+   "k": "TSG",
+   "pos": "ABW",
+   "art": "zurueck",
+   "satz": "Nadine Bitzer und Linda Natter kehren nach ihren Ausfällen beim Spiel gegen München zurück in den Kader.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": "unwahrscheinlich",
+   "quelle": {
+    "name": "Vorbericht Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+    "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+   },
+   "vorbericht_zeit": "2026-12-10T16:29",
+   "vorbericht_verein": "TSG"
   }
  ],
  "erledigt": [],
@@ -272,12 +453,6 @@
    "titel": "Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg",
    "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg",
    "zeit": "2026-12-10T16:00"
-  },
-  {
-   "verein": "TSG",
-   "titel": "Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
-   "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten",
-   "zeit": "2026-12-10T16:29"
   },
   {
    "verein": "SVW",
@@ -292,13 +467,13 @@
   "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/": "Am zwölften Spieltag der Google Pixel Frauen-Bundesliga empfangen die SC-Frauen den VfL Wolfsburg. Anstoß ist am Sonntagnachmittag um 16 Uhr im Dreisamstadion... Am zwölften Spieltag der Google Pixel Frauen-Bundesliga empfangen die SC-Frauen den VfL Wolfsburg. Anstoß ist am Sonntagnachmittag um 16 Uhr im Dreisamstadion (live bei DAZN und MagentaSport sowie im Hörfunk bei baden.FM). Auch in der Google Pixel Frauen-Bundesliga neigt sich das Jahr langsam dem Ende entgegen. An den vergangenen beiden Wochenenden pausierte der Ligabetrieb, zehn Freiburgerinnen waren für ihre jeweiligen Nationalteams abgestellt. Nun ruft der Schlussspurt: Die SC-Frauen empfangen am Sonntag zum letzten Heimspiel des Jahres den VfL Wolfsburg, am Freitag darauf ist die Mannschaft von Marco Konrad dann bei der Frankfurter Eintracht zu Gast. „Wir haben den Spielerinnen zu Beginn der Länderspielpause ein paar freie Tage gegeben, um die Akkus für den Jahresendspurt nochmal aufzuladen“, sagt der Freiburger Cheftrainer. „In den vergangenen Einheiten haben wir viel individuell und in kleinen Gruppen positions- und inhaltsspezifisch gearbeitet, ehe zum Ende dieser Trainingswoche natürlich der Fokus gesamttaktisch auf Wolfsburg lag.“ Durch den 2:0-Heimsieg gegen den VfB Stuttgart Ende November hat sich auch die Tabellensituation für die Freiburgerinnen leicht entspannt: „Nach einer Serie von vier Niederlagen, in denen wir einfach nicht die nötige Stabilität gezeigt hatten, tat der Sieg gegen Stuttgart natürlich gut“, weiß auch Marco Konrad. „Das hat in den Köpfen gezeigt, dass das Team stark ist und erfolgreich sein kann. Für das Selbstvertrauen und für unseren weiteren gemeinsamen Weg war es der richtige nächste und auch wichtige Schritt.“ Fünf Zähler trennen den Sport-Club nun von den Abstiegsplätzen. „Wir haben sowohl die Überzeugung an unsere einzelnen Fähigkeiten als auch die Überzeugung an die Gruppe auf den Platz bekommen. Und das freut mich besonders“, so Konrad auf die Frage, was zum wichtigen Derbysieg geführt habe. „Das Spiel hat gezeigt, dass das Team funktioniert und sich jede ein- beziehungsweise unterordnet. Dieser Zusammenhalt war sicherlich ein entscheidender Schlüssel für den Erfolg.“ Eine völlig andere Partie erwartet der SC-Coach hingegen am Sonntagnachmittag gegen Wolfsburg: „Der VfL ist natürlich klarer Favorit, das spiegelt sich auch in ihren Ergebnissen wider. Ihr Kader ist quasi nur mit Nationalspielerinnen gespickt und verfügt in der gesamten Breite über viel Qualität und Erfahrung“, so Konrad.  „Wir haben nichts zu verlieren, entsprechend gehen wir auch in die Partie: Wir wollen uns nicht verstecken, sondern an uns selbst glauben. Dass wir Fußball spielen können, weiß die Mannschaft. Und wir wollen uns auch trauen, gegen einen Gegner wie Wolfsburg Fußball zu spielen – und zu punkten.“ Ingibjörg Sigurðardóttir, Meret Felde (beide Schwangerschaftspause), Nora Scherer, Zoe Schick (beide Kreuzbandriss), Nia Szenk (Adduktorenprobleme), Laura Benkarth, Tessa Blumenberg sowie Jana Vojteková (alle Aufbautraining) stehen dem Freiburger Trainerteam am Wochenende nicht zur Verfügung. Rund um das letzte Heimspiel des Jahres steigt traditionell ein kleines Rahmenprogramm. Die Tore des Dreisamstadions öffnen bereits um 14 Uhr. Sowohl hinter der Haupt- als auch hinter der Nordtribüne laden Aktionsstände zum Verweilen und Mitmachen ein. Alle Kinder haben die Chance, einen Weihnachtswunsch abzugeben und von 14.30-15.30 Uhr stehen Tessa Blumenberg, Zoe Schick und Nora Scherer für Fotos und Autogramme bereit. Mittlerweile sind die Umbauarbeiten im Cateringbereich abgeschlossen, sodass auch an allen Kiosken für zusätzliches, winterliches, Verpflegungsangebot gesorgt ist. Frauen & Mädchen 11.12.2026 Pokalduell mit der Eintracht Kurz gespielt 08.12.2026 Empfangt die SC-Frauen, Pokalauslosung am Sonntag Frauen & Mädchen 07.12.2026 Niederlage gegen den Tabellenführer Frauen & Mädchen 05.12.2026 Österreich mit Chance auf WM-Ticket Frauen & Mädchen 04.12.2026 Topspiel vor der Ligapause Frauen & Mädchen 04.12.2026 Sport-Club verlängert mit Nora Scherer Fan werden: Mitglied WerdenZur Anmeldung",
   "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV": "Ein letztes Mal in diesem Jahr Bundesliga vor heimischer Kulisse: Am Sonntag, dem 13.12.2026, empfangen die Profi-Frauen des 1. FC Union Berlin den 1. FSV Mai SucheMega MenuStartseiteMeldungenProfis FrauenMeldungenGegen Aufsteiger 1. FSV Mainz 05:Unionerinnen wollen Heimspieljahr erfolgreich abschließen Ein letztes Mal in diesem Jahr Bundesliga vor heimischer Kulisse: Am Sonntag, dem 13.12.2026, empfangen die Profi-Frauen des 1. FC Union Berlin den 1. FSV Mainz 05 im Stadion An der Alten Försterei. Anstoß der Begegnung des 12. Spieltags der Google Pixel Frauen-Bundesliga ist um 14 Uhr. Der 1. FSV Mainz 05 belegt mit drei Punkten derzeit den letzten Tabellenplatz. Erst am vergangenen Spieltag holten die 05er beim 1:0-Heimsieg gegen den 1. FC Nürnberg die ersten Punkte ihrer Bundesliga-Geschichte. Die Eisernen liegen acht Zähler vor den Mainzerinnen auf Rang 9. Vor der Länderspielpause musste Union zwei Niederlagen in Folge hinnehmen, der bislang letzte Bundesliga-Sieg gelang am 7. Spieltag – ebenfalls gegen den 1. FC Nürnberg (2:1). Unterstütze unsere UnionerinnenFrauen-Bundesliga an der Alten Försterei!Sei dabeiDer GegnercheckZehn Spieltage musste der 1. FSV Mainz 05 auf die ersten Bundesliga-Punkte der Vereinsgeschichte warten, doch am vergangenen Spieltag war der Bann dank des Treffers von Kara Bathmann gebrochen. Zwar sind die 05er weiterhin Tabellenletzter und stellen sowohl die schwächste Offensive als auch die anfälligste Defensive der Liga, doch zumindest punktlos ist Mainz nun nicht mehr. Die lange Niederlagenserie in den vorherigen Wochen hatte indes auch die Entlassung von Aufstiegstrainer Takashi Yamashita zur Folge. Nach dem 1:6 am 10. Spieltag beim Hamburger SV musste der 41-Jährige seinen Posten räumen. Yamashita war seit der Gründung der Frauenfußballabteilung im Sommer 2023 Trainer des Vereins und führte den Klub von der Regionalliga bis in die Bundesliga. Direkt im ersten Spiel nach seiner Entlassung gelang unter den Interimstrainern Marcel Kostadinov und Sho Chikaraishi der erste Sieg. Während der letzten Länderspielpause verpflichteten die Mainzerinnen Florian Kästner vom FC Carl Zeiss Jena als neuen Cheftrainer. Auffällig ist der starke japanische Einfluss bei den 05ern: Gleich fünf Spielerinnen aus Japan stehen im Mainzer Kader, hinzu kommt Co-Trainer Chikaraishi. Auch Ex-Trainer Yamashita stammt aus dem Land der aufgehenden Sonne. Das ist insofern bemerkenswert, als dass in der gesamten restlichen Bundesliga nur vier weitere Japanerinnen unter Vertrag stehen. Mainz stellt damit mehr als die Hälfte aller japanischen Spielerinnen im deutschen Oberhaus. In der vergangenen Saison standen sich beide Vereine erstmals gegenüber. Damals gastierten die Unionerinnen in der 2. Runde des DFB-Pokals in Mainz. Union setzte sich im September 2025 dank eines späten Doppelpacks von Eileen Campbell (77./88.) mit 2:0 durch. Nach einem halben Jahr kehrt Marina Georgieva am Sonntag ins Stadion An der Alten Försterei zurück. Die österreichische Innenverteidigerin wechselte im Oktober 2025 zu Union und absolvierte in der vergangenen Saison insgesamt elf Pflichtspiele für die Eisernen. Zur aktuellen Spielzeit schloss sich die 29-Jährige dem Bundesliga-Aufsteiger aus Mainz an, für den sie bislang siebenmal zum Einsatz kam. Das Trainerteam muss auf die Dienste von Anna Aehling, Korina Janež, Mariann Noack und Nelly Smolarczyk verzichten. „Wir freuen uns, dass es nach der Länderspielpause in der Liga weitergeht. Das letzte Heimspiel des Jahres im Stadion An der Alten Försterei steht an. Wir wollen von Beginn an unser Spiel auf den Platz bringen und wenn wir mit viel Energie, Mut im Ballbesitz und gleichzeitig einer hohen Intensität gegen den Ball auftreten, bin ich überzeugt, dass wir die drei Punkte zu Hause behalten“, blickt Cheftrainerin Marie-Louise Eta auf den Heimspielabschluss. Das Stadion An der Alten Försterei öffnet eineinhalb Stunden vor Spielbeginn. Tickets für die Partie sind online sowie in allen Union-Zeughäusern erhältlich. Es bestehen weiterhin umfangreiche Verkehrsbeeinträchtigungen im ÖPNV und im Stadionumfeld. Die Unterführung Hämmerlingstraße ist ebenso wie der Waldweg gesperrt. Der Fußweg zum Stadion führt entlang der Ballsporthalle. Im Umfeld des Stadions stehen keine Parkmöglichkeiten zur Verfügung.  Parktickets für den Parkplatz vor der Haupttribüne können ausschließlich online gebucht werden. Das Spiel wird live bei DAZN und MagentaSport übertragen. Zudem informiert Union im vereinseigenen Liveticker über das Spielgeschehen.",
   "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/": "vfb.de Matchfacts: VfB-Frauen – RB Leipzig Nach der Länderspielpause empfangen die VfB-Frauen am 12. Spieltag der Google Pixel Frauen-Bundesliga RB Leipzig zum letzten Heimspiel des Jahres. Anpfiff im GAZi-Stadion ist am Sonntag, 13. Dezember, um 18.30 Uhr. Erstmals treffen die Mädels aus Cannstatt am Sonntag auf RB Leipzig. Nachdem die Mannschaft von Cheftrainer Nico Schneck mit einer 0:2-Niederlage gegen den SC Freiburg in die Länderspielpause gegangen war, steht nun das Duell der Tabellennachbarn an. Die zehntplatzierten VfB-Frauen und die elftplatzierten Leipzigerinnen trennt lediglich ein Punkt. In Eve Boettcher hat eine Spielerin der VfB-Frauen eine Leipziger Vergangenheit. Die Torspielerin schloss sich zur Saison 2021/2022 RB Leipzig an und absolvierte für die Zweitvertretung der Sächsinnen 19 Partien in der Regionalliga Nordost. Nach vier Jahren in Leipzig wechselte die 21-Jährige im Sommer 2025 zum VfB. Die Leipzigerinnen gehen in ihre vierte Bundesliga-Saison und beendeten die vergangene Spielzeit mit 28 Punkten auf dem zehnten Tabellenplatz. Erfolgreichste Torschützin war Delice Boboy mit sieben Treffern. In der laufenden Saison steht die Mannschaft von Cheftrainer Jonas Stephan, der seit Juli 2024 im Amt ist, nach elf Spieltagen mit drei Siegen, einem Unentschieden und sieben Niederlagen sowie einem Torverhältnis von 17:24 auf Rang elf. Ihre bislang größten sportlichen Erfolge feierten die Sächsinnen in der Saison 2022/2023 mit der Zweitliga-Meisterschaft, dem erstmaligen Aufstieg ins Oberhaus und dem Einzug ins DFB-Pokal-Halbfinale, in dem sie sich dem SC Freiburg mit 0:1 geschlagen geben mussten. In der Saison 2024/2025 gelang RB mit dem achten Tabellenplatz ihre bislang beste Platzierung in der Bundesliga. „Kein Spiel in der Bundesliga ist einfach. Uns erwartet eine Mannschaft, die fast alles spielerisch lösen möchte und die technisch versierte, erfahrene Spielerinnen in ihren Reihen hat. Es ist eine eingespielte Gruppe“, sagt VfB-Frauen-Cheftrainer Nico Schneck. „Für uns gilt es, unter Druck die Ruhe zu bewahren, Lösungen und Räume zu finden und diese dann auch entsprechend zu bespielen“, fügt er hinzu. Jonas Stephan, Cheftrainer RB Leipzig: „Wir freuen uns auf die Aufgabe in Stuttgart und unseren ersten Besuch im GAZi-Stadion auf der Waldau. Der VfB hat sich nach dem Aufstieg schnell in der Google Pixel Frauen-Bundesliga zurechtgefunden, daher wissen wir um die Qualitäten der Stuttgarterinnen und werden auf einen ambitionierten Gegner treffen. Unser klares Ziel ist es, in Stuttgart eine gute Leistung zu zeigen und zurück in die Erfolgsspur zu finden. Ich erwarte eine inhaltlich spannende Partie.“ Unter dem Motto „Ehrenamt ist unbezahlbar“ beteiligt sich der VfB am bundesweiten Aktionsspieltag des DFB und der Bundesliga. Damit rücken die rund 1,7 Millionen Ehrenamtlichen in den Mittelpunkt, die sich Woche für Woche mit Leidenschaft und Engagement für den Fußball einsetzen. Auch der VfB möchte diesen Spieltag nutzen, um allen Ehrenamtlichen für ihre Zeit, ihren Einsatz und ihre Begeisterung Danke zu sagen. Am Sonntagabend werden in Stuttgart Temperaturen zwischen sechs und sieben Grad erwartet. Der Himmel ist überwiegend bewölkt, bei einer geringen Regenwahrscheinlichkeit von 15 Prozent. Wer am Sonntag nicht auf der Waldau dabei sein kann, hat trotzdem die Chance, live mitzufiebern: Das Flutlicht-Heimspiel der VfB-Frauen gegen RB Leipzig wird auf DAZN und Magenta Sport übertragen.",
-  "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten": "",
+  "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten": "Am Samstag, 12. Dezember, steigt zum letzten Mal in diesem Jahr ein Heimspiel in der Google Pixel Frauen-Bundesliga im Dietmar-Hopp-Stadion: Die TSG-Frauen empfangen um 14:00 Uhr am 12. Spieltag den Hamburger SV. Cheftrainerin Eva Virsinger spricht über Gegner, die zurückliegenden Trainingswochen und mehr Torgefahr. FRAUEN 10.12.2026 Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“ Am Samstag, 12. Dezember, steigt zum letzten Mal in diesem Jahr ein Heimspiel in der Google Pixel Frauen-Bundesliga im Dietmar-Hopp-Stadion: Die TSG-Frauen empfangen um 14:00 Uhr am 12. Spieltag den Hamburger SV. Cheftrainerin Eva Virsinger spricht über Gegner, die zurückliegenden Trainingswochen und mehr Torgefahr. CHEFTRAINERIN EVA VIRSINGER ÜBER… …den kommenden Gegner Hamburg. „Wir erwarten eine Mannschaft, die mehr Tore als wir geschossen, aber auch mehr Gegentore als wir bekommen hat. Es stechen gerade die zwei Duelle gegen Union Berlin in Liga und Pokal (4:4 und 3:4, Anmk.) aus dem letzten Block besonders hervor: Das waren sehr, sehr wilde Spiele, die der HSV abgeliefert hat. Ich erwarte Hamburg auch an diesem Wochenende recht offensiv. Der HSV hat einiges an Offensivqualitäten, schaltet gut um und ist bei Standardsituationen stark. Aber wir wissen auch, wo sie anfällig sind und genau das wollen wir für uns nutzen. Wir müssen schnell in die Zweikampfsituationen kommen; wenn wir wie zuletzt defensiv genug Stabilität zeigen, denke ich, können wir Hamburg in Schach halten.“ „Grundsätzlich haben wir die zwei Wochen so genutzt, dass wir den Nicht-Nationalspielerinnen erst einmal ein paar Tage freigegeben haben. Ich glaube, nach dem letzten Block, der mit sehr viel Reisebelastung für uns sehr intensiv war, hat das uns allen sehr gut getan. Wir haben viel individuell, zum Beispiel im Footbonaut in Zuzenhausen, an kleinen Details weitergearbeitet. Es gab auch einige Trainingseinheiten gemeinsam mit der U20 sowie das Testspiel mit einem gemischten Team gegen Nürnberg, damit die daheimgebliebenen Akteurinnen im Spielrhythmus bleiben und um zuvor angeschlagenen Spielerinnen wie Franziska Harsch weitere Matchpraxis zu geben.“ „Es sind ja immer verschiedene Faktoren: Wie komme ich zum Tor? Wie ist die Entscheidungsfindung, Torchancen zu kreieren? Wie erkenne ich Situationen, die zu mehr Torgefahr führen? Sehr wichtig ist es, Ruhe vorm Tor zu bewahren. Das sind Dinge, die wir regelmäßig in die Trainingseinheiten integrieren. Wir haben Spielformen kreiert, wo es in kleinen Gruppen immer wieder darum geht, wann kann ich mir ein Schussfenster schaffen, ohne überhastet abzuschließen. Darüber hinaus arbeiten wir grundsätzlich viel auch mit den einzelnen Spielerinnen nach dem Training an Techniken, Gesamtabläufen sowie der Präzision.“ Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig. Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht. Nadine Bitzer und Linda Natter kehren nach ihren Ausfällen beim Spiel gegen München zurück in den Kader. Sara Ritter macht Fortschritte und wird aller Voraussicht nach am Wochenende erstmals im Zweitligakader der U20 stehen können. Nach ihrer langen Abstinenz im Profifußball stieg der HSV zur Vorsaison in die Google Pixel Frauen-Bundesliga auf. In den beiden Duellen der vergangenen Spielzeit 2025/26 siegte die TSG im Hinspiel auswärts 4:1, zuhause gab es zu Jahresbeginn mit einem 0:4 einen herben Dämpfer für Hoffenheim. Die Bilanz ist somit aktuell ausgeglichen. Im letzten Spiel vor der Länderspielpause gab es auswärts für die Hanseatinnen eine 0:2-Niederlage in Frankfurt, auch wenn der HSV lange gut mithielt. Zuvor wurde Mainz 05 mit 6:1 vom HSV überrollt, trotzdem steht das Team von Trainer Rodolfo Cardoso nur auf Rang 12 und somit dem ersten Nichtabstiegsplatz der Liga. Die Partie gegen den Hamburger SV wird live auf DAZN sowie Magenta Sport übertragen. Tickets für das Heimspiel gibt es unter hoffe-live.de © TSG 1899 Hoffenheim Fußball-Spielbetriebs GmbH | by spleen.de",
   "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim": "Nach der Länderspielpause geht es für die HSV-Frauen am Sonnabend (14 Uhr) mit dem 12. Spieltag und dem Auswärtsspiel bei der TSG Hoffenheim weiter. Zum Jahresabschluss wartet anschließend ein echtes Highlight: Am 20. Dezember empfangen die Rothosen den FC Bayern München im Volksparkstadion. FanshopWerde MitgliedHSVtvHamburger SVMenüHamburger SVHamburger SVNur Der HSV NewsVor dem Bayern-Kracher: HSV-Frauen gastieren in Hoffenheim11.12.2026 Nach der Länderspielpause geht es für die HSV-Frauen am Sonnabend (14 Uhr) mit dem 12. Spieltag und dem Auswärtsspiel bei der TSG Hoffenheim weiter. Zum Jahresabschluss wartet anschließend ein echtes Highlight: Am 20. Dezember empfangen die Rothosen den FC Bayern München im Volksparkstadion. Nach der 0:2-Niederlage gegen Eintracht Frankfurt ging es für die HSV-Frauen in eine dreiwöchige Länderspielpause. Gleich vier Spielerinnen waren in dieser Zeit mit ihren Nationalmannschaften unterwegs. Für Nigar Mirzaliyeva standen mit der aserbaidschanischen Nationalmannschaft zwei Testspiele gegen Saudi-Arabien auf dem Programm. Beide Partien konnte Aserbaidschan mit 3:0 für sich entscheiden. Jonna Wrede reiste zur deutschen U19-Nationalmannschaft. Dort durfte sie sich über einen 6:1-Sieg gegen Slowenien, ein 3:3 gegen Norwegen und einen 2:0-Erfolg gegen die Niederlande freuen. Gegen Slowenien und Norwegen stand sie jeweils in der Startelf. Svea Stoldt und Paulina Bartz wurden nachträglich zur U23-Nationalmannschaft eingeladen. Mit dem Team feierten sie einen 4:3-Sieg gegen die USA, mussten sich anschließend jedoch Frankreich mit 1:2 geschlagen geben. Paulina Bartz kam gegen die USA ab der 71. Minute zum Einsatz. Währenddessen wurde auch im Volkspark weitergearbeitet: In zwei Testspielen sammelten die HSV-Frauen Spielpraxis. Gegen die U21 des HSV traten sie in gemischten Teams an und trennten sich mit einem 1:1-Unentschieden. Das zweite Testspiel gegen den ETV entschieden die Rothosen mit 4:0 für sich. „Wir haben die Länderspielpause für gezieltes individuelles Training genutzt und Dinge trainiert, zu denen man im normalen Wochenrhythmus nicht immer kommt. Das hat sehr gut funktioniert. Mit Beginn dieser Woche lag die volle Konzentration dann direkt auf Hoffenheim und der anstehenden Aufgabe\", ordnet Kapitänin Pauline Machtens die lange Bundesliga-Pause ein, die am Sonnabend ein Ende findet: Für die Cardoso-Elf geht es ab 14 Uhr in Sinsheim gegen die TSG Hoffenheim um wichtige Punkte. Die Hoffenheimerinnen stehen aktuell mit 13 Punkten auf dem siebten Tabellenplatz. Aus elf Spielen holten sie vier Siege und ein Unentschieden, mussten sich aber auch sechsmal geschlagen geben. Beim Blick auf die Torausbeute haben die Rothosen die Nase vorn: Während Hoffenheim bislang zwölf Treffer erzielte, stehen beim HSV bereits 20 Tore zu Buche. Auch bei den Torschützinnen lohnt sich ein Blick auf die Zahlen: Camilla Linberg führt die interne Torjägerinnenliste mit sechs Treffern an. Dahinter folgen Svea Stoldt mit fünf und Nikola Karczewska mit vier Toren. Dass die Partie auch körperlich intensiv werden könnte, zeigt ein Blick auf die Laufstatistik der Gastgeberinnen. Hoffenheim zeichnet sich durch eine hohe Laufleistung aus: Marie Steiner kommt im Schnitt auf 11,7 Kilometer pro Spiel. Dahinter folgen Vanessa Diehm mit 11,6 Kilometern und Laura Gloning mit durchschnittlich zehn Kilometern. Zum Abschluss des Fußballjahres 2026 und der Hinrunde der Frauen-Bundesliga-Saison 2026/27 wartet auf die HSV-Frauen noch einmal ein echtes Highlight: Am Sonntag, dem 20. Dezember, um 16 Uhr empfangen sie den FC Bayern München im Volksparkstadion (Jetzt Tickets sichern). Die Münchnerinnen reisen als amtierende Meisterinnen und aktuelle Tabellenführerinnen nach Hamburg. Auch in der vergangenen Spielzeit trafen beide Mannschaften zum Saisonabschluss aufeinander. Damals entwickelte sich über weite Strecken eine ausgeglichene Partie, ehe Georgia Stanway in der 89. Minute den entscheidenden Treffer zum 1:0-Sieg für die Münchnerinnen erzielte. Im Rückspiel wollen die HSV-Frauen vor heimischer Kulisse noch einmal alles in die Waagschale werfen und gemeinsam mit den Fans für einen besonderen Jahresabschluss sorgen. Bevor im Volksparkstadion der Ball rollt, kommt auf der Westplaza bereits festliche Weihnachtsstimmung auf. Eine bunte Winterwelt mit zahlreichen Aktionen lädt zum Verweilen ein und verkürzt die Wartezeit bis zum Anpfiff. Bei duftendem Stadionpunsch und gebrannten Mandeln können sich Familien gemeinsam auf die Weihnachtszeit einstimmen. Auch für die kleinen HSV-Fans ist einiges geboten: Verschiedene Mitmachaktionen sorgen für jede Menge Spaß und laden zum kreativen Austoben ein. Das Spiel findet im Dietmar-Hopp-Stadion in Sinsheim statt. Das Stadion verfügt über eine Kapazität von 6.350 Zuschauerplätzen. Wer die Reise nach Hoffenheim nicht mit antritt, muss natürlich nicht auf die Unterstützung verzichten: Alle Fans können die HSV-Frauen auch aus der Ferne anfeuern. Die Partie wird live bei DAZN und MagentaSport übertragen.",
   "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026": ""
  },
  "leer_versuch": {
-  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg": "2026-12-11T15:46",
-  "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten": "2026-12-11T15:46",
+  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg": "2026-12-11T18:51",
+  "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten": "2026-12-11T18:51",
   "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026": "2026-12-11T17:45"
  }
 }
