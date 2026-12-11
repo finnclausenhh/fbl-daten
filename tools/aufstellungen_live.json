@@ -1,20 +1,18 @@
 {
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306358",
-   "zeit": "2026-12-11T17:10",
+   "id": "aufstellung-fcb-1112",
+   "zeit": "2026-12-11T17:32",
    "spielerin": "Spielansetzung",
    "verein": "FC Bayern",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "TOP"
    ],
-   "headline": "Aufstellung FC Bayern gegen 1. FC Nürnberg folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 18:30",
+   "headline": "Offizielle Aufstellung: FC Bayern gegen 1. FC Nürnberg",
    "text": [
-    "Anpfiff in der Liga ist um 18:30 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alara, Amani, Damnjanović, Mattner-Trembleau. Die Bank folgt, sobald sie veröffentlicht ist."
    ],
    "kickbase": "",
    "quellen": [
@@ -23,9 +21,195 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-11T18:30",
-   "partie_id": "12306358"
+   "aufstellung": {
+    "gegner": "1. FC Nürnberg",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Mahmutovic",
+      "p": "TW",
+      "pid": "00003"
+     },
+     {
+      "n": "Gwinn",
+      "p": "ABW",
+      "pid": "00009",
+      "f": "neu"
+     },
+     {
+      "n": "Viggósdóttir",
+      "p": "ABW",
+      "pid": "00013"
+     },
+     {
+      "n": "Ballisager",
+      "p": "ABW",
+      "pid": "00005"
+     },
+     {
+      "n": "Kett",
+      "p": "ABW",
+      "pid": "00011"
+     },
+     {
+      "n": "Tanikawa",
+      "p": "DM",
+      "pid": "00021",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Dallmann",
+      "p": "DM",
+      "pid": "00017",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Proost",
+      "p": "OM",
+      "pid": "00020",
+      "kp": "MF"
+     },
+     {
+      "n": "Zadrazil",
+      "p": "OM",
+      "pid": "00022",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Bühl",
+      "p": "OM",
+      "pid": "00023",
+      "kp": "ST"
+     },
+     {
+      "n": "Imade",
+      "p": "ST",
+      "pid": "00026"
+     }
+    ],
+    "bank": [],
+    "fehlt": [],
+    "bank_offen": true,
+    "nicht_startelf": [
+     {
+      "n": "Alara",
+      "p": "MF",
+      "pid": "00015"
+     },
+     {
+      "n": "Amani",
+      "p": "MF",
+      "pid": "00016"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024"
+     },
+     {
+      "n": "Mattner-Trembleau",
+      "p": "ABW",
+      "pid": "00027"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-fcn-1112",
+   "zeit": "2026-12-11T17:32",
+   "spielerin": "Spielansetzung",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: 1. FC Nürnberg gegen FC Bayern",
+   "text": [
+    "Die Bank folgt, sobald sie veröffentlicht ist."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "FC Bayern",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Romero",
+      "p": "TW",
+      "pid": "00298"
+     },
+     {
+      "n": "Bleil",
+      "p": "ABW",
+      "pid": "00321"
+     },
+     {
+      "n": "Lobanova",
+      "p": "ABW",
+      "pid": "00304"
+     },
+     {
+      "n": "Miller",
+      "p": "ABW",
+      "pid": "00316",
+      "kp": "MF"
+     },
+     {
+      "n": "Homann",
+      "p": "ABW",
+      "pid": "00313"
+     },
+     {
+      "n": "Pápai",
+      "p": "DM",
+      "pid": "00325",
+      "kp": "ST"
+     },
+     {
+      "n": "Pollak",
+      "p": "DM",
+      "pid": "00305",
+      "kp": "ABW"
+     },
+     {
+      "n": "Proniez",
+      "p": "OM",
+      "pid": "00317",
+      "kp": "MF"
+     },
+     {
+      "n": "Meroni",
+      "p": "OM",
+      "pid": "00324",
+      "kp": "ST"
+     },
+     {
+      "n": "Lein",
+      "p": "ST",
+      "pid": "00323"
+     },
+     {
+      "n": "Lapassouse",
+      "p": "ST",
+      "pid": "00322"
+     }
+    ],
+    "bank": [],
+    "fehlt": [],
+    "bank_offen": true,
+    "nicht_startelf": []
+   },
+   "quelle_live": true
   }
  ],
  "entfernt": [
@@ -72,7 +256,8 @@
   "weidauer-standards-0811",
   "aufstellung-folgt-ma12306334",
   "aufstellung-folgt-ma12306322",
-  "aufstellung-folgt-ma12306337"
+  "aufstellung-folgt-ma12306337",
+  "aufstellung-folgt-ma12306358"
  ],
  "ableitungen": []
 }
