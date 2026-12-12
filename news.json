@@ -657,13 +657,14 @@
    "nr": "",
    "pos": "MF",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "UPDATE"
    ],
    "status": "fit",
-   "headline": "Kukuk erstmals im Kader",
+   "headline": "Kukuk erstmals im Kader, aber ohne Einsatz",
    "text": [
     "Sophie Kukuk steht gegen Hamburger SV zum ersten Mal in dieser Saison im Spieltagskader der TSG Hoffenheim.",
-    "Gegen Hamburger SV sitzt sie zunächst auf der Bank."
+    "Gegen Hamburger SV saß sie die gesamte Spielzeit auf der Bank."
    ],
    "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
    "quellen": [
@@ -676,7 +677,7 @@
    "partie_id": "12306349",
    "comeback": {
     "art": "erstmals",
-    "stufe": "kader"
+    "stufe": "ohne"
    }
   },
   {
@@ -1229,13 +1230,14 @@
    "nr": "",
    "pos": "TW",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "UPDATE"
    ],
    "status": "fit",
-   "headline": "Engel erstmals im Kader",
+   "headline": "Engel erstmals im Kader, aber ohne Einsatz",
    "text": [
     "Clementine Engel steht gegen TSG Hoffenheim zum ersten Mal in dieser Saison im Spieltagskader des Hamburger SV.",
-    "Gegen TSG Hoffenheim sitzt sie zunächst auf der Bank."
+    "Gegen TSG Hoffenheim saß sie die gesamte Spielzeit auf der Bank."
    ],
    "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
    "quellen": [
@@ -1248,7 +1250,7 @@
    "partie_id": "12306349",
    "comeback": {
     "art": "erstmals",
-    "stufe": "kader"
+    "stufe": "ohne"
    }
   },
   {
