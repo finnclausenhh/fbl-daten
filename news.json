@@ -2,6 +2,58 @@
  "stand": "2026-12-12T12:58",
  "meldungen": [
   {
+   "id": "fehlt-ampoorter-tsg-1212",
+   "pid": "00129",
+   "zeit": "2026-12-12T12:58",
+   "spielerin": "Valesca Ampoorter",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Ampoorter nicht im Kader gegen Hamburger SV",
+   "text": [
+    "Valesca Ampoorter steht in der Liga gegen Hamburger SV weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 1-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-szemik-hsv-1212",
+   "pid": "00151",
+   "zeit": "2026-12-12T12:58",
+   "spielerin": "Kinga Szemik",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Trio um Szemik fehlt gegen TSG Hoffenheim",
+   "text": [
+    "In der Liga gegen TSG Hoffenheim stehen weder in der Startelf noch auf der Bank: Kinga Szemik (5 von 5 Ligaspielen in der Startelf), Camilla Linberg (5 von 5 Ligaspielen in der Startelf), Sylwia Matysik (1 von 5 Ligaspielen in der Startelf).",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie alle als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
    "id": "erstmals-engel-hsv-1212",
    "pid": "00147",
    "zeit": "2026-12-12T12:58",
