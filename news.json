@@ -1,21 +1,187 @@
 {
- "stand": "2026-12-12T10:50",
+ "stand": "2026-12-12T11:07",
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306343",
-   "zeit": "2026-12-12T10:40",
+   "id": "aufstellung-svw-1212",
+   "zeit": "2026-12-12T11:07",
    "spielerin": "Spielansetzung",
    "verein": "Werder Bremen",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "TOP"
    ],
-   "headline": "Aufstellung Werder Bremen gegen Eintracht Frankfurt folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 12:00",
+   "headline": "Offizielle Aufstellung: Werder Bremen gegen Eintracht Frankfurt",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Eintracht Frankfurt",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "El Sherif",
+      "p": "TW",
+      "pid": "00030"
+     },
+     {
+      "n": "Weiß",
+      "p": "ABW",
+      "pid": "00041"
+     },
+     {
+      "n": "Ulbrich",
+      "p": "ABW",
+      "pid": "00040"
+     },
+     {
+      "n": "Gutmann",
+      "p": "ABW",
+      "pid": "00035"
+     },
+     {
+      "n": "Zieniewicz",
+      "p": "ABW",
+      "pid": "00042"
+     },
+     {
+      "n": "Hipp",
+      "p": "DM",
+      "pid": "00045",
+      "kp": "MF"
+     },
+     {
+      "n": "Wirtz",
+      "p": "DM",
+      "pid": "00048",
+      "kp": "MF"
+     },
+     {
+      "n": "Purtscheller",
+      "p": "OM",
+      "pid": "00047",
+      "kp": "MF"
+     },
+     {
+      "n": "Vanzeir",
+      "p": "OM",
+      "pid": "00055",
+      "kp": "MF"
+     },
+     {
+      "n": "Dhont",
+      "p": "OM",
+      "pid": "00050",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Shimada",
+      "p": "ST",
+      "pid": "00054",
+      "f": "neu"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Fischer",
+      "p": "TW",
+      "pid": "00032"
+     },
+     {
+      "n": "Sträßer",
+      "p": "ABW",
+      "pid": "00039"
+     },
+     {
+      "n": "D'Angelo",
+      "p": "ABW",
+      "pid": "00034",
+      "f": "neu"
+     },
+     {
+      "n": "Mühlemann",
+      "p": "MF",
+      "pid": "00046",
+      "f": "neu"
+     },
+     {
+      "n": "Gmeineder",
+      "p": "MF",
+      "pid": "00044"
+     },
+     {
+      "n": "Ernst",
+      "p": "MF",
+      "pid": "00043"
+     },
+     {
+      "n": "Mahmoud",
+      "p": "ST",
+      "pid": "00052",
+      "f": "raus"
+     },
+     {
+      "n": "Jaron",
+      "p": "ST",
+      "pid": "00051",
+      "f": "raus"
+     },
+     {
+      "n": "Dešić",
+      "p": "ST",
+      "pid": "00049"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Penner",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Farwick",
+      "p": "TW"
+     },
+     {
+      "n": "Özdemir",
+      "p": "TW"
+     },
+     {
+      "n": "Magerl",
+      "p": "ABW"
+     },
+     {
+      "n": "Siems",
+      "p": "ABW"
+     },
+     {
+      "n": "Petermann",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-sge-1212",
+   "zeit": "2026-12-12T11:07",
+   "spielerin": "Spielansetzung",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Eintracht Frankfurt gegen Werder Bremen",
    "text": [
-    "Anpfiff in der Liga ist um 12:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Freigang. Einen Grund nennt bisher keine Quelle."
    ],
    "kickbase": "",
    "quellen": [
@@ -24,9 +190,172 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-12T12:00",
-   "partie_id": "12306343"
+   "aufstellung": {
+    "gegner": "Werder Bremen",
+    "formation": "4-1-2-1-2",
+    "startelf": [
+     {
+      "n": "Altenburg",
+      "p": "TW",
+      "pid": "00056"
+     },
+     {
+      "n": "Krumbiegel",
+      "p": "ABW",
+      "pid": "00072",
+      "f": "neu"
+     },
+     {
+      "n": "Ilestedt",
+      "p": "ABW",
+      "pid": "00062"
+     },
+     {
+      "n": "Østenstad",
+      "p": "ABW",
+      "pid": "00066"
+     },
+     {
+      "n": "Lührßen",
+      "p": "ABW",
+      "pid": "00064"
+     },
+     {
+      "n": "Bennison",
+      "p": "DM",
+      "pid": "00069",
+      "kp": "MF"
+     },
+     {
+      "n": "Memeti",
+      "p": "MF",
+      "pid": "00079"
+     },
+     {
+      "n": "Acikgöz",
+      "p": "MF",
+      "pid": "00060",
+      "f": "neu"
+     },
+     {
+      "n": "Mühlhaus",
+      "p": "OM",
+      "pid": "00080",
+      "kp": "MF"
+     },
+     {
+      "n": "Raso",
+      "p": "ST",
+      "pid": "00081",
+      "f": "neu"
+     },
+     {
+      "n": "Blomqvist",
+      "p": "ST",
+      "pid": "00070"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Winkler",
+      "p": "TW",
+      "pid": "00059"
+     },
+     {
+      "n": "Doorsoun",
+      "p": "ABW",
+      "pid": "00061"
+     },
+     {
+      "n": "Ivelj",
+      "p": "MF",
+      "pid": "00063",
+      "f": "raus"
+     },
+     {
+      "n": "Wolter",
+      "p": "ABW",
+      "pid": "00075",
+      "f": "raus"
+     },
+     {
+      "n": "Ainhoa Alguacil",
+      "p": "MF",
+      "pid": "00068"
+     },
+     {
+      "n": "Lundgaard",
+      "p": "MF",
+      "pid": "00073"
+     },
+     {
+      "n": "Lia",
+      "p": "ST",
+      "pid": "00078",
+      "f": "neu"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Freigang",
+      "p": "ST",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Teulings",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Tolhoek",
+      "p": "ST",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Jeppe",
+      "p": "TW"
+     },
+     {
+      "n": "Krumme",
+      "p": "TW"
+     },
+     {
+      "n": "Matijević",
+      "p": "ABW"
+     },
+     {
+      "n": "Rankin",
+      "p": "ABW"
+     },
+     {
+      "n": "Demirbas",
+      "p": "MF"
+     },
+     {
+      "n": "Zimmermann",
+      "p": "MF"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "Eintracht Frankfurt",
+     "n": "Freigang",
+     "spielerin": "Laura Freigang",
+     "war": "Startelf",
+     "zeit": "2026-12-12T12:00",
+     "gegner": "Werder Bremen",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-22",
+     "grund": "stand am 12.12. gegen Werder Bremen nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
   },
   {
    "id": "erstmals-schuster-fcn-1112",
