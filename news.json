@@ -1,388 +1,6 @@
 {
- "stand": "2026-12-12T11:45",
+ "stand": "2026-12-12T12:50",
  "meldungen": [
-  {
-   "id": "endstand-fcb-1112",
-   "zeit": "2026-12-11T20:22",
-   "spielerin": "FC Bayern gegen 1. FC Nürnberg",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "FC Bayern schlägt Nürnberg 5:0",
-   "text": [
-    "FC Bayern gewinnt gegen den 1. FC Nürnberg mit 5:0.",
-    "Tore: 1:0 Zadrazil (5., Vorlage Gwinn), 2:0 Imade (31., Vorlage Dallmann), 3:0 Dallmann (50.), 4:0 Tanikawa (72., Vorlage Ballisager), 5:0 Proost (76., Vorlage Harder)."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306358",
-   "nachgeholt": true
-  },
-  {
-   "id": "aufstellung-svw-1212",
-   "zeit": "2026-12-12T11:07",
-   "spielerin": "Spielansetzung",
-   "verein": "Werder Bremen",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: Werder Bremen gegen Eintracht Frankfurt",
-   "text": [],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "Eintracht Frankfurt",
-    "formation": "4-2-3-1",
-    "startelf": [
-     {
-      "n": "El Sherif",
-      "p": "TW",
-      "pid": "00030"
-     },
-     {
-      "n": "Weiß",
-      "p": "ABW",
-      "pid": "00041"
-     },
-     {
-      "n": "Ulbrich",
-      "p": "ABW",
-      "pid": "00040"
-     },
-     {
-      "n": "Gutmann",
-      "p": "ABW",
-      "pid": "00035"
-     },
-     {
-      "n": "Zieniewicz",
-      "p": "ABW",
-      "pid": "00042"
-     },
-     {
-      "n": "Hipp",
-      "p": "DM",
-      "pid": "00045",
-      "kp": "MF"
-     },
-     {
-      "n": "Wirtz",
-      "p": "DM",
-      "pid": "00048",
-      "kp": "MF"
-     },
-     {
-      "n": "Purtscheller",
-      "p": "OM",
-      "pid": "00047",
-      "kp": "MF"
-     },
-     {
-      "n": "Vanzeir",
-      "p": "OM",
-      "pid": "00055",
-      "kp": "MF"
-     },
-     {
-      "n": "Dhont",
-      "p": "OM",
-      "pid": "00050",
-      "kp": "ST",
-      "f": "neu"
-     },
-     {
-      "n": "Shimada",
-      "p": "ST",
-      "pid": "00054",
-      "f": "neu"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Fischer",
-      "p": "TW",
-      "pid": "00032"
-     },
-     {
-      "n": "Sträßer",
-      "p": "ABW",
-      "pid": "00039"
-     },
-     {
-      "n": "D'Angelo",
-      "p": "ABW",
-      "pid": "00034",
-      "f": "neu"
-     },
-     {
-      "n": "Mühlemann",
-      "p": "MF",
-      "pid": "00046",
-      "f": "neu"
-     },
-     {
-      "n": "Gmeineder",
-      "p": "MF",
-      "pid": "00044"
-     },
-     {
-      "n": "Ernst",
-      "p": "MF",
-      "pid": "00043"
-     },
-     {
-      "n": "Mahmoud",
-      "p": "ST",
-      "pid": "00052",
-      "f": "raus"
-     },
-     {
-      "n": "Jaron",
-      "p": "ST",
-      "pid": "00051",
-      "f": "raus"
-     },
-     {
-      "n": "Dešić",
-      "p": "ST",
-      "pid": "00049"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Penner",
-      "p": "ABW",
-      "f": "raus",
-      "war": "Bank"
-     },
-     {
-      "n": "Farwick",
-      "p": "TW"
-     },
-     {
-      "n": "Özdemir",
-      "p": "TW"
-     },
-     {
-      "n": "Magerl",
-      "p": "ABW"
-     },
-     {
-      "n": "Siems",
-      "p": "ABW"
-     },
-     {
-      "n": "Petermann",
-      "p": "ST"
-     }
-    ]
-   },
-   "quelle_live": true
-  },
-  {
-   "id": "aufstellung-sge-1212",
-   "zeit": "2026-12-12T11:07",
-   "spielerin": "Spielansetzung",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: Eintracht Frankfurt gegen Werder Bremen",
-   "text": [
-    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Freigang. Einen Grund nennt bisher keine Quelle."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "Werder Bremen",
-    "formation": "4-1-2-1-2",
-    "startelf": [
-     {
-      "n": "Altenburg",
-      "p": "TW",
-      "pid": "00056"
-     },
-     {
-      "n": "Krumbiegel",
-      "p": "ABW",
-      "pid": "00072",
-      "f": "neu"
-     },
-     {
-      "n": "Ilestedt",
-      "p": "ABW",
-      "pid": "00062"
-     },
-     {
-      "n": "Østenstad",
-      "p": "ABW",
-      "pid": "00066"
-     },
-     {
-      "n": "Lührßen",
-      "p": "ABW",
-      "pid": "00064"
-     },
-     {
-      "n": "Bennison",
-      "p": "DM",
-      "pid": "00069",
-      "kp": "MF"
-     },
-     {
-      "n": "Memeti",
-      "p": "MF",
-      "pid": "00079"
-     },
-     {
-      "n": "Acikgöz",
-      "p": "MF",
-      "pid": "00060",
-      "f": "neu"
-     },
-     {
-      "n": "Mühlhaus",
-      "p": "OM",
-      "pid": "00080",
-      "kp": "MF"
-     },
-     {
-      "n": "Raso",
-      "p": "ST",
-      "pid": "00081",
-      "f": "neu"
-     },
-     {
-      "n": "Blomqvist",
-      "p": "ST",
-      "pid": "00070"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Winkler",
-      "p": "TW",
-      "pid": "00059"
-     },
-     {
-      "n": "Doorsoun",
-      "p": "ABW",
-      "pid": "00061"
-     },
-     {
-      "n": "Ivelj",
-      "p": "MF",
-      "pid": "00063",
-      "f": "raus"
-     },
-     {
-      "n": "Wolter",
-      "p": "ABW",
-      "pid": "00075",
-      "f": "raus"
-     },
-     {
-      "n": "Ainhoa Alguacil",
-      "p": "MF",
-      "pid": "00068"
-     },
-     {
-      "n": "Lundgaard",
-      "p": "MF",
-      "pid": "00073"
-     },
-     {
-      "n": "Lia",
-      "p": "ST",
-      "pid": "00078",
-      "f": "neu"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Freigang",
-      "p": "ST",
-      "f": "raus",
-      "war": "Startelf"
-     },
-     {
-      "n": "Teulings",
-      "p": "MF",
-      "f": "raus",
-      "war": "Bank"
-     },
-     {
-      "n": "Tolhoek",
-      "p": "ST",
-      "f": "raus",
-      "war": "Bank"
-     },
-     {
-      "n": "Jeppe",
-      "p": "TW"
-     },
-     {
-      "n": "Krumme",
-      "p": "TW"
-     },
-     {
-      "n": "Matijević",
-      "p": "ABW"
-     },
-     {
-      "n": "Rankin",
-      "p": "ABW"
-     },
-     {
-      "n": "Demirbas",
-      "p": "MF"
-     },
-     {
-      "n": "Zimmermann",
-      "p": "MF"
-     }
-    ]
-   },
-   "quelle_live": true,
-   "ableitungen": [
-    {
-     "verein": "Eintracht Frankfurt",
-     "n": "Freigang",
-     "spielerin": "Laura Freigang",
-     "war": "Startelf",
-     "zeit": "2026-12-12T12:00",
-     "gegner": "Werder Bremen",
-     "wettbewerb": "Liga",
-     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung",
-     "delta": -1,
-     "bis": "2026-12-22",
-     "grund": "stand am 12.12. gegen Werder Bremen nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
-    }
-   ]
-  },
   {
    "id": "moment-00167-20261126",
    "pid": "00167",
@@ -845,6 +463,448 @@
     "art": "nachnominierung",
     "modus": "positiv"
    }
+  },
+  {
+   "id": "kramer-1212",
+   "pid": "00260",
+   "zeit": "2026-12-12T01:00",
+   "spielerin": "Cornelia Kramer",
+   "verein": "Bayer Leverkusen",
+   "nr": "7",
+   "pos": "ST",
+   "tags": [
+    "VORBERICHT",
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Kramer fehlt Leverkusen im Derby gegen Köln",
+   "kurz": "Kramer fehlt im Derby gegen Köln",
+   "text": [
+    "Cornelia Kramer steht Bayer Leverkusen am Montag (18 Uhr) im Derby gegen den 1. FC Köln nicht zur Verfügung. Laut Vorbericht des Vereins ist sie angeschlagen, Näheres zur Art der Beschwerden nennt der Klub nicht.",
+    "Kramer ist mit fünf Treffern die beste Torschützin des Teams und stand in allen elf Ligaspielen in der Startelf. Weiterhin fehlen Sana Coşkun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss)."
+   ],
+   "kickbase": "Für den 12. Spieltag fällt eine feste Startelf-Stürmerin samt ihrer Torgefahr aus. Wie lange die Beschwerden dauern, ist offen; bis dahin ist sie für Kickbase keine sichere Punktequelle.",
+   "quellen": [
+    {
+     "name": "Bayer 04 Leverkusen",
+     "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+    }
+   ],
+   "foto": "fotos/b04-cornelia-kramer.webp",
+   "foto_credit": {
+    "autor": "Bayer 04",
+    "lizenz": "mit Genehmigung: Bayer 04 Leverkusen",
+    "url": "https://www.bayer04.de/de-de/team/frauen/frauen"
+   }
+  },
+  {
+   "id": "aufstellung-folgt-ma12306349",
+   "zeit": "2026-12-12T12:40",
+   "spielerin": "Spielansetzung",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "headline": "Aufstellung TSG Hoffenheim gegen Hamburger SV folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 14:00",
+   "text": [
+    "Anpfiff in der Liga ist um 14:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
+    }
+   ],
+   "platzhalter": true,
+   "anstoss": "2026-12-12T14:00",
+   "partie_id": "12306349"
+  },
+  {
+   "id": "endstand-fcb-1112",
+   "zeit": "2026-12-11T20:22",
+   "spielerin": "FC Bayern gegen 1. FC Nürnberg",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "FC Bayern schlägt Nürnberg 5:0",
+   "text": [
+    "FC Bayern gewinnt gegen den 1. FC Nürnberg mit 5:0.",
+    "Tore: 1:0 Zadrazil (5., Vorlage Gwinn), 2:0 Imade (31., Vorlage Dallmann), 3:0 Dallmann (50.), 4:0 Tanikawa (72., Vorlage Ballisager), 5:0 Proost (76., Vorlage Harder)."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306358",
+   "nachgeholt": true
+  },
+  {
+   "id": "aufstellung-svw-1212",
+   "zeit": "2026-12-12T11:07",
+   "spielerin": "Spielansetzung",
+   "verein": "Werder Bremen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Werder Bremen gegen Eintracht Frankfurt",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Eintracht Frankfurt",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "El Sherif",
+      "p": "TW",
+      "pid": "00030"
+     },
+     {
+      "n": "Weiß",
+      "p": "ABW",
+      "pid": "00041"
+     },
+     {
+      "n": "Ulbrich",
+      "p": "ABW",
+      "pid": "00040"
+     },
+     {
+      "n": "Gutmann",
+      "p": "ABW",
+      "pid": "00035"
+     },
+     {
+      "n": "Zieniewicz",
+      "p": "ABW",
+      "pid": "00042"
+     },
+     {
+      "n": "Hipp",
+      "p": "DM",
+      "pid": "00045",
+      "kp": "MF"
+     },
+     {
+      "n": "Wirtz",
+      "p": "DM",
+      "pid": "00048",
+      "kp": "MF"
+     },
+     {
+      "n": "Purtscheller",
+      "p": "OM",
+      "pid": "00047",
+      "kp": "MF"
+     },
+     {
+      "n": "Vanzeir",
+      "p": "OM",
+      "pid": "00055",
+      "kp": "MF"
+     },
+     {
+      "n": "Dhont",
+      "p": "OM",
+      "pid": "00050",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Shimada",
+      "p": "ST",
+      "pid": "00054",
+      "f": "neu"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Fischer",
+      "p": "TW",
+      "pid": "00032"
+     },
+     {
+      "n": "Sträßer",
+      "p": "ABW",
+      "pid": "00039"
+     },
+     {
+      "n": "D'Angelo",
+      "p": "ABW",
+      "pid": "00034",
+      "f": "neu"
+     },
+     {
+      "n": "Mühlemann",
+      "p": "MF",
+      "pid": "00046",
+      "f": "neu"
+     },
+     {
+      "n": "Gmeineder",
+      "p": "MF",
+      "pid": "00044"
+     },
+     {
+      "n": "Ernst",
+      "p": "MF",
+      "pid": "00043"
+     },
+     {
+      "n": "Mahmoud",
+      "p": "ST",
+      "pid": "00052",
+      "f": "raus"
+     },
+     {
+      "n": "Jaron",
+      "p": "ST",
+      "pid": "00051",
+      "f": "raus"
+     },
+     {
+      "n": "Dešić",
+      "p": "ST",
+      "pid": "00049"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Penner",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Farwick",
+      "p": "TW"
+     },
+     {
+      "n": "Özdemir",
+      "p": "TW"
+     },
+     {
+      "n": "Magerl",
+      "p": "ABW"
+     },
+     {
+      "n": "Siems",
+      "p": "ABW"
+     },
+     {
+      "n": "Petermann",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-sge-1212",
+   "zeit": "2026-12-12T11:07",
+   "spielerin": "Spielansetzung",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Eintracht Frankfurt gegen Werder Bremen",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Freigang. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Werder Bremen",
+    "formation": "4-1-2-1-2",
+    "startelf": [
+     {
+      "n": "Altenburg",
+      "p": "TW",
+      "pid": "00056"
+     },
+     {
+      "n": "Krumbiegel",
+      "p": "ABW",
+      "pid": "00072",
+      "f": "neu"
+     },
+     {
+      "n": "Ilestedt",
+      "p": "ABW",
+      "pid": "00062"
+     },
+     {
+      "n": "Østenstad",
+      "p": "ABW",
+      "pid": "00066"
+     },
+     {
+      "n": "Lührßen",
+      "p": "ABW",
+      "pid": "00064"
+     },
+     {
+      "n": "Bennison",
+      "p": "DM",
+      "pid": "00069",
+      "kp": "MF"
+     },
+     {
+      "n": "Memeti",
+      "p": "MF",
+      "pid": "00079"
+     },
+     {
+      "n": "Acikgöz",
+      "p": "MF",
+      "pid": "00060",
+      "f": "neu"
+     },
+     {
+      "n": "Mühlhaus",
+      "p": "OM",
+      "pid": "00080",
+      "kp": "MF"
+     },
+     {
+      "n": "Raso",
+      "p": "ST",
+      "pid": "00081",
+      "f": "neu"
+     },
+     {
+      "n": "Blomqvist",
+      "p": "ST",
+      "pid": "00070"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Winkler",
+      "p": "TW",
+      "pid": "00059"
+     },
+     {
+      "n": "Doorsoun",
+      "p": "ABW",
+      "pid": "00061"
+     },
+     {
+      "n": "Ivelj",
+      "p": "MF",
+      "pid": "00063",
+      "f": "raus"
+     },
+     {
+      "n": "Wolter",
+      "p": "ABW",
+      "pid": "00075",
+      "f": "raus"
+     },
+     {
+      "n": "Ainhoa Alguacil",
+      "p": "MF",
+      "pid": "00068"
+     },
+     {
+      "n": "Lundgaard",
+      "p": "MF",
+      "pid": "00073"
+     },
+     {
+      "n": "Lia",
+      "p": "ST",
+      "pid": "00078",
+      "f": "neu"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Freigang",
+      "p": "ST",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Teulings",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Tolhoek",
+      "p": "ST",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Jeppe",
+      "p": "TW"
+     },
+     {
+      "n": "Krumme",
+      "p": "TW"
+     },
+     {
+      "n": "Matijević",
+      "p": "ABW"
+     },
+     {
+      "n": "Rankin",
+      "p": "ABW"
+     },
+     {
+      "n": "Demirbas",
+      "p": "MF"
+     },
+     {
+      "n": "Zimmermann",
+      "p": "MF"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "Eintracht Frankfurt",
+     "n": "Freigang",
+     "spielerin": "Laura Freigang",
+     "war": "Startelf",
+     "zeit": "2026-12-12T12:00",
+     "gegner": "Werder Bremen",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-22",
+     "grund": "stand am 12.12. gegen Werder Bremen nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
   },
   {
    "id": "erstmals-schuster-fcn-1112",
@@ -2201,69 +2261,6 @@
      "url": "https://www.mainz05.de/news/florian-kaestner-wird-neuer-trainer-der-frauen"
     }
    ]
-  },
-  {
-   "id": "lichtfus-2711",
-   "pid": "00120",
-   "zeit": "2026-11-27T16:10",
-   "spielerin": "Lisa Lichtfus",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "VERLETZUNG"
-   ],
-   "status": "verletzt",
-   "headline": "Lichtfus erleidet Kreuzbandriss",
-   "kurz": "Lichtfus fällt mit Kreuzbandriss aus",
-   "text": [
-    "Torhüterin Lisa Lichtfus von der TSG Hoffenheim hat sich einen Kreuzbandriss zugezogen. Das meldet der Verein auf seiner Webseite.",
-    "Zu Operation und Ausfallzeit lag beim Lauf noch keine Angabe vor. Ein Kreuzbandriss bedeutet in der Regel eine Pause von mehreren Monaten."
-   ],
-   "kickbase": "Lichtfus stand in dieser Saison in keinem Ligaspiel auf dem Platz und saß seit dem 3. Spieltag auf der Bank. Für Kickbase vermutlich ohne Bedeutung.",
-   "quellen": [
-    {
-     "name": "TSG Hoffenheim",
-     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/11/kreuzbandriss-bei-lisa-lichtfus"
-    }
-   ],
-   "foto": "fotos/tsg-lisa-lichtfus.webp",
-   "foto_credit": {
-    "autor": "WOSOINSIDER",
-    "lizenz": "Platzhalter (kein Vereinsfoto)",
-    "url": "https://www.tsg-hoffenheim.de/teams/frauen"
-   }
-  },
-  {
-   "id": "maas-2711",
-   "pid": "00092",
-   "zeit": "2026-11-27T16:15",
-   "spielerin": "Mia-Lena Maas",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Maas verlängert beim SC Freiburg",
-   "kurz": "Maas verlängert beim SC Freiburg",
-   "text": [
-    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
-    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
-   ],
-   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
-   "quellen": [
-    {
-     "name": "SC Freiburg",
-     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
-    }
-   ],
-   "foto": "fotos/scf-mia-lena-maas.webp",
-   "foto_credit": {
-    "autor": "SC Freiburg",
-    "lizenz": "mit Genehmigung: SC Freiburg",
-    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
-   }
   }
  ]
 }

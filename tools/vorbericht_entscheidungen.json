@@ -22,5 +22,25 @@
  "TSG-martret-md12": {
   "ergebnis": "verworfen: nie im Spieltagskader, Relevanz-Regel",
   "zeit": "2026-12-11T20:48"
+ },
+ "B04-kramer-md12": {
+  "ergebnis": "Meldung kramer-1212",
+  "zeit": "2026-12-12T12:51"
+ },
+ "B04-kowalski-md12": {
+  "ergebnis": "verworfen: Relevanz-Regel, meist Bank oder nicht im Kader",
+  "zeit": "2026-12-12T12:51"
+ },
+ "B04-coskun-md12": {
+  "ergebnis": "verworfen: bekannt, weiterhin-Satz in kramer-1212",
+  "zeit": "2026-12-12T12:51"
+ },
+ "B04-friedrich-md12": {
+  "ergebnis": "verworfen: bekannt, weiterhin-Satz in kramer-1212",
+  "zeit": "2026-12-12T12:51"
+ },
+ "B04-wrigge-md12": {
+  "ergebnis": "verworfen: bekannt, Langzeitverletzte, weiterhin-Satz in kramer-1212",
+  "zeit": "2026-12-12T12:51"
  }
 }
