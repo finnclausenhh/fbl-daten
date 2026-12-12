@@ -2,6 +2,72 @@
  "stand": "2026-12-12T13:51",
  "meldungen": [
   {
+   "id": "imai-1212",
+   "pid": "00282",
+   "zeit": "2026-12-12T01:00",
+   "spielerin": "Yurina Imai",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "VORBERICHT",
+    "ABWESEND"
+   ],
+   "status": "abwesend",
+   "headline": "Imai fehlt Mainz bei Union, Strickler fraglich",
+   "kurz": "Imai fehlt Mainz bei Union Berlin",
+   "text": [
+    "Mainz muss am Sonntag bei Union Berlin (14 Uhr) auf Yurina Imai verzichten. Laut Vorbericht fehlt sie krankheits- oder verletzungsbedingt, einen genauen Grund nennt der Verein nicht. Auch Saskia Matheis steht weiterhin nicht zur Verfügung.",
+    "Hinter Einsätzen von Mattson Strickler, Emma Junold, Mara Bukowski und Paula Flach stehen noch Fragezeichen. Imai stand in den letzten fünf Ligaspielen jeweils in der Startelf, Strickler in drei davon."
+   ],
+   "kickbase": "Imai gilt für Sonntag als ausgeplant, bei Strickler lohnt sich ein Blick auf die Aufstellung vor dem Anpfiff. Neu-Trainer Kästner gibt sein Debüt, die Startelf ist damit schwer vorherzusagen.",
+   "quellen": [
+    {
+     "name": "1. FSV Mainz 05",
+     "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+    }
+   ],
+   "foto": "fotos/m05-yurina-imai.webp",
+   "foto_credit": {
+    "autor": "Mainz 05",
+    "lizenz": "mit Genehmigung: 1. FSV Mainz 05",
+    "url": "https://www.mainz05.de/Tab/Kader-Frauen"
+   }
+  },
+  {
+   "id": "matsumoto-1212",
+   "pid": "00268",
+   "zeit": "2026-12-12T01:00",
+   "spielerin": "Mamiko Matsumoto",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "VORBERICHT",
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Matsumoto wieder im Kader, Torwartfrage offen",
+   "kurz": "Matsumoto wieder im Mainzer Kader",
+   "text": [
+    "Torhüterin Mamiko Matsumoto ist nach ihrer Innenbandverletzung im linken Knie zurück im Kader von Mainz. Im Test beim SC Sand stand sie zuletzt 45 Minuten im Tor.",
+    "Wer am Sonntag bei Union Berlin spielt, ist laut Trainer Florian Kästner noch nicht entschieden. Er will sich zwischen Matsumoto und Marisa Schön entscheiden, beide haben im Training überzeugt."
+   ],
+   "kickbase": "Offen, ob Matsumoto nach rund elf Wochen Pause direkt wieder im Tor steht. Mit Schön gibt es eine ebenbürtige Alternative, sicher einplanen lässt sich keine der beiden.",
+   "quellen": [
+    {
+     "name": "1. FSV Mainz 05",
+     "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+    }
+   ],
+   "foto": "fotos/m05-mamiko-matsumoto.webp",
+   "foto_credit": {
+    "autor": "Mainz 05",
+    "lizenz": "mit Genehmigung: 1. FSV Mainz 05",
+    "url": "https://www.mainz05.de/Tab/Kader-Frauen"
+   }
+  },
+  {
    "id": "fehlt-ampoorter-tsg-1212",
    "pid": "00129",
    "zeit": "2026-12-12T12:58",
