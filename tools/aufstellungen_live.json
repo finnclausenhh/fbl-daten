@@ -1,6 +1,37 @@
 {
  "meldungen": [
   {
+   "id": "erstmals-engel-hsv-1212",
+   "pid": "00147",
+   "zeit": "2026-12-12T12:58",
+   "spielerin": "Clementine Engel",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Engel erstmals im Kader",
+   "text": [
+    "Clementine Engel steht gegen TSG Hoffenheim zum ersten Mal in dieser Saison im Spieltagskader des Hamburger SV.",
+    "Gegen TSG Hoffenheim sitzt sie zunächst auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306349",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "kader"
+   }
+  },
+  {
    "id": "aufstellung-tsg-1212",
    "zeit": "2026-12-12T12:58",
    "spielerin": "Spielansetzung",
