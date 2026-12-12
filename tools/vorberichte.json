@@ -180,6 +180,11 @@
     "zeit": "2026-12-12T00:00",
     "titel": "„Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby",
     "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+   },
+   "M05": {
+    "zeit": "2026-12-12T00:00",
+    "titel": "05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
+    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
    }
   }
  },
@@ -293,6 +298,11 @@
    {
     "md": 11,
     "tage_vorher": 2,
+    "uhr": null
+   },
+   {
+    "md": 12,
+    "tage_vorher": 1,
     "uhr": null
    }
   ],
@@ -418,7 +428,7 @@
    }
   ]
  },
- "stand": "2026-12-12T12:52",
+ "stand": "2026-12-12T13:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45"
