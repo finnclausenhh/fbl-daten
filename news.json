@@ -1,21 +1,19 @@
 {
- "stand": "2026-12-12T12:52",
+ "stand": "2026-12-12T12:58",
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306349",
-   "zeit": "2026-12-12T12:40",
+   "id": "aufstellung-tsg-1212",
+   "zeit": "2026-12-12T12:58",
    "spielerin": "Spielansetzung",
    "verein": "TSG Hoffenheim",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "TOP"
    ],
-   "headline": "Aufstellung TSG Hoffenheim gegen Hamburger SV folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 14:00",
+   "headline": "Offizielle Aufstellung: TSG Hoffenheim gegen Hamburger SV",
    "text": [
-    "Anpfiff in der Liga ist um 14:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Ampoorter. Einen Grund nennt bisher keine Quelle."
    ],
    "kickbase": "",
    "quellen": [
@@ -24,9 +22,400 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-12T14:00",
-   "partie_id": "12306349"
+   "aufstellung": {
+    "gegner": "Hamburger SV",
+    "formation": "4-1-2-2-1",
+    "startelf": [
+     {
+      "n": "Dick",
+      "p": "TW",
+      "pid": "00119"
+     },
+     {
+      "n": "Gloning",
+      "p": "ABW",
+      "pid": "00131"
+     },
+     {
+      "n": "van de Velde",
+      "p": "ABW",
+      "pid": "00127"
+     },
+     {
+      "n": "Doorn",
+      "p": "ABW",
+      "pid": "00123"
+     },
+     {
+      "n": "Kaut",
+      "p": "ABW",
+      "pid": "00125"
+     },
+     {
+      "n": "Diehm",
+      "p": "DM",
+      "pid": "00122",
+      "kp": "MF"
+     },
+     {
+      "n": "Steiner",
+      "p": "MF",
+      "pid": "00145"
+     },
+     {
+      "n": "Grimm",
+      "p": "MF",
+      "pid": "00132",
+      "f": "neu"
+     },
+     {
+      "n": "Fenger",
+      "p": "OM",
+      "pid": "00140",
+      "kp": "ST"
+     },
+     {
+      "n": "Hahn",
+      "p": "OM",
+      "pid": "00133",
+      "kp": "MF"
+     },
+     {
+      "n": "Fölmli",
+      "p": "ST",
+      "pid": "00141"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Bitzer",
+      "p": "ABW",
+      "pid": "00121",
+      "f": "neu"
+     },
+     {
+      "n": "Douma",
+      "p": "ABW",
+      "pid": "00124"
+     },
+     {
+      "n": "Kemper",
+      "p": "MF",
+      "pid": "00135"
+     },
+     {
+      "n": "Harsch",
+      "p": "MF",
+      "pid": "00134"
+     },
+     {
+      "n": "Vöhringer",
+      "p": "ABW",
+      "pid": "00139"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Ampoorter",
+      "p": "MF",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Lichtfus",
+      "p": "TW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Bräutigam",
+      "p": "TW"
+     },
+     {
+      "n": "Ritter",
+      "p": "ABW"
+     },
+     {
+      "n": "Wileschek",
+      "p": "ABW"
+     },
+     {
+      "n": "Delacauw",
+      "p": "MF"
+     },
+     {
+      "n": "Luyet",
+      "p": "MF"
+     },
+     {
+      "n": "Röder",
+      "p": "MF"
+     },
+     {
+      "n": "Thomann",
+      "p": "MF"
+     },
+     {
+      "n": "Martret",
+      "p": "ST"
+     },
+     {
+      "n": "Lueger",
+      "p": "ST"
+     },
+     {
+      "n": "Natter",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "TSG Hoffenheim",
+     "n": "Ampoorter",
+     "spielerin": "Valesca Ampoorter",
+     "war": "Startelf",
+     "zeit": "2026-12-12T14:00",
+     "gegner": "Hamburger SV",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-22",
+     "grund": "stand am 12.12. gegen Hamburger SV nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
+  },
+  {
+   "id": "aufstellung-hsv-1212",
+   "zeit": "2026-12-12T12:58",
+   "spielerin": "Spielansetzung",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Hamburger SV gegen TSG Hoffenheim",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Szemik, Matysik, Linberg. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "TSG Hoffenheim",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Sieger",
+      "p": "TW",
+      "pid": "00150",
+      "f": "neu"
+     },
+     {
+      "n": "Doucouré",
+      "p": "ABW",
+      "pid": "00154"
+     },
+     {
+      "n": "Stoldt",
+      "p": "ABW",
+      "pid": "00167"
+     },
+     {
+      "n": "Böhler",
+      "p": "ABW",
+      "pid": "00152"
+     },
+     {
+      "n": "Obispo",
+      "p": "ABW",
+      "pid": "00158",
+      "f": "neu"
+     },
+     {
+      "n": "Machtens",
+      "p": "DM",
+      "pid": "00163",
+      "kp": "MF"
+     },
+     {
+      "n": "Peneau",
+      "p": "DM",
+      "pid": "00165",
+      "kp": "MF"
+     },
+     {
+      "n": "Brunnthaler",
+      "p": "OM",
+      "pid": "00169",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Bartz",
+      "p": "OM",
+      "pid": "00160",
+      "kp": "MF"
+     },
+     {
+      "n": "Morich",
+      "p": "OM",
+      "pid": "00164",
+      "kp": "MF"
+     },
+     {
+      "n": "Karczewska",
+      "p": "ST",
+      "pid": "00171"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Engel",
+      "p": "TW",
+      "pid": "00147",
+      "f": "neu"
+     },
+     {
+      "n": "Martens",
+      "p": "ABW",
+      "pid": "00155"
+     },
+     {
+      "n": "Räcke",
+      "p": "ABW",
+      "pid": "00159"
+     },
+     {
+      "n": "Dönges",
+      "p": "ABW",
+      "pid": "00153",
+      "f": "neu"
+     },
+     {
+      "n": "Mirzaliyeva",
+      "p": "ABW",
+      "pid": "00157"
+     },
+     {
+      "n": "Wrede",
+      "p": "ABW",
+      "pid": ""
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Eggert",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Linberg",
+      "p": "ST",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Matysik",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Schwalm",
+      "p": "ST",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Szemik",
+      "p": "TW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Baum",
+      "p": "TW"
+     },
+     {
+      "n": "Haidner",
+      "p": "TW"
+     },
+     {
+      "n": "Paulick",
+      "p": "TW"
+     },
+     {
+      "n": "Burmann",
+      "p": "MF"
+     },
+     {
+      "n": "Schulz",
+      "p": "MF"
+     },
+     {
+      "n": "Hillebrand",
+      "p": "ST"
+     },
+     {
+      "n": "Krüger",
+      "p": "ST"
+     },
+     {
+      "n": "Švíbková",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "Hamburger SV",
+     "n": "Szemik",
+     "spielerin": "Kinga Szemik",
+     "war": "Startelf",
+     "zeit": "2026-12-12T14:00",
+     "gegner": "TSG Hoffenheim",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-22",
+     "grund": "stand am 12.12. gegen TSG Hoffenheim nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    },
+    {
+     "verein": "Hamburger SV",
+     "n": "Matysik",
+     "spielerin": "Sylwia Matysik",
+     "war": "Startelf",
+     "zeit": "2026-12-12T14:00",
+     "gegner": "TSG Hoffenheim",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-22",
+     "grund": "stand am 12.12. gegen TSG Hoffenheim nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    },
+    {
+     "verein": "Hamburger SV",
+     "n": "Linberg",
+     "spielerin": "Camilla Linberg",
+     "war": "Startelf",
+     "zeit": "2026-12-12T14:00",
+     "gegner": "TSG Hoffenheim",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-22",
+     "grund": "stand am 12.12. gegen TSG Hoffenheim nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
   },
   {
    "id": "aufstellung-svw-1212",
