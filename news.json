@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T10:45",
+ "stand": "2026-12-12T10:46",
  "meldungen": [
   {
    "id": "aufstellung-folgt-ma12306343",
@@ -27,469 +27,6 @@
    "platzhalter": true,
    "anstoss": "2026-12-12T12:00",
    "partie_id": "12306343"
-  },
-  {
-   "id": "moment-00167-20261126",
-   "pid": "00167",
-   "zeit": "2026-11-26T21:03",
-   "spielerin": "Svea Stoldt",
-   "verein": "Hamburger SV",
-   "nr": "8",
-   "pos": "ABW",
-   "tags": [
-    "INSIDER",
-    "NATIONALTEAM"
-   ],
-   "headline": "U23-Ruf für die Torjägerin aus der Abwehr",
-   "kurz": "U23-Ruf für die Torjägerin aus der Abwehr",
-   "text": [
-    "Svea Stoldt ist für die U23-Länderspiele gegen die USA (30.11. in Worms) und Frankreich (4.12.) nachnominiert. Stoldt stand in 11 von 11 Ligaspielen in der Startelf, mit 5 Toren und 1 Vorlage.",
-    "Wichtig für die Einordnung: Innenverteidigerin war sie in 9 von 11 Spielen. Gegen Union Berlin und Bayer Leverkusen spielte sie im Mittelfeld, dort fielen 3 ihrer Tore. Für den Vergleich zählen deshalb nur ihre 810 Minuten als Innenverteidigerin.",
-    "Verglichen wird sie mit den anderen 29 Innenverteidigerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
-   ],
-   "grafik": {
-    "typ": "analyse",
-    "modus": "positiv",
-    "abschnitte": [
-     {
-      "h": "Im Aufbau mit Ideen",
-      "g": {
-       "typ": "perzentil",
-       "n": "Svea Stoldt",
-       "k": "HSV",
-       "verein": "Hamburger SV",
-       "posname": "Innenverteidigerin",
-       "gruppe": "Innenverteidigerinnen",
-       "pos": "IV",
-       "min": 810,
-       "vgl": 30,
-       "hinweis": "nur Spiele als Innenverteidigerin",
-       "bl": [
-        {
-         "t": "SPIELAUFBAU",
-         "z": [
-          {
-           "k": "pass",
-           "l": "Pässe",
-           "w": "48,8",
-           "p": 45,
-           "r": 17,
-           "hb": 1
-          },
-          {
-           "k": "pass_ok",
-           "l": "Angekommene Pässe",
-           "w": "39,1",
-           "p": 41,
-           "r": 18,
-           "hb": 1
-          },
-          {
-           "k": "pq",
-           "l": "Passquote %",
-           "w": "80 %",
-           "p": 34,
-           "r": 20,
-           "hb": 1
-          },
-          {
-           "k": "kp",
-           "l": "Schlüsselpässe",
-           "w": "0,56",
-           "p": 90,
-           "r": 4,
-           "hb": 1
-          }
-         ]
-        },
-        {
-         "t": "ABWEHR",
-         "z": [
-          {
-           "k": "bg",
-           "l": "Ballgewinne",
-           "w": "2,44",
-           "p": 34,
-           "r": 20,
-           "hb": 1
-          },
-          {
-           "k": "tkl",
-           "l": "Tacklings",
-           "w": "1,33",
-           "p": 38,
-           "r": 19,
-           "hb": 1
-          },
-          {
-           "k": "int",
-           "l": "Interceptions",
-           "w": "1,11",
-           "p": 45,
-           "r": 17,
-           "hb": 1
-          },
-          {
-           "k": "zkw",
-           "l": "Zweikämpfe gewonnen",
-           "w": "2,11",
-           "p": 14,
-           "r": 26,
-           "hb": 1
-          },
-          {
-           "k": "zq",
-           "l": "Zweikampfquote %",
-           "w": "63 %",
-           "p": 72,
-           "r": 9,
-           "hb": 1
-          }
-         ]
-        },
-        {
-         "t": "DISZIPLIN",
-         "z": [
-          {
-           "k": "foul",
-           "l": "Fouls",
-           "w": "0,22",
-           "p": 97,
-           "r": 2,
-           "hb": 0
-          },
-          {
-           "k": "gelb",
-           "l": "Gelbe Karten",
-           "w": "0,11",
-           "p": 55,
-           "r": 14,
-           "hb": 0
-          }
-         ]
-        },
-        {
-         "t": "SONSTIGES",
-         "z": [
-          {
-           "k": "shot",
-           "l": "Torschüsse",
-           "w": "0,56",
-           "p": 48,
-           "r": 16,
-           "hb": 1
-          },
-          {
-           "k": "note",
-           "l": "Note Ø",
-           "w": "6,8",
-           "p": 83,
-           "r": 6,
-           "hb": 1
-          }
-         ]
-        }
-       ]
-      },
-      "text": [
-       "Ihre Stärken: Schlüsselpässe (0,56 pro 90, Platz 4 von 30), wenige Fouls (0,22 pro 90, Platz 2 von 30) und Note (6,8, Platz 6 von 30). Luft nach oben hat sie bei der Zahl gewonnener Zweikämpfe.",
-       "Zur Einordnung: Der Hamburger SV steht auf Platz 12, gibt 12,2 Schüsse pro Spiel ab (Platz 12 der Liga) und muss 18,6 Schüsse pro Spiel verteidigen, die zweitmeisten der Liga. Spitzenteams wie Bayern und Köln kommen auf deutlich mehr Abschlüsse. Dass Stoldt trotzdem bei Ideen im Spielaufbau vorne liegt, ist deshalb umso höher einzuordnen. Hinten steht sie fast jedes Spiel unter Druck: Zweikampfquote 63 %, besser als 72 % der Innenverteidigerinnen, und das bei so vielen Schüssen gegen ihr Team."
-      ]
-     },
-     {
-      "h": "Klassisch verteidigen: Wo steht sie?",
-      "g": {
-       "typ": "streu",
-       "titel": "STÄRKEN IN DER ABWEHR",
-       "ecke": "VIEL UND SICHER",
-       "x": "Ballgewinne pro 90 Min.",
-       "y": "Zweikampfquote in %",
-       "chips": [
-        "FBL 2026/27",
-        "IV",
-        "pro 90 Min.",
-        "30 Spielerinnen"
-       ],
-       "lab": [
-        "Svea Stoldt",
-        "Marina Hegering",
-        "Celina Degen",
-        "Glódís Viggósdóttir"
-       ],
-       "mx": 2.84,
-       "my": 59.46,
-       "p": [
-        {
-         "n": "Amber Tysiak",
-         "k": "FCU",
-         "x": 2.3,
-         "y": 57.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Samantha Steuerwald",
-         "k": "FCU",
-         "x": 3.39,
-         "y": 63.8,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Stine Ballisager",
-         "k": "FCB",
-         "x": 3.3,
-         "y": 47.8,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Glódís Viggósdóttir",
-         "k": "FCB",
-         "x": 3.17,
-         "y": 68.9,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Alina Axtmann",
-         "k": "SCF",
-         "x": 2.22,
-         "y": 55.6,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Svea Stoldt",
-         "k": "HSV",
-         "x": 2.44,
-         "y": 63.3,
-         "l": 1,
-         "ich": 1
-        },
-        {
-         "n": "Annaleen Böhler",
-         "k": "HSV",
-         "x": 2.56,
-         "y": 67.3,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Nikoline Dudek",
-         "k": "RBL",
-         "x": 1.22,
-         "y": 47.2,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Zenia Mertens",
-         "k": "RBL",
-         "x": 3.0,
-         "y": 65.3,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Andrea Norheim",
-         "k": "RBL",
-         "x": 2.67,
-         "y": 48.1,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Selina Ostermeier",
-         "k": "B04",
-         "x": 3.17,
-         "y": 60.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lilla Turányi",
-         "k": "B04",
-         "x": 2.13,
-         "y": 55.6,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Johanna Berg",
-         "k": "M05",
-         "x": 3.5,
-         "y": 49.2,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Julia Stierli",
-         "k": "SCF",
-         "x": 2.69,
-         "y": 56.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Celina Degen",
-         "k": "KOE",
-         "x": 3.62,
-         "y": 62.5,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Marina Hegering",
-         "k": "KOE",
-         "x": 4.4,
-         "y": 68.3,
-         "l": 1,
-         "ich": 0
-        },
-        {
-         "n": "Amelie Bohnen",
-         "k": "KOE",
-         "x": 3.97,
-         "y": 42.9,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Jonna van de Velde",
-         "k": "TSG",
-         "x": 3.1,
-         "y": 50.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lisa Doorn",
-         "k": "TSG",
-         "x": 2.22,
-         "y": 60.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Greta Stegemann",
-         "k": "VFB",
-         "x": 4.35,
-         "y": 67.5,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Luzie Zähringer",
-         "k": "VFB",
-         "x": 1.9,
-         "y": 52.8,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Janina Hechler",
-         "k": "VFB",
-         "x": 4.35,
-         "y": 65.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Michelle Ulbrich",
-         "k": "SVW",
-         "x": 2.3,
-         "y": 58.9,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Alexsandra Lobanova",
-         "k": "FCN",
-         "x": 3.29,
-         "y": 60.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Leia Varley",
-         "k": "FCN",
-         "x": 2.8,
-         "y": 43.1,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Lieske Carleer",
-         "k": "WOB",
-         "x": 1.51,
-         "y": 50.0,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Camilla Küver",
-         "k": "WOB",
-         "x": 2.87,
-         "y": 60.3,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Sarah Gutmann",
-         "k": "SVW",
-         "x": 2.91,
-         "y": 71.4,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Marthine Østenstad",
-         "k": "SGE",
-         "x": 1.69,
-         "y": 41.7,
-         "l": 0,
-         "ich": 0
-        },
-        {
-         "n": "Amanda Ilestedt",
-         "k": "SGE",
-         "x": 2.37,
-         "y": 61.5,
-         "l": 0,
-         "ich": 0
-        }
-       ]
-      },
-      "text": [
-       "Im Streudiagramm liegt Stoldt unter dem Median bei den Ballgewinnen, über dem Median bei der Zweikampfquote. Oben rechts stehen Marina Hegering und Celina Degen (beide 1. FC Köln)."
-      ]
-     }
-    ],
-    "fazit": [
-     "Stoldt ist eine Innenverteidigerin mit Ideen im Spielaufbau, fairem Zweikampfverhalten und konstant guten Noten. Zulegen kann sie noch bei der Zahl gewonnener Zweikämpfe."
-    ],
-    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Innenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
-   },
-   "kickbase": "11 von 11 Ligaspielen in der Startelf. Sie ist Elfmeterschützin und tritt Ecken und Freistöße. Für den 12. Spieltag: gesetzt. Die Länderspiele fallen in die Pause. Zwei Einsätze in fünf Tagen, danach eine Woche Pause: kein Grund, sie aufzustellen oder zu verkaufen, nur weil sie unterwegs ist. Das nächste Ligaspiel ist am 12.12. in Hoffenheim.",
-   "quellen": [
-    {
-     "name": "API-Football (Werte pro 90)",
-     "url": "https://www.api-football.com"
-    },
-    {
-     "name": "Sportschau (Minuten, Tore)",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
-    },
-    {
-     "name": "DFB U23",
-     "url": "https://www.dfb.de/frauen/nationalmannschaften/u-23"
-    }
-   ],
-   "moment": {
-    "art": "nachnominierung",
-    "modus": "positiv"
-   }
   },
   {
    "id": "erstmals-schuster-fcn-1112",
@@ -1203,34 +740,267 @@
    }
   },
   {
-   "id": "eriksson-0712",
-   "pid": "00007",
-   "zeit": "2026-12-06T08:10",
-   "spielerin": "Magdalena Eriksson",
-   "verein": "FC Bayern",
+   "id": "pk-md12",
+   "zeit": "2026-12-07T18:45",
+   "spielerin": "Pressekonferenzen",
+   "verein": "",
    "nr": "",
-   "pos": "ABW",
+   "pos": "12. Spieltag",
+   "symbol": "pk",
    "tags": [
-    "NATIONALTEAM"
+    "UPDATE"
    ],
-   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
+   "headline": "Vor dem 12. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
+   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (9 von 14 Vorberichten da)",
    "text": [
-    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
-    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
+    "Vor dem 12. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
+    "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Die Pressekonferenz ist gelaufen (Do 10.12.). Was zum Personal gesagt wurde, steht in unseren News: „Oberdorf soll weiter nur kurz spielen“.",
+    "Keine Pressekonferenz vor dem Spiel bekannt: 1. FC Nürnberg, Werder Bremen, Eintracht Frankfurt, TSG Hoffenheim, Hamburger SV, Union Berlin, Mainz 05, SC Freiburg, VfL Wolfsburg, VfB Stuttgart, RB Leipzig, Bayer Leverkusen, 1. FC Köln. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
+    "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
+    "FC Bayern gegen 1. FC Nürnberg (Fr 11.12., 18:30 Uhr): FC Bayern seit Do 10.12., 16:00 Uhr: „Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg“; 1. FC Nürnberg ohne Vorbericht.",
+    "Werder Bremen gegen Eintracht Frankfurt (Sa 12.12., 12:00 Uhr): Werder Bremen seit Fr 11.12., 17:02 Uhr: „Der Vorbericht zum Heimspiel der WERDERFRAUEN gegen Eintracht Frankfurt“; Eintracht Frankfurt seit Do 10.12., 16:00 Uhr: „Jahresendspurt an der Weser“.",
+    "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim seit Do 10.12., 16:29 Uhr: Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“; Hamburger SV seit Fr 11.12., 12:18 Uhr: „Vor dem bayern kracher hsv frauen gastieren in hoffenheim“.",
+    "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin seit Do 10.12., 15:00 Uhr: „Unionerinnen wollen Heimspieljahr erfolgreich abschließen“; Mainz 05 noch nicht da, meist zwei Tage vorher.",
+    "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg seit Fr 11.12.: „Weihnachtsmatch unter Flutlicht“; VfL Wolfsburg noch nicht da, meist am Vortag.",
+    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart seit Do 10.12., 19:57 Uhr: „Matchfacts: VfB-Frauen – RB Leipzig“; RB Leipzig seit Fr 11.12., 14:05 Uhr: „Rb leipzig frauen vfb stuttgart auswaertsspiel vorschau“.",
+    "Bayer Leverkusen gegen 1. FC Köln (Mo 14.12., 18:00 Uhr): Bayer Leverkusen noch nicht da, meist am Vortag; 1. FC Köln noch nicht da, meist zwei Tage vorher, gegen 12 Uhr.",
+    "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
    ],
-   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
-   "status": "fit",
+   "kickbase": "Die Pressekonferenzen sind gelaufen, die Infos daraus stehen in den News. Die nächste sichere Info ist die offizielle Aufstellung etwa eine Stunde vor Anpfiff.",
    "quellen": [
     {
-     "name": "TV4 (Schweden)",
-     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
+     "name": "Vorbericht FC Bayern",
+     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+    },
+    {
+     "name": "Vorbericht Werder Bremen",
+     "url": "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026"
+    },
+    {
+     "name": "Vorbericht Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+    },
+    {
+     "name": "Vorbericht TSG Hoffenheim",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+    },
+    {
+     "name": "Vorbericht Hamburger SV",
+     "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+    },
+    {
+     "name": "Vorbericht Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+    },
+    {
+     "name": "Vorbericht SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+    },
+    {
+     "name": "Vorbericht VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+    },
+    {
+     "name": "Vorbericht RB Leipzig",
+     "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau"
+    },
+    {
+     "name": "SPORT1",
+     "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/12/fc-bayern-oberdorf-soll-weiter-geduldig-aufgebaut-werden"
+    },
+    {
+     "name": "FC Bayern Frauen",
+     "url": "https://fcbayern.com/frauen/de"
     }
    ],
-   "foto": "fotos/fcb-magdalena-eriksson.webp",
-   "foto_credit": {
-    "autor": "Mikael Hervestad",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
+   "fahrplan": {
+    "md": 12,
+    "pin_bis": "2026-12-11T18:30",
+    "vereine": [
+     {
+      "k": "FCB",
+      "name": "FC Bayern",
+      "anstoss": "2026-12-11T18:30",
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Vorschau Bundesliga: FC Bayern Frauen - 1. FC Nürnberg",
+       "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+      },
+      "erwartet": null,
+      "seite": "https://fcbayern.com/frauen/de",
+      "pk": {
+       "tag": "Do 10.12.",
+       "bestaetigt": true,
+       "kurz": "Do 10.12., gelaufen",
+       "gelaufen": true
+      }
+     },
+     {
+      "k": "FCN",
+      "name": "1. FC Nürnberg",
+      "anstoss": "2026-12-11T18:30",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-10",
+       "uhr": false
+      },
+      "seite": "https://www.fcn.de/",
+      "pk": null
+     },
+     {
+      "k": "SVW",
+      "name": "Werder Bremen",
+      "anstoss": "2026-12-12T12:00",
+      "vb": {
+       "zeit": "2026-12-11T17:02",
+       "titel": "Der Vorbericht zum Heimspiel der WERDERFRAUEN gegen Eintracht Frankfurt",
+       "url": "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026"
+      },
+      "erwartet": null,
+      "seite": "https://www.werder.de/",
+      "pk": null
+     },
+     {
+      "k": "SGE",
+      "name": "Eintracht Frankfurt",
+      "anstoss": "2026-12-12T12:00",
+      "vb": {
+       "zeit": "2026-12-10T16:00",
+       "titel": "Jahresendspurt an der Weser",
+       "url": "https://frauen.eintracht.de/news/jahresendspurt-an-der-weser-180916"
+      },
+      "erwartet": null,
+      "seite": "https://frauen.eintracht.de/",
+      "pk": null
+     },
+     {
+      "k": "TSG",
+      "name": "TSG Hoffenheim",
+      "anstoss": "2026-12-12T14:00",
+      "vb": {
+       "zeit": "2026-12-10T16:29",
+       "titel": "Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“",
+       "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten"
+      },
+      "erwartet": null,
+      "seite": "https://www.tsg-hoffenheim.de/",
+      "pk": null
+     },
+     {
+      "k": "HSV",
+      "name": "Hamburger SV",
+      "anstoss": "2026-12-12T14:00",
+      "vb": {
+       "zeit": "2026-12-11T12:18",
+       "titel": "Vor dem bayern kracher hsv frauen gastieren in hoffenheim",
+       "url": "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim"
+      },
+      "erwartet": null,
+      "seite": "https://www.hsv.de/",
+      "pk": null
+     },
+     {
+      "k": "FCU",
+      "name": "Union Berlin",
+      "anstoss": "2026-12-13T14:00",
+      "vb": {
+       "zeit": "2026-12-10T15:00",
+       "titel": "Unionerinnen wollen Heimspieljahr erfolgreich abschließen",
+       "url": "https://www.fc-union-berlin.de/de/meldungen/gegen-aufsteiger-1-fsv-mainz-05-unionerinnen-wollen-heimspieljahr-erfolgreich-abschliessen--j9w3LV"
+      },
+      "erwartet": null,
+      "seite": "https://www.fc-union-berlin.de/",
+      "pk": null
+     },
+     {
+      "k": "M05",
+      "name": "Mainz 05",
+      "anstoss": "2026-12-13T14:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12T13:00",
+       "uhr": true
+      },
+      "seite": "https://www.mainz05.de/",
+      "pk": null
+     },
+     {
+      "k": "SCF",
+      "name": "SC Freiburg",
+      "anstoss": "2026-12-13T16:00",
+      "vb": {
+       "zeit": "2026-12-11T00:00",
+       "titel": "Weihnachtsmatch unter Flutlicht",
+       "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/weihnachtsmatch-unter-flutlicht/"
+      },
+      "erwartet": null,
+      "seite": "https://www.scfreiburg.com/",
+      "pk": null
+     },
+     {
+      "k": "WOB",
+      "name": "VfL Wolfsburg",
+      "anstoss": "2026-12-13T16:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12",
+       "uhr": false
+      },
+      "seite": "https://www.vfl-wolfsburg.de/",
+      "pk": null
+     },
+     {
+      "k": "VFB",
+      "name": "VfB Stuttgart",
+      "anstoss": "2026-12-13T18:30",
+      "vb": {
+       "zeit": "2026-12-10T19:57",
+       "titel": "Matchfacts: VfB-Frauen – RB Leipzig",
+       "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+      },
+      "erwartet": null,
+      "seite": "https://www.vfb.de/",
+      "pk": null
+     },
+     {
+      "k": "RBL",
+      "name": "RB Leipzig",
+      "anstoss": "2026-12-13T18:30",
+      "vb": {
+       "zeit": "2026-12-11T14:05",
+       "titel": "Rb leipzig frauen vfb stuttgart auswaertsspiel vorschau",
+       "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau"
+      },
+      "erwartet": null,
+      "seite": "https://rbleipzig.com/",
+      "pk": null
+     },
+     {
+      "k": "B04",
+      "name": "Bayer Leverkusen",
+      "anstoss": "2026-12-14T18:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-13",
+       "uhr": false
+      },
+      "seite": "https://www.bayer04.de/",
+      "pk": null
+     },
+     {
+      "k": "KOE",
+      "name": "1. FC Köln",
+      "anstoss": "2026-12-14T18:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-12T12:00",
+       "uhr": true
+      },
+      "seite": "https://fc.de/",
+      "pk": null
+     }
+    ],
+    "stand": "2026-12-12T10:46"
    }
   },
   {
@@ -1293,6 +1063,37 @@
     "autor": "Union Berlin",
     "lizenz": "mit Genehmigung: 1. FC Union Berlin",
     "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
+   }
+  },
+  {
+   "id": "eriksson-0712",
+   "pid": "00007",
+   "zeit": "2026-12-06T08:10",
+   "spielerin": "Magdalena Eriksson",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
+   "text": [
+    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
+    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
+   ],
+   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
+   "status": "fit",
+   "quellen": [
+    {
+     "name": "TV4 (Schweden)",
+     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
+    }
+   ],
+   "foto": "fotos/fcb-magdalena-eriksson.webp",
+   "foto_credit": {
+    "autor": "Mikael Hervestad",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
    }
   },
   {
@@ -1394,29 +1195,6 @@
    }
   },
   {
-   "id": "touon-0212",
-   "zeit": "2026-12-02T12:29",
-   "spielerin": "Ella Touon",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
-   "text": [
-    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
-    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
-   ],
-   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
-   "quellen": [
-    {
-     "name": "1. FC Köln",
-     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
-    }
-   ]
-  },
-  {
    "id": "altenburg-0212",
    "pid": "00056",
    "zeit": "2026-12-02T16:41",
@@ -1448,6 +1226,29 @@
     "lizenz": "mit Genehmigung: Eintracht Frankfurt",
     "url": "https://frauen.eintracht.de/kader/"
    }
+  },
+  {
+   "id": "touon-0212",
+   "zeit": "2026-12-02T12:29",
+   "spielerin": "Ella Touon",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
+   "text": [
+    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
+    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
+   ],
+   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
+   "quellen": [
+    {
+     "name": "1. FC Köln",
+     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
+    }
+   ]
   },
   {
    "id": "moment-00009-20261202",
@@ -1848,6 +1649,37 @@
    ]
   },
   {
+   "id": "maas-2711",
+   "pid": "00092",
+   "zeit": "2026-11-27T16:15",
+   "spielerin": "Mia-Lena Maas",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Maas verlängert beim SC Freiburg",
+   "kurz": "Maas verlängert beim SC Freiburg",
+   "text": [
+    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
+    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
+   ],
+   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
+   "quellen": [
+    {
+     "name": "SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
+    }
+   ],
+   "foto": "fotos/scf-mia-lena-maas.webp",
+   "foto_credit": {
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
+   }
+  },
+  {
    "id": "lichtfus-2711",
    "pid": "00120",
    "zeit": "2026-11-27T16:10",
@@ -1880,34 +1712,466 @@
    }
   },
   {
-   "id": "maas-2711",
-   "pid": "00092",
-   "zeit": "2026-11-27T16:15",
-   "spielerin": "Mia-Lena Maas",
-   "verein": "SC Freiburg",
-   "nr": "",
+   "id": "moment-00167-20261126",
+   "pid": "00167",
+   "zeit": "2026-11-26T21:03",
+   "spielerin": "Svea Stoldt",
+   "verein": "Hamburger SV",
+   "nr": "8",
    "pos": "ABW",
    "tags": [
-    "UPDATE"
+    "INSIDER",
+    "NATIONALTEAM"
    ],
-   "headline": "Maas verlängert beim SC Freiburg",
-   "kurz": "Maas verlängert beim SC Freiburg",
+   "headline": "U23-Ruf für die Torjägerin aus der Abwehr",
+   "kurz": "U23-Ruf für die Torjägerin aus der Abwehr",
    "text": [
-    "Die 18 Jahre alte Innenverteidigerin Mia-Lena Maas hat ihren Vertrag beim SC Freiburg verlängert. Wie lange er läuft, nennt der Verein nicht.",
-    "Seit ihrem Profidebüt in der vergangenen Saison kam sie auf 16 Pflichtspiele. Im Sommer wurde sie mit der deutschen U19 Vize-Europameisterin."
+    "Svea Stoldt ist für die U23-Länderspiele gegen die USA (30.11. in Worms) und Frankreich (4.12.) nachnominiert. Stoldt stand in 11 von 11 Ligaspielen in der Startelf, mit 5 Toren und 1 Vorlage.",
+    "Wichtig für die Einordnung: Innenverteidigerin war sie in 9 von 11 Spielen. Gegen Union Berlin und Bayer Leverkusen spielte sie im Mittelfeld, dort fielen 3 ihrer Tore. Für den Vergleich zählen deshalb nur ihre 810 Minuten als Innenverteidigerin.",
+    "Verglichen wird sie mit den anderen 29 Innenverteidigerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
    ],
-   "kickbase": "Maas stand in dieser Saison am 8., 9. und 10. Spieltag in der Startelf, zuletzt am 11. Spieltag aber nur auf der Bank. Eine feste Startelf-Rolle lässt sich daraus noch nicht ableiten.",
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Im Aufbau mit Ideen",
+      "g": {
+       "typ": "perzentil",
+       "n": "Svea Stoldt",
+       "k": "HSV",
+       "verein": "Hamburger SV",
+       "posname": "Innenverteidigerin",
+       "gruppe": "Innenverteidigerinnen",
+       "pos": "IV",
+       "min": 810,
+       "vgl": 30,
+       "hinweis": "nur Spiele als Innenverteidigerin",
+       "bl": [
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pass",
+           "l": "Pässe",
+           "w": "48,8",
+           "p": 45,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "pass_ok",
+           "l": "Angekommene Pässe",
+           "w": "39,1",
+           "p": 41,
+           "r": 18,
+           "hb": 1
+          },
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "80 %",
+           "p": 34,
+           "r": 20,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "0,56",
+           "p": 90,
+           "r": 4,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "2,44",
+           "p": 34,
+           "r": 20,
+           "hb": 1
+          },
+          {
+           "k": "tkl",
+           "l": "Tacklings",
+           "w": "1,33",
+           "p": 38,
+           "r": 19,
+           "hb": 1
+          },
+          {
+           "k": "int",
+           "l": "Interceptions",
+           "w": "1,11",
+           "p": 45,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "zkw",
+           "l": "Zweikämpfe gewonnen",
+           "w": "2,11",
+           "p": 14,
+           "r": 26,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "63 %",
+           "p": 72,
+           "r": 9,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "DISZIPLIN",
+         "z": [
+          {
+           "k": "foul",
+           "l": "Fouls",
+           "w": "0,22",
+           "p": 97,
+           "r": 2,
+           "hb": 0
+          },
+          {
+           "k": "gelb",
+           "l": "Gelbe Karten",
+           "w": "0,11",
+           "p": 55,
+           "r": 14,
+           "hb": 0
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "0,56",
+           "p": 48,
+           "r": 16,
+           "hb": 1
+          },
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "6,8",
+           "p": 83,
+           "r": 6,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Schlüsselpässe (0,56 pro 90, Platz 4 von 30), wenige Fouls (0,22 pro 90, Platz 2 von 30) und Note (6,8, Platz 6 von 30). Luft nach oben hat sie bei der Zahl gewonnener Zweikämpfe.",
+       "Zur Einordnung: Der Hamburger SV steht auf Platz 12, gibt 12,2 Schüsse pro Spiel ab (Platz 12 der Liga) und muss 18,6 Schüsse pro Spiel verteidigen, die zweitmeisten der Liga. Spitzenteams wie Bayern und Köln kommen auf deutlich mehr Abschlüsse. Dass Stoldt trotzdem bei Ideen im Spielaufbau vorne liegt, ist deshalb umso höher einzuordnen. Hinten steht sie fast jedes Spiel unter Druck: Zweikampfquote 63 %, besser als 72 % der Innenverteidigerinnen, und das bei so vielen Schüssen gegen ihr Team."
+      ]
+     },
+     {
+      "h": "Klassisch verteidigen: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "STÄRKEN IN DER ABWEHR",
+       "ecke": "VIEL UND SICHER",
+       "x": "Ballgewinne pro 90 Min.",
+       "y": "Zweikampfquote in %",
+       "chips": [
+        "FBL 2026/27",
+        "IV",
+        "pro 90 Min.",
+        "30 Spielerinnen"
+       ],
+       "lab": [
+        "Svea Stoldt",
+        "Marina Hegering",
+        "Celina Degen",
+        "Glódís Viggósdóttir"
+       ],
+       "mx": 2.84,
+       "my": 59.46,
+       "p": [
+        {
+         "n": "Amber Tysiak",
+         "k": "FCU",
+         "x": 2.3,
+         "y": 57.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Samantha Steuerwald",
+         "k": "FCU",
+         "x": 3.39,
+         "y": 63.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Stine Ballisager",
+         "k": "FCB",
+         "x": 3.3,
+         "y": 47.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Glódís Viggósdóttir",
+         "k": "FCB",
+         "x": 3.17,
+         "y": 68.9,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Alina Axtmann",
+         "k": "SCF",
+         "x": 2.22,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svea Stoldt",
+         "k": "HSV",
+         "x": 2.44,
+         "y": 63.3,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Annaleen Böhler",
+         "k": "HSV",
+         "x": 2.56,
+         "y": 67.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nikoline Dudek",
+         "k": "RBL",
+         "x": 1.22,
+         "y": 47.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Zenia Mertens",
+         "k": "RBL",
+         "x": 3.0,
+         "y": 65.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Andrea Norheim",
+         "k": "RBL",
+         "x": 2.67,
+         "y": 48.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Selina Ostermeier",
+         "k": "B04",
+         "x": 3.17,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lilla Turányi",
+         "k": "B04",
+         "x": 2.13,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Johanna Berg",
+         "k": "M05",
+         "x": 3.5,
+         "y": 49.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Julia Stierli",
+         "k": "SCF",
+         "x": 2.69,
+         "y": 56.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Celina Degen",
+         "k": "KOE",
+         "x": 3.62,
+         "y": 62.5,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Marina Hegering",
+         "k": "KOE",
+         "x": 4.4,
+         "y": 68.3,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Amelie Bohnen",
+         "k": "KOE",
+         "x": 3.97,
+         "y": 42.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Jonna van de Velde",
+         "k": "TSG",
+         "x": 3.1,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lisa Doorn",
+         "k": "TSG",
+         "x": 2.22,
+         "y": 60.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Greta Stegemann",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 67.5,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Luzie Zähringer",
+         "k": "VFB",
+         "x": 1.9,
+         "y": 52.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Janina Hechler",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 65.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Michelle Ulbrich",
+         "k": "SVW",
+         "x": 2.3,
+         "y": 58.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Alexsandra Lobanova",
+         "k": "FCN",
+         "x": 3.29,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Leia Varley",
+         "k": "FCN",
+         "x": 2.8,
+         "y": 43.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lieske Carleer",
+         "k": "WOB",
+         "x": 1.51,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Camilla Küver",
+         "k": "WOB",
+         "x": 2.87,
+         "y": 60.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Sarah Gutmann",
+         "k": "SVW",
+         "x": 2.91,
+         "y": 71.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Marthine Østenstad",
+         "k": "SGE",
+         "x": 1.69,
+         "y": 41.7,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Amanda Ilestedt",
+         "k": "SGE",
+         "x": 2.37,
+         "y": 61.5,
+         "l": 0,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Stoldt unter dem Median bei den Ballgewinnen, über dem Median bei der Zweikampfquote. Oben rechts stehen Marina Hegering und Celina Degen (beide 1. FC Köln)."
+      ]
+     }
+    ],
+    "fazit": [
+     "Stoldt ist eine Innenverteidigerin mit Ideen im Spielaufbau, fairem Zweikampfverhalten und konstant guten Noten. Zulegen kann sie noch bei der Zahl gewonnener Zweikämpfe."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Innenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "11 von 11 Ligaspielen in der Startelf. Sie ist Elfmeterschützin und tritt Ecken und Freistöße. Für den 12. Spieltag: gesetzt. Die Länderspiele fallen in die Pause. Zwei Einsätze in fünf Tagen, danach eine Woche Pause: kein Grund, sie aufzustellen oder zu verkaufen, nur weil sie unterwegs ist. Das nächste Ligaspiel ist am 12.12. in Hoffenheim.",
    "quellen": [
     {
-     "name": "SC Freiburg",
-     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/news/mia-lena-maas-verlaengert-beim-sc/"
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    },
+    {
+     "name": "DFB U23",
+     "url": "https://www.dfb.de/frauen/nationalmannschaften/u-23"
     }
    ],
-   "foto": "fotos/scf-mia-lena-maas.webp",
-   "foto_credit": {
-    "autor": "SC Freiburg",
-    "lizenz": "mit Genehmigung: SC Freiburg",
-    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
+   "moment": {
+    "art": "nachnominierung",
+    "modus": "positiv"
    }
   }
  ]
