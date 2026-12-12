@@ -1,6 +1,33 @@
 {
- "stand": "2026-12-12T09:51",
+ "stand": "2026-12-12T10:40",
  "meldungen": [
+  {
+   "id": "aufstellung-folgt-ma12306343",
+   "zeit": "2026-12-12T10:40",
+   "spielerin": "Spielansetzung",
+   "verein": "Werder Bremen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "headline": "Aufstellung Werder Bremen gegen Eintracht Frankfurt folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 12:00",
+   "text": [
+    "Anpfiff in der Liga ist um 12:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
+    }
+   ],
+   "platzhalter": true,
+   "anstoss": "2026-12-12T12:00",
+   "partie_id": "12306343"
+  },
   {
    "id": "erstmals-schuster-fcn-1112",
    "pid": "",
