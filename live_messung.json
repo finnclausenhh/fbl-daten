@@ -1,15 +1,10 @@
 {
- "datum": "2026-11-23",
+ "datum": "2026-12-12",
  "spiele": {
-  "12306337": {
-   "spiel": "FCB-TSG",
+  "12306343": {
+   "spiel": "SVW-SGE",
    "0:0": {
-    "sportschau": "18:05:24",
-    "apifootball": "18:05:24"
-   },
-   "1:0": {
-    "apifootball": "18:09:17",
-    "sportschau": "18:10:51"
+    "sportschau": "12:00:28"
    }
   }
  }
