@@ -1,8 +1,109 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-12T11:46",
+ "stand": "2026-12-12T11:51",
  "md": "12",
- "offen": [],
+ "offen": [
+  {
+   "id": "B04-coskun-md12",
+   "spielerin": "Sana Coşkun",
+   "pid": "00242",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "ABW",
+   "art": "fraglich",
+   "satz": "Neben den weiterhin ausfallenden Sana Coskun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) stehen auch Cornelia Kramer (angeschlagen), mit fünf Treffern bislang Leverkusener Top-Torschützin in dieser Saison, sowie Natasha Kowalski (krank) nicht zur Verfügung.",
+   "status_bisher": "raus",
+   "grund_bisher": "Muskel-Sehnen-Verletzung",
+   "status_stand": "2026-10-22",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby",
+    "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-friedrich-md12",
+   "spielerin": "Melissa Friedrich",
+   "pid": "00244",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "ABW",
+   "art": "fraglich",
+   "satz": "Neben den weiterhin ausfallenden Sana Coskun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) stehen auch Cornelia Kramer (angeschlagen), mit fünf Treffern bislang Leverkusener Top-Torschützin in dieser Saison, sowie Natasha Kowalski (krank) nicht zur Verfügung.",
+   "status_bisher": "raus",
+   "grund_bisher": "Aufbautraining",
+   "status_stand": "2026-10-22",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby",
+    "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-kowalski-md12",
+   "spielerin": "Natasha Kowalski",
+   "pid": "00251",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "MF",
+   "art": "fraglich",
+   "satz": "Neben den weiterhin ausfallenden Sana Coskun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) stehen auch Cornelia Kramer (angeschlagen), mit fünf Treffern bislang Leverkusener Top-Torschützin in dieser Saison, sowie Natasha Kowalski (krank) nicht zur Verfügung.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": null,
+   "quelle": {
+    "name": "Vorbericht „Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby",
+    "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-wrigge-md12",
+   "spielerin": "Amy Wrigge",
+   "pid": "00255",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "MF",
+   "art": "fraglich",
+   "satz": "Neben den weiterhin ausfallenden Sana Coskun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) stehen auch Cornelia Kramer (angeschlagen), mit fünf Treffern bislang Leverkusener Top-Torschützin in dieser Saison, sowie Natasha Kowalski (krank) nicht zur Verfügung.",
+   "status_bisher": "raus",
+   "grund_bisher": "Kreuzbandriss",
+   "status_stand": "2026-10-22",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby",
+    "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-kramer-md12",
+   "spielerin": "Cornelia Kramer",
+   "pid": "00260",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "ST",
+   "art": "fraglich",
+   "satz": "Neben den weiterhin ausfallenden Sana Coskun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) stehen auch Cornelia Kramer (angeschlagen), mit fünf Treffern bislang Leverkusener Top-Torschützin in dieser Saison, sowie Natasha Kowalski (krank) nicht zur Verfügung.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": "sicher",
+   "quelle": {
+    "name": "Vorbericht „Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby",
+    "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "B04"
+  }
+ ],
  "bekannt": [
   {
    "id": "SCF-benkarth-md12",
@@ -482,12 +583,14 @@
   "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten": "Am Samstag, 12. Dezember, steigt zum letzten Mal in diesem Jahr ein Heimspiel in der Google Pixel Frauen-Bundesliga im Dietmar-Hopp-Stadion: Die TSG-Frauen empfangen um 14:00 Uhr am 12. Spieltag den Hamburger SV. Cheftrainerin Eva Virsinger spricht über Gegner, die zurückliegenden Trainingswochen und mehr Torgefahr. FRAUEN 10.12.2026 Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“ Am Samstag, 12. Dezember, steigt zum letzten Mal in diesem Jahr ein Heimspiel in der Google Pixel Frauen-Bundesliga im Dietmar-Hopp-Stadion: Die TSG-Frauen empfangen um 14:00 Uhr am 12. Spieltag den Hamburger SV. Cheftrainerin Eva Virsinger spricht über Gegner, die zurückliegenden Trainingswochen und mehr Torgefahr. CHEFTRAINERIN EVA VIRSINGER ÜBER… …den kommenden Gegner Hamburg. „Wir erwarten eine Mannschaft, die mehr Tore als wir geschossen, aber auch mehr Gegentore als wir bekommen hat. Es stechen gerade die zwei Duelle gegen Union Berlin in Liga und Pokal (4:4 und 3:4, Anmk.) aus dem letzten Block besonders hervor: Das waren sehr, sehr wilde Spiele, die der HSV abgeliefert hat. Ich erwarte Hamburg auch an diesem Wochenende recht offensiv. Der HSV hat einiges an Offensivqualitäten, schaltet gut um und ist bei Standardsituationen stark. Aber wir wissen auch, wo sie anfällig sind und genau das wollen wir für uns nutzen. Wir müssen schnell in die Zweikampfsituationen kommen; wenn wir wie zuletzt defensiv genug Stabilität zeigen, denke ich, können wir Hamburg in Schach halten.“ „Grundsätzlich haben wir die zwei Wochen so genutzt, dass wir den Nicht-Nationalspielerinnen erst einmal ein paar Tage freigegeben haben. Ich glaube, nach dem letzten Block, der mit sehr viel Reisebelastung für uns sehr intensiv war, hat das uns allen sehr gut getan. Wir haben viel individuell, zum Beispiel im Footbonaut in Zuzenhausen, an kleinen Details weitergearbeitet. Es gab auch einige Trainingseinheiten gemeinsam mit der U20 sowie das Testspiel mit einem gemischten Team gegen Nürnberg, damit die daheimgebliebenen Akteurinnen im Spielrhythmus bleiben und um zuvor angeschlagenen Spielerinnen wie Franziska Harsch weitere Matchpraxis zu geben.“ „Es sind ja immer verschiedene Faktoren: Wie komme ich zum Tor? Wie ist die Entscheidungsfindung, Torchancen zu kreieren? Wie erkenne ich Situationen, die zu mehr Torgefahr führen? Sehr wichtig ist es, Ruhe vorm Tor zu bewahren. Das sind Dinge, die wir regelmäßig in die Trainingseinheiten integrieren. Wir haben Spielformen kreiert, wo es in kleinen Gruppen immer wieder darum geht, wann kann ich mir ein Schussfenster schaffen, ohne überhastet abzuschließen. Darüber hinaus arbeiten wir grundsätzlich viel auch mit den einzelnen Spielerinnen nach dem Training an Techniken, Gesamtabläufen sowie der Präzision.“ Mit Romy Bräutigam und Lisa Lichtfus fehlen zwei Keeperinnen, Torfrau Laura Dick, die angeschlagen von der U23-Nationalmannschaft abgereist war, ist einsatzfähig. Mit Féli Delacauw und Naomi Luyet fehlen weiterhin zwei Langzeitverletzte, auch für Laia Martret reicht es gegen den HSV noch nicht. Nadine Bitzer und Linda Natter kehren nach ihren Ausfällen beim Spiel gegen München zurück in den Kader. Sara Ritter macht Fortschritte und wird aller Voraussicht nach am Wochenende erstmals im Zweitligakader der U20 stehen können. Nach ihrer langen Abstinenz im Profifußball stieg der HSV zur Vorsaison in die Google Pixel Frauen-Bundesliga auf. In den beiden Duellen der vergangenen Spielzeit 2025/26 siegte die TSG im Hinspiel auswärts 4:1, zuhause gab es zu Jahresbeginn mit einem 0:4 einen herben Dämpfer für Hoffenheim. Die Bilanz ist somit aktuell ausgeglichen. Im letzten Spiel vor der Länderspielpause gab es auswärts für die Hanseatinnen eine 0:2-Niederlage in Frankfurt, auch wenn der HSV lange gut mithielt. Zuvor wurde Mainz 05 mit 6:1 vom HSV überrollt, trotzdem steht das Team von Trainer Rodolfo Cardoso nur auf Rang 12 und somit dem ersten Nichtabstiegsplatz der Liga. Die Partie gegen den Hamburger SV wird live auf DAZN sowie Magenta Sport übertragen. Tickets für das Heimspiel gibt es unter hoffe-live.de © TSG 1899 Hoffenheim Fußball-Spielbetriebs GmbH | by spleen.de",
   "https://www.hsv.de/news/vor-dem-bayern-kracher-hsv-frauen-gastieren-in-hoffenheim": "Nach der Länderspielpause geht es für die HSV-Frauen am Sonnabend (14 Uhr) mit dem 12. Spieltag und dem Auswärtsspiel bei der TSG Hoffenheim weiter. Zum Jahresabschluss wartet anschließend ein echtes Highlight: Am 20. Dezember empfangen die Rothosen den FC Bayern München im Volksparkstadion. FanshopWerde MitgliedHSVtvHamburger SVMenüHamburger SVHamburger SVNur Der HSV NewsVor dem Bayern-Kracher: HSV-Frauen gastieren in Hoffenheim11.12.2026 Nach der Länderspielpause geht es für die HSV-Frauen am Sonnabend (14 Uhr) mit dem 12. Spieltag und dem Auswärtsspiel bei der TSG Hoffenheim weiter. Zum Jahresabschluss wartet anschließend ein echtes Highlight: Am 20. Dezember empfangen die Rothosen den FC Bayern München im Volksparkstadion. Nach der 0:2-Niederlage gegen Eintracht Frankfurt ging es für die HSV-Frauen in eine dreiwöchige Länderspielpause. Gleich vier Spielerinnen waren in dieser Zeit mit ihren Nationalmannschaften unterwegs. Für Nigar Mirzaliyeva standen mit der aserbaidschanischen Nationalmannschaft zwei Testspiele gegen Saudi-Arabien auf dem Programm. Beide Partien konnte Aserbaidschan mit 3:0 für sich entscheiden. Jonna Wrede reiste zur deutschen U19-Nationalmannschaft. Dort durfte sie sich über einen 6:1-Sieg gegen Slowenien, ein 3:3 gegen Norwegen und einen 2:0-Erfolg gegen die Niederlande freuen. Gegen Slowenien und Norwegen stand sie jeweils in der Startelf. Svea Stoldt und Paulina Bartz wurden nachträglich zur U23-Nationalmannschaft eingeladen. Mit dem Team feierten sie einen 4:3-Sieg gegen die USA, mussten sich anschließend jedoch Frankreich mit 1:2 geschlagen geben. Paulina Bartz kam gegen die USA ab der 71. Minute zum Einsatz. Währenddessen wurde auch im Volkspark weitergearbeitet: In zwei Testspielen sammelten die HSV-Frauen Spielpraxis. Gegen die U21 des HSV traten sie in gemischten Teams an und trennten sich mit einem 1:1-Unentschieden. Das zweite Testspiel gegen den ETV entschieden die Rothosen mit 4:0 für sich. „Wir haben die Länderspielpause für gezieltes individuelles Training genutzt und Dinge trainiert, zu denen man im normalen Wochenrhythmus nicht immer kommt. Das hat sehr gut funktioniert. Mit Beginn dieser Woche lag die volle Konzentration dann direkt auf Hoffenheim und der anstehenden Aufgabe\", ordnet Kapitänin Pauline Machtens die lange Bundesliga-Pause ein, die am Sonnabend ein Ende findet: Für die Cardoso-Elf geht es ab 14 Uhr in Sinsheim gegen die TSG Hoffenheim um wichtige Punkte. Die Hoffenheimerinnen stehen aktuell mit 13 Punkten auf dem siebten Tabellenplatz. Aus elf Spielen holten sie vier Siege und ein Unentschieden, mussten sich aber auch sechsmal geschlagen geben. Beim Blick auf die Torausbeute haben die Rothosen die Nase vorn: Während Hoffenheim bislang zwölf Treffer erzielte, stehen beim HSV bereits 20 Tore zu Buche. Auch bei den Torschützinnen lohnt sich ein Blick auf die Zahlen: Camilla Linberg führt die interne Torjägerinnenliste mit sechs Treffern an. Dahinter folgen Svea Stoldt mit fünf und Nikola Karczewska mit vier Toren. Dass die Partie auch körperlich intensiv werden könnte, zeigt ein Blick auf die Laufstatistik der Gastgeberinnen. Hoffenheim zeichnet sich durch eine hohe Laufleistung aus: Marie Steiner kommt im Schnitt auf 11,7 Kilometer pro Spiel. Dahinter folgen Vanessa Diehm mit 11,6 Kilometern und Laura Gloning mit durchschnittlich zehn Kilometern. Zum Abschluss des Fußballjahres 2026 und der Hinrunde der Frauen-Bundesliga-Saison 2026/27 wartet auf die HSV-Frauen noch einmal ein echtes Highlight: Am Sonntag, dem 20. Dezember, um 16 Uhr empfangen sie den FC Bayern München im Volksparkstadion (Jetzt Tickets sichern). Die Münchnerinnen reisen als amtierende Meisterinnen und aktuelle Tabellenführerinnen nach Hamburg. Auch in der vergangenen Spielzeit trafen beide Mannschaften zum Saisonabschluss aufeinander. Damals entwickelte sich über weite Strecken eine ausgeglichene Partie, ehe Georgia Stanway in der 89. Minute den entscheidenden Treffer zum 1:0-Sieg für die Münchnerinnen erzielte. Im Rückspiel wollen die HSV-Frauen vor heimischer Kulisse noch einmal alles in die Waagschale werfen und gemeinsam mit den Fans für einen besonderen Jahresabschluss sorgen. Bevor im Volksparkstadion der Ball rollt, kommt auf der Westplaza bereits festliche Weihnachtsstimmung auf. Eine bunte Winterwelt mit zahlreichen Aktionen lädt zum Verweilen ein und verkürzt die Wartezeit bis zum Anpfiff. Bei duftendem Stadionpunsch und gebrannten Mandeln können sich Familien gemeinsam auf die Weihnachtszeit einstimmen. Auch für die kleinen HSV-Fans ist einiges geboten: Verschiedene Mitmachaktionen sorgen für jede Menge Spaß und laden zum kreativen Austoben ein. Das Spiel findet im Dietmar-Hopp-Stadion in Sinsheim statt. Das Stadion verfügt über eine Kapazität von 6.350 Zuschauerplätzen. Wer die Reise nach Hoffenheim nicht mit antritt, muss natürlich nicht auf die Unterstützung verzichten: Alle Fans können die HSV-Frauen auch aus der Ferne anfeuern. Die Partie wird live bei DAZN und MagentaSport übertragen.",
   "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026": "",
-  "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau": "Am 12. Spieltag wartet auf unser Team das erstmalige Duell mit dem Tabellennachbarn Stuttgart – und die Chance, im Jahresendspurt die Wende einzuleiten."
+  "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau": "Am 12. Spieltag wartet auf unser Team das erstmalige Duell mit dem Tabellennachbarn Stuttgart – und die Chance, im Jahresendspurt die Wende einzuleiten.",
+  "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby": "Derby-Zeit in der Google Pixel Frauen-Bundesliga: Zwei Spieltage vor dem Ende der Hinrunde empfängt die Werkself am Montagabend (18 Uhr) den 1. FC Köln. Nach drei Siegen in Folge ist das Selbstvertrauen bei Schwarz-Rot groß. Trainer Roberto Pätzold appelliert vor dem Duell auch an die Fans im Ulric… Zurück zur Übersicht12.12.2026-Frauen Teilen „Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby Derby-Zeit in der Google Pixel Frauen-Bundesliga: Zwei Spieltage vor dem Ende der Hinrunde empfängt die Werkself am Montagabend (18 Uhr) den 1. FC Köln. Nach drei Siegen in Folge ist das Selbstvertrauen bei Schwarz-Rot groß. Trainer Roberto Pätzold appelliert vor dem Duell auch an die Fans im Ulrich-Haberland-Stadion.HIER TICKETS SICHERN! Drei Wochen nach dem überzeugenden 3:0-Sieg beim 1. FC Union Berlin kann der 47-Jährige auch wieder auf die insgesamt acht Nationalspielerinnen zählen, die von ihren internationalen Reisen zurückgekehrt sind. „Wir kommen aus einer sehr guten Phase und man spürt, wie ehrgeizig alle sind, an die Erfolge anzuknüpfen“, sagt Pätzold: „Wir wollen jetzt noch zwei gute Spiele vor der Pause abliefern, um dann unterm Strich eine sehr gute Hinrunde gespielt zu haben und eine gute Ausgangsposition für die Rückrunde zu haben.“ Im ersten Teil dieser Mission wartet ausgerechnet der Nachbar von der anderen Rhein-Seite. „Die Bedeutung des Derbys ist allen im Klub bewusst“, so der Coach: „Wir hoffen, dass unsere Fans wie in den vergangenen Heimspielen einen Beitrag zum Erfolg leisten werden. Dass sich beide Mannschaften in ähnlichen Tabellenregionen bewegen, verstärkt die Brisanz zusätzlich.“ Während die Bayer 04-Frauen mit 22 Punkten einen Zähler hinter Eintracht Frankfurt auf Rang drei liegen, lauert der FC mit 19 Punkten auf Platz sechs. Dementsprechend groß ist die Gelegenheit, „Köln mit einem Sieg auf Abstand zu halten“. Der Respekt vor den Gästen ist aller Rivalität zum Trotz groß. „Köln spielt selbst eine starke Runde und hat insbesondere im Umschalt- und Konterspiel seine Stärken. Zumal der Derby-Charakter dazukommt, erwarten wir ein sehr umkämpftes Duell“, sagt Pätzold. Die jüngsten Leistungen seines Teams liefern allerdings ausreichend Anlass zur Zuversicht. „Wir haben gezeigt, dass wir schwer zu schlagen sind und auch fußballerisch zuletzt eine klare positive Entwicklung gezeigt. Wir hatten zuletzt einige enge Spiele, in denen wir die nötige Mentalität und Qualität bewiesen haben.“ Auf ähnliche Erfolgsfaktoren dürfte es auch am Montagabend ankommen. „Wir wollen an die letzten Spiele anknüpfen, viel Kontrolle und Dominanz entwickeln“, so der Trainer: „Dafür wird es wichtig sein, clever und reif aufzutreten und gerade im Risikomanagement die nötige Klarheit zu haben. Offensiv waren wir zuletzt in einer guten Phase, haben uns viele Chancen herausgespielt und diese auch effektiv genutzt. Diese Torgefahr wollen wir beibehalten und gleichzeitig defensiv ähnlich stabil wie zuletzt auftreten.“ Neben den weiterhin ausfallenden Sana Coskun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) stehen auch Cornelia Kramer (angeschlagen), mit fünf Treffern bislang Leverkusener Top-Torschützin in dieser Saison, sowie Natasha Kowalski (krank) nicht zur Verfügung. Rund um die Partie dürfen sich die Fans auf weihnachtliche Stimmung im UHS freuen: Am Eingang werden kostenlos Weihnachtsmützen an die Stadionbesucher verteilt, außerdem wird diesmal Glühwein ausgeschenkt. HIER geht es zu einer Zuschauer-Umfrage mit der Chance, eines von drei signierten Trikots zu gewinnen. Im Rahmen des DFB-Aktionsspieltags „Danke ans Ehrenamt“ sind zudem engagierte Vereinsmitglieder und Einlaufkinder zur Partie eingeladen. Das Stadion öffnet um 16.30 Uhr, Tickets sind HIER online und am Spieltag an den Tageskassen erhältlich. Bayer 04 - 12.12.2026 Ticket-Überblick für die Spiele von Bayer 04Ein Überblick über die aktuellen Ticket-Verkäufe der Heim- und Auswärtsspiele von Bayer 04 in der Saison 2026/27. Business - 11.12.2026 Bayer 04 schließt strategische Partnerschaft mit dem Football Science InstituteBayer 04 Leverkusen hat eine strategische Partnerschaft mit dem Football Science Institute (FSI) geschlossen. Ziel der Kooperation ist es, die sportwissenschaftliche Weiterbildung der Mitarbeitenden des Klubs auszubauen, ihr Wissen kontinuierlich auf dem neuesten Stand zu halten und die tägliche Arbeit weiter zu optimieren. Werkself-TV - 11.12.2026 Da war doch was... Unter Christoph Daum: Der erste Auswärtssieg im WeserstadionUlf Kirsten, Paulo Rink und Zé Roberto – sie alle trafen beim 3:0-Erfolg beim SV Werder Bremen im April 2000 für die Werkself. Es war tatsächlich der erste Auswärtserfolg von Bayer 04 bei den Grün-Weißen. Unter Christoph Daum spielten die Leverkusener eine unvergessene Saison, die man am Ende bekanntermaßen leider nicht krönen konnte... eSports - 11.12.2026 #B04eSports: Fehlstart in den dritten ShowdownDie Leverkusener eSportler haben am Donnerstabend die ersten vier der sechs Vorrunden-Duelle des dritten Showdowns der VBL Club Championship 2026/27 absolviert. Dabei kamen sie gegen den 1. FC Magdeburg nicht über ein Remis hinaus. Im Duell mit dem SC Freiburg, Eintracht Frankfurt und Rekordmeister RB Leipzig mussten sie sich geschlagen geben. Europa League - 11.12.2026 Werkself Nachdreher: Von Angriffslust und AbwehrrekordMit einer Machtdemonstration hat Bayer 04 die Tür zum direkten Achtelfinal-Einzug weit aufgestoßen: Am 6. Spieltag der Ligaphase der UEFA Europa League bezwang die Werkself das türkische Topteam Besiktas Istanbul mit 4:0 (1:0). Dabei stürmte die Mannschaft von Cheftrainer Carles Martínez nicht nur auf Rang zwei der Tabelle, sondern stellte zugleich einen Allzeit-Abwehrrekord im Wettbewerb auf. Der Werkself Nachdreher zum Heimsieg gegen die Schwarzen Adler."
  },
  "leer_versuch": {
   "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg": "2026-12-12T08:51",
   "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/virsinger-vor-tsghsv-hamburg-hat-offensivqualitaeten": "2026-12-11T18:51",
   "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026": "2026-12-12T08:51",
-  "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau": "2026-12-12T05:29"
+  "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau": "2026-12-12T05:29",
+  "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby": "2026-12-12T11:51"
  }
 }

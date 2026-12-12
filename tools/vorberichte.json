@@ -175,6 +175,11 @@
     "zeit": "2026-12-11T14:05",
     "titel": "Rb leipzig frauen vfb stuttgart auswaertsspiel vorschau",
     "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau"
+   },
+   "B04": {
+    "zeit": "2026-12-12T00:00",
+    "titel": "„Bedeutung ist allen bewusst“: Frauen empfangen Köln zum Flutlicht-Derby",
+    "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
    }
   }
  },
@@ -265,6 +270,11 @@
    },
    {
     "md": 10,
+    "tage_vorher": 2,
+    "uhr": null
+   },
+   {
+    "md": 12,
     "tage_vorher": 2,
     "uhr": null
    }
@@ -408,7 +418,7 @@
    }
   ]
  },
- "stand": "2026-12-12T11:45",
+ "stand": "2026-12-12T11:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45"
