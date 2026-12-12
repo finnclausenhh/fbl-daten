@@ -1,99 +1,99 @@
 {
  "modus": "live",
- "stand": "2026-12-11T23:43",
+ "stand": "2026-12-12T22:28",
  "hinweis": "Letzte veröffentlichte Prognose vor Anpfiff gegen offizielle Startelf. Quelle: Git-Historie von spielplan.json.",
  "gesamt": {
-  "teams": 46,
+  "teams": 50,
   "elf_treffer_schnitt": 9.04,
   "elf_quote": 0.822,
   "elf_verteilung": {
    "11": 6,
-   "10": 17,
-   "9": 6,
-   "8": 10,
+   "10": 18,
+   "9": 8,
+   "8": 11,
    "7": 4,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 233,
-    "begonnen": 222,
-    "quote": 0.953
+    "n": 258,
+    "begonnen": 245,
+    "quote": 0.95
    },
    "erwartet": {
-    "n": 251,
-    "begonnen": 182,
-    "quote": 0.725
+    "n": 267,
+    "begonnen": 194,
+    "quote": 0.727
    },
    "unsicher": {
-    "n": 277,
-    "begonnen": 89,
-    "quote": 0.321
+    "n": 300,
+    "begonnen": 96,
+    "quote": 0.32
    },
    "unwahrscheinlich": {
-    "n": 159,
-    "begonnen": 9,
+    "n": 175,
+    "begonnen": 10,
     "quote": 0.057
    },
    "ausgeschlossen": {
-    "n": 152,
+    "n": 166,
     "begonnen": 3,
-    "quote": 0.02
+    "quote": 0.018
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 217,
-    "begonnen": 206,
-    "quote": 0.949
+    "n": 243,
+    "begonnen": 230,
+    "quote": 0.947
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 242,
-    "begonnen": 229,
-    "quote": 0.946
+    "n": 268,
+    "begonnen": 253,
+    "quote": 0.944
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 292,
-    "begonnen": 268,
-    "quote": 0.918
+    "n": 321,
+    "begonnen": 295,
+    "quote": 0.919
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 339,
-    "begonnen": 307,
-    "quote": 0.906
+    "n": 373,
+    "begonnen": 337,
+    "quote": 0.903
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 373,
-    "begonnen": 327,
+    "n": 408,
+    "begonnen": 358,
     "quote": 0.877
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 450,
-    "begonnen": 378,
-    "quote": 0.84
+    "n": 487,
+    "begonnen": 410,
+    "quote": 0.842
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 549,
-    "begonnen": 429,
-    "quote": 0.781
+    "n": 598,
+    "begonnen": 468,
+    "quote": 0.783
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 708,
-    "begonnen": 486,
-    "quote": 0.686
+    "n": 768,
+    "begonnen": 528,
+    "quote": 0.688
    }
   ],
   "sicher_daneben_grund": {
    "bank": 7,
-   "nicht im Kader": 4
+   "nicht im Kader": 6
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -172,101 +172,115 @@
     "n": "Grimm",
     "stufe": "sicher",
     "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Hamburger SV",
+    "n": "Szemik",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Hamburger SV",
+    "n": "Linberg",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
    }
   ]
  },
  "gesamt_24h": {
-  "teams": 46,
+  "teams": 50,
   "elf_treffer_schnitt": 8.98,
   "elf_quote": 0.816,
   "elf_verteilung": {
    "11": 6,
-   "10": 17,
-   "9": 6,
-   "8": 9,
+   "10": 18,
+   "9": 8,
+   "8": 10,
    "7": 3,
    "6": 5
   },
   "je_stufe": {
    "sicher": {
-    "n": 233,
-    "begonnen": 222,
-    "quote": 0.953
+    "n": 258,
+    "begonnen": 245,
+    "quote": 0.95
    },
    "erwartet": {
-    "n": 255,
-    "begonnen": 182,
-    "quote": 0.714
+    "n": 271,
+    "begonnen": 194,
+    "quote": 0.716
    },
    "unsicher": {
-    "n": 275,
-    "begonnen": 89,
-    "quote": 0.324
+    "n": 298,
+    "begonnen": 96,
+    "quote": 0.322
    },
    "unwahrscheinlich": {
-    "n": 157,
-    "begonnen": 11,
-    "quote": 0.07
+    "n": 173,
+    "begonnen": 12,
+    "quote": 0.069
    },
    "ausgeschlossen": {
-    "n": 149,
+    "n": 163,
     "begonnen": 1,
-    "quote": 0.007
+    "quote": 0.006
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 218,
-    "begonnen": 206,
-    "quote": 0.945
+    "n": 244,
+    "begonnen": 230,
+    "quote": 0.943
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 243,
-    "begonnen": 229,
-    "quote": 0.942
+    "n": 269,
+    "begonnen": 253,
+    "quote": 0.941
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 293,
-    "begonnen": 268,
-    "quote": 0.915
+    "n": 322,
+    "begonnen": 295,
+    "quote": 0.916
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 340,
-    "begonnen": 307,
-    "quote": 0.903
+    "n": 374,
+    "begonnen": 337,
+    "quote": 0.901
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 374,
-    "begonnen": 327,
-    "quote": 0.874
+    "n": 409,
+    "begonnen": 358,
+    "quote": 0.875
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 451,
-    "begonnen": 378,
-    "quote": 0.838
+    "n": 488,
+    "begonnen": 410,
+    "quote": 0.84
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 551,
-    "begonnen": 430,
-    "quote": 0.78
+    "n": 600,
+    "begonnen": 469,
+    "quote": 0.782
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 710,
-    "begonnen": 487,
-    "quote": 0.686
+    "n": 770,
+    "begonnen": 529,
+    "quote": 0.687
    }
   ],
   "sicher_daneben_grund": {
    "bank": 7,
-   "nicht im Kader": 4
+   "nicht im Kader": 6
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -345,6 +359,20 @@
     "n": "Grimm",
     "stufe": "sicher",
     "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Hamburger SV",
+    "n": "Szemik",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Hamburger SV",
+    "n": "Linberg",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
    }
   ]
  },
@@ -439,97 +467,97 @@
   "sicher_aber_nicht_begonnen": []
  },
  "normale_woche": {
-  "teams": 45,
+  "teams": 49,
   "elf_treffer_schnitt": 9.02,
   "elf_quote": 0.82,
   "elf_verteilung": {
    "11": 6,
-   "10": 16,
-   "9": 6,
-   "8": 10,
+   "10": 17,
+   "9": 8,
+   "8": 11,
    "7": 4,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 233,
-    "begonnen": 222,
-    "quote": 0.953
+    "n": 258,
+    "begonnen": 245,
+    "quote": 0.95
    },
    "erwartet": {
-    "n": 240,
-    "begonnen": 172,
-    "quote": 0.717
+    "n": 256,
+    "begonnen": 184,
+    "quote": 0.719
    },
    "unsicher": {
-    "n": 272,
-    "begonnen": 88,
-    "quote": 0.324
+    "n": 295,
+    "begonnen": 95,
+    "quote": 0.322
    },
    "unwahrscheinlich": {
-    "n": 155,
-    "begonnen": 9,
+    "n": 171,
+    "begonnen": 10,
     "quote": 0.058
    },
    "ausgeschlossen": {
-    "n": 147,
+    "n": 161,
     "begonnen": 3,
-    "quote": 0.02
+    "quote": 0.019
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 212,
-    "begonnen": 201,
-    "quote": 0.948
-   },
-   {
-    "ab_einsatzwert": 0.95,
-    "n": 236,
-    "begonnen": 223,
+    "n": 238,
+    "begonnen": 225,
     "quote": 0.945
    },
    {
+    "ab_einsatzwert": 0.95,
+    "n": 262,
+    "begonnen": 247,
+    "quote": 0.943
+   },
+   {
     "ab_einsatzwert": 0.9,
-    "n": 286,
-    "begonnen": 262,
-    "quote": 0.916
+    "n": 315,
+    "begonnen": 289,
+    "quote": 0.917
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 333,
-    "begonnen": 301,
-    "quote": 0.904
+    "n": 367,
+    "begonnen": 331,
+    "quote": 0.902
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 367,
-    "begonnen": 321,
-    "quote": 0.875
+    "n": 402,
+    "begonnen": 352,
+    "quote": 0.876
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 441,
-    "begonnen": 371,
-    "quote": 0.841
+    "n": 478,
+    "begonnen": 403,
+    "quote": 0.843
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 535,
-    "begonnen": 418,
-    "quote": 0.781
+    "n": 584,
+    "begonnen": 457,
+    "quote": 0.783
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 692,
-    "begonnen": 475,
-    "quote": 0.686
+    "n": 752,
+    "begonnen": 517,
+    "quote": 0.688
    }
   ],
   "sicher_daneben_grund": {
    "bank": 7,
-   "nicht im Kader": 4
+   "nicht im Kader": 6
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -608,6 +636,20 @@
     "n": "Grimm",
     "stufe": "sicher",
     "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Hamburger SV",
+    "n": "Szemik",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Hamburger SV",
+    "n": "Linberg",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
    }
   ]
  },
@@ -1066,36 +1108,39 @@
    ]
   },
   "12": {
-   "teams": 2,
-   "elf_treffer_schnitt": 8.5,
-   "elf_quote": 0.773,
+   "teams": 6,
+   "elf_treffer_schnitt": 8.83,
+   "elf_quote": 0.803,
    "elf_verteilung": {
     "11": 1,
+    "10": 1,
+    "9": 2,
+    "8": 1,
     "6": 1
    },
    "je_stufe": {
     "sicher": {
-     "n": 9,
-     "begonnen": 9,
-     "quote": 1.0
+     "n": 34,
+     "begonnen": 32,
+     "quote": 0.941
     },
     "erwartet": {
-     "n": 12,
-     "begonnen": 7,
-     "quote": 0.583
+     "n": 28,
+     "begonnen": 19,
+     "quote": 0.679
     },
     "unsicher": {
-     "n": 11,
-     "begonnen": 6,
-     "quote": 0.545
+     "n": 34,
+     "begonnen": 13,
+     "quote": 0.382
     },
     "unwahrscheinlich": {
-     "n": 8,
-     "begonnen": 0,
-     "quote": 0.0
+     "n": 24,
+     "begonnen": 1,
+     "quote": 0.042
     },
     "ausgeschlossen": {
-     "n": 5,
+     "n": 19,
      "begonnen": 0,
      "quote": 0.0
     }
@@ -1103,58 +1148,73 @@
    "kalibrierung": [
     {
      "ab_einsatzwert": 1.0,
-     "n": 8,
-     "begonnen": 8,
-     "quote": 1.0
+     "n": 34,
+     "begonnen": 32,
+     "quote": 0.941
     },
     {
      "ab_einsatzwert": 0.95,
-     "n": 9,
-     "begonnen": 9,
-     "quote": 1.0
+     "n": 35,
+     "begonnen": 33,
+     "quote": 0.943
     },
     {
      "ab_einsatzwert": 0.9,
-     "n": 11,
-     "begonnen": 10,
-     "quote": 0.909
+     "n": 40,
+     "begonnen": 37,
+     "quote": 0.925
     },
     {
      "ab_einsatzwert": 0.85,
-     "n": 12,
-     "begonnen": 11,
-     "quote": 0.917
+     "n": 46,
+     "begonnen": 41,
+     "quote": 0.891
     },
     {
      "ab_einsatzwert": 0.8,
-     "n": 15,
-     "begonnen": 13,
-     "quote": 0.867
+     "n": 50,
+     "begonnen": 44,
+     "quote": 0.88
     },
     {
      "ab_einsatzwert": 0.7,
-     "n": 20,
-     "begonnen": 16,
-     "quote": 0.8
+     "n": 57,
+     "begonnen": 48,
+     "quote": 0.842
     },
     {
      "ab_einsatzwert": 0.55,
-     "n": 25,
-     "begonnen": 19,
-     "quote": 0.76
+     "n": 74,
+     "begonnen": 58,
+     "quote": 0.784
     },
     {
      "ab_einsatzwert": 0.3,
-     "n": 30,
-     "begonnen": 22,
-     "quote": 0.733
+     "n": 90,
+     "begonnen": 64,
+     "quote": 0.711
     }
    ],
    "sicher_daneben_grund": {
     "bank": 0,
-    "nicht im Kader": 0
+    "nicht im Kader": 2
    },
-   "sicher_aber_nicht_begonnen": []
+   "sicher_aber_nicht_begonnen": [
+    {
+     "md": 12,
+     "verein": "Hamburger SV",
+     "n": "Szemik",
+     "stufe": "sicher",
+     "kader": "nicht im Kader"
+    },
+    {
+     "md": 12,
+     "verein": "Hamburger SV",
+     "n": "Linberg",
+     "stufe": "sicher",
+     "kader": "nicht im Kader"
+    }
+   ]
   }
  },
  "ohne_prognose": []
