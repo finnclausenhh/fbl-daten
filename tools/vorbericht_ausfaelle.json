@@ -15,7 +15,7 @@
    "status_bisher": "fit",
    "grund_bisher": "",
    "status_stand": "",
-   "prognose": null,
+   "prognose": "unwahrscheinlich",
    "quelle": {
     "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
     "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
@@ -36,26 +36,6 @@
    "grund_bisher": "",
    "status_stand": "",
    "prognose": "unsicher",
-   "quelle": {
-    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
-    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
-   },
-   "vorbericht_zeit": "2026-12-12T00:00",
-   "vorbericht_verein": "M05"
-  },
-  {
-   "id": "M05-imai-md12",
-   "spielerin": "Yurina Imai",
-   "pid": "00282",
-   "verein": "Mainz 05",
-   "k": "M05",
-   "pos": "MF",
-   "art": "fraglich",
-   "satz": "Yurina Imai und Saskia Matheis stehen dem FSV in Berlin nicht zur Verfügung, hinter Einsätzen von Emma Junold, Mara Bukowski, Mattson Strickler und Paula Flach stehen aktuell noch Fragezeichen.",
-   "status_bisher": "fit",
-   "grund_bisher": "",
-   "status_stand": "",
-   "prognose": "sicher",
    "quelle": {
     "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
     "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
@@ -94,46 +74,6 @@
    "satz": "Yurina Imai und Saskia Matheis stehen dem FSV in Berlin nicht zur Verfügung, hinter Einsätzen von Emma Junold, Mara Bukowski, Mattson Strickler und Paula Flach stehen aktuell noch Fragezeichen.",
    "status_bisher": "raus",
    "grund_bisher": "nicht verfügbar, Grund vom Verein nicht genannt",
-   "status_stand": "2026-10-22",
-   "prognose": "ausgeschlossen",
-   "quelle": {
-    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
-    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
-   },
-   "vorbericht_zeit": "2026-12-12T00:00",
-   "vorbericht_verein": "M05"
-  },
-  {
-   "id": "M05-strickler-md12",
-   "spielerin": "Mattson Strickler",
-   "pid": "00295",
-   "verein": "Mainz 05",
-   "k": "M05",
-   "pos": "ST",
-   "art": "fraglich",
-   "satz": "Yurina Imai und Saskia Matheis stehen dem FSV in Berlin nicht zur Verfügung, hinter Einsätzen von Emma Junold, Mara Bukowski, Mattson Strickler und Paula Flach stehen aktuell noch Fragezeichen.",
-   "status_bisher": "fit",
-   "grund_bisher": "",
-   "status_stand": "",
-   "prognose": "erwartet",
-   "quelle": {
-    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
-    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
-   },
-   "vorbericht_zeit": "2026-12-12T00:00",
-   "vorbericht_verein": "M05"
-  },
-  {
-   "id": "M05-matsumoto-md12",
-   "spielerin": "Mamiko Matsumoto",
-   "pid": "00268",
-   "verein": "Mainz 05",
-   "k": "M05",
-   "pos": "TW",
-   "art": "zurueck",
-   "satz": "Zurück im Kader ist derweil Torhüterin Mamiko Matsumoto, die bereits im Rahmen des Testspiels beim SC Sand für 45 Minuten zwischen den Pfosten stand.",
-   "status_bisher": "raus",
-   "grund_bisher": "Innenbandverletzung linkes Knie",
    "status_stand": "2026-10-22",
    "prognose": "ausgeschlossen",
    "quelle": {
@@ -464,6 +404,26 @@
    },
    "vorbericht_zeit": "2026-12-10T16:29",
    "vorbericht_verein": "TSG"
+  },
+  {
+   "id": "M05-strickler-md12",
+   "spielerin": "Mattson Strickler",
+   "pid": "00295",
+   "verein": "Mainz 05",
+   "k": "M05",
+   "pos": "ST",
+   "art": "fraglich",
+   "satz": "Yurina Imai und Saskia Matheis stehen dem FSV in Berlin nicht zur Verfügung, hinter Einsätzen von Emma Junold, Mara Bukowski, Mattson Strickler und Paula Flach stehen aktuell noch Fragezeichen.",
+   "status_bisher": "fraglich",
+   "grund_bisher": "Einsatz gegen Union Berlin fraglich, Grund nicht genannt",
+   "status_stand": "2026-12-12",
+   "prognose": "unsicher",
+   "quelle": {
+    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
+    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "M05"
   }
  ],
  "erledigt": [
@@ -697,6 +657,48 @@
    "vorbericht_zeit": "2026-12-12T00:00",
    "vorbericht_verein": "B04",
    "ergebnis": "meldung kramer-1212"
+  },
+  {
+   "id": "M05-imai-md12",
+   "spielerin": "Yurina Imai",
+   "pid": "00282",
+   "verein": "Mainz 05",
+   "k": "M05",
+   "pos": "MF",
+   "art": "fraglich",
+   "satz": "Yurina Imai und Saskia Matheis stehen dem FSV in Berlin nicht zur Verfügung, hinter Einsätzen von Emma Junold, Mara Bukowski, Mattson Strickler und Paula Flach stehen aktuell noch Fragezeichen.",
+   "status_bisher": "raus",
+   "grund_bisher": "krankheits- oder verletzungsbedingt, Grund vom Verein nicht genannt",
+   "status_stand": "2026-12-12",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
+    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "M05",
+   "ergebnis": "meldung imai-1212"
+  },
+  {
+   "id": "M05-matsumoto-md12",
+   "spielerin": "Mamiko Matsumoto",
+   "pid": "00268",
+   "verein": "Mainz 05",
+   "k": "M05",
+   "pos": "TW",
+   "art": "zurueck",
+   "satz": "Zurück im Kader ist derweil Torhüterin Mamiko Matsumoto, die bereits im Rahmen des Testspiels beim SC Sand für 45 Minuten zwischen den Pfosten stand.",
+   "status_bisher": "zurueck",
+   "grund_bisher": "Wieder im Kader gegen Union Berlin, Torwartfrage offen",
+   "status_stand": "2026-12-12",
+   "prognose": null,
+   "quelle": {
+    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
+    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "M05",
+   "ergebnis": "meldung matsumoto-1212"
   }
  ],
  "ohne_text": [
