@@ -1,6 +1,32 @@
 {
- "stand": "2026-12-12T16:45",
+ "stand": "2026-12-12T16:46",
  "meldungen": [
+  {
+   "id": "fehlt-matysik-hsv-1212",
+   "pid": "00156",
+   "zeit": "2026-12-12T12:58",
+   "spielerin": "Sylwia Matysik",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Matysik nicht im Kader gegen TSG Hoffenheim",
+   "text": [
+    "Sylwia Matysik steht in der Liga gegen TSG Hoffenheim weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 1-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
   {
    "id": "moment-00167-20261126",
    "pid": "00167",
