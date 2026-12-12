@@ -267,5 +267,10 @@
   "noten_da": "2026-11-23T19:52",
   "minuten_nach_abpfiff": 1,
   "bau_gestartet": "2026-11-23T19:52"
+ },
+ "12306358": {
+  "spiel": "FCB-FCN",
+  "anstoss": "2026-12-11T18:30",
+  "hinweis": "Spiel bei API-Football nicht gefunden (Team-Zuordnung fehlt?)"
  }
 }
