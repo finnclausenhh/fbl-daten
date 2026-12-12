@@ -42,5 +42,21 @@
  "B04-wrigge-md12": {
   "ergebnis": "verworfen: bekannt, Langzeitverletzte, weiterhin-Satz in kramer-1212",
   "zeit": "2026-12-12T12:51"
+ },
+ "M05-bukowski-md12": {
+  "ergebnis": "verworfen: schon in Sammelmeldung imai-1212 (Mainz, Vorbericht Union) genannt, Matheis bekannt",
+  "zeit": "2026-12-12T14:45"
+ },
+ "M05-flach-md12": {
+  "ergebnis": "verworfen: schon in Sammelmeldung imai-1212 (Mainz, Vorbericht Union) genannt, Matheis bekannt",
+  "zeit": "2026-12-12T14:45"
+ },
+ "M05-junold-md12": {
+  "ergebnis": "verworfen: schon in Sammelmeldung imai-1212 (Mainz, Vorbericht Union) genannt, Matheis bekannt",
+  "zeit": "2026-12-12T14:45"
+ },
+ "M05-matheis-md12": {
+  "ergebnis": "verworfen: Ausfall seit Oktober bekannt, steht in imai-1212",
+  "zeit": "2026-12-12T14:45"
  }
 }
