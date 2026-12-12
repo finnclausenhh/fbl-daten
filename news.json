@@ -2,30 +2,30 @@
  "stand": "2026-12-12T11:07",
  "meldungen": [
   {
-   "id": "fehlt-freigang-sge-1212",
-   "pid": "00077",
-   "zeit": "2026-12-12T11:07",
-   "spielerin": "Laura Freigang",
-   "verein": "Eintracht Frankfurt",
+   "id": "endstand-fcb-1112",
+   "zeit": "2026-12-11T20:22",
+   "spielerin": "FC Bayern gegen 1. FC Nürnberg",
+   "verein": "FC Bayern",
    "nr": "",
-   "pos": "ST",
+   "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "SPIELBERICHT"
    ],
-   "status": "fraglich",
-   "headline": "Freigang nicht im Kader gegen Werder Bremen",
+   "headline": "FC Bayern schlägt Nürnberg 5:0",
    "text": [
-    "Laura Freigang steht in der Liga gegen Werder Bremen weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+    "FC Bayern gewinnt gegen den 1. FC Nürnberg mit 5:0.",
+    "Tore: 1:0 Zadrazil (5., Vorlage Gwinn), 2:0 Imade (31., Vorlage Dallmann), 3:0 Dallmann (50.), 4:0 Tanikawa (72., Vorlage Ballisager), 5:0 Proost (76., Vorlage Harder)."
    ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "kickbase": "",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/aufstellung"
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker"
     }
    ],
-   "quelle_live": true
+   "quelle_live": true,
+   "partie_id": "12306358",
+   "nachgeholt": true
   },
   {
    "id": "aufstellung-svw-1212",
