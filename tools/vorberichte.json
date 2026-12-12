@@ -170,6 +170,11 @@
     "zeit": "2026-12-11T17:02",
     "titel": "Der Vorbericht zum Heimspiel der WERDERFRAUEN gegen Eintracht Frankfurt",
     "url": "https://www.werder.de/news/frauen/2026-2027/vorbericht-frauen-frankfurt-11122026"
+   },
+   "RBL": {
+    "zeit": "2026-12-11T14:05",
+    "titel": "Rb leipzig frauen vfb stuttgart auswaertsspiel vorschau",
+    "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau"
    }
   }
  },
@@ -228,6 +233,11 @@
     "md": 11,
     "tage_vorher": 2,
     "uhr": "15:20"
+   },
+   {
+    "md": 12,
+    "tage_vorher": 2,
+    "uhr": "14:05"
    }
   ],
   "FCN": [
@@ -398,7 +408,7 @@
    }
   ]
  },
- "stand": "2026-12-11T23:51",
+ "stand": "2026-12-12T05:29",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45"

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T23:51",
+ "stand": "2026-12-12T05:30",
  "meldungen": [
   {
    "id": "erstmals-schuster-fcn-1112",
@@ -757,7 +757,7 @@
     "UPDATE"
    ],
    "headline": "Vor dem 12. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
-   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (8 von 14 Vorberichten da)",
+   "kurz": "12. Spieltag: wer wann spricht, wer wann berichtet (9 von 14 Vorberichten da)",
    "text": [
     "Vor dem 12. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
     "FC Bayern (gegen 1. FC Nürnberg, Fr 11.12., 18:30 Uhr): Die Pressekonferenz ist gelaufen (Do 10.12.). Was zum Personal gesagt wurde, steht in unseren News: „Oberdorf soll weiter nur kurz spielen“.",
@@ -768,7 +768,7 @@
     "TSG Hoffenheim gegen Hamburger SV (Sa 12.12., 14:00 Uhr): TSG Hoffenheim seit Do 10.12., 16:29 Uhr: Virsinger vor #TSGHSV: „Hamburg hat Offensivqualitäten“; Hamburger SV seit Fr 11.12., 12:18 Uhr: „Vor dem bayern kracher hsv frauen gastieren in hoffenheim“.",
     "Union Berlin gegen Mainz 05 (So 13.12., 14:00 Uhr): Union Berlin seit Do 10.12., 15:00 Uhr: „Unionerinnen wollen Heimspieljahr erfolgreich abschließen“; Mainz 05 noch nicht da, meist zwei Tage vorher.",
     "SC Freiburg gegen VfL Wolfsburg (So 13.12., 16:00 Uhr): SC Freiburg seit Fr 11.12.: „Weihnachtsmatch unter Flutlicht“; VfL Wolfsburg noch nicht da, meist am Vortag.",
-    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart seit Do 10.12., 19:57 Uhr: „Matchfacts: VfB-Frauen – RB Leipzig“; RB Leipzig noch nicht da, meist zwei Tage vorher, gegen 16 Uhr.",
+    "VfB Stuttgart gegen RB Leipzig (So 13.12., 18:30 Uhr): VfB Stuttgart seit Do 10.12., 19:57 Uhr: „Matchfacts: VfB-Frauen – RB Leipzig“; RB Leipzig seit Fr 11.12., 14:05 Uhr: „Rb leipzig frauen vfb stuttgart auswaertsspiel vorschau“.",
     "Bayer Leverkusen gegen 1. FC Köln (Mo 14.12., 18:00 Uhr): Bayer Leverkusen noch nicht da, meist am Vortag; 1. FC Köln noch nicht da, meist zwei Tage vorher, gegen 12 Uhr.",
     "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
    ],
@@ -805,6 +805,10 @@
     {
      "name": "Vorbericht VfB Stuttgart",
      "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--vfb-frauen-----rb-leipzig/"
+    },
+    {
+     "name": "Vorbericht RB Leipzig",
+     "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau"
     },
     {
      "name": "SPORT1",
@@ -968,11 +972,12 @@
       "k": "RBL",
       "name": "RB Leipzig",
       "anstoss": "2026-12-13T18:30",
-      "vb": null,
-      "erwartet": {
-       "bis": "2026-12-11T16:30",
-       "uhr": true
+      "vb": {
+       "zeit": "2026-12-11T14:05",
+       "titel": "Rb leipzig frauen vfb stuttgart auswaertsspiel vorschau",
+       "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-vfb-stuttgart-auswaertsspiel-vorschau"
       },
+      "erwartet": null,
       "seite": "https://rbleipzig.com/",
       "pk": null
      },
@@ -1001,7 +1006,7 @@
       "pk": null
      }
     ],
-    "stand": "2026-12-11T23:51"
+    "stand": "2026-12-12T05:30"
    }
   },
   {
