@@ -1,6 +1,33 @@
 {
  "meldungen": [
   {
+   "id": "aufstellung-folgt-ma12306349",
+   "zeit": "2026-12-12T12:40",
+   "spielerin": "Spielansetzung",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "headline": "Aufstellung TSG Hoffenheim gegen Hamburger SV folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 14:00",
+   "text": [
+    "Anpfiff in der Liga ist um 14:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
+    }
+   ],
+   "platzhalter": true,
+   "anstoss": "2026-12-12T14:00",
+   "partie_id": "12306349"
+  },
+  {
    "id": "endstand-fcb-1112",
    "zeit": "2026-12-11T20:22",
    "spielerin": "FC Bayern gegen 1. FC Nürnberg",
