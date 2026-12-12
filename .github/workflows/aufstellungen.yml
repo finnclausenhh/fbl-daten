@@ -32,6 +32,8 @@ jobs:
           python-version: "3.12"
       - name: Aufstellungen holen
         id: auf
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 tools/aufstellungen_live.py --repo . --push --laufzeit 28
       - name: Kette fortsetzen
         if: always() && steps.auf.outputs.weiter == '1'

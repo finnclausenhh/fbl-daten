@@ -582,8 +582,36 @@ def ohne_alte(news, live):
     return weg if (weg or n_ab != len(live["ableitungen"])) else []
 
 
+def bekannte_ausfaelle(repo):
+    """Finn 12.12.2026, Anlass Freigang: "nicht im Kader" ohne Grund kam für eine Spielerin, die seit dem 26.11. für ein Jahr
+    gesperrt ist. Wer in spielerinnen.json schon mit Status raus oder gesperrt und Grund geführt wird (gemeldet vor dem Spiel,
+    Rückkehr noch nicht erreicht), bekommt keine fehlt-Meldung; sie steht nur im "Wie angekündigt"-Satz.
+    (Name, Verein) -> (grund, stand, rueckkehr)."""
+    try:
+        sp = json.load(open(os.path.join(repo, "spielerinnen.json"), encoding="utf-8")).get("spielerinnen", [])
+    except Exception as e:
+        print(f"WARN spielerinnen.json: {e}", file=sys.stderr)
+        return {}
+    out = {}
+    for x in sp:
+        st = x.get("status") or {}
+        if st.get("s") in ("raus", "gesperrt") and st.get("grund"):
+            out[(x.get("n"), x.get("verein"))] = (st["grund"], st.get("stand", ""), st.get("rueckkehr", ""))
+    return out
+
+
+def ist_bekannt(x, bek):
+    b = bek.get((x.get("spielerin"), x.get("verein")))
+    if not b:
+        return False
+    tag = (x.get("zeit") or "")[:10]
+    grund, stand, rueck = b
+    return bool(stand) and stand <= tag and (not rueck or not re.match(r"\d{4}-\d{2}-\d{2}", rueck) or rueck > tag)
+
+
 def fehlt_meldungen(a, pn, pl, news, live, spielplan):
     """Eine Meldung je Verein und Spiel, Aufmacher nur mit Stammspielerin; Ergänzungsspielerinnen stehen im Text."""
+    bek = bekannte_ausfaelle(a.repo)
     weg = ohne_alte(news, live)
     if weg:
         print(f"älter als {ALTER_TAGE} Tage entfernt: {weg}")
@@ -595,6 +623,8 @@ def fehlt_meldungen(a, pn, pl, news, live, spielplan):
         if (x.get("zeit") or "")[:10] < grenze_alt:
             continue
         if x.get("spielerin") and x["verein"] in AB.KURZ:
+            if ist_bekannt(x, bek):
+                continue  # bekannter Ausfall (Sperre, Verletzung mit Grund): keine "nicht im Kader"-Meldung
             gruppen.setdefault((x["verein"], x["zeit"][:10], x["gegner"]), []).append(x)
     neu, ersetzt = [], []
     for gr in gruppen.values():
@@ -768,6 +798,55 @@ def bank_nachtragen(a, pn, pl, news, live, spielplan, kader, grenze):
         speichern(a, pn, pl, news, live, "Aufstellungen live: Bank nachgetragen " + m["id"])
 
 
+def endstand_nachholen(a, pn, pl, news, live, kader):
+    """Spielbericht ohne Live-Lauf (Finn 12.12.2026): spielplan.json frisch lesen (der Claude-Lauf oder Live-Ergebnis
+    setzen "beendet"), fehlende Endstand-Meldungen der letzten 2 Tage schreiben."""
+    try:
+        sp = None
+        if a.push:  # frischester Stand von main, die Kette läuft bis zu 28 Minuten ohne Pull
+            r = subprocess.run(["git", "-C", a.repo, "fetch", "-q", "origin", "main"], capture_output=True)
+            r = subprocess.run(["git", "-C", a.repo, "show", "origin/main:spielplan.json"], capture_output=True, text=True)
+            if r.returncode == 0:
+                sp = json.loads(r.stdout)
+        sp = sp or json.load(open(os.path.join(a.repo, "spielplan.json"), encoding="utf-8"))
+        ids = ES.anwenden(news, live, sp, kader=kader)
+    except Exception as e:
+        print(f"WARN endstand: {e}", file=sys.stderr)
+        return
+    if ids:
+        speichern(a, pn, pl, news, live, "Spielbericht: " + ", ".join(ids))
+
+
+def live_absichern(jetzt, spielplan, news):
+    """Finn 12.12.2026: Am 11.12. startete GitHub keinen der geplanten Läufe von Live-Ergebnis und Live-Wächter. Diese Kette
+    läuft verlässlich (workflow_dispatch). Ist ein Ligaspiel im Fenster 10 Min. vor bis 150 Min. nach Anpfiff, stößt sie
+    beide an, wenn sie gerade nicht laufen, und hält sich selbst am Leben, bis die Endstand-Meldung steht."""
+    offen = []
+    ids = {m["id"] for m in news["meldungen"]}
+    for t in spielplan.get("spieltage", []):
+        for p in t.get("partien", []) + t.get("nachholspiele", []):
+            try:
+                an = datetime.fromisoformat(p["anstoss"]).replace(tzinfo=TZ)
+            except (KeyError, ValueError):
+                continue
+            tt = p["anstoss"][8:10] + p["anstoss"][5:7]
+            if an - timedelta(minutes=10) <= jetzt <= an + timedelta(minutes=180) and f"endstand-{(p.get('heim_k') or '').lower()}-{tt}" not in ids:
+                offen.append(p["id"])
+    if offen and os.environ.get("GH_TOKEN") and os.environ.get("GITHUB_REPOSITORY"):
+        repo = os.environ["GITHUB_REPOSITORY"]
+        for wf in ("live-ergebnis.yml", "live-waechter.yml"):
+            try:
+                r = subprocess.run(["gh", "run", "list", "-R", repo, "-w", wf, "-L", "5", "--json", "status"],
+                                   capture_output=True, text=True, timeout=30)
+                laeuft = any(x["status"] in ("in_progress", "queued", "waiting", "pending") for x in json.loads(r.stdout or "[]"))
+                if not laeuft:
+                    subprocess.run(["gh", "workflow", "run", wf, "--ref", "main", "-R", repo], timeout=30)
+                    print(f"{wf} angestoßen (Spiel im Fenster: {offen})")
+            except Exception as e:
+                print(f"WARN {wf}: {e}", file=sys.stderr)
+    return offen
+
+
 def weiter_main(a, pn, pl, news, live, spielplan, kader, geaendert):
 
     # Comeback- und Erstmals-Meldungen (Finn 06.11.2026), auch für die Note von API-Football am Folgetag
@@ -851,6 +930,8 @@ def weiter_main(a, pn, pl, news, live, spielplan, kader, geaendert):
                 punkt(a, pn, pl, news, live, spielplan)
         bank_nachtragen(a, pn, pl, news, live, spielplan, kader, (jetzt - timedelta(days=1)).strftime("%Y-%m-%d"))
         fehlt_meldungen(a, pn, pl, news, live, spielplan)
+        endstand_nachholen(a, pn, pl, news, live, kader)
+        SPAETER.extend(live_absichern(jetzt, spielplan, news))
         try:
             SPAETER.extend(europa_berichte(a, pn, pl, news, live, spielplan, kader))
         except Exception as e:

@@ -88,17 +88,32 @@ def anwenden(news, live, sp, jetzt=None, kader=None):
     if kader:
         SPIELERINNEN.update(nk(r["name"]) for r in kader if r.get("name"))
     weg = set(live.get("entfernt", []))
-    grenze = (jetzt - timedelta(minutes=150)).strftime("%Y-%m-%dT%H:%M")  # nur direkt nach dem Spiel (Live-Fenster)
+    live_fenster = (jetzt - timedelta(minutes=150)).strftime("%Y-%m-%dT%H:%M")
+    # Nachholen (Finn 12.12.2026, FC Bayern 5:0 Nürnberg am 11.12. ohne Spielbericht): GitHub ließ die geplanten Live-Läufe
+    # ausfallen, dann gab es gar keine Endstand-Meldung und damit auch keinen Bericht. Jetzt werden beendete Ligaspiele der
+    # letzten 2 Tage ohne Meldung nachgetragen, mit der Zeit kurz nach Abpfiff (nicht der Laufzeit), ohne "Noten folgen".
+    grenze = (jetzt - timedelta(days=2)).strftime("%Y-%m-%dT%H:%M")
     out = []
     for p in partien(sp):
         if p.get("status") != "beendet" or len(p.get("ergebnis") or []) != 2 or p.get("anstoss", "") < grenze:
             continue
+        nach = p["anstoss"] < live_fenster
         m = meldung(p, jetzt)
         if m["id"] in weg:
             continue
         alt = next((x for x in news["meldungen"] if x["id"] == m["id"]), None)
         if alt is not None:
-            continue  # einmal mit den Live-Daten geschrieben, danach nicht mehr anfassen (der Spieltage-Lauf ersetzt Tore ohne Karten)
+            continue
+        if nach:
+            ende = datetime.fromisoformat(p["anstoss"]) + timedelta(minutes=112)
+            m["zeit"] = min(ende, jetzt.replace(tzinfo=None)).strftime("%Y-%m-%dT%H:%M")
+            m["headline"], m["kurz"] = titel(p)
+            if len(m["headline"]) > 60:
+                m["headline"] = m["kurz"]
+            if len(m["headline"]) <= 46:
+                m.pop("kurz", None)
+            m["text"] = [t for t in m["text"] if not t.startswith("Noten und")]
+            m["nachgeholt"] = True  # einmal mit den Live-Daten geschrieben, danach nicht mehr anfassen (der Spieltage-Lauf ersetzt Tore ohne Karten)
         news["meldungen"] = [m] + news["meldungen"]
         live["meldungen"] = [m] + [x for x in live.get("meldungen", []) if x["id"] != m["id"]]
         out.append(m["id"])
