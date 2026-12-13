@@ -522,33 +522,6 @@
    }
   },
   {
-   "id": "aufstellung-folgt-ma12306346",
-   "zeit": "2026-12-13T14:45",
-   "spielerin": "Spielansetzung",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "headline": "Aufstellung SC Freiburg gegen VfL Wolfsburg folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 16:00",
-   "text": [
-    "Anpfiff in der Liga ist um 16:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/aufstellung"
-    }
-   ],
-   "platzhalter": true,
-   "anstoss": "2026-12-13T16:00",
-   "partie_id": "12306346"
-  },
-  {
    "id": "aufstellung-scf-1312",
    "zeit": "2026-12-13T15:42",
    "spielerin": "Spielansetzung",
