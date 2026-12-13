@@ -1,8 +1,29 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-13T17:48",
+ "stand": "2026-12-13T17:51",
  "md": "12",
- "offen": [],
+ "offen": [
+  {
+   "id": "M05-strickler-md12",
+   "spielerin": "Mattson Strickler",
+   "pid": "00295",
+   "verein": "Mainz 05",
+   "k": "M05",
+   "pos": "ST",
+   "art": "fraglich",
+   "satz": "Yurina Imai und Saskia Matheis stehen dem FSV in Berlin nicht zur Verfügung, hinter Einsätzen von Emma Junold, Mara Bukowski, Mattson Strickler und Paula Flach stehen aktuell noch Fragezeichen.",
+   "status_bisher": "zurueck",
+   "grund_bisher": "Wieder im Einsatz: Liga, 12. Spieltag gegen Union Berlin (13.12.), Startelf",
+   "status_stand": "2026-12-13",
+   "prognose": "erwartet",
+   "quelle": {
+    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
+    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+   },
+   "vorbericht_zeit": "2026-12-12T00:00",
+   "vorbericht_verein": "M05"
+  }
+ ],
  "bekannt": [
   {
    "id": "SCF-benkarth-md12",
@@ -323,26 +344,6 @@
    },
    "vorbericht_zeit": "2026-12-10T16:29",
    "vorbericht_verein": "TSG"
-  },
-  {
-   "id": "M05-strickler-md12",
-   "spielerin": "Mattson Strickler",
-   "pid": "00295",
-   "verein": "Mainz 05",
-   "k": "M05",
-   "pos": "ST",
-   "art": "fraglich",
-   "satz": "Yurina Imai und Saskia Matheis stehen dem FSV in Berlin nicht zur Verfügung, hinter Einsätzen von Emma Junold, Mara Bukowski, Mattson Strickler und Paula Flach stehen aktuell noch Fragezeichen.",
-   "status_bisher": "fraglich",
-   "grund_bisher": "Einsatz gegen Union Berlin fraglich, Grund nicht genannt",
-   "status_stand": "2026-12-12",
-   "prognose": "erwartet",
-   "quelle": {
-    "name": "Vorbericht 05-Frauen vor Union Berlin: \"Dürfen sie nicht in einen Flow kommen lassen\"",
-    "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
-   },
-   "vorbericht_zeit": "2026-12-12T00:00",
-   "vorbericht_verein": "M05"
   },
   {
    "id": "M05-matsumoto-md12",
