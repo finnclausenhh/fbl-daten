@@ -12,667 +12,35 @@
    {
     "art": "chance",
     "label": "Chance",
-    "text": "Cecilie Fløe kam an den letzten 4 Spieltagen auf 17, 30, 33 und 90 Minuten und traf zweimal. Wolfsburg spielt am 13.12. in Freiburg, das 1,7 Tore pro Spiel kassiert."
+    "text": "Cecilie Fløe traf am 13.12. beim 2:0 in Freiburg nach 10 Minuten und spielte bis zur 72. Minute. Wolfsburg empfängt am 21.12. Union, das 1,8 Tore pro Spiel kassiert."
    },
    {
     "art": "watch",
     "label": "Beobachten",
-    "text": "Der FC Bayern spielt am 11.12. gegen Nürnberg, am 16.12. gegen Barcelona und am 20.12. beim HSV. Zuletzt änderte er im Schnitt 6,7 Positionen der Startelf pro Spieltag."
+    "text": "Der FC Bayern gewann am 11.12. 5:0 gegen Nürnberg, spielt am 16.12. gegen Barcelona und am 20.12. beim HSV."
    }
   ]
  },
  "ga": {
-  "FCU": 2.0,
-  "FCB": 0.82,
+  "FCU": 1.83,
+  "FCB": 0.75,
   "SGE": 1.0,
   "KOE": 1.36,
-  "FCN": 2.27,
-  "WOB": 1.27,
-  "TSG": 1.55,
-  "VFB": 2.36,
-  "RBL": 2.18,
+  "FCN": 2.5,
+  "WOB": 1.17,
+  "TSG": 1.42,
+  "VFB": 2.25,
+  "RBL": 2.08,
   "B04": 1.27,
-  "HSV": 1.82,
-  "SCF": 1.73,
-  "M05": 3.27,
-  "SVW": 1.45
+  "HSV": 2.08,
+  "SCF": 1.75,
+  "M05": 3.0,
+  "SVW": 1.5
  },
  "form": {
-  "up": [
-   {
-    "n": "Stine Ballisager",
-    "k": "FCB",
-    "big": "270",
-    "big_txt": "Minuten in den letzten 3 Spielen",
-    "s": [
-     [
-      62,
-      1,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      69,
-      1,
-      0
-     ],
-     [
-      63,
-      1,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ]
-    ],
-    "text": "Vor Spieltag 9 begann sie dreimal in acht Spielen und spielte nie durch. Seitdem dreimal in Folge in der Startelf, jedes Mal 90 Minuten.",
-    "kb": "Nächster Gegner ist Nürnberg, zu Hause am 11.12. (Nürnberg kassiert 2,3 Tore pro Spiel). Unsere Einschätzung: Bei der Rotation des FC Bayern ist sie zurzeit eine der wenigen festen Größen.",
-    "next": {
-     "k": "FCN",
-     "ort": "H",
-     "datum": "Fr 11.12."
-    }
-   },
-   {
-    "n": "Marleen Schimmer",
-    "k": "RBL",
-    "big": "270",
-    "big_txt": "Minuten in den letzten 3 Spielen",
-    "s": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      17,
-      0,
-      0
-     ],
-     [
-      46,
-      1,
-      0
-     ],
-     [
-      45,
-      0,
-      1
-     ],
-     [
-      76,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ]
-    ],
-    "text": "Bis Spieltag 8 meist Teilzeit (zuletzt 46 und 45 Minuten). An den Spieltagen 9 bis 11 spielte sie 76, 90 und 90 Minuten.",
-    "kb": "Nächster Gegner ist Stuttgart, auswärts am 13.12. (Stuttgart kassiert 2,4 Tore pro Spiel). Unsere Einschätzung: Ihre Rolle ist seit drei Spielen größer geworden.",
-    "next": {
-     "k": "VFB",
-     "ort": "A",
-     "datum": "So 13.12."
-    }
-   },
-   {
-    "n": "Katana Norman",
-    "k": "VFB",
-    "big": "235",
-    "big_txt": "Minuten in den letzten 3 Spielen",
-    "s": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      21,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      55,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ]
-    ],
-    "text": "Vor Spieltag 9 kam sie auf 3 Prozent der möglichen Minuten. Seitdem 55, 90 und 90 Minuten.",
-    "kb": "Nächster Gegner ist Leipzig, zu Hause am 13.12. (Leipzig kassiert 2,2 Tore pro Spiel). Unsere Einschätzung: Zwei volle Spiele in Folge, aber erst seit Spieltag 10.",
-    "next": {
-     "k": "RBL",
-     "ort": "H",
-     "datum": "So 13.12."
-    }
-   },
-   {
-    "n": "Tuana Mahmoud",
-    "k": "SVW",
-    "big": "227",
-    "big_txt": "Minuten in den letzten 3 Spielen",
-    "s": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      1,
-      0,
-      0
-     ],
-     [
-      16,
-      0,
-      0
-     ],
-     [
-      7,
-      0,
-      0
-     ],
-     [
-      19,
-      0,
-      0
-     ],
-     [
-      24,
-      0,
-      0
-     ],
-     [
-      60,
-      1,
-      0
-     ],
-     [
-      80,
-      1,
-      0
-     ],
-     [
-      87,
-      1,
-      0
-     ]
-    ],
-    "text": "Die Minuten steigen von Spiel zu Spiel: 19, 24, 60, 80 und 87 an den Spieltagen 7 bis 11. Sie ist laut Standardliste zweite Eckenschützin bei Werder.",
-    "kb": "Nächster Gegner ist Frankfurt, zu Hause am 12.12. (Frankfurt kassiert 1,0 Tore pro Spiel). Unsere Einschätzung: Die Minutenkurve zeigt klar nach oben.",
-    "next": {
-     "k": "SGE",
-     "ort": "H",
-     "datum": "Sa 12.12."
-    }
-   }
-  ],
-  "down": [
-   {
-    "n": "Laia Martret",
-    "k": "TSG",
-    "big": "0",
-    "big_txt": "Minuten in den letzten 3 Spielen",
-    "s": [
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      79,
-      1,
-      0
-     ],
-     [
-      79,
-      1,
-      0
-     ],
-     [
-      89,
-      1,
-      0
-     ],
-     [
-      74,
-      1,
-      0
-     ],
-     [
-      82,
-      1,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    "text": "Bis Spieltag 8 fast immer in der Startelf (93 Prozent der Minuten), seit Spieltag 9 ohne Einsatz. Hoffenheim meldete sie am 12.11. als fraglich, einen Grund nennt der Verein nicht.",
-    "kb": "Nächster Gegner ist HSV, zu Hause am 12.12. (HSV kassiert 1,8 Tore pro Spiel). Unsere Einschätzung: Ohne Rückmeldung zum Kader bleibt ihre Rolle offen, auch die Ecken trat zuletzt Steiner.",
-    "next": {
-     "k": "HSV",
-     "ort": "H",
-     "datum": "Sa 12.12."
-    }
-   },
-   {
-    "n": "Chantal Hagel",
-    "k": "VFB",
-    "big": "22",
-    "big_txt": "Minuten in den letzten 3 Spielen",
-    "s": [
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      87,
-      1,
-      0
-     ],
-     [
-      76,
-      1,
-      0
-     ],
-     [
-      57,
-      1,
-      0
-     ],
-     [
-      83,
-      1,
-      0
-     ],
-     [
-      61,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      73,
-      1,
-      0
-     ],
-     [
-      22,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    "text": "Bis Spieltag 8 Stammspielerin (86 Prozent der Minuten), dann 22 Minuten an Spieltag 9 und seitdem kein Einsatz. Einen Grund nennt keine Quelle.",
-    "kb": "Nächster Gegner ist Leipzig, zu Hause am 13.12. (Leipzig kassiert 2,2 Tore pro Spiel). Unsere Einschätzung: Solange Stuttgart nichts meldet, ist sie kein fester Startelfkandidat.",
-    "next": {
-     "k": "RBL",
-     "ort": "H",
-     "datum": "So 13.12."
-    }
-   },
-   {
-    "n": "Annabel Schasching",
-    "k": "RBL",
-    "big": "0",
-    "big_txt": "Minuten seit Spieltag 7",
-    "s": [
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      2
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ]
-    ],
-    "text": "Leipzigs erste Ecken- und Elfmeterschützin spielte die ersten sechs Spiele durch und traf an Spieltag 6 zweimal. Seit Spieltag 7 ohne Einsatz, laut Sportschau-Aufstellung fehlte sie am 16.10. ohne bekannten Grund im Kader.",
-    "kb": "Nächster Gegner ist Stuttgart, auswärts am 13.12. (Stuttgart kassiert 2,4 Tore pro Spiel). Unsere Einschätzung: Die Ecken trat zuletzt Tuin, ein Grund für Schaschings Fehlen ist weiter nicht bekannt.",
-    "next": {
-     "k": "VFB",
-     "ort": "A",
-     "datum": "So 13.12."
-    }
-   }
-  ],
+  "up": [],
+  "down": [],
   "hold": [
-   {
-    "n": "Ella Peddemors",
-    "k": "WOB",
-    "big": "11",
-    "big_txt": "Ligatore in 11 Spielen",
-    "s": [
-     [
-      90,
-      1,
-      2
-     ],
-     [
-      90,
-      1,
-      1
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      1
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      1
-     ],
-     [
-      90,
-      1,
-      2
-     ],
-     [
-      90,
-      1,
-      2
-     ],
-     [
-      90,
-      1,
-      2
-     ],
-     [
-      90,
-      1,
-      0
-     ],
-     [
-      90,
-      1,
-      0
-     ]
-    ],
-    "text": "Alle elf Ligaspiele über 90 Minuten. Mit 11 Toren führt sie die Torliste der Liga an, vier mehr als Imade. In den letzten zwei Spielen blieb sie ohne Tor, in Leipzig bei 4 Torschüssen.",
-    "kb": "Nächster Gegner ist Freiburg, auswärts am 13.12. (Freiburg kassiert 1,7 Tore pro Spiel). Unsere Einschätzung: Ohne Huth ist sie bei Ecken und Freistößen die nächste Schützin laut Standardliste.",
-    "next": {
-     "k": "SCF",
-     "ort": "A",
-     "datum": "So 13.12."
-    }
-   },
-   {
-    "n": "Cecilie Fløe",
-    "k": "WOB",
-    "big": "2",
-    "big_txt": "Tore in den letzten 3 Spielen",
-    "s": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      17,
-      0,
-      0
-     ],
-     [
-      30,
-      0,
-      0
-     ],
-     [
-      33,
-      0,
-      1
-     ],
-     [
-      90,
-      1,
-      1
-     ]
-    ],
-    "text": "An den Spieltagen 9 bis 11 kam sie auf 153 Minuten, 13 Torschüsse und 2 Tore, eins davon in Leipzig. Nur Fölmli (Hoffenheim) schoss in diesem Zeitraum öfter, in 264 Minuten.",
-    "kb": "Nächster Gegner ist Freiburg, auswärts am 13.12. (Freiburg kassiert 1,7 Tore pro Spiel). Unsere Einschätzung: Viele Abschlüsse in wenig Zeit, ein Startelfplatz ist damit aber noch nicht sicher.",
-    "next": {
-     "k": "SCF",
-     "ort": "A",
-     "datum": "So 13.12."
-    }
-   },
    {
     "n": "Cornelia Kramer",
     "k": "B04",
@@ -933,7 +301,7 @@
      3
     ]
    ],
-   "hinweis": "Schasching fehlte zuletzt viermal, Tuin trat die Ecken"
+   "hinweis": "Schasching stand auch am 13.12. nicht im Kader, Tuin trat zuletzt die Ecken"
   },
   {
    "k": "FCU",
@@ -958,7 +326,7 @@
     ]
    ],
    "elfer": [],
-   "hinweis": "Weidauer saß zuletzt zweimal auf der Bank, gegen Leverkusen trat Janssens eine Ecke"
+   "hinweis": "Weidauer wurde am 13.12. gegen Mainz in der 69. Minute eingewechselt, gegen Leverkusen trat Janssens eine Ecke"
   },
   {
    "k": "SCF",
@@ -1021,7 +389,7 @@
      3
     ]
    ],
-   "hinweis": "Redzepi spielte im Test am 5.12. wieder von Beginn an, Hagel ohne Ligaeinsatz seit Spieltag 9, gegen Leverkusen trat Achcińska eine Ecke"
+   "hinweis": "Gegen Leipzig begannen Redzepi (bis zur 85. Minute) und Hagel, die seit Spieltag 9 ohne Ligaeinsatz war, gegen Leverkusen trat Achcińska eine Ecke"
   },
   {
    "k": "HSV",
@@ -1115,78 +483,6 @@
     "md": 12,
     "partien": [
      {
-      "heim": "FCB",
-      "gast": "FCN",
-      "datum": "Fr 11.12.",
-      "zeit": "18:30",
-      "fakten": [
-       "FC Bayern holte zu Hause <b>18 Punkte</b> aus 6 Spielen (20:4 Tore).",
-       "Nürnberg holte auswärts <b>4 Punkte</b> aus 6 Spielen (8:11 Tore).",
-       "Meiste Ligatore beider Teams: Edna Imade (FC Bayern) mit <b>7</b>."
-      ],
-      "kb": "FC Bayern kassiert 0,8 Tore pro Spiel, Nürnberg 2,3. Das spricht eher für die Offensive von FC Bayern."
-     },
-     {
-      "heim": "SVW",
-      "gast": "SGE",
-      "datum": "Sa 12.12.",
-      "zeit": "12:00",
-      "fakten": [
-       "Werder holte zu Hause <b>16 Punkte</b> aus 6 Spielen (13:4 Tore).",
-       "Frankfurt holte auswärts <b>13 Punkte</b> aus 5 Spielen (13:4 Tore).",
-       "Frankfurt ohne Laura Freigang (gesperrt), die an <b>8</b> der 23 Frankfurter Ligatore direkt beteiligt war."
-      ],
-      "kb": "Werder kassiert 1,4 Tore pro Spiel, Frankfurt 1,0. Die Abwehrwerte liegen nah beieinander."
-     },
-     {
-      "heim": "TSG",
-      "gast": "HSV",
-      "datum": "Sa 12.12.",
-      "zeit": "14:00",
-      "fakten": [
-       "Hoffenheim holte zu Hause <b>9 Punkte</b> aus 5 Spielen (8:6 Tore).",
-       "HSV holte auswärts <b>0 Punkte</b> aus 6 Spielen (3:12 Tore).",
-       "Meiste Ligatore beider Teams: Svea Stoldt (HSV) mit <b>5</b>."
-      ],
-      "kb": "Hoffenheim kassiert 1,6 Tore pro Spiel, HSV 1,8. Die Abwehrwerte liegen nah beieinander."
-     },
-     {
-      "heim": "FCU",
-      "gast": "M05",
-      "datum": "So 13.12.",
-      "zeit": "14:00",
-      "fakten": [
-       "Union holte zu Hause <b>7 Punkte</b> aus 6 Spielen (7:12 Tore).",
-       "Mainz holte auswärts <b>0 Punkte</b> aus 5 Spielen (2:19 Tore).",
-       "Meiste Ligatore beider Teams: Nele Bauereisen (Union) mit <b>3</b>."
-      ],
-      "kb": "Union kassiert 2,0 Tore pro Spiel, Mainz 3,3. Das spricht eher für die Offensive von Union."
-     },
-     {
-      "heim": "SCF",
-      "gast": "WOB",
-      "datum": "So 13.12.",
-      "zeit": "16:00",
-      "fakten": [
-       "Freiburg holte zu Hause <b>9 Punkte</b> aus 6 Spielen (7:9 Tore).",
-       "Wolfsburg holte auswärts <b>18 Punkte</b> aus 7 Spielen (23:7 Tore).",
-       "Meiste Ligatore beider Teams: Ella Peddemors (Wolfsburg) mit <b>11</b>."
-      ],
-      "kb": "Freiburg kassiert 1,7 Tore pro Spiel, Wolfsburg 1,3. Die Abwehrwerte liegen nah beieinander."
-     },
-     {
-      "heim": "VFB",
-      "gast": "RBL",
-      "datum": "So 13.12.",
-      "zeit": "18:30",
-      "fakten": [
-       "Stuttgart holte zu Hause <b>3 Punkte</b> aus 5 Spielen (4:13 Tore).",
-       "Leipzig holte auswärts <b>4 Punkte</b> aus 5 Spielen (7:9 Tore).",
-       "Meiste Ligatore beider Teams: Alieke Tuin (Leipzig) mit <b>4</b>."
-      ],
-      "kb": "Stuttgart kassiert 2,4 Tore pro Spiel, Leipzig 2,2. Die Abwehrwerte liegen nah beieinander."
-     },
-     {
       "heim": "B04",
       "gast": "KOE",
       "datum": "Mo 14.12.",
@@ -1210,10 +506,9 @@
       "zeit": "18:30",
       "fakten": [
        "Frankfurt holte zu Hause <b>10 Punkte</b> aus 6 Spielen (10:7 Tore).",
-       "Freiburg holte auswärts <b>4 Punkte</b> aus 5 Spielen (6:10 Tore).",
-       "Frankfurt ohne Laura Freigang (gesperrt), die an <b>8</b> der 23 Frankfurter Ligatore direkt beteiligt war."
+       "Freiburg holte auswärts <b>4 Punkte</b> aus 5 Spielen (6:10 Tore)."
       ],
-      "kb": "Frankfurt kassiert 1,0 Tore pro Spiel, Freiburg 1,7. Das spricht eher für die Offensive von Frankfurt."
+      "kb": "Frankfurt kassiert 1,0 Tore pro Spiel, Freiburg 1,8. Das spricht eher für die Offensive von Frankfurt."
      },
      {
       "heim": "KOE",
@@ -1225,7 +520,7 @@
        "Stuttgart holte auswärts <b>8 Punkte</b> aus 6 Spielen (9:13 Tore).",
        "Meiste Ligatore beider Teams: Pauline Bremer (Köln) mit <b>4</b>."
       ],
-      "kb": "Köln kassiert 1,4 Tore pro Spiel, Stuttgart 2,4. Das spricht eher für die Offensive von Köln."
+      "kb": "Köln kassiert 1,4 Tore pro Spiel, Stuttgart 2,2. Das spricht eher für die Offensive von Köln."
      },
      {
       "heim": "FCN",
@@ -1237,7 +532,7 @@
        "Werder holte auswärts <b>4 Punkte</b> aus 5 Spielen (9:12 Tore).",
        "Meiste Ligatore beider Teams: Fany Proniez (Nürnberg) mit <b>5</b>."
       ],
-      "kb": "Nürnberg kassiert 2,3 Tore pro Spiel, Werder 1,4. Das spricht eher für die Offensive von Werder."
+      "kb": "Nürnberg kassiert 2,5 Tore pro Spiel, Werder 1,5. Das spricht eher für die Offensive von Werder."
      },
      {
       "heim": "RBL",
@@ -1246,10 +541,9 @@
       "zeit": "14:00",
       "fakten": [
        "Leipzig holte zu Hause <b>6 Punkte</b> aus 6 Spielen (10:15 Tore).",
-       "Hoffenheim holte auswärts <b>4 Punkte</b> aus 6 Spielen (5:11 Tore).",
-       "Meiste Ligatore beider Teams: Alieke Tuin (Leipzig) mit <b>4</b>."
+       "Hoffenheim holte auswärts <b>4 Punkte</b> aus 6 Spielen (5:11 Tore)."
       ],
-      "kb": "Leipzig kassiert 2,2 Tore pro Spiel, Hoffenheim 1,6. Das spricht eher für die Offensive von Hoffenheim."
+      "kb": "Leipzig kassiert 2,1 Tore pro Spiel, Hoffenheim 1,4. Das spricht eher für die Offensive von Hoffenheim."
      },
      {
       "heim": "HSV",
@@ -1259,9 +553,9 @@
       "fakten": [
        "HSV holte zu Hause <b>9 Punkte</b> aus 5 Spielen (17:8 Tore).",
        "FC Bayern holte auswärts <b>15 Punkte</b> aus 5 Spielen (17:5 Tore).",
-       "Meiste Ligatore beider Teams: Edna Imade (FC Bayern) mit <b>7</b>."
+       "Meiste Ligatore beider Teams: Edna Imade (FC Bayern) mit <b>8</b>."
       ],
-      "kb": "HSV kassiert 1,8 Tore pro Spiel, FC Bayern 0,8. Das spricht eher für die Offensive von FC Bayern."
+      "kb": "HSV kassiert 2,1 Tore pro Spiel, FC Bayern 0,8. Das spricht eher für die Offensive von FC Bayern."
      },
      {
       "heim": "M05",
@@ -1273,7 +567,7 @@
        "Leverkusen holte auswärts <b>15 Punkte</b> aus 6 Spielen (12:6 Tore).",
        "Meiste Ligatore beider Teams: Cornelia Kramer (Leverkusen) mit <b>5</b>."
       ],
-      "kb": "Mainz kassiert 3,3 Tore pro Spiel, Leverkusen 1,3. Das spricht eher für die Offensive von Leverkusen."
+      "kb": "Mainz kassiert 3,0 Tore pro Spiel, Leverkusen 1,3. Das spricht eher für die Offensive von Leverkusen."
      },
      {
       "heim": "WOB",
@@ -1285,7 +579,7 @@
        "Union holte auswärts <b>4 Punkte</b> aus 5 Spielen (8:10 Tore).",
        "Meiste Ligatore beider Teams: Ella Peddemors (Wolfsburg) mit <b>11</b>."
       ],
-      "kb": "Wolfsburg kassiert 1,3 Tore pro Spiel, Union 2,0. Das spricht eher für die Offensive von Wolfsburg."
+      "kb": "Wolfsburg kassiert 1,2 Tore pro Spiel, Union 1,8. Das spricht eher für die Offensive von Wolfsburg."
      }
     ]
    },
@@ -1299,10 +593,10 @@
       "zeit": "18:30",
       "fakten": [
        "Leverkusen holte zu Hause <b>7 Punkte</b> aus 5 Spielen (9:8 Tore).",
-       "Leipzig holte auswärts <b>4 Punkte</b> aus 5 Spielen (7:9 Tore).",
+       "Leipzig holte auswärts <b>5 Punkte</b> aus 6 Spielen (8:10 Tore).",
        "Meiste Ligatore beider Teams: Cornelia Kramer (Leverkusen) mit <b>5</b>."
       ],
-      "kb": "Leverkusen kassiert 1,3 Tore pro Spiel, Leipzig 2,2. Das spricht eher für die Offensive von Leverkusen."
+      "kb": "Leverkusen kassiert 1,3 Tore pro Spiel, Leipzig 2,1. Das spricht eher für die Offensive von Leverkusen."
      },
      {
       "heim": "WOB",
@@ -1311,10 +605,10 @@
       "zeit": "12:00",
       "fakten": [
        "Wolfsburg holte zu Hause <b>9 Punkte</b> aus 4 Spielen (9:7 Tore).",
-       "Nürnberg holte auswärts <b>4 Punkte</b> aus 6 Spielen (8:11 Tore).",
+       "Nürnberg holte auswärts <b>4 Punkte</b> aus 7 Spielen (8:16 Tore).",
        "Meiste Ligatore beider Teams: Ella Peddemors (Wolfsburg) mit <b>11</b>."
       ],
-      "kb": "Wolfsburg kassiert 1,3 Tore pro Spiel, Nürnberg 2,3. Das spricht eher für die Offensive von Wolfsburg."
+      "kb": "Wolfsburg kassiert 1,2 Tore pro Spiel, Nürnberg 2,5. Das spricht eher für die Offensive von Wolfsburg."
      },
      {
       "heim": "SVW",
@@ -1322,11 +616,10 @@
       "datum": "Sa 16.01.",
       "zeit": "14:00",
       "fakten": [
-       "Werder holte zu Hause <b>16 Punkte</b> aus 6 Spielen (13:4 Tore).",
-       "Mainz holte auswärts <b>0 Punkte</b> aus 5 Spielen (2:19 Tore).",
-       "Meiste Ligatore beider Teams: Luna Vanzeir (Werder) mit <b>4</b>."
+       "Werder holte zu Hause <b>16 Punkte</b> aus 7 Spielen (14:6 Tore).",
+       "Mainz holte auswärts <b>1 Punkte</b> aus 6 Spielen (2:19 Tore)."
       ],
-      "kb": "Werder kassiert 1,4 Tore pro Spiel, Mainz 3,3. Das spricht eher für die Offensive von Werder."
+      "kb": "Werder kassiert 1,5 Tore pro Spiel, Mainz 3,0. Das spricht eher für die Offensive von Werder."
      },
      {
       "heim": "SCF",
@@ -1334,11 +627,10 @@
       "datum": "So 17.01.",
       "zeit": "14:00",
       "fakten": [
-       "Freiburg holte zu Hause <b>9 Punkte</b> aus 6 Spielen (7:9 Tore).",
-       "HSV holte auswärts <b>0 Punkte</b> aus 6 Spielen (3:12 Tore).",
-       "Meiste Ligatore beider Teams: Svea Stoldt (HSV) mit <b>5</b>."
+       "Freiburg holte zu Hause <b>9 Punkte</b> aus 7 Spielen (7:11 Tore).",
+       "HSV holte auswärts <b>0 Punkte</b> aus 7 Spielen (3:17 Tore)."
       ],
-      "kb": "Freiburg kassiert 1,7 Tore pro Spiel, HSV 1,8. Die Abwehrwerte liegen nah beieinander."
+      "kb": "Freiburg kassiert 1,8 Tore pro Spiel, HSV 2,1. Die Abwehrwerte liegen nah beieinander."
      },
      {
       "heim": "FCB",
@@ -1346,11 +638,11 @@
       "datum": "So 17.01.",
       "zeit": "16:00",
       "fakten": [
-       "FC Bayern holte zu Hause <b>18 Punkte</b> aus 6 Spielen (20:4 Tore).",
+       "FC Bayern holte zu Hause <b>21 Punkte</b> aus 7 Spielen (25:4 Tore).",
        "Union holte auswärts <b>4 Punkte</b> aus 5 Spielen (8:10 Tore).",
-       "Meiste Ligatore beider Teams: Edna Imade (FC Bayern) mit <b>7</b>."
+       "Meiste Ligatore beider Teams: Edna Imade (FC Bayern) mit <b>8</b>."
       ],
-      "kb": "FC Bayern kassiert 0,8 Tore pro Spiel, Union 2,0. Das spricht eher für die Offensive von FC Bayern."
+      "kb": "FC Bayern kassiert 0,8 Tore pro Spiel, Union 1,8. Das spricht eher für die Offensive von FC Bayern."
      },
      {
       "heim": "KOE",
@@ -1359,7 +651,7 @@
       "zeit": "18:30",
       "fakten": [
        "Köln holte zu Hause <b>13 Punkte</b> aus 6 Spielen (12:5 Tore).",
-       "Frankfurt holte auswärts <b>13 Punkte</b> aus 5 Spielen (13:4 Tore)."
+       "Frankfurt holte auswärts <b>16 Punkte</b> aus 6 Spielen (15:5 Tore)."
       ],
       "kb": "Köln kassiert 1,4 Tore pro Spiel, Frankfurt 1,0. Die Abwehrwerte liegen nah beieinander."
      },
@@ -1369,11 +661,11 @@
       "datum": "Mo 18.01.",
       "zeit": "18:00",
       "fakten": [
-       "Stuttgart holte zu Hause <b>3 Punkte</b> aus 5 Spielen (4:13 Tore).",
+       "Stuttgart holte zu Hause <b>4 Punkte</b> aus 6 Spielen (5:14 Tore).",
        "Hoffenheim holte auswärts <b>4 Punkte</b> aus 6 Spielen (5:11 Tore).",
-       "Meiste Ligatore beider Teams: Maximiliane Rall (Stuttgart) mit <b>3</b>."
+       "Meiste Ligatore beider Teams: Nicole Billa (Stuttgart) mit <b>4</b>."
       ],
-      "kb": "Stuttgart kassiert 2,4 Tore pro Spiel, Hoffenheim 1,6. Das spricht eher für die Offensive von Hoffenheim."
+      "kb": "Stuttgart kassiert 2,2 Tore pro Spiel, Hoffenheim 1,4. Das spricht eher für die Offensive von Hoffenheim."
      }
     ]
    }
@@ -1601,7 +893,7 @@
     }
    ]
   },
-  "hinweis": "Die Liga ruht bis zum 11.12., danach folgen die Spieltage 12 und 13 bis zum 21.12. Ein weiteres Pflichtspiel hat in diesem Fenster nur der FC Bayern: am 16.12. in der Champions League gegen Barcelona, fünf Tage nach dem Ligaspiel gegen Nürnberg und vier Tage vor dem Spiel beim HSV."
+  "hinweis": "Spieltag 12 endet am 14.12., Spieltag 13 folgt vom 18. bis 21.12. Ein weiteres Pflichtspiel hat in diesem Fenster nur der FC Bayern: am 16.12. in der Champions League gegen Barcelona, fünf Tage nach dem Ligaspiel gegen Nürnberg und vier Tage vor dem Spiel beim HSV."
  },
  "analyse": {
   "id": "analyse-wolfsburg-kw50",
@@ -5355,5 +4647,5 @@
   }
  ],
  "punkt_hinweis": null,
- "geprueft": "2026-12-05T22:55"
+ "geprueft": "2026-12-13T22:47"
 }
