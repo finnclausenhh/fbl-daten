@@ -1,6 +1,37 @@
 {
  "meldungen": [
   {
+   "id": "erstmals-eisenbei-wob-1312",
+   "pid": "00388",
+   "zeit": "2026-12-13T15:42",
+   "spielerin": "Ylvi Eisenbeiß",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Eisenbeiß erstmals im Kader, aber ohne Einsatz",
+   "text": [
+    "Ylvi Eisenbeiß steht gegen SC Freiburg zum ersten Mal in dieser Saison im Spieltagskader des VfL Wolfsburg.",
+    "Gegen SC Freiburg saß sie die gesamte Spielzeit auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306346",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "ohne"
+   }
+  },
+  {
    "id": "endstand-scf-1312",
    "zeit": "2026-12-13T17:52",
    "spielerin": "SC Freiburg gegen VfL Wolfsburg",
@@ -25,38 +56,6 @@
    "quelle_live": true,
    "partie_id": "12306346",
    "nachgeholt": true
-  },
-  {
-   "id": "erstmals-eisenbei-wob-1312",
-   "pid": "00388",
-   "zeit": "2026-12-13T15:42",
-   "spielerin": "Ylvi Eisenbeiß",
-   "verein": "VfL Wolfsburg",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "AUFSTELLUNG",
-    "UPDATE"
-   ],
-   "status": "fit",
-   "headline": "Eisenbeiß erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Ylvi Eisenbeiß steht gegen SC Freiburg zum ersten Mal in dieser Saison im Spieltagskader des VfL Wolfsburg.",
-    "Gegen SC Freiburg saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306346",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
   },
   {
    "id": "erstmals-kogel-rbl-1312",
