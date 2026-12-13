@@ -1,99 +1,99 @@
 {
  "modus": "live",
- "stand": "2026-12-12T22:28",
+ "stand": "2026-12-13T21:55",
  "hinweis": "Letzte veröffentlichte Prognose vor Anpfiff gegen offizielle Startelf. Quelle: Git-Historie von spielplan.json.",
  "gesamt": {
-  "teams": 50,
-  "elf_treffer_schnitt": 9.04,
-  "elf_quote": 0.822,
+  "teams": 56,
+  "elf_treffer_schnitt": 8.96,
+  "elf_quote": 0.815,
   "elf_verteilung": {
-   "11": 6,
-   "10": 18,
+   "11": 7,
+   "10": 19,
    "9": 8,
-   "8": 11,
-   "7": 4,
+   "8": 12,
+   "7": 7,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 258,
-    "begonnen": 245,
-    "quote": 0.95
+    "n": 288,
+    "begonnen": 268,
+    "quote": 0.931
    },
    "erwartet": {
-    "n": 267,
-    "begonnen": 194,
-    "quote": 0.727
+    "n": 301,
+    "begonnen": 220,
+    "quote": 0.731
    },
    "unsicher": {
-    "n": 300,
-    "begonnen": 96,
-    "quote": 0.32
+    "n": 339,
+    "begonnen": 109,
+    "quote": 0.322
    },
    "unwahrscheinlich": {
-    "n": 175,
-    "begonnen": 10,
-    "quote": 0.057
+    "n": 191,
+    "begonnen": 13,
+    "quote": 0.068
    },
    "ausgeschlossen": {
-    "n": 166,
+    "n": 188,
     "begonnen": 3,
-    "quote": 0.018
+    "quote": 0.016
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 243,
-    "begonnen": 230,
-    "quote": 0.947
+    "n": 267,
+    "begonnen": 249,
+    "quote": 0.933
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 268,
-    "begonnen": 253,
-    "quote": 0.944
+    "n": 298,
+    "begonnen": 276,
+    "quote": 0.926
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 321,
-    "begonnen": 295,
-    "quote": 0.919
+    "n": 353,
+    "begonnen": 319,
+    "quote": 0.904
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 373,
-    "begonnen": 337,
-    "quote": 0.903
+    "n": 410,
+    "begonnen": 365,
+    "quote": 0.89
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 408,
-    "begonnen": 358,
-    "quote": 0.877
+    "n": 454,
+    "begonnen": 394,
+    "quote": 0.868
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 487,
-    "begonnen": 410,
-    "quote": 0.842
+    "n": 543,
+    "begonnen": 454,
+    "quote": 0.836
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 598,
-    "begonnen": 468,
-    "quote": 0.783
+    "n": 672,
+    "begonnen": 521,
+    "quote": 0.775
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 768,
-    "begonnen": 528,
-    "quote": 0.688
+    "n": 865,
+    "begonnen": 587,
+    "quote": 0.679
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 7,
-   "nicht im Kader": 6
+   "bank": 12,
+   "nicht im Kader": 8
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -186,101 +186,150 @@
     "n": "Linberg",
     "stufe": "sicher",
     "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Böhi",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Steuerwald",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Hausicke",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Mainz 05",
+    "n": "Schön",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "VfL Wolfsburg",
+    "n": "Bjelde",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "VfL Wolfsburg",
+    "n": "Linder",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "VfB Stuttgart",
+    "n": "Achcińska",
+    "stufe": "sicher",
+    "kader": "bank"
    }
   ]
  },
  "gesamt_24h": {
-  "teams": 50,
-  "elf_treffer_schnitt": 8.98,
-  "elf_quote": 0.816,
+  "teams": 56,
+  "elf_treffer_schnitt": 8.91,
+  "elf_quote": 0.81,
   "elf_verteilung": {
-   "11": 6,
-   "10": 18,
+   "11": 7,
+   "10": 19,
    "9": 8,
-   "8": 10,
-   "7": 3,
+   "8": 11,
+   "7": 6,
    "6": 5
   },
   "je_stufe": {
    "sicher": {
-    "n": 258,
-    "begonnen": 245,
-    "quote": 0.95
+    "n": 288,
+    "begonnen": 268,
+    "quote": 0.931
    },
    "erwartet": {
-    "n": 271,
-    "begonnen": 194,
-    "quote": 0.716
+    "n": 305,
+    "begonnen": 220,
+    "quote": 0.721
    },
    "unsicher": {
-    "n": 298,
-    "begonnen": 96,
-    "quote": 0.322
+    "n": 337,
+    "begonnen": 109,
+    "quote": 0.323
    },
    "unwahrscheinlich": {
-    "n": 173,
-    "begonnen": 12,
-    "quote": 0.069
+    "n": 189,
+    "begonnen": 15,
+    "quote": 0.079
    },
    "ausgeschlossen": {
-    "n": 163,
+    "n": 185,
     "begonnen": 1,
-    "quote": 0.006
+    "quote": 0.005
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 244,
-    "begonnen": 230,
-    "quote": 0.943
+    "n": 268,
+    "begonnen": 249,
+    "quote": 0.929
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 269,
-    "begonnen": 253,
-    "quote": 0.941
+    "n": 299,
+    "begonnen": 276,
+    "quote": 0.923
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 322,
-    "begonnen": 295,
-    "quote": 0.916
-   },
-   {
-    "ab_einsatzwert": 0.85,
-    "n": 374,
-    "begonnen": 337,
+    "n": 354,
+    "begonnen": 319,
     "quote": 0.901
    },
    {
+    "ab_einsatzwert": 0.85,
+    "n": 411,
+    "begonnen": 365,
+    "quote": 0.888
+   },
+   {
     "ab_einsatzwert": 0.8,
-    "n": 409,
-    "begonnen": 358,
-    "quote": 0.875
+    "n": 455,
+    "begonnen": 394,
+    "quote": 0.866
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 488,
-    "begonnen": 410,
-    "quote": 0.84
+    "n": 544,
+    "begonnen": 454,
+    "quote": 0.835
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 600,
-    "begonnen": 469,
-    "quote": 0.782
+    "n": 674,
+    "begonnen": 522,
+    "quote": 0.774
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 770,
-    "begonnen": 529,
-    "quote": 0.687
+    "n": 867,
+    "begonnen": 588,
+    "quote": 0.678
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 7,
-   "nicht im Kader": 6
+   "bank": 12,
+   "nicht im Kader": 8
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -373,6 +422,55 @@
     "n": "Linberg",
     "stufe": "sicher",
     "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Böhi",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Steuerwald",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Hausicke",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Mainz 05",
+    "n": "Schön",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "VfL Wolfsburg",
+    "n": "Bjelde",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "VfL Wolfsburg",
+    "n": "Linder",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "VfB Stuttgart",
+    "n": "Achcińska",
+    "stufe": "sicher",
+    "kader": "bank"
    }
   ]
  },
@@ -467,97 +565,97 @@
   "sicher_aber_nicht_begonnen": []
  },
  "normale_woche": {
-  "teams": 49,
-  "elf_treffer_schnitt": 9.02,
-  "elf_quote": 0.82,
+  "teams": 55,
+  "elf_treffer_schnitt": 8.95,
+  "elf_quote": 0.813,
   "elf_verteilung": {
-   "11": 6,
-   "10": 17,
+   "11": 7,
+   "10": 18,
    "9": 8,
-   "8": 11,
-   "7": 4,
+   "8": 12,
+   "7": 7,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 258,
-    "begonnen": 245,
-    "quote": 0.95
+    "n": 288,
+    "begonnen": 268,
+    "quote": 0.931
    },
    "erwartet": {
-    "n": 256,
-    "begonnen": 184,
-    "quote": 0.719
+    "n": 290,
+    "begonnen": 210,
+    "quote": 0.724
    },
    "unsicher": {
-    "n": 295,
-    "begonnen": 95,
-    "quote": 0.322
+    "n": 334,
+    "begonnen": 108,
+    "quote": 0.323
    },
    "unwahrscheinlich": {
-    "n": 171,
-    "begonnen": 10,
-    "quote": 0.058
+    "n": 187,
+    "begonnen": 13,
+    "quote": 0.07
    },
    "ausgeschlossen": {
-    "n": 161,
+    "n": 183,
     "begonnen": 3,
-    "quote": 0.019
+    "quote": 0.016
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 238,
-    "begonnen": 225,
-    "quote": 0.945
+    "n": 262,
+    "begonnen": 244,
+    "quote": 0.931
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 262,
-    "begonnen": 247,
-    "quote": 0.943
+    "n": 292,
+    "begonnen": 270,
+    "quote": 0.925
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 315,
-    "begonnen": 289,
-    "quote": 0.917
-   },
-   {
-    "ab_einsatzwert": 0.85,
-    "n": 367,
-    "begonnen": 331,
+    "n": 347,
+    "begonnen": 313,
     "quote": 0.902
    },
    {
+    "ab_einsatzwert": 0.85,
+    "n": 404,
+    "begonnen": 359,
+    "quote": 0.889
+   },
+   {
     "ab_einsatzwert": 0.8,
-    "n": 402,
-    "begonnen": 352,
-    "quote": 0.876
+    "n": 448,
+    "begonnen": 388,
+    "quote": 0.866
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 478,
-    "begonnen": 403,
-    "quote": 0.843
+    "n": 534,
+    "begonnen": 447,
+    "quote": 0.837
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 584,
-    "begonnen": 457,
-    "quote": 0.783
+    "n": 658,
+    "begonnen": 510,
+    "quote": 0.775
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 752,
-    "begonnen": 517,
-    "quote": 0.688
+    "n": 849,
+    "begonnen": 576,
+    "quote": 0.678
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 7,
-   "nicht im Kader": 6
+   "bank": 12,
+   "nicht im Kader": 8
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -650,6 +748,55 @@
     "n": "Linberg",
     "stufe": "sicher",
     "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Böhi",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Steuerwald",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Union Berlin",
+    "n": "Hausicke",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "Mainz 05",
+    "n": "Schön",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "VfL Wolfsburg",
+    "n": "Bjelde",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "VfL Wolfsburg",
+    "n": "Linder",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
+   },
+   {
+    "md": 12,
+    "verein": "VfB Stuttgart",
+    "n": "Achcińska",
+    "stufe": "sicher",
+    "kader": "bank"
    }
   ]
  },
@@ -1108,39 +1255,40 @@
    ]
   },
   "12": {
-   "teams": 6,
-   "elf_treffer_schnitt": 8.83,
-   "elf_quote": 0.803,
+   "teams": 12,
+   "elf_treffer_schnitt": 8.58,
+   "elf_quote": 0.78,
    "elf_verteilung": {
-    "11": 1,
-    "10": 1,
+    "11": 2,
+    "10": 2,
     "9": 2,
-    "8": 1,
+    "8": 2,
+    "7": 3,
     "6": 1
    },
    "je_stufe": {
     "sicher": {
-     "n": 34,
-     "begonnen": 32,
-     "quote": 0.941
+     "n": 64,
+     "begonnen": 55,
+     "quote": 0.859
     },
     "erwartet": {
-     "n": 28,
-     "begonnen": 19,
-     "quote": 0.679
+     "n": 62,
+     "begonnen": 45,
+     "quote": 0.726
     },
     "unsicher": {
-     "n": 34,
-     "begonnen": 13,
-     "quote": 0.382
+     "n": 73,
+     "begonnen": 26,
+     "quote": 0.356
     },
     "unwahrscheinlich": {
-     "n": 24,
-     "begonnen": 1,
-     "quote": 0.042
+     "n": 40,
+     "begonnen": 4,
+     "quote": 0.1
     },
     "ausgeschlossen": {
-     "n": 19,
+     "n": 41,
      "begonnen": 0,
      "quote": 0.0
     }
@@ -1148,56 +1296,56 @@
    "kalibrierung": [
     {
      "ab_einsatzwert": 1.0,
-     "n": 34,
-     "begonnen": 32,
-     "quote": 0.941
+     "n": 58,
+     "begonnen": 51,
+     "quote": 0.879
     },
     {
      "ab_einsatzwert": 0.95,
-     "n": 35,
-     "begonnen": 33,
-     "quote": 0.943
+     "n": 65,
+     "begonnen": 56,
+     "quote": 0.862
     },
     {
      "ab_einsatzwert": 0.9,
-     "n": 40,
-     "begonnen": 37,
-     "quote": 0.925
+     "n": 72,
+     "begonnen": 61,
+     "quote": 0.847
     },
     {
      "ab_einsatzwert": 0.85,
-     "n": 46,
-     "begonnen": 41,
-     "quote": 0.891
+     "n": 83,
+     "begonnen": 69,
+     "quote": 0.831
     },
     {
      "ab_einsatzwert": 0.8,
-     "n": 50,
-     "begonnen": 44,
-     "quote": 0.88
+     "n": 96,
+     "begonnen": 80,
+     "quote": 0.833
     },
     {
      "ab_einsatzwert": 0.7,
-     "n": 57,
-     "begonnen": 48,
-     "quote": 0.842
+     "n": 113,
+     "begonnen": 92,
+     "quote": 0.814
     },
     {
      "ab_einsatzwert": 0.55,
-     "n": 74,
-     "begonnen": 58,
-     "quote": 0.784
+     "n": 148,
+     "begonnen": 111,
+     "quote": 0.75
     },
     {
      "ab_einsatzwert": 0.3,
-     "n": 90,
-     "begonnen": 64,
-     "quote": 0.711
+     "n": 187,
+     "begonnen": 123,
+     "quote": 0.658
     }
    ],
    "sicher_daneben_grund": {
-    "bank": 0,
-    "nicht im Kader": 2
+    "bank": 5,
+    "nicht im Kader": 4
    },
    "sicher_aber_nicht_begonnen": [
     {
@@ -1213,6 +1361,55 @@
      "n": "Linberg",
      "stufe": "sicher",
      "kader": "nicht im Kader"
+    },
+    {
+     "md": 12,
+     "verein": "Union Berlin",
+     "n": "Böhi",
+     "stufe": "sicher",
+     "kader": "bank"
+    },
+    {
+     "md": 12,
+     "verein": "Union Berlin",
+     "n": "Steuerwald",
+     "stufe": "sicher",
+     "kader": "bank"
+    },
+    {
+     "md": 12,
+     "verein": "Union Berlin",
+     "n": "Hausicke",
+     "stufe": "sicher",
+     "kader": "nicht im Kader"
+    },
+    {
+     "md": 12,
+     "verein": "Mainz 05",
+     "n": "Schön",
+     "stufe": "sicher",
+     "kader": "bank"
+    },
+    {
+     "md": 12,
+     "verein": "VfL Wolfsburg",
+     "n": "Bjelde",
+     "stufe": "sicher",
+     "kader": "bank"
+    },
+    {
+     "md": 12,
+     "verein": "VfL Wolfsburg",
+     "n": "Linder",
+     "stufe": "sicher",
+     "kader": "nicht im Kader"
+    },
+    {
+     "md": 12,
+     "verein": "VfB Stuttgart",
+     "n": "Achcińska",
+     "stufe": "sicher",
+     "kader": "bank"
     }
    ]
   }
