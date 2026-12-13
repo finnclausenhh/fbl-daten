@@ -1,6 +1,31 @@
 {
  "meldungen": [
   {
+   "id": "endstand-fcu-1312",
+   "zeit": "2026-12-13T15:52",
+   "spielerin": "Union Berlin gegen Mainz 05",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Union Berlin und Mainz 05 0:0",
+   "text": [
+    "Union Berlin und Mainz 05 trennen sich 0:0."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306340",
+   "nachgeholt": true
+  },
+  {
    "id": "erstmals-eurlings-fcu-1312",
    "pid": "00384",
    "zeit": "2026-12-13T15:15",
