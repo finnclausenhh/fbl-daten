@@ -1,6 +1,38 @@
 {
  "meldungen": [
   {
+   "id": "erstmals-kogel-rbl-1312",
+   "pid": "",
+   "zeit": "2026-12-13T17:45",
+   "spielerin": "Evita Kogel",
+   "verein": "RB Leipzig",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG",
+    "UPDATE"
+   ],
+   "status": "fit",
+   "headline": "Kogel erstmals im Kader, aber ohne Einsatz",
+   "text": [
+    "Evita Kogel steht gegen VfB Stuttgart zum ersten Mal in dieser Saison im Spieltagskader von RB Leipzig.",
+    "Gegen VfB Stuttgart saß sie die gesamte Spielzeit auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306352",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "ohne"
+   }
+  },
+  {
    "id": "erstmals-eisenbei-wob-1312",
    "pid": "00388",
    "zeit": "2026-12-13T15:42",
@@ -56,37 +88,6 @@
    "quelle_live": true,
    "partie_id": "12306346",
    "nachgeholt": true
-  },
-  {
-   "id": "erstmals-kogel-rbl-1312",
-   "pid": "",
-   "zeit": "2026-12-13T17:45",
-   "spielerin": "Evita Kogel",
-   "verein": "RB Leipzig",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Kogel erstmals im Kader",
-   "text": [
-    "Evita Kogel steht gegen VfB Stuttgart zum ersten Mal in dieser Saison im Spieltagskader von RB Leipzig.",
-    "Gegen VfB Stuttgart sitzt sie zunächst auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306352",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "kader"
-   }
   },
   {
    "id": "erstmals-kogel-vfb-1312",
