@@ -1,5 +1,5 @@
 {
-"spiele": 80,
+"spiele": 82,
 "teams": {
 "FCB": [
 {
@@ -299,14 +299,14 @@
 "std_kopf": 0,
 "std_tore": 0,
 "ecke_tritt": 0,
-"fs_tritt": 2,
+"fs_tritt": 3,
 "std_kopftore": 0,
 "ecke_l": 0,
 "ecke_r": 0,
 "fs_l": 1,
 "fs_r": 1,
 "fs_direkt": 0,
-"fs_flanke": 2
+"fs_flanke": 3
 },
 {
 "k": "FCU",
@@ -867,10 +867,10 @@
 "kopf": 0,
 "std_kopf": 0,
 "std_tore": 0,
-"ecke_tritt": 2,
+"ecke_tritt": 3,
 "fs_tritt": 0,
 "std_kopftore": 0,
-"ecke_l": 1,
+"ecke_l": 2,
 "ecke_r": 0,
 "fs_l": 0,
 "fs_r": 1,
@@ -1703,11 +1703,27 @@
 },
 {
 "k": "SCF",
+"n": "Borbála Vincze",
+"kopf": 1,
+"std_kopf": 0,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 0,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 0
+},
+{
+"k": "SCF",
 "n": "Nicole Ojukwu",
 "kopf": 0,
 "std_kopf": 0,
 "std_tore": 0,
-"ecke_tritt": 2,
+"ecke_tritt": 3,
 "fs_tritt": 2,
 "std_kopftore": 0,
 "ecke_l": 5,
