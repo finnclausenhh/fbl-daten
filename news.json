@@ -2,6 +2,32 @@
  "stand": "2026-12-13T18:46",
  "meldungen": [
   {
+   "id": "endstand-scf-1312",
+   "zeit": "2026-12-13T17:52",
+   "spielerin": "SC Freiburg gegen VfL Wolfsburg",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Wolfsburg siegt 2:0 in Freiburg",
+   "text": [
+    "VfL Wolfsburg gewinnt beim SC Freiburg mit 2:0.",
+    "Tore: 0:1 Fløe (10.), 0:2 Vallotto (27., Vorlage Fløe)."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306346",
+   "nachgeholt": true
+  },
+  {
    "id": "moment-00167-20261126",
    "pid": "00167",
    "zeit": "2026-11-26T21:03",
