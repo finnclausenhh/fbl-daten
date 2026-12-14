@@ -945,22 +945,6 @@
 },
 {
 "k": "FCN",
-"n": "Emőke Pápai",
-"kopf": 1,
-"std_kopf": 0,
-"std_tore": 0,
-"ecke_tritt": 0,
-"fs_tritt": 1,
-"std_kopftore": 0,
-"ecke_l": 3,
-"ecke_r": 1,
-"fs_l": 1,
-"fs_r": 0,
-"fs_direkt": 0,
-"fs_flanke": 1
-},
-{
-"k": "FCN",
 "n": "Fany Proniez",
 "kopf": 1,
 "std_kopf": 0,
@@ -1006,6 +990,22 @@
 "ecke_l": 0,
 "ecke_r": 3,
 "fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 1
+},
+{
+"k": "FCN",
+"n": "Emőke Pápai",
+"kopf": 0,
+"std_kopf": 0,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 1,
+"std_kopftore": 0,
+"ecke_l": 3,
+"ecke_r": 1,
+"fs_l": 1,
 "fs_r": 0,
 "fs_direkt": 0,
 "fs_flanke": 1
@@ -1180,8 +1180,24 @@
 {
 "k": "VFB",
 "n": "Maximiliane Rall",
+"kopf": 3,
+"std_kopf": 3,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 0,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 0
+},
+{
+"k": "VFB",
+"n": "Rosa Rückert",
 "kopf": 4,
-"std_kopf": 4,
+"std_kopf": 1,
 "std_tore": 0,
 "ecke_tritt": 0,
 "fs_tritt": 0,
@@ -1207,13 +1223,13 @@
 "fs_l": 0,
 "fs_r": 0,
 "fs_direkt": 0,
-"fs_flanke": 1
+"fs_flanke": 0
 },
 {
 "k": "VFB",
-"n": "Rosa Rückert",
+"n": "Mira Arouna",
 "kopf": 1,
-"std_kopf": 1,
+"std_kopf": 0,
 "std_tore": 0,
 "ecke_tritt": 0,
 "fs_tritt": 0,
@@ -1255,7 +1271,7 @@
 "fs_l": 0,
 "fs_r": 0,
 "fs_direkt": 0,
-"fs_flanke": 0
+"fs_flanke": 1
 }
 ],
 "B04": [
