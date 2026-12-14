@@ -103,12 +103,12 @@
       0
      ]
     ],
-    "text": "Dreimal in Folge in der Startelf, 247 Minuten und 9 Torschüsse in den letzten 3 Spielen. Sie ist Leverkusens Elfmeterschützin.",
-    "kb": "Nächster Gegner ist Köln, zu Hause am 14.12. (Köln kassiert 1,4 Tore pro Spiel). Unsere Einschätzung: Ihre Rolle ist stabil.",
+    "text": "Dreimal in Folge in der Startelf, 247 Minuten und 9 Torschüsse in den drei Spielen davor. Gegen Köln am 14.12. fehlte sie angeschlagen. Sie ist Leverkusens Elfmeterschützin.",
+    "kb": "Nächster Gegner ist Mainz, auswärts am 20.12. (Mainz kassiert 3,0 Tore pro Spiel). Ob sie nach der Angeschlagenheit wieder dabei ist, hat der Verein noch nicht gesagt.",
     "next": {
-     "k": "KOE",
-     "ort": "H",
-     "datum": "Mo 14.12."
+     "k": "M05",
+     "ort": "A",
+     "datum": "So 20.12."
     }
    }
   ]
@@ -280,7 +280,7 @@
      1
     ]
    ],
-   "hinweis": "Gegen Werder schoss Vogt den Elfmeter, Bremer stand auf dem Platz"
+   "hinweis": "Gegen Werder schoss Vogt den Elfmeter, Bremer stand auf dem Platz. Vogt ist am 19.12. gegen Stuttgart nach Gelb-Rot gesperrt"
   },
   {
    "k": "RBL",
@@ -479,23 +479,6 @@
  ],
  "spiele": {
   "spieltage": [
-   {
-    "md": 12,
-    "partien": [
-     {
-      "heim": "B04",
-      "gast": "KOE",
-      "datum": "Mo 14.12.",
-      "zeit": "18:00",
-      "fakten": [
-       "Leverkusen holte zu Hause <b>7 Punkte</b> aus 5 Spielen (9:8 Tore).",
-       "Köln holte auswärts <b>6 Punkte</b> aus 5 Spielen (7:10 Tore).",
-       "Meiste Ligatore beider Teams: Cornelia Kramer (Leverkusen) mit <b>5</b>."
-      ],
-      "kb": "Leverkusen kassiert 1,3 Tore pro Spiel, Köln 1,4. Die Abwehrwerte liegen nah beieinander."
-     }
-    ]
-   },
    {
     "md": 13,
     "partien": [
@@ -4647,5 +4630,5 @@
   }
  ],
  "punkt_hinweis": null,
- "geprueft": "2026-12-13T22:47"
+ "geprueft": "2026-12-14T22:52"
 }
