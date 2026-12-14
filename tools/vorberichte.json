@@ -191,6 +191,13 @@
     "titel": "LIVE-Infos zur Partie gegen Freiburg!",
     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/live-infos-zur-partie-gegen-freiburg-3"
    }
+  },
+  "13": {
+   "HSV": {
+    "zeit": "2026-12-14T21:50",
+    "titel": "Weihnachtszauber beim heimspiel der hsv frauen gegen bayern",
+    "url": "https://www.hsv.de/news/weihnachtszauber-beim-heimspiel-der-hsv-frauen-gegen-bayern"
+   }
   }
  },
  "verlauf": {
@@ -435,10 +442,15 @@
     "md": 12,
     "tage_vorher": 1,
     "uhr": null
+   },
+   {
+    "md": 13,
+    "tage_vorher": 6,
+    "uhr": null
    }
   ]
  },
- "stand": "2026-12-14T20:51",
+ "stand": "2026-12-14T21:50",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
