@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T19:51",
+ "stand": "2026-12-14T20:55",
  "meldungen": [
   {
    "id": "moment-00167-20261126",
@@ -465,6 +465,38 @@
    }
   },
   {
+   "id": "schmitz-1412",
+   "pid": "00181",
+   "zeit": "2026-12-14T20:23",
+   "spielerin": "Lisa Schmitz",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Schmitz verletzt, Fuchs hütet Kölns Tor",
+   "kurz": "Schmitz verletzt, Fuchs im Köln-Tor",
+   "text": [
+    "Köln hat im Derby bei Bayer Leverkusen ohne Stammtorhüterin Lisa Schmitz gespielt. Laut Sportschau ersetzte Irina Fuchs die verletzte Keeperin. Das Spiel endete 1:1.",
+    "Zur Art der Verletzung und zur Ausfallzeit nennt die Quelle nichts. Schmitz stand in den ersten elf Ligaspielen der Saison jeweils in der Startelf. Köln empfängt am 19. Dezember den VfB Stuttgart."
+   ],
+   "kickbase": "Bis zur Klärung Schmitz nicht fest für Spieltag 13 einplanen, Fuchs hütet das Tor, wenn sie ausfällt. Eine Bestätigung des Vereins steht noch aus.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/regional/wdr/wdr-last-minute-tor-gegen-koeln-leverkusen-rettet-punkt-im-derby-100.html"
+    }
+   ],
+   "foto": "fotos/koe-lisa-schmitz.webp",
+   "foto_credit": {
+    "autor": "1. FC Köln",
+    "lizenz": "mit Genehmigung: 1. FC Köln",
+    "url": "https://fc.de/mannschaften/frauen/kader"
+   }
+  },
+  {
    "id": "erstmals-dubel-koe-1412",
    "pid": "00177",
    "zeit": "2026-12-14T18:00",
@@ -700,6 +732,37 @@
      "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/dfb-pokal-viertelfinale-frauen/"
     }
    ]
+  },
+  {
+   "id": "erstmals-kogel-rbl-1312",
+   "pid": "",
+   "zeit": "2026-12-13T17:45",
+   "spielerin": "Evita Kogel",
+   "verein": "RB Leipzig",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Kogel erstmals im Kader, aber ohne Einsatz",
+   "text": [
+    "Evita Kogel steht gegen VfB Stuttgart zum ersten Mal in dieser Saison im Spieltagskader von RB Leipzig.",
+    "Gegen VfB Stuttgart saß sie die gesamte Spielzeit auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306352",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "ohne"
+   }
   },
   {
    "id": "endstand-fcu-1312",
@@ -951,6 +1014,31 @@
     "art": "erstmals",
     "stufe": "ohne"
    }
+  },
+  {
+   "id": "endstand-fcu-1312",
+   "zeit": "2026-12-13T15:52",
+   "spielerin": "Union Berlin gegen Mainz 05",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Union Berlin und Mainz 05 0:0",
+   "text": [
+    "Union Berlin und Mainz 05 trennen sich 0:0."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306340",
+   "nachgeholt": true
   },
   {
    "id": "endstand-fcb-1112",
@@ -1379,6 +1467,37 @@
       "p": "ST"
      }
     ]
+   }
+  },
+  {
+   "id": "erstmals-eurlings-fcu-1312",
+   "pid": "00384",
+   "zeit": "2026-12-13T15:15",
+   "spielerin": "Hannah Eurlings",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Eurlings feiert Saisondebüt",
+   "text": [
+    "Hannah Eurlings steht gegen Mainz 05 zum ersten Mal in dieser Saison im Spieltagskader von Union Berlin.",
+    "Gegen Mainz 05 kam sie in der 60. Minute ins Spiel. Insgesamt spielte sie rund 30 Minuten."
+   ],
+   "kickbase": "Erste Einsatzminuten der Saison. Für Kickbase vorerst eine Ergänzung, keine feste Größe.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306340",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "einsatz"
    }
   },
   {
