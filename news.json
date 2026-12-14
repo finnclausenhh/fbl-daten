@@ -2,6 +2,32 @@
  "stand": "2026-12-14T20:46",
  "meldungen": [
   {
+   "id": "endstand-b04-1412",
+   "zeit": "2026-12-14T19:52",
+   "spielerin": "Bayer Leverkusen gegen 1. FC Köln",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Leverkusen und Köln 1:1",
+   "text": [
+    "Bayer Leverkusen und 1. FC Köln trennen sich 1:1.",
+    "Tore: 0:1 Andrade (11.), 1:1 Loonen (89., Vorlage Bender)."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306355/bayer-leverkusen_1-fc-koeln/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306355",
+   "nachgeholt": true
+  },
+  {
    "id": "pk-md13",
    "zeit": "2026-12-14T20:46",
    "spielerin": "Pressekonferenzen",
