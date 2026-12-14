@@ -94,33 +94,6 @@
    }
   },
   {
-   "id": "aufstellung-folgt-ma12306355",
-   "zeit": "2026-12-14T16:51",
-   "spielerin": "Spielansetzung",
-   "verein": "Bayer Leverkusen",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "headline": "Aufstellung Bayer Leverkusen gegen 1. FC Köln folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 18:00",
-   "text": [
-    "Anpfiff in der Liga ist um 18:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306355/bayer-leverkusen_1-fc-koeln/aufstellung"
-    }
-   ],
-   "platzhalter": true,
-   "anstoss": "2026-12-14T18:00",
-   "partie_id": "12306355"
-  },
-  {
    "id": "endstand-vfb-1312",
    "zeit": "2026-12-13T20:51",
    "spielerin": "VfB Stuttgart gegen RB Leipzig",
@@ -342,7 +315,8 @@
   "fehlt-freigang-sge-1212",
   "aufstellung-folgt-ma12306349",
   "aufstellung-folgt-ma12306340",
-  "aufstellung-folgt-ma12306346"
+  "aufstellung-folgt-ma12306346",
+  "aufstellung-folgt-ma12306355"
  ],
  "ableitungen": [
   {
