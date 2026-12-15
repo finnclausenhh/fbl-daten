@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-08T07:48",
+ "stand": "2026-12-15T07:49",
  "ausgabe": {
-  "kicker": "Inside · KW 50 · nach Spieltag 11",
-  "titel": "Wolfsburg ohne Huth, FC Bayern zwischen Nürnberg und Barcelona",
+  "kicker": "Inside · KW 51 · nach Spieltag 12",
+  "titel": "Leipzig spielt mit neuer Offensive, FC Bayern zwischen Barcelona und HSV",
   "punkte": [
    {
     "art": "risk",
     "label": "Risiko",
-    "text": "Svenja Huth fehlt Wolfsburg laut Kicker und WAZ bis Jahresende. Sie begann alle 11 Ligaspiele und bereitete 5 Tore vor, alle 4 von Camilla Küver."
+    "text": "Annabel Schasching, bei Leipzig für Elfmeter und Ecken eingetragen, spielte seit Spieltag 7 keine Ligaminute. Einen Grund nennt der Verein nicht."
    },
    {
     "art": "chance",
     "label": "Chance",
-    "text": "Cecilie Fløe traf am 13.12. beim 2:0 in Freiburg nach 10 Minuten und spielte bis zur 72. Minute. Wolfsburg empfängt am 21.12. Union, das 1,8 Tore pro Spiel kassiert."
+    "text": "Cecilie Fløe traf in den letzten 3 Ligaspielen dreimal, zuletzt zweimal in der Startelf. Wolfsburg empfängt am 21.12. Union, das 1,8 Tore pro Spiel kassiert."
    },
    {
     "art": "watch",
     "label": "Beobachten",
-    "text": "Der FC Bayern gewann am 11.12. 5:0 gegen Nürnberg, spielt am 16.12. gegen Barcelona und am 20.12. beim HSV."
+    "text": "Der FC Bayern spielt am 16.12. gegen Barcelona und 4 Tage später beim HSV. Pernille Harder kam in den letzten beiden Ligaspielen nur von der Bank (29 und 31 Minuten)."
    }
   ]
  },
@@ -25,27 +25,704 @@
   "FCU": 1.83,
   "FCB": 0.75,
   "SGE": 1.0,
-  "KOE": 1.36,
+  "KOE": 1.33,
   "FCN": 2.5,
   "WOB": 1.17,
   "TSG": 1.42,
   "VFB": 2.25,
   "RBL": 2.08,
-  "B04": 1.27,
+  "B04": 1.25,
   "HSV": 2.08,
   "SCF": 1.75,
   "M05": 3.0,
   "SVW": 1.5
  },
  "form": {
-  "up": [],
-  "down": [],
+  "up": [
+   {
+    "n": "Cecilie Fløe",
+    "k": "WOB",
+    "big": "3",
+    "big_txt": "Tore in den letzten 3 Spielen",
+    "s": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      17,
+      0,
+      0
+     ],
+     [
+      30,
+      0,
+      0
+     ],
+     [
+      33,
+      0,
+      1
+     ],
+     [
+      90,
+      1,
+      1
+     ],
+     [
+      72,
+      1,
+      1
+     ]
+    ],
+    "text": "An den Spieltagen 1 bis 7 ohne Einsatz, seitdem 17, 30, 33, 90 und 72 Minuten. In den letzten 3 Spielen 3 Tore und 13 Torschüsse.",
+    "kb": "Nächster Gegner ist Union, zu Hause am 21.12. (Union kassiert 1,8 Tore pro Spiel). Huth fehlt Wolfsburg dort laut Kicker weiter.",
+    "next": {
+     "k": "FCU",
+     "ort": "H",
+     "datum": "Mo 21.12."
+    }
+   },
+   {
+    "n": "Borbála Vincze",
+    "k": "SCF",
+    "big": "3",
+    "big_txt": "Startelf-Einsätze in Folge",
+    "s": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      17,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      17,
+      0,
+      0
+     ],
+     [
+      9,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ],
+     [
+      22,
+      0,
+      0
+     ],
+     [
+      17,
+      0,
+      0
+     ],
+     [
+      74,
+      1,
+      0
+     ],
+     [
+      79,
+      1,
+      0
+     ],
+     [
+      67,
+      1,
+      0
+     ]
+    ],
+    "text": "An den Spieltagen 1 bis 9 nie länger als 22 Minuten, seit Spieltag 10 dreimal in der Startelf mit 74, 79 und 67 Minuten.",
+    "kb": "Nächster Gegner ist Frankfurt, auswärts am 18.12. (Frankfurt kassiert 1,0 Tore pro Spiel, der niedrigste Wert hinter dem FC Bayern).",
+    "next": {
+     "k": "SGE",
+     "ort": "A",
+     "datum": "Fr 18.12."
+    }
+   },
+   {
+    "n": "Marleen Schimmer",
+    "k": "RBL",
+    "big": "270",
+    "big_txt": "Minuten in den letzten 3 Spielen",
+    "s": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      17,
+      0,
+      0
+     ],
+     [
+      46,
+      1,
+      0
+     ],
+     [
+      45,
+      0,
+      1
+     ],
+     [
+      76,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ]
+    ],
+    "text": "An den Spieltagen 1 bis 5 ohne Einsatz, seit Spieltag 9 jedes Mal in der Startelf. In den letzten 3 Spielen 10 Torschüsse, aber kein Tor.",
+    "kb": "Nächster Gegner ist Hoffenheim, zu Hause am 20.12. (Hoffenheim kassiert 1,4 Tore pro Spiel, auswärts 11 in 6 Spielen).",
+    "next": {
+     "k": "TSG",
+     "ort": "H",
+     "datum": "So 20.12."
+    }
+   },
+   {
+    "n": "Stine Ballisager",
+    "k": "FCB",
+    "big": "4",
+    "big_txt": "Ligaspiele in Folge über die volle Spielzeit",
+    "s": [
+     [
+      62,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      69,
+      1,
+      0
+     ],
+     [
+      63,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ]
+    ],
+    "text": "An den Spieltagen 1 bis 8 dreimal in der Startelf, seit Spieltag 9 viermal über 90 Minuten. In den Rotationsdaten ist sie die einzige gesetzte Spielerin beim FC Bayern.",
+    "kb": "Nächster Gegner ist der HSV, auswärts am 20.12., vier Tage nach dem Spiel gegen Barcelona (HSV kassiert 2,1 Tore pro Spiel).",
+    "next": {
+     "k": "HSV",
+     "ort": "A",
+     "datum": "So 20.12."
+    }
+   }
+  ],
+  "down": [
+   {
+    "n": "Pernille Harder",
+    "k": "FCB",
+    "big": "122",
+    "big_txt": "Minuten in den letzten 3 Spielen",
+    "s": [
+     [
+      90,
+      1,
+      1
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      65,
+      1,
+      0
+     ],
+     [
+      85,
+      1,
+      0
+     ],
+     [
+      26,
+      0,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      2
+     ],
+     [
+      73,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      62,
+      1,
+      0
+     ],
+     [
+      29,
+      0,
+      0
+     ],
+     [
+      31,
+      0,
+      0
+     ]
+    ],
+    "text": "An den Spieltagen 1 bis 9 achtmal in der Startelf, danach 62 Minuten in Wolfsburg und zweimal eingewechselt (29 und 31 Minuten).",
+    "kb": "Nächster Gegner ist der HSV, auswärts am 20.12., vier Tage nach dem Spiel gegen Barcelona (HSV kassiert 2,1 Tore pro Spiel). Ihre Rolle nach dem Champions-League-Spiel ist offen.",
+    "next": {
+     "k": "HSV",
+     "ort": "A",
+     "datum": "So 20.12."
+    }
+   },
+   {
+    "n": "Laia Martret",
+    "k": "TSG",
+    "big": "0",
+    "big_txt": "Minuten seit Spieltag 9",
+    "s": [
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      79,
+      1,
+      0
+     ],
+     [
+      79,
+      1,
+      0
+     ],
+     [
+      89,
+      1,
+      0
+     ],
+     [
+      74,
+      1,
+      0
+     ],
+     [
+      82,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "text": "An den Spieltagen 1 bis 8 immer in der Startelf, seitdem in 4 Ligaspielen ohne Einsatz. Laut Status ist sie seit dem 12.11. fraglich, einen Grund nennt Hoffenheim nicht.",
+    "kb": "Nächster Gegner ist Leipzig, auswärts am 20.12. (Leipzig kassiert 2,1 Tore pro Spiel). Ob sie dann dabei ist, ist offen.",
+    "next": {
+     "k": "RBL",
+     "ort": "A",
+     "datum": "So 20.12."
+    }
+   },
+   {
+    "n": "Nicole Ojukwu",
+    "k": "SCF",
+    "big": "86",
+    "big_txt": "Minuten in den letzten 3 Spielen",
+    "s": [
+     [
+      90,
+      1,
+      1
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      74,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      45,
+      0,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      54,
+      1,
+      0
+     ],
+     [
+      29,
+      0,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      45,
+      0,
+      0
+     ]
+    ],
+    "text": "An den Spieltagen 6 bis 9 viermal in der Startelf, seitdem dreimal eingewechselt (29, 12 und 45 Minuten). Bei Ecken und Freistößen ist sie eingetragen.",
+    "kb": "Nächster Gegner ist Frankfurt, auswärts am 18.12. (Frankfurt kassiert 1,0 Tore pro Spiel).",
+    "next": {
+     "k": "SGE",
+     "ort": "A",
+     "datum": "Fr 18.12."
+    }
+   },
+   {
+    "n": "Beke Sterner",
+    "k": "KOE",
+    "big": "36",
+    "big_txt": "Minuten in den letzten 3 Spielen",
+    "s": [
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      1
+     ],
+     [
+      82,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      1
+     ],
+     [
+      90,
+      1,
+      0
+     ],
+     [
+      59,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ],
+     [
+      21,
+      0,
+      0
+     ]
+    ],
+    "text": "An den Spieltagen 1 bis 7 immer in der Startelf, mit 2 Toren. Danach dreimal ohne Einsatz und zweimal eingewechselt (15 und 21 Minuten).",
+    "kb": "Nächster Gegner ist Stuttgart, zu Hause am 19.12. (Stuttgart kassiert 2,2 Tore pro Spiel).",
+    "next": {
+     "k": "VFB",
+     "ort": "H",
+     "datum": "Sa 19.12."
+    }
+   }
+  ],
   "hold": [
+   {
+    "n": "Edna Imade",
+    "k": "FCB",
+    "big": "8",
+    "big_txt": "Ligatore in 12 Spielen",
+    "s": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      27,
+      0,
+      0
+     ],
+     [
+      25,
+      0,
+      1
+     ],
+     [
+      71,
+      1,
+      2
+     ],
+     [
+      61,
+      1,
+      0
+     ],
+     [
+      90,
+      1,
+      1
+     ],
+     [
+      19,
+      0,
+      1
+     ],
+     [
+      72,
+      1,
+      1
+     ],
+     [
+      28,
+      0,
+      0
+     ],
+     [
+      82,
+      1,
+      1
+     ],
+     [
+      90,
+      1,
+      1
+     ]
+    ],
+    "text": "Zuletzt zweimal in der Startelf mit 82 und 90 Minuten und je einem Tor. Sie hat die meisten Ligatore beim FC Bayern.",
+    "kb": "Nächster Gegner ist der HSV, auswärts am 20.12. (HSV kassiert 2,1 Tore pro Spiel), vier Tage nach dem Spiel gegen Barcelona.",
+    "next": {
+     "k": "HSV",
+     "ort": "A",
+     "datum": "So 20.12."
+    }
+   },
    {
     "n": "Cornelia Kramer",
     "k": "B04",
     "big": "5",
-    "big_txt": "Ligatore in 11 Spielen",
+    "big_txt": "Ligatore in 12 Spielen",
     "s": [
      [
       82,
@@ -101,10 +778,15 @@
       76,
       1,
       0
+     ],
+     [
+      0,
+      0,
+      0
      ]
     ],
-    "text": "Dreimal in Folge in der Startelf, 247 Minuten und 9 Torschüsse in den drei Spielen davor. Gegen Köln am 14.12. fehlte sie angeschlagen. Sie ist Leverkusens Elfmeterschützin.",
-    "kb": "Nächster Gegner ist Mainz, auswärts am 20.12. (Mainz kassiert 3,0 Tore pro Spiel). Ob sie nach der Angeschlagenheit wieder dabei ist, hat der Verein noch nicht gesagt.",
+    "text": "Elfmal in Folge in der Startelf, gegen Köln am 14.12. fehlte sie angeschlagen. Sie ist Leverkusens Elfmeterschützin.",
+    "kb": "Nächster Gegner ist Mainz, auswärts am 20.12. (Mainz kassiert 3,0 Tore pro Spiel). Ob sie wieder dabei ist, hat der Verein noch nicht gesagt.",
     "next": {
      "k": "M05",
      "ort": "A",
@@ -501,9 +1183,9 @@
       "fakten": [
        "Köln holte zu Hause <b>13 Punkte</b> aus 6 Spielen (12:5 Tore).",
        "Stuttgart holte auswärts <b>8 Punkte</b> aus 6 Spielen (9:13 Tore).",
-       "Meiste Ligatore beider Teams: Pauline Bremer (Köln) mit <b>4</b>."
+       "Meiste Ligatore beider Teams: Lydia Andrade (Köln) mit <b>5</b>."
       ],
-      "kb": "Köln kassiert 1,4 Tore pro Spiel, Stuttgart 2,2. Das spricht eher für die Offensive von Köln."
+      "kb": "Köln kassiert 1,3 Tore pro Spiel, Stuttgart 2,2. Das spricht eher für die Offensive von Köln."
      },
      {
       "heim": "FCN",
@@ -524,7 +1206,8 @@
       "zeit": "14:00",
       "fakten": [
        "Leipzig holte zu Hause <b>6 Punkte</b> aus 6 Spielen (10:15 Tore).",
-       "Hoffenheim holte auswärts <b>4 Punkte</b> aus 6 Spielen (5:11 Tore)."
+       "Hoffenheim holte auswärts <b>4 Punkte</b> aus 6 Spielen (5:11 Tore).",
+       "Meiste Ligatore beider Teams: Alieke Tuin (Leipzig) mit <b>4</b>."
       ],
       "kb": "Leipzig kassiert 2,1 Tore pro Spiel, Hoffenheim 1,4. Das spricht eher für die Offensive von Hoffenheim."
      },
@@ -550,7 +1233,7 @@
        "Leverkusen holte auswärts <b>15 Punkte</b> aus 6 Spielen (12:6 Tore).",
        "Meiste Ligatore beider Teams: Cornelia Kramer (Leverkusen) mit <b>5</b>."
       ],
-      "kb": "Mainz kassiert 3,0 Tore pro Spiel, Leverkusen 1,3. Das spricht eher für die Offensive von Leverkusen."
+      "kb": "Mainz kassiert 3,0 Tore pro Spiel, Leverkusen 1,2. Das spricht eher für die Offensive von Leverkusen."
      },
      {
       "heim": "WOB",
@@ -575,11 +1258,11 @@
       "datum": "Fr 15.01.",
       "zeit": "18:30",
       "fakten": [
-       "Leverkusen holte zu Hause <b>7 Punkte</b> aus 5 Spielen (9:8 Tore).",
+       "Leverkusen holte zu Hause <b>8 Punkte</b> aus 6 Spielen (10:9 Tore).",
        "Leipzig holte auswärts <b>5 Punkte</b> aus 6 Spielen (8:10 Tore).",
        "Meiste Ligatore beider Teams: Cornelia Kramer (Leverkusen) mit <b>5</b>."
       ],
-      "kb": "Leverkusen kassiert 1,3 Tore pro Spiel, Leipzig 2,1. Das spricht eher für die Offensive von Leverkusen."
+      "kb": "Leverkusen kassiert 1,2 Tore pro Spiel, Leipzig 2,1. Das spricht eher für die Offensive von Leverkusen."
      },
      {
       "heim": "WOB",
@@ -600,7 +1283,8 @@
       "zeit": "14:00",
       "fakten": [
        "Werder holte zu Hause <b>16 Punkte</b> aus 7 Spielen (14:6 Tore).",
-       "Mainz holte auswärts <b>1 Punkte</b> aus 6 Spielen (2:19 Tore)."
+       "Mainz holte auswärts <b>1 Punkte</b> aus 6 Spielen (2:19 Tore).",
+       "Meiste Ligatore beider Teams: Luna Vanzeir (Werder) mit <b>4</b>."
       ],
       "kb": "Werder kassiert 1,5 Tore pro Spiel, Mainz 3,0. Das spricht eher für die Offensive von Werder."
      },
@@ -611,7 +1295,8 @@
       "zeit": "14:00",
       "fakten": [
        "Freiburg holte zu Hause <b>9 Punkte</b> aus 7 Spielen (7:11 Tore).",
-       "HSV holte auswärts <b>0 Punkte</b> aus 7 Spielen (3:17 Tore)."
+       "HSV holte auswärts <b>0 Punkte</b> aus 7 Spielen (3:17 Tore).",
+       "Meiste Ligatore beider Teams: Svea Stoldt (HSV) mit <b>5</b>."
       ],
       "kb": "Freiburg kassiert 1,8 Tore pro Spiel, HSV 2,1. Die Abwehrwerte liegen nah beieinander."
      },
@@ -634,9 +1319,10 @@
       "zeit": "18:30",
       "fakten": [
        "Köln holte zu Hause <b>13 Punkte</b> aus 6 Spielen (12:5 Tore).",
-       "Frankfurt holte auswärts <b>16 Punkte</b> aus 6 Spielen (15:5 Tore)."
+       "Frankfurt holte auswärts <b>16 Punkte</b> aus 6 Spielen (15:5 Tore).",
+       "Meiste Ligatore beider Teams: Lydia Andrade (Köln) mit <b>5</b>."
       ],
-      "kb": "Köln kassiert 1,4 Tore pro Spiel, Frankfurt 1,0. Die Abwehrwerte liegen nah beieinander."
+      "kb": "Köln kassiert 1,3 Tore pro Spiel, Frankfurt 1,0. Die Abwehrwerte liegen nah beieinander."
      },
      {
       "heim": "VFB",
@@ -651,21 +1337,179 @@
       "kb": "Stuttgart kassiert 2,2 Tore pro Spiel, Hoffenheim 1,4. Das spricht eher für die Offensive von Hoffenheim."
      }
     ]
+   },
+   {
+    "md": 15,
+    "partien": [
+     {
+      "heim": "M05",
+      "gast": "FCB",
+      "datum": "Fr 22.01.",
+      "zeit": "18:30",
+      "fakten": [
+       "Mainz holte zu Hause <b>3 Punkte</b> aus 6 Spielen (5:17 Tore).",
+       "FC Bayern holte auswärts <b>15 Punkte</b> aus 5 Spielen (17:5 Tore).",
+       "Meiste Ligatore beider Teams: Edna Imade (FC Bayern) mit <b>8</b>."
+      ],
+      "kb": "Mainz kassiert 3,0 Tore pro Spiel, FC Bayern 0,8. Das spricht eher für die Offensive von FC Bayern."
+     },
+     {
+      "heim": "WOB",
+      "gast": "B04",
+      "datum": "Sa 23.01.",
+      "zeit": "12:00",
+      "fakten": [
+       "Wolfsburg holte zu Hause <b>9 Punkte</b> aus 4 Spielen (9:7 Tore).",
+       "Leverkusen holte auswärts <b>15 Punkte</b> aus 6 Spielen (12:6 Tore).",
+       "Meiste Ligatore beider Teams: Ella Peddemors (Wolfsburg) mit <b>11</b>."
+      ],
+      "kb": "Wolfsburg kassiert 1,2 Tore pro Spiel, Leverkusen 1,2. Die Abwehrwerte liegen nah beieinander."
+     },
+     {
+      "heim": "TSG",
+      "gast": "KOE",
+      "datum": "Sa 23.01.",
+      "zeit": "14:00",
+      "fakten": [
+       "Hoffenheim holte zu Hause <b>12 Punkte</b> aus 6 Spielen (13:6 Tore).",
+       "Köln holte auswärts <b>7 Punkte</b> aus 6 Spielen (8:11 Tore).",
+       "Meiste Ligatore beider Teams: Lydia Andrade (Köln) mit <b>5</b>."
+      ],
+      "kb": "Hoffenheim kassiert 1,4 Tore pro Spiel, Köln 1,3. Die Abwehrwerte liegen nah beieinander."
+     },
+     {
+      "heim": "FCU",
+      "gast": "SCF",
+      "datum": "So 24.01.",
+      "zeit": "14:00",
+      "fakten": [
+       "Union holte zu Hause <b>8 Punkte</b> aus 7 Spielen (7:12 Tore).",
+       "Freiburg holte auswärts <b>4 Punkte</b> aus 5 Spielen (6:10 Tore)."
+      ],
+      "kb": "Union kassiert 1,8 Tore pro Spiel, Freiburg 1,8. Die Abwehrwerte liegen nah beieinander."
+     },
+     {
+      "heim": "HSV",
+      "gast": "VFB",
+      "datum": "So 24.01.",
+      "zeit": "16:00",
+      "fakten": [
+       "HSV holte zu Hause <b>9 Punkte</b> aus 5 Spielen (17:8 Tore).",
+       "Stuttgart holte auswärts <b>8 Punkte</b> aus 6 Spielen (9:13 Tore).",
+       "Meiste Ligatore beider Teams: Svea Stoldt (HSV) mit <b>5</b>."
+      ],
+      "kb": "HSV kassiert 2,1 Tore pro Spiel, Stuttgart 2,2. Die Abwehrwerte liegen nah beieinander."
+     },
+     {
+      "heim": "FCN",
+      "gast": "SGE",
+      "datum": "So 24.01.",
+      "zeit": "18:30",
+      "fakten": [
+       "Nürnberg holte zu Hause <b>4 Punkte</b> aus 5 Spielen (8:14 Tore).",
+       "Frankfurt holte auswärts <b>16 Punkte</b> aus 6 Spielen (15:5 Tore).",
+       "Meiste Ligatore beider Teams: Fany Proniez (Nürnberg) mit <b>5</b>."
+      ],
+      "kb": "Nürnberg kassiert 2,5 Tore pro Spiel, Frankfurt 1,0. Das spricht eher für die Offensive von Frankfurt."
+     },
+     {
+      "heim": "RBL",
+      "gast": "SVW",
+      "datum": "Mo 25.01.",
+      "zeit": "18:00",
+      "fakten": [
+       "Leipzig holte zu Hause <b>6 Punkte</b> aus 6 Spielen (10:15 Tore).",
+       "Werder holte auswärts <b>4 Punkte</b> aus 5 Spielen (9:12 Tore).",
+       "Meiste Ligatore beider Teams: Alieke Tuin (Leipzig) mit <b>4</b>."
+      ],
+      "kb": "Leipzig kassiert 2,1 Tore pro Spiel, Werder 1,5. Das spricht eher für die Offensive von Werder."
+     }
+    ]
    }
   ]
  },
  "kalender": {
-  "titel": "Belastung bis 29.12.",
-  "von": "2026-12-08",
-  "bis": "2026-12-29",
+  "titel": "Belastung bis 05.01.",
+  "von": "2026-12-15",
+  "bis": "2027-01-05",
   "vereine": {
-   "FCB": [
+   "SGE": [
     {
-     "d": "11.12",
+     "d": "18.12",
      "art": "L",
      "ort": "H",
-     "txt": "Nürnberg"
-    },
+     "txt": "Freiburg"
+    }
+   ],
+   "SCF": [
+    {
+     "d": "18.12",
+     "art": "L",
+     "ort": "A",
+     "txt": "Frankfurt",
+     "km": 244
+    }
+   ],
+   "KOE": [
+    {
+     "d": "19.12",
+     "art": "L",
+     "ort": "H",
+     "txt": "Stuttgart"
+    }
+   ],
+   "VFB": [
+    {
+     "d": "19.12",
+     "art": "L",
+     "ort": "A",
+     "txt": "Köln",
+     "km": 289
+    }
+   ],
+   "FCN": [
+    {
+     "d": "19.12",
+     "art": "L",
+     "ort": "H",
+     "txt": "Werder"
+    }
+   ],
+   "SVW": [
+    {
+     "d": "19.12",
+     "art": "L",
+     "ort": "A",
+     "txt": "Nürnberg",
+     "km": 435
+    }
+   ],
+   "RBL": [
+    {
+     "d": "20.12",
+     "art": "L",
+     "ort": "H",
+     "txt": "Hoffenheim"
+    }
+   ],
+   "TSG": [
+    {
+     "d": "20.12",
+     "art": "L",
+     "ort": "A",
+     "txt": "Leipzig",
+     "km": 340
+    }
+   ],
+   "HSV": [
+    {
+     "d": "20.12",
+     "art": "L",
+     "ort": "H",
+     "txt": "FC Bayern"
+    }
+   ],
+   "FCB": [
     {
      "d": "16.12",
      "art": "E",
@@ -680,104 +1524,7 @@
      "km": 610
     }
    ],
-   "FCN": [
-    {
-     "d": "11.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "FC Bayern",
-     "km": 140
-    },
-    {
-     "d": "19.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Werder"
-    }
-   ],
-   "SVW": [
-    {
-     "d": "12.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Frankfurt"
-    },
-    {
-     "d": "19.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Nürnberg",
-     "km": 435
-    }
-   ],
-   "SGE": [
-    {
-     "d": "12.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Werder",
-     "km": 328
-    },
-    {
-     "d": "18.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Freiburg"
-    }
-   ],
-   "TSG": [
-    {
-     "d": "12.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "HSV"
-    },
-    {
-     "d": "20.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Leipzig",
-     "km": 340
-    }
-   ],
-   "HSV": [
-    {
-     "d": "12.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Hoffenheim",
-     "km": 486
-    },
-    {
-     "d": "20.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "FC Bayern"
-    }
-   ],
-   "FCU": [
-    {
-     "d": "13.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Mainz"
-    },
-    {
-     "d": "21.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Wolfsburg",
-     "km": 188
-    }
-   ],
    "M05": [
-    {
-     "d": "13.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Union",
-     "km": 463
-    },
     {
      "d": "20.12",
      "art": "L",
@@ -785,73 +1532,7 @@
      "txt": "Leverkusen"
     }
    ],
-   "SCF": [
-    {
-     "d": "13.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Wolfsburg"
-    },
-    {
-     "d": "18.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Frankfurt",
-     "km": 244
-    }
-   ],
-   "WOB": [
-    {
-     "d": "13.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Freiburg",
-     "km": 536
-    },
-    {
-     "d": "21.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Union"
-    }
-   ],
-   "VFB": [
-    {
-     "d": "13.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Leipzig"
-    },
-    {
-     "d": "19.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Köln",
-     "km": 289
-    }
-   ],
-   "RBL": [
-    {
-     "d": "13.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Stuttgart",
-     "km": 364
-    },
-    {
-     "d": "20.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Hoffenheim"
-    }
-   ],
    "B04": [
-    {
-     "d": "14.12",
-     "art": "L",
-     "ort": "H",
-     "txt": "Köln"
-    },
     {
      "d": "20.12",
      "art": "L",
@@ -860,77 +1541,80 @@
      "km": 146
     }
    ],
-   "KOE": [
+   "WOB": [
     {
-     "d": "14.12",
-     "art": "L",
-     "ort": "A",
-     "txt": "Leverkusen",
-     "km": 12
-    },
-    {
-     "d": "19.12",
+     "d": "21.12",
      "art": "L",
      "ort": "H",
-     "txt": "Stuttgart"
+     "txt": "Union"
+    }
+   ],
+   "FCU": [
+    {
+     "d": "21.12",
+     "art": "L",
+     "ort": "A",
+     "txt": "Wolfsburg",
+     "km": 188
     }
    ]
   },
-  "hinweis": "Spieltag 12 endet am 14.12., Spieltag 13 folgt vom 18. bis 21.12. Ein weiteres Pflichtspiel hat in diesem Fenster nur der FC Bayern: am 16.12. in der Champions League gegen Barcelona, fünf Tage nach dem Ligaspiel gegen Nürnberg und vier Tage vor dem Spiel beim HSV."
+  "hinweis": "Spieltag 13 läuft vom 18. bis 21.12., danach ruht die Liga bis zum 15.01. Ein weiteres Pflichtspiel hat in diesem Fenster nur der FC Bayern: am 16.12. gegen Barcelona in der Champions League, vier Tage vor dem Spiel beim HSV. Pokal (Viertelfinale) und Europa Cup (Viertelfinale) gehen erst im Februar und März weiter."
  },
  "analyse": {
-  "id": "analyse-wolfsburg-kw50",
-  "verein": "WOB",
-  "tag": "AUSFALL",
-  "titel": "Wolfsburg ohne Huth: wer ihre Minuten und Standards übernimmt",
-  "teaser": "Huth begann jedes Ligaspiel und bereitete alle 4 Tore von Küver vor. Bis Jahresende fehlt sie, Fløe bekam zuletzt immer mehr Minuten.",
+  "id": "analyse-leipzig-kw51",
+  "verein": "RBL",
+  "tag": "STARTELF",
+  "titel": "Leipzig ohne Schasching und Ásgeirsdóttir: wer jetzt spielt",
+  "teaser": "Seit Spieltag 7 fehlt Schasching, seit Spieltag 9 Ásgeirsdóttir. Schimmer und van Dijk spielen jetzt durch, Leipzig traf in 5 Spielen 5-mal.",
   "stats": [
    [
-    "960",
-    "Ligaminuten von 990 möglichen für Huth, 11 von 11 Spielen in der Startelf"
+    "13 und 5",
+    "Ligatore an den Spieltagen 1 bis 7 und 8 bis 12, unter den 5 ist ein Eigentor von Köln"
    ],
    [
-    "6",
-    "Torbeteiligungen von Huth: 1 Tor, 5 Vorlagen, davon 4 für Küver"
+    "0",
+    "Ligaminuten von Schasching seit Spieltag 7, davor 540 Minuten und Leipzigs einziges Elfmetertor"
    ],
    [
-    "17, 30, 33, 90",
-    "Minuten von Fløe an den Spieltagen 8 bis 11, dazu 2 Tore"
+    "270",
+    "Minuten von Schimmer in den letzten 3 Spielen, an den Spieltagen 1 bis 5 ohne Einsatz"
    ]
   ],
   "spalten": [
-   "Nürnberg",
    "Leverkusen",
    "Werder",
-   "Stuttgart",
-   "Hoffenheim",
    "HSV",
+   "Nürnberg",
+   "Union",
    "Mainz",
+   "Freiburg",
+   "FC Bayern",
    "Köln",
    "Frankfurt",
-   "FC Bayern",
-   "Leipzig"
+   "Wolfsburg",
+   "Stuttgart"
   ],
   "cl_ab": null,
   "matrix": {
-   "Huth": {
+   "Schasching": {
     "1": [
      "S",
      90,
      0,
-     "1 Vorlage (Küver)"
+     ""
     ],
     "2": [
      "S",
      90,
      0,
-     "Freistoß"
+     ""
     ],
     "3": [
      "S",
      90,
      0,
-     "2 Vorlagen (Küver)"
+     ""
     ],
     "4": [
      "S",
@@ -947,371 +1631,11 @@
     "6": [
      "S",
      90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     90,
      1,
-     "Freistoß"
-    ],
-    "8": [
-     "S",
-     80,
-     0,
-     "Ecke, Vorlage zum Kopfballtor von Küver"
-    ],
-    "9": [
-     "S",
-     90,
-     0,
-     "1 Vorlage (Peddemors)"
-    ],
-    "10": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "11": [
-     "S",
-     70,
-     0,
-     "Ecke; in der 70. Minute verletzt ausgewechselt"
+     "Tor per Elfmeter"
     ]
    },
-   "Peddemors": {
-    "1": [
-     "S",
-     90,
-     2,
-     "Ecke"
-    ],
-    "2": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "3": [
-     "S",
-     90,
-     0,
-     "Freistoß, Vorlage (Alber)"
-    ],
-    "4": [
-     "S",
-     90,
-     1,
-     "1 Vorlage (Zicai)"
-    ],
-    "5": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     1,
-     ""
-    ],
-    "7": [
-     "S",
-     90,
-     2,
-     ""
-    ],
-    "8": [
-     "S",
-     90,
-     2,
-     "Freistoß"
-    ],
-    "9": [
-     "S",
-     90,
-     2,
-     "1 Vorlage (Vallotto)"
-    ],
-    "10": [
-     "S",
-     90,
-     0,
-     "1 Vorlage (Fløe)"
-    ],
-    "11": [
-     "S",
-     90,
-     0,
-     ""
-    ]
-   },
-   "Küver": {
-    "1": [
-     "S",
-     90,
-     1,
-     "Tor nach Vorlage Huth"
-    ],
-    "2": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "3": [
-     "E",
-     25,
-     2,
-     "beide Tore nach Vorlage Huth"
-    ],
-    "4": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "5": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     66,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     90,
-     1,
-     "Kopfball nach Huth-Ecke"
-    ],
-    "9": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
-     0,
-     ""
-    ]
-   },
-   "Fløe": {
-    "8": [
-     "E",
-     17,
-     0,
-     ""
-    ],
-    "9": [
-     "E",
-     30,
-     0,
-     ""
-    ],
-    "10": [
-     "E",
-     33,
-     1,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
-     1,
-     "erste Ligastartelf, Tor zum 1:0 und Vorlage zum 2:0"
-    ]
-   },
-   "Bussy": {
-    "2": [
-     "E",
-     6,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     62,
-     0,
-     ""
-    ],
-    "6": [
-     "E",
-     30,
-     0,
-     ""
-    ],
-    "7": [
-     "E",
-     25,
-     1,
-     ""
-    ],
-    "8": [
-     "S",
-     67,
-     0,
-     ""
-    ],
-    "9": [
-     "E",
-     30,
-     0,
-     ""
-    ],
-    "10": [
-     "E",
-     33,
-     0,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
-     0,
-     "Startelf, 90 Minuten"
-    ]
-   },
-   "Vallotto": {
-    "1": [
-     "S",
-     61,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     66,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     61,
-     0,
-     ""
-    ],
-    "5": [
-     "S",
-     46,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     54,
-     0,
-     "1 Vorlage (Huth)"
-    ],
-    "9": [
-     "S",
-     70,
-     1,
-     ""
-    ],
-    "10": [
-     "S",
-     58,
-     0,
-     ""
-    ],
-    "11": [
-     "S",
-     90,
-     1,
-     ""
-    ]
-   },
-   "Zicai": {
-    "1": [
-     "S",
-     90,
-     2,
-     ""
-    ],
-    "2": [
-     "S",
-     85,
-     1,
-     ""
-    ],
-    "3": [
-     "S",
-     56,
-     0,
-     ""
-    ],
-    "4": [
-     "E",
-     29,
-     1,
-     ""
-    ],
-    "5": [
-     "S",
-     68,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     61,
-     0,
-     ""
-    ],
-    "7": [
-     "S",
-     66,
-     0,
-     ""
-    ],
-    "8": [
-     "E",
-     24,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     61,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     58,
-     0,
-     ""
-    ],
-    "11": [
-     "E",
-     21,
-     0,
-     "kam in der 70. Minute für Huth"
-    ]
-   },
-   "Prašnikar": {
+   "Ásgeirsdóttir": {
     "1": [
      "S",
      90,
@@ -1319,70 +1643,38 @@
      ""
     ],
     "2": [
-     "E",
-     31,
-     0,
-     ""
-    ],
-    "3": [
-     "S",
-     90,
-     0,
-     ""
-    ],
-    "4": [
-     "S",
-     90,
-     0,
-     "Freistoß"
-    ],
-    "5": [
-     "S",
-     59,
-     0,
-     ""
-    ],
-    "6": [
-     "S",
-     74,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     74,
-     0,
-     ""
-    ],
-    "9": [
-     "S",
-     61,
-     0,
-     ""
-    ],
-    "10": [
-     "S",
-     58,
-     0,
-     ""
-    ]
-   },
-   "Lattwein": {
-    "5": [
      "E",
      45,
      0,
      ""
     ],
+    "3": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
+     90,
+     2,
+     ""
+    ],
+    "5": [
+     "S",
+     90,
+     0,
+     ""
+    ],
     "6": [
-     "E",
-     30,
+     "S",
+     84,
      0,
      ""
     ],
     "7": [
-     "E",
-     37,
+     "S",
+     90,
      0,
      ""
     ],
@@ -1392,61 +1684,489 @@
      0,
      ""
     ],
-    "10": [
-     "E",
-     33,
+    "9": [
+     "V",
      0,
-     ""
+     0,
+     "verletzt (Muskelverletzung Oberschenkel)"
+    ],
+    "10": [
+     "V",
+     0,
+     0,
+     "verletzt (Muskelverletzung Oberschenkel)"
     ],
     "11": [
      "V",
      0,
      0,
-     "vom Verein für ein Spiel suspendiert"
+     "verletzt (Muskelverletzung Oberschenkel)"
+    ],
+    "12": [
+     "V",
+     0,
+     0,
+     "verletzt (Muskelverletzung Oberschenkel)"
     ]
    },
-   "Kerim-Lindland": {
+   "Starke": {
+    "1": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "7": [
+     "E",
+     45,
+     0,
+     ""
+    ],
+    "8": [
+     "S",
+     65,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "10": [
+     "V",
+     0,
+     0,
+     "verletzt (Achillessehnenriss)"
+    ],
+    "11": [
+     "V",
+     0,
+     0,
+     "verletzt (Achillessehnenriss)"
+    ],
+    "12": [
+     "V",
+     0,
+     0,
+     "verletzt (Achillessehnenriss)"
+    ]
+   },
+   "Joly": {
+    "1": [
+     "S",
+     80,
+     0,
+     ""
+    ],
     "2": [
      "S",
-     60,
+     72,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
+     79,
+     0,
+     ""
+    ],
+    "6": [
+     "S",
+     29,
+     0,
+     ""
+    ]
+   },
+   "Schimmer": {
+    "6": [
+     "E",
+     17,
+     0,
+     ""
+    ],
+    "7": [
+     "S",
+     46,
+     0,
+     ""
+    ],
+    "8": [
+     "E",
+     45,
+     1,
+     ""
+    ],
+    "9": [
+     "S",
+     76,
+     0,
+     ""
+    ],
+    "10": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "12": [
+     "S",
+     90,
+     0,
+     ""
+    ]
+   },
+   "van Dijk": {
+    "1": [
+     "E",
+     22,
+     0,
+     ""
+    ],
+    "2": [
+     "E",
+     45,
+     0,
+     ""
+    ],
+    "3": [
+     "S",
+     63,
+     0,
+     ""
+    ],
+    "7": [
+     "E",
+     29,
+     2,
+     ""
+    ],
+    "8": [
+     "E",
+     45,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     76,
+     0,
+     ""
+    ],
+    "10": [
+     "S",
+     86,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "12": [
+     "S",
+     90,
+     1,
+     ""
+    ]
+   },
+   "Boboy": {
+    "1": [
+     "S",
+     69,
+     0,
+     ""
+    ],
+    "2": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "3": [
+     "S",
+     90,
+     1,
+     ""
+    ],
+    "4": [
+     "S",
+     90,
      0,
      ""
     ],
     "5": [
-     "E",
-     32,
+     "S",
+     90,
      1,
      ""
     ],
     "6": [
-     "E",
-     17,
+     "S",
+     84,
      1,
      ""
     ],
     "7": [
      "S",
      90,
-     1,
+     0,
+     ""
+    ],
+    "8": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "10": [
+     "S",
+     90,
+     0,
      ""
     ],
     "11": [
-     "E",
+     "S",
+     84,
      1,
+     ""
+    ],
+    "12": [
+     "S",
+     85,
      0,
      ""
     ]
    },
-   "Minge": {
+   "Tuin": {
     "1": [
      "S",
-     83,
-     2,
+     90,
+     0,
      ""
     ],
     "2": [
      "S",
+     83,
+     0,
+     ""
+    ],
+    "3": [
+     "S",
+     89,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
      90,
+     0,
+     ""
+    ],
+    "5": [
+     "S",
+     85,
+     1,
+     ""
+    ],
+    "6": [
+     "S",
+     90,
+     1,
+     ""
+    ],
+    "7": [
+     "S",
+     73,
+     1,
+     ""
+    ],
+    "8": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "10": [
+     "S",
+     90,
+     1,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "12": [
+     "S",
+     90,
+     0,
+     ""
+    ]
+   },
+   "Simonsson": {
+    "1": [
+     "S",
+     60,
+     0,
+     ""
+    ],
+    "2": [
+     "S",
+     46,
+     0,
+     ""
+    ],
+    "3": [
+     "S",
+     63,
+     0,
+     ""
+    ],
+    "4": [
+     "E",
+     27,
+     0,
+     ""
+    ],
+    "5": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "6": [
+     "S",
+     74,
+     0,
+     ""
+    ],
+    "7": [
+     "E",
+     18,
+     0,
+     ""
+    ],
+    "8": [
+     "S",
+     46,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     62,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     66,
+     0,
+     ""
+    ],
+    "12": [
+     "S",
+     71,
+     0,
+     ""
+    ]
+   },
+   "Norheim": {
+    "1": [
+     "E",
+     11,
+     0,
+     ""
+    ],
+    "2": [
+     "S",
+     62,
+     0,
+     ""
+    ],
+    "3": [
+     "E",
+     2,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "5": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "6": [
+     "E",
+     17,
+     0,
+     ""
+    ],
+    "7": [
+     "S",
+     80,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     62,
+     0,
+     ""
+    ],
+    "10": [
+     "E",
+     5,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "12": [
+     "S",
+     90,
+     0,
+     ""
+    ]
+   },
+   "Pusztai": {
+    "2": [
+     "E",
+     29,
      0,
      ""
     ],
@@ -1471,103 +2191,862 @@
     "6": [
      "S",
      90,
-     0,
+     1,
      ""
     ],
     "7": [
-     "S",
-     54,
-     0,
-     ""
-    ],
-    "8": [
-     "S",
-     67,
-     0,
-     ""
-    ],
-    "9": [
      "S",
      90,
      0,
      ""
     ],
+    "8": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "9": [
+     "S",
+     46,
+     0,
+     ""
+    ],
     "10": [
      "S",
-     78,
+     90,
      0,
      ""
     ],
     "11": [
      "S",
+     90,
+     0,
+     ""
+    ],
+    "12": [
+     "S",
+     90,
+     0,
+     ""
+    ]
+   },
+   "Hulst": {
+    "1": [
+     "E",
+     11,
+     0,
+     ""
+    ],
+    "3": [
+     "E",
+     28,
+     0,
+     ""
+    ],
+    "4": [
+     "S",
+     64,
+     0,
+     ""
+    ],
+    "5": [
+     "S",
+     90,
+     0,
+     ""
+    ],
+    "6": [
+     "E",
      62,
+     0,
+     ""
+    ],
+    "7": [
+     "E",
+     45,
+     0,
+     ""
+    ],
+    "8": [
+     "S",
+     46,
+     0,
+     ""
+    ],
+    "9": [
+     "E",
+     15,
+     0,
+     ""
+    ],
+    "10": [
+     "E",
+     35,
+     0,
+     ""
+    ],
+    "11": [
+     "S",
+     84,
      0,
      ""
     ]
    }
   },
   "vorschau": [
-   "Huth",
-   "Peddemors",
-   "Fløe",
-   "Bussy",
-   "Küver"
+   "Schasching",
+   "Ásgeirsdóttir",
+   "Schimmer",
+   "van Dijk"
   ],
   "kurz": [
-   "Huth begann alle 11 Ligaspiele (960 Minuten) und fällt laut Kicker und WAZ bis Jahresende aus.",
-   "Sie bereitete 5 Tore vor, alle 4 Ligatore von Küver. Dazu trat sie Ecken und Freistöße.",
-   "Fløe kam zuletzt auf 17, 30, 33 und 90 Minuten, mit 2 Toren. Bei Standards folgt Peddemors."
+   "Schasching (Elfmeter, Ecken) spielte seit Spieltag 7 keine Ligaminute, einen Grund nennt Leipzig nicht.",
+   "Ásgeirsdóttir fehlt seit Spieltag 9 verletzt, Starke seit Spieltag 10 mit Achillessehnenriss.",
+   "Schimmer und van Dijk spielten zuletzt 270 und 266 von 270 Minuten. Leipzig traf in 5 Spielen 5-mal."
   ],
   "ausblick": [
    {
-    "md": 12,
-    "datum": "2026-12-13",
-    "gk": "SCF",
-    "ha": "A",
-    "satz": "Erstes Spiel ohne Huth, in Freiburg, das zu Hause 9 Punkte aus 6 Spielen holte (7:9 Tore).",
+    "md": 13,
+    "datum": "2026-12-20",
+    "gk": "TSG",
+    "ha": "H",
+    "satz": "Heimspiel gegen Hoffenheim, das auswärts 11 Tore in 6 Spielen kassierte. Fenger fehlt Hoffenheim gesperrt.",
     "namen": [
-     "Fløe",
-     "Bussy",
-     "Vallotto",
-     "Zicai"
+     "Schimmer",
+     "van Dijk",
+     "Pusztai",
+     "Norheim"
     ],
     "fehlt": [
-     "Huth verletzt"
+     "Ásgeirsdóttir verletzt",
+     "Starke verletzt"
     ],
-    "kb": "Einsatz offen"
+    "kb": "Stammelf",
+    "kbart": "gut"
    },
    {
-    "md": 13,
-    "datum": "2026-12-21",
-    "gk": "FCU",
-    "ha": "H",
-    "satz": "Heimspiel gegen Union, das 2,0 Tore pro Spiel kassiert. Huth fehlt laut Kicker auch hier.",
+    "md": 14,
+    "datum": "2027-01-15",
+    "gk": "B04",
+    "ha": "A",
+    "satz": "Bei Leverkusen, das zu Hause 9 Tore in 6 Spielen kassierte. Ob Ásgeirsdóttir dann wieder spielt, ist offen.",
     "namen": [
-     "Fløe",
-     "Bussy",
-     "Peddemors"
+     "Schimmer",
+     "van Dijk",
+     "Ásgeirsdóttir"
     ],
     "fehlt": [
-     "Huth verletzt"
+     "Starke verletzt"
     ],
     "kb": "Einsatz offen"
    }
   ],
   "text": [
-   "Svenja Huth stand in allen 11 Ligaspielen in der Startelf und spielte 960 von 990 möglichen Minuten. Mehr hatten bei Wolfsburg nur Peddemors und Torhüterin Johannes mit je 990. In Leipzig wurde sie in der 70. Minute für Zicai ausgewechselt. Laut Kicker und WAZ fällt sie mit einer Bänderverletzung bis zum Jahresende aus, also in Freiburg (13.12.) und gegen Union (21.12.).",
-   "Huth war an 6 der 32 Wolfsburger Ligatore direkt beteiligt: 1 Tor, 5 Vorlagen. Alle 4 Ligatore der Abwehrspielerin Camilla Küver bereitete sie vor, gegen Köln per Ecke von rechts zum Kopfballtor. Bei den im Sportschau-Ticker erfassten Standards trat Huth 2 Ecken und 2 Freistöße, Peddemors 1 Ecke und 2 Freistöße, Prašnikar 1 Freistoß.",
-   "Wer die Minuten übernimmt, deutet sich an. Cecilie Fløe kam an den Spieltagen 8 bis 11 auf 17, 30, 33 und 90 Minuten. Sie traf gegen den FC Bayern und in Leipzig und bereitete dort das 2:0 von Vallotto vor. Kessya Bussy begann in Leipzig und spielte durch. Cora Zicai, die für Huth kam, spielte seit Spieltag 8 nur noch 24, 61, 58 und 21 Minuten."
+   "Bis Spieltag 6 hatte Leipzig eine klare Offensive: Schasching begann alle 6 Spiele (540 Minuten, dazu das einzige Elfmetertor des Teams), Ásgeirsdóttir begann 7 der ersten 8 Spiele und traf zweimal. Leipzig holte an den Spieltagen 1 bis 7 10 Punkte und schoss 13 Tore.",
+   "Seit Spieltag 7 steht Schasching in keinem Ligaspiel mehr auf dem Platz. Laut Status fehlte sie schon in Freiburg ohne genannten Grund. Ásgeirsdóttir fällt seit dem 6.11. mit einer Muskelverletzung im vorderen Oberschenkel aus, Starke verletzte sich vor Spieltag 10 beim Aufwärmen (Achillessehnenriss). Joly kam seit Spieltag 7 ebenfalls nicht mehr zum Einsatz.",
+   "Die Minuten gingen an Spielerinnen, die vorher kaum eine Rolle hatten: Schimmer spielte an den Spieltagen 1 bis 5 gar nicht und begann die letzten 4 Spiele, zuletzt dreimal über die volle Spielzeit. Van Dijk kam an den Spieltagen 4 bis 6 nicht zum Einsatz und spielte zuletzt 86, 90 und 90 Minuten. Tuin und Boboy begannen alle 12 Spiele.",
+   "An den Spieltagen 8 bis 12 holte Leipzig 1 Punkt, schoss 5 Tore (eines davon ein Eigentor von Köln) und kassierte 16. Die 5 Tore erzielten Schimmer, Tuin, Boboy und van Dijk, dazu das Eigentor."
   ],
   "einschaetzung": [
-   "Unsere Einschätzung: Bei Ecken und Freistößen dürfte Peddemors mehr übernehmen. Sie trat schon in 3 Spielen Standards, spielte jede Ligaminute und traf 11 Mal in 11 Spielen.",
-   "Für Küver fällt die Vorlagengeberin aller 4 Tore weg. Solange Huth fehlt, rechnen wir bei ihr mit weniger Torgefahr.",
-   "Für die offenen Minuten kommen nach den Zahlen am ehesten Fløe und Bussy infrage. Wer in Freiburg beginnt, ist offen, nach einem Spiel ohne Huth gibt es noch kein festes Muster."
+   "Unsere Einschätzung: Leipzigs Offensive für die nächsten Spiele steht. Schimmer, van Dijk, Tuin und Boboy begannen die letzten 3 Spiele alle, Pusztai ebenfalls. Gegen Hoffenheim, das auswärts 11 Tore in 6 Spielen kassierte, erwarten wir diese Elf.",
+   "Bei Schasching gibt es seit 6 Spielen keine Minute und keinen genannten Grund. Für Kickbase heißt das: Sie bringt derzeit keine Punkte, und die Rolle als Elfmeter und Eckenschützin ist ohne sie nicht belegt. Bei Ecken trat zuletzt Tuin an.",
+   "Ásgeirsdóttir könnte laut unserer Rückkehr-Einschätzung gegen Hoffenheim in den Kader zurückkehren, die Startelf erwarten wir frühestens nach der Winterpause. Wer dann weichen müsste, ist offen."
   ],
-  "kb": "Unsere Einschätzung: In Freiburg und gegen Union fehlt Huth. Peddemors bleibt mit 990 von 990 Minuten die feste Größe, bei Fløe und Bussy ist der Einsatz offen, bei Küver fällt die Vorlagengeberin weg.",
-  "quelle": "Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 11. Verletzung: Kicker und WAZ (23.11.).",
-  "news_zeit": "2026-12-08T12:00"
+  "kb": "Unsere Einschätzung: Schimmer und van Dijk sind derzeit feste Kräfte in Leipzigs Offensive, Tuin und Boboy ohnehin. Bei Schasching ist ein Einsatz offen, solange Leipzig keinen Grund nennt. Ásgeirsdóttir dürfte nach der Rückkehr zunächst kürzer spielen.",
+  "quelle": "Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 12. Verletzungen: RB Leipzig (6.11. und 17.11.).",
+  "news_zeit": "2026-12-15T12:00"
  },
  "analyse_archiv": [
+  {
+   "id": "analyse-wolfsburg-kw50",
+   "verein": "WOB",
+   "tag": "AUSFALL",
+   "titel": "Wolfsburg ohne Huth: wer ihre Minuten und Standards übernimmt",
+   "teaser": "Huth begann jedes Ligaspiel und bereitete alle 4 Tore von Küver vor. Bis Jahresende fehlt sie, Fløe bekam zuletzt immer mehr Minuten.",
+   "stats": [
+    [
+     "960",
+     "Ligaminuten von 990 möglichen für Huth, 11 von 11 Spielen in der Startelf"
+    ],
+    [
+     "6",
+     "Torbeteiligungen von Huth: 1 Tor, 5 Vorlagen, davon 4 für Küver"
+    ],
+    [
+     "17, 30, 33, 90",
+     "Minuten von Fløe an den Spieltagen 8 bis 11, dazu 2 Tore"
+    ]
+   ],
+   "spalten": [
+    "Nürnberg",
+    "Leverkusen",
+    "Werder",
+    "Stuttgart",
+    "Hoffenheim",
+    "HSV",
+    "Mainz",
+    "Köln",
+    "Frankfurt",
+    "FC Bayern",
+    "Leipzig"
+   ],
+   "cl_ab": null,
+   "matrix": {
+    "Huth": {
+     "1": [
+      "S",
+      90,
+      0,
+      "1 Vorlage (Küver)"
+     ],
+     "2": [
+      "S",
+      90,
+      0,
+      "Freistoß"
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      "2 Vorlagen (Küver)"
+     ],
+     "4": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "5": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      1,
+      "Freistoß"
+     ],
+     "8": [
+      "S",
+      80,
+      0,
+      "Ecke, Vorlage zum Kopfballtor von Küver"
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      "1 Vorlage (Peddemors)"
+     ],
+     "10": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      70,
+      0,
+      "Ecke; in der 70. Minute verletzt ausgewechselt"
+     ]
+    },
+    "Peddemors": {
+     "1": [
+      "S",
+      90,
+      2,
+      "Ecke"
+     ],
+     "2": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      "Freistoß, Vorlage (Alber)"
+     ],
+     "4": [
+      "S",
+      90,
+      1,
+      "1 Vorlage (Zicai)"
+     ],
+     "5": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      2,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      2,
+      "Freistoß"
+     ],
+     "9": [
+      "S",
+      90,
+      2,
+      "1 Vorlage (Vallotto)"
+     ],
+     "10": [
+      "S",
+      90,
+      0,
+      "1 Vorlage (Fløe)"
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      ""
+     ]
+    },
+    "Küver": {
+     "1": [
+      "S",
+      90,
+      1,
+      "Tor nach Vorlage Huth"
+     ],
+     "2": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "3": [
+      "E",
+      25,
+      2,
+      "beide Tore nach Vorlage Huth"
+     ],
+     "4": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "5": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      66,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      1,
+      "Kopfball nach Huth-Ecke"
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      ""
+     ]
+    },
+    "Fløe": {
+     "8": [
+      "E",
+      17,
+      0,
+      ""
+     ],
+     "9": [
+      "E",
+      30,
+      0,
+      ""
+     ],
+     "10": [
+      "E",
+      33,
+      1,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      1,
+      "erste Ligastartelf, Tor zum 1:0 und Vorlage zum 2:0"
+     ]
+    },
+    "Bussy": {
+     "2": [
+      "E",
+      6,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      62,
+      0,
+      ""
+     ],
+     "6": [
+      "E",
+      30,
+      0,
+      ""
+     ],
+     "7": [
+      "E",
+      25,
+      1,
+      ""
+     ],
+     "8": [
+      "S",
+      67,
+      0,
+      ""
+     ],
+     "9": [
+      "E",
+      30,
+      0,
+      ""
+     ],
+     "10": [
+      "E",
+      33,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      0,
+      "Startelf, 90 Minuten"
+     ]
+    },
+    "Vallotto": {
+     "1": [
+      "S",
+      61,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      66,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      61,
+      0,
+      ""
+     ],
+     "5": [
+      "S",
+      46,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      54,
+      0,
+      "1 Vorlage (Huth)"
+     ],
+     "9": [
+      "S",
+      70,
+      1,
+      ""
+     ],
+     "10": [
+      "S",
+      58,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      90,
+      1,
+      ""
+     ]
+    },
+    "Zicai": {
+     "1": [
+      "S",
+      90,
+      2,
+      ""
+     ],
+     "2": [
+      "S",
+      85,
+      1,
+      ""
+     ],
+     "3": [
+      "S",
+      56,
+      0,
+      ""
+     ],
+     "4": [
+      "E",
+      29,
+      1,
+      ""
+     ],
+     "5": [
+      "S",
+      68,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      61,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      66,
+      0,
+      ""
+     ],
+     "8": [
+      "E",
+      24,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      61,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      58,
+      0,
+      ""
+     ],
+     "11": [
+      "E",
+      21,
+      0,
+      "kam in der 70. Minute für Huth"
+     ]
+    },
+    "Prašnikar": {
+     "1": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "2": [
+      "E",
+      31,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      90,
+      0,
+      "Freistoß"
+     ],
+     "5": [
+      "S",
+      59,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      74,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      74,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      61,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      58,
+      0,
+      ""
+     ]
+    },
+    "Lattwein": {
+     "5": [
+      "E",
+      45,
+      0,
+      ""
+     ],
+     "6": [
+      "E",
+      30,
+      0,
+      ""
+     ],
+     "7": [
+      "E",
+      37,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "E",
+      33,
+      0,
+      ""
+     ],
+     "11": [
+      "V",
+      0,
+      0,
+      "vom Verein für ein Spiel suspendiert"
+     ]
+    },
+    "Kerim-Lindland": {
+     "2": [
+      "S",
+      60,
+      0,
+      ""
+     ],
+     "5": [
+      "E",
+      32,
+      1,
+      ""
+     ],
+     "6": [
+      "E",
+      17,
+      1,
+      ""
+     ],
+     "7": [
+      "S",
+      90,
+      1,
+      ""
+     ],
+     "11": [
+      "E",
+      1,
+      0,
+      ""
+     ]
+    },
+    "Minge": {
+     "1": [
+      "S",
+      83,
+      2,
+      ""
+     ],
+     "2": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "3": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "4": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "5": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "6": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "7": [
+      "S",
+      54,
+      0,
+      ""
+     ],
+     "8": [
+      "S",
+      67,
+      0,
+      ""
+     ],
+     "9": [
+      "S",
+      90,
+      0,
+      ""
+     ],
+     "10": [
+      "S",
+      78,
+      0,
+      ""
+     ],
+     "11": [
+      "S",
+      62,
+      0,
+      ""
+     ]
+    }
+   },
+   "vorschau": [
+    "Huth",
+    "Peddemors",
+    "Fløe",
+    "Bussy",
+    "Küver"
+   ],
+   "kurz": [
+    "Huth begann alle 11 Ligaspiele (960 Minuten) und fällt laut Kicker und WAZ bis Jahresende aus.",
+    "Sie bereitete 5 Tore vor, alle 4 Ligatore von Küver. Dazu trat sie Ecken und Freistöße.",
+    "Fløe kam zuletzt auf 17, 30, 33 und 90 Minuten, mit 2 Toren. Bei Standards folgt Peddemors."
+   ],
+   "ausblick": [
+    {
+     "md": 12,
+     "datum": "2026-12-13",
+     "gk": "SCF",
+     "ha": "A",
+     "satz": "Erstes Spiel ohne Huth, in Freiburg, das zu Hause 9 Punkte aus 6 Spielen holte (7:9 Tore).",
+     "namen": [
+      "Fløe",
+      "Bussy",
+      "Vallotto",
+      "Zicai"
+     ],
+     "fehlt": [
+      "Huth verletzt"
+     ],
+     "kb": "Einsatz offen"
+    },
+    {
+     "md": 13,
+     "datum": "2026-12-21",
+     "gk": "FCU",
+     "ha": "H",
+     "satz": "Heimspiel gegen Union, das 2,0 Tore pro Spiel kassiert. Huth fehlt laut Kicker auch hier.",
+     "namen": [
+      "Fløe",
+      "Bussy",
+      "Peddemors"
+     ],
+     "fehlt": [
+      "Huth verletzt"
+     ],
+     "kb": "Einsatz offen"
+    }
+   ],
+   "text": [
+    "Svenja Huth stand in allen 11 Ligaspielen in der Startelf und spielte 960 von 990 möglichen Minuten. Mehr hatten bei Wolfsburg nur Peddemors und Torhüterin Johannes mit je 990. In Leipzig wurde sie in der 70. Minute für Zicai ausgewechselt. Laut Kicker und WAZ fällt sie mit einer Bänderverletzung bis zum Jahresende aus, also in Freiburg (13.12.) und gegen Union (21.12.).",
+    "Huth war an 6 der 32 Wolfsburger Ligatore direkt beteiligt: 1 Tor, 5 Vorlagen. Alle 4 Ligatore der Abwehrspielerin Camilla Küver bereitete sie vor, gegen Köln per Ecke von rechts zum Kopfballtor. Bei den im Sportschau-Ticker erfassten Standards trat Huth 2 Ecken und 2 Freistöße, Peddemors 1 Ecke und 2 Freistöße, Prašnikar 1 Freistoß.",
+    "Wer die Minuten übernimmt, deutet sich an. Cecilie Fløe kam an den Spieltagen 8 bis 11 auf 17, 30, 33 und 90 Minuten. Sie traf gegen den FC Bayern und in Leipzig und bereitete dort das 2:0 von Vallotto vor. Kessya Bussy begann in Leipzig und spielte durch. Cora Zicai, die für Huth kam, spielte seit Spieltag 8 nur noch 24, 61, 58 und 21 Minuten."
+   ],
+   "einschaetzung": [
+    "Unsere Einschätzung: Bei Ecken und Freistößen dürfte Peddemors mehr übernehmen. Sie trat schon in 3 Spielen Standards, spielte jede Ligaminute und traf 11 Mal in 11 Spielen.",
+    "Für Küver fällt die Vorlagengeberin aller 4 Tore weg. Solange Huth fehlt, rechnen wir bei ihr mit weniger Torgefahr.",
+    "Für die offenen Minuten kommen nach den Zahlen am ehesten Fløe und Bussy infrage. Wer in Freiburg beginnt, ist offen, nach einem Spiel ohne Huth gibt es noch kein festes Muster."
+   ],
+   "kb": "Unsere Einschätzung: In Freiburg und gegen Union fehlt Huth. Peddemors bleibt mit 990 von 990 Minuten die feste Größe, bei Fløe und Bussy ist der Einsatz offen, bei Küver fällt die Vorlagengeberin weg.",
+   "quelle": "Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 11. Verletzung: Kicker und WAZ (23.11.).",
+   "news_zeit": "2026-12-08T12:00"
+  },
   {
    "id": "analyse-frankfurt-kw49",
    "verein": "SGE",
@@ -3971,664 +5450,7 @@
    "kb": "Unsere Einschätzung: Gegen Werder erwarten wir dieselbe Elf wie in den letzten drei Spielen. Imping ist dort aktuell gesetzt, Sterner steht seit vier Spielen nicht einmal im Kader. Andrade beginnt, spielt aber zuletzt keine 70 Minuten. Den Elfmeter schoss zuletzt Bremer, Nachtigall fällt nach ihrer Fuß-OP aus.",
    "quelle": "Daten: Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 10. Meldungen: Geissblog (19.10., Rotation; 06.10. und 23.09., Verletzungen).",
    "news_zeit": "2026-11-17T12:00"
-  },
-  {
-   "id": "spieltag-md10",
-   "verein": "FCB",
-   "tag": "ROTATION",
-   "titel": "FC Bayern in Wolfsburg: die Elf aus Paris oder die aus der Liga?",
-   "teaser": "Nur Harder begann die letzten vier Ligaspiele. In Paris standen sieben andere Spielerinnen in der Startelf als gegen Werder, vier Tage später wartet Wolfsburg.",
-   "stats": [
-    [
-     "1",
-     "Spielerin begann alle letzten vier Ligaspiele: Pernille Harder"
-    ],
-    [
-     "7",
-     "Spielerinnen standen in Paris in der Startelf, die gegen Werder nicht begonnen hatten"
-    ],
-    [
-     "720",
-     "Ligaminuten von Viggósdóttir bis Spieltag 8, seitdem drei Pflichtspiele ohne Einsatz"
-    ]
-   ],
-   "spalten": [
-    "Union",
-    "Mainz",
-    "Freiburg",
-    "Leverkusen",
-    "Köln",
-    "Frankfurt",
-    "Stuttgart",
-    "Leipzig",
-    "Werder"
-   ],
-   "cl_ab": 6,
-   "matrix": {
-    "Harder": {
-     "1": [
-      "S",
-      90,
-      1
-     ],
-     "2": [
-      "S",
-      90,
-      0
-     ],
-     "3": [
-      "S",
-      65,
-      0
-     ],
-     "4": [
-      "S",
-      85,
-      0
-     ],
-     "5": [
-      "E",
-      26,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      2
-     ],
-     "8": [
-      "S",
-      73,
-      0
-     ],
-     "9": [
-      "S",
-      90,
-      0
-     ]
-    },
-    "Bühl": {
-     "1": [
-      "S",
-      74,
-      1
-     ],
-     "2": [
-      "S",
-      90,
-      0
-     ],
-     "3": [
-      "S",
-      90,
-      1
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      1
-     ],
-     "7": [
-      "S",
-      73,
-      1
-     ],
-     "8": [
-      "S",
-      90,
-      2,
-      "zwei Tore in Leipzig"
-     ]
-    },
-    "Mahmutovic": {
-     "1": [
-      "S",
-      90,
-      0
-     ],
-     "2": [
-      "S",
-      90,
-      0
-     ],
-     "3": [
-      "S",
-      90,
-      0
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      0
-     ],
-     "8": [
-      "S",
-      75,
-      0,
-      "Rote Karte"
-     ],
-     "9": [
-      "V",
-      0,
-      0,
-      "Rotsperre"
-     ]
-    },
-    "Viggósdóttir": {
-     "1": [
-      "S",
-      90,
-      1
-     ],
-     "2": [
-      "S",
-      90,
-      0
-     ],
-     "3": [
-      "S",
-      90,
-      0
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      0
-     ],
-     "8": [
-      "S",
-      90,
-      0
-     ],
-     "9": [
-      "V",
-      0,
-      0,
-      "Knieprobleme"
-     ]
-    },
-    "Gwinn": {
-     "2": [
-      "S",
-      64,
-      1
-     ],
-     "3": [
-      "S",
-      90,
-      0
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "S",
-      86,
-      0,
-      "verletzte sich dabei (Außenbandriss)"
-     ],
-     "7": [
-      "V",
-      0,
-      0,
-      "Außenbandriss"
-     ],
-     "8": [
-      "V",
-      0,
-      0,
-      "Außenbandriss"
-     ],
-     "9": [
-      "E",
-      28,
-      0,
-      "Comeback"
-     ]
-    },
-    "Kett": {
-     "4": [
-      "S",
-      66,
-      0
-     ],
-     "5": [
-      "E",
-      45,
-      0
-     ],
-     "6": [
-      "S",
-      90,
-      0
-     ],
-     "7": [
-      "S",
-      64,
-      0
-     ],
-     "8": [
-      "S",
-      90,
-      0
-     ],
-     "9": [
-      "E",
-      22,
-      0
-     ]
-    },
-    "Eriksson": {
-     "1": [
-      "S",
-      90,
-      0
-     ],
-     "2": [
-      "S",
-      64,
-      0
-     ],
-     "7": [
-      "E",
-      28,
-      0
-     ],
-     "8": [
-      "S",
-      62,
-      0
-     ],
-     "9": [
-      "E",
-      28,
-      0
-     ]
-    },
-    "Ballisager": {
-     "1": [
-      "S",
-      62,
-      0
-     ],
-     "6": [
-      "S",
-      69,
-      0
-     ],
-     "7": [
-      "S",
-      63,
-      0
-     ],
-     "9": [
-      "S",
-      90,
-      0
-     ]
-    },
-    "Mattner-Trembleau": {
-     "2": [
-      "E",
-      27,
-      0
-     ],
-     "3": [
-      "E",
-      45,
-      0
-     ],
-     "5": [
-      "S",
-      90,
-      0
-     ],
-     "6": [
-      "E",
-      5,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      0
-     ],
-     "8": [
-      "E",
-      29,
-      0
-     ],
-     "9": [
-      "S",
-      63,
-      0
-     ]
-    },
-    "Gilles": {
-     "2": [
-      "E",
-      27,
-      1
-     ],
-     "3": [
-      "S",
-      90,
-      1
-     ],
-     "4": [
-      "S",
-      90,
-      1
-     ],
-     "5": [
-      "S",
-      46,
-      0
-     ],
-     "6": [
-      "V",
-      0,
-      0,
-      "muskuläre Probleme"
-     ],
-     "7": [
-      "V",
-      0,
-      0,
-      "muskuläre Probleme"
-     ],
-     "8": [
-      "E",
-      29,
-      0,
-      "nach Rot rund 15 Min. im Tor"
-     ],
-     "9": [
-      "S",
-      63,
-      0
-     ]
-    },
-    "Tanikawa": {
-     "1": [
-      "S",
-      90,
-      0
-     ],
-     "2": [
-      "S",
-      90,
-      0
-     ],
-     "3": [
-      "S",
-      90,
-      2
-     ],
-     "4": [
-      "S",
-      90,
-      0
-     ],
-     "5": [
-      "S",
-      46,
-      0
-     ],
-     "6": [
-      "E",
-      30,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      0
-     ],
-     "8": [
-      "S",
-      72,
-      1
-     ],
-     "9": [
-      "E",
-      28,
-      0
-     ]
-    },
-    "Alara": {
-     "1": [
-      "E",
-      29,
-      0
-     ],
-     "2": [
-      "E",
-      20,
-      0
-     ],
-     "4": [
-      "E",
-      18,
-      1
-     ],
-     "5": [
-      "S",
-      90,
-      1
-     ],
-     "6": [
-      "S",
-      86,
-      0
-     ],
-     "7": [
-      "E",
-      28,
-      0
-     ],
-     "8": [
-      "S",
-      90,
-      0
-     ],
-     "9": [
-      "S",
-      63,
-      0
-     ]
-    },
-    "Imade": {
-     "2": [
-      "E",
-      12,
-      0
-     ],
-     "3": [
-      "E",
-      27,
-      0
-     ],
-     "4": [
-      "E",
-      25,
-      1
-     ],
-     "5": [
-      "S",
-      71,
-      2
-     ],
-     "6": [
-      "S",
-      61,
-      0
-     ],
-     "7": [
-      "S",
-      90,
-      1
-     ],
-     "8": [
-      "E",
-      19,
-      1
-     ],
-     "9": [
-      "S",
-      72,
-      1
-     ]
-    },
-    "Damnjanović": {
-     "1": [
-      "S",
-      62,
-      0
-     ],
-     "2": [
-      "S",
-      79,
-      0
-     ],
-     "4": [
-      "S",
-      66,
-      0
-     ],
-     "5": [
-      "S",
-      65,
-      1
-     ],
-     "6": [
-      "V",
-      0,
-      0,
-      "Muskelverletzung"
-     ],
-     "7": [
-      "V",
-      0,
-      0,
-      "Muskelverletzung"
-     ],
-     "8": [
-      "V",
-      0,
-      0,
-      "Muskelverletzung"
-     ],
-     "9": [
-      "E",
-      19,
-      1
-     ]
-    }
-   },
-   "vorschau": [
-    "Viggósdóttir",
-    "Gwinn",
-    "Eriksson",
-    "Tanikawa",
-    "Damnjanović"
-   ],
-   "kurz": [
-    "Nur Harder begann die letzten 4 Ligaspiele. In Paris begannen 7 Spielerinnen, die gegen Werder draußen waren.",
-    "Gilles fällt mehrere Wochen aus. In Paris spielten Ballisager und Eriksson innen, Gwinn rechts.",
-    "Viggósdóttir (720 Ligaminuten bis Spieltag 8) ist zurück, kam in Paris aber nicht zum Einsatz."
-   ],
-   "ausblick": [
-    {
-     "md": 10,
-     "datum": "2026-11-14",
-     "gk": "WOB",
-     "ha": "A",
-     "satz": "Vier Tage nach Paris im Topspiel. Wir erwarten eher die Elf aus Paris als die vom Werder-Spiel.",
-     "namen": [
-      "Gwinn",
-      "Eriksson",
-      "Tanikawa",
-      "Damnjanović",
-      "Viggósdóttir"
-     ],
-     "fehlt": [
-      "Gilles verletzt",
-      "Potsi verletzt"
-     ],
-     "kb": "Einsatz offen"
-    },
-    {
-     "md": 11,
-     "datum": "2026-11-23",
-     "gk": "TSG",
-     "ha": "H",
-     "satz": "Vier Tage nach Wien. Gegen Werder, zwischen Pokal und Paris, begannen 7 neue Spielerinnen.",
-     "namen": [
-      "Alara",
-      "Imade",
-      "Mattner-Trembleau"
-     ],
-     "kb": "Rotation",
-     "kbart": "warn"
-    }
-   ],
-   "text": [
-    "Beim FC Bayern ist in der Liga kaum ein Platz fest vergeben. Nur Pernille Harder begann alle letzten vier Ligaspiele, bei keinem anderen Verein der Liga ist das nur eine Spielerin. Viggósdóttir und Mahmutovic, die bis Spieltag 8 immer begonnen hatten, fehlten gegen Werder: Mahmutovic war nach ihrer Roten Karte in Leipzig gesperrt, Viggósdóttir hatte laut SPORT1 Knieprobleme. Gegen Werder (3:1) begannen unter anderem van Eijk, Gilles, Mattner-Trembleau, Imade und Potsi.",
-    "Vier Tage später in Paris (2:1) sah die Startelf anders aus. Neu dabei waren Mahmutovic, Kett, Eriksson, Gwinn, Tanikawa, Bühl und Damnjanović, also sieben Spielerinnen. Gwinn begann zum ersten Mal seit ihrem Außenbandriss, als Rechtsverteidigerin neben Ballisager, Eriksson und Kett. Bühl traf zum 0:2 nach Vorlage von Harder. Alara, Imade, Mattner-Trembleau und Viggósdóttir blieben ohne Einsatz.",
-    "Gilles fällt laut Kicker und SPORT1 mit einer Muskelverletzung mehrere Wochen aus, Potsi nach einem Schlag aufs Knie, die Dauer ist offen. Viggósdóttir ist laut SPORT1 wieder fit, stand aber seit dem 8. Spieltag in keinem Pflichtspiel auf dem Platz: im Pokal nicht im Kader, gegen Werder verletzt, in Paris auf der Bank. Bis Spieltag 8 hatte sie alle 720 Ligaminuten gespielt."
-   ],
-   "einschaetzung": [
-    "<b>Spieltag 10 in Wolfsburg (Sa 14.11., 17:55):</b> Wolfsburg holte zu Hause 9 Punkte aus 3 Spielen bei 8:3 Toren und schonte am Dienstag in Rotterdam sieben Spielerinnen aus der Startelf gegen Frankfurt, darunter Peddemors und Huth. Bayern holte auswärts 12 Punkte aus 4 Spielen. Im Topspiel in Frankfurt (6. Spieltag) stand die stärkste verfügbare Elf, deshalb rechnen wir eher mit der Elf aus Paris. Offen sind vor allem drei Plätze: rechts Gwinn oder Mattner-Trembleau, innen Viggósdóttir oder Eriksson neben Ballisager, vorne Damnjanović oder Imade.",
-    "<b>Danach:</b> Am Donnerstag spielt Bayern in Wien (400 km), am Montag 23.11. kommt Hoffenheim. Gegen Werder, zwischen Pokal und Paris, begannen sieben Spielerinnen, die in Leipzig nicht in der Startelf standen, zwei davon wegen Sperre und Verletzung von Stammkräften. Gegen Hoffenheim rechnen wir deshalb wieder mit mehr Einsätzen für Alara, Imade und Mattner-Trembleau."
-   ],
-   "kb": "Unsere Einschätzung: Für das Topspiel ist die Elf aus Paris die bessere Referenz als die vom Werder-Spiel. Harder, Bühl, Mahmutovic, Amani und Dallmann sehen wir in der Startelf. Bei Gwinn, Eriksson, Viggósdóttir, Damnjanović und Imade entscheidet sich der Platz wohl erst mit der Aufstellung, Viggósdóttir ist nach drei Pflichtspielen ohne Einsatz das größte Fragezeichen. Kein Verein der Liga hat weniger feste Startplätze als der FC Bayern, fünf Tage vor dem Spiel in Wien gilt das besonders.",
-   "quelle": "Daten: Sportschau-Aufstellungen und Liveticker Spieltag 1 bis 9, Champions League in Paris (10.11.). Meldungen: SPORT1, Kicker, DFB-Datencenter (Europa Cup 10.11.).",
-   "news_zeit": "2026-11-12T20:04"
   }
  ],
- "punkt_hinweis": null,
- "geprueft": "2026-12-14T22:52"
+ "punkt_hinweis": null
 }
