@@ -1,16 +1,40 @@
 {
- "zeit": "2026-12-11T00:25",
+ "zeit": "2026-12-15T03:45",
  "nichts_neu": false,
- "kandidaten": 7,
- "verworfen": 7,
- "neue_meldungen": [],
+ "kandidaten": 12,
+ "verworfen": 10,
+ "neue_meldungen": [
+  {
+   "id": "vogt-1412",
+   "zeit": "2026-12-14T21:03",
+   "spielerin": "Laura Vogt",
+   "verein": "1. FC Köln",
+   "tags": [
+    "TOP",
+    "SPERRE"
+   ],
+   "headline": "Vogt fehlt Köln nach Gelb-Rot gegen Stuttgart"
+  },
+  {
+   "id": "fenger-1512",
+   "zeit": "2026-12-15",
+   "spielerin": "Martine Fenger",
+   "verein": "TSG Hoffenheim",
+   "tags": [
+    "TOP",
+    "SPERRE"
+   ],
+   "headline": "Fenger fehlt Hoffenheim wegen fünfter Gelber"
+  }
+ ],
  "ergaenzt": [],
- "spielplan_geaendert": false,
- "spielerinnen_geaendert": false,
+ "spielplan_geaendert": true,
+ "spielerinnen_geaendert": true,
  "anlaesse": [],
  "fehler": [
-  "Hoffenheim-Artikel (403) und FC-Bayern-Vorschau (Fehlerseite) nicht lesbar; Vereinsquellen laufen nur über Google News, Inhalt blieb unklar, verworfen",
-  "fbl_fetch.py brauchte über 2 Minuten (erster Versuch mit 2-Minuten-Limit abgebrochen, zweiter Lauf ok)"
+  "Vanzeir (Anderlecht) und NDR-Wolfsburg-Feed: Seite ohne lesbaren Inhalt, verworfen",
+  "Live-Aufstellungen: 10 Meldungen übernommen, moment-00167-20261126 wegen Alter >14 Tage entfernt",
+  "Doucouré steht in spielerstatus.csv noch als gesperrt (Gelb-Rot 17.10., Eintrag vom 22.10.), vermutlich überholt"
  ],
- "nachricht": ""
+ "nachricht": "2 neue Meldungen: Vogt fehlt Köln nach Gelb-Rot gegen Stuttgart; Fenger fehlt Hoffenheim wegen fünfter Gelber"
 }

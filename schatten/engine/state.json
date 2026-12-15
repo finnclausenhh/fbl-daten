@@ -1,9 +1,8 @@
 {
  "sperren": [
-  "9b66b9e628c5"
+  "cf47e5abfc03"
  ],
  "aufstellungen": [
-  "ma12306247/werder-bremen_sc-freiburg-ende",
   "ma12306247/werder-bremen_sc-freiburg-start",
   "ma12306250/hamburger-sv_1-fc-union-berlin-ende",
   "ma12306250/hamburger-sv_1-fc-union-berlin-start",
@@ -59,54 +58,13 @@
   "ma12306334/rb-leipzig_vfl-wolfsburg-start",
   "ma12306337/bayern-muenchen_tsg-hoffenheim-ende",
   "ma12306337/bayern-muenchen_tsg-hoffenheim-start",
+  "ma12306355/bayer-leverkusen_1-fc-koeln-ende",
   "ma12537093/austria-wien_bayern-muenchen-ende",
   "ma12537093/austria-wien_bayern-muenchen-start",
   "ma12537195/paris-saint-germain_bayern-muenchen-ende",
   "ma12537195/paris-saint-germain_bayern-muenchen-start"
  ],
  "gesehen": {
-  "40ab4e61cc84": "2026-12-06",
-  "f53b84edeafa": "2026-12-06",
-  "16287ace89ee": "2026-12-06",
-  "91bd1d3a4f24": "2026-12-06",
-  "a0e368f8e0eb": "2026-12-06",
-  "a80425d38210": "2026-12-06",
-  "020e02891c2c": "2026-12-06",
-  "9d6942474e3f": "2026-12-06",
-  "1cfe557fc816": "2026-12-06",
-  "67340c205025": "2026-12-06",
-  "fa3145e778e5": "2026-12-06",
-  "055bb6cfba53": "2026-12-06",
-  "c9b29ed57d95": "2026-12-06",
-  "bac79842fb1f": "2026-12-06",
-  "a0096b216399": "2026-12-06",
-  "9eed2cc8fd40": "2026-12-06",
-  "106a3f529eae": "2026-12-06",
-  "9e12ff608c31": "2026-12-06",
-  "d3b2509129d8": "2026-12-06",
-  "73d4b25bef09": "2026-12-06",
-  "0fa149acd156": "2026-12-07",
-  "93194147b564": "2026-12-07",
-  "2cafa51de801": "2026-12-07",
-  "4daad0086562": "2026-12-07",
-  "c64e4c3f332d": "2026-12-07",
-  "73ba43e406fc": "2026-12-07",
-  "b05dfc6d680c": "2026-12-07",
-  "06fbf753b8b2": "2026-12-07",
-  "9af2b4de62ab": "2026-12-07",
-  "da831a49fe44": "2026-12-07",
-  "c14fb62598aa": "2026-12-07",
-  "0ea9fadd1ba6": "2026-12-07",
-  "5166aa70c60d": "2026-12-07",
-  "d7ccd22797de": "2026-12-07",
-  "b2ba54f1edb9": "2026-12-07",
-  "62e235a5ff42": "2026-12-07",
-  "b2a4c6dfc6ae": "2026-12-07",
-  "83a53947f12e": "2026-12-07",
-  "907ea877b801": "2026-12-07",
-  "78301372c1cb": "2026-12-07",
-  "155ccd37cbe8": "2026-12-07",
-  "4fb0149e3d49": "2026-12-07",
   "a6fce5880b67": "2026-12-10",
   "6228dbd80471": "2026-12-10",
   "96faba62d88b": "2026-12-10",
@@ -163,9 +121,26 @@
   "738106d6508f": "2026-12-11",
   "f81a0f17e86e": "2026-12-11",
   "723f3a4a3a05": "2026-12-11",
-  "3f5d280b0c0b": "2026-12-11"
+  "3f5d280b0c0b": "2026-12-11",
+  "c372a2adde49": "2026-12-15",
+  "8d2ba4db1bc0": "2026-12-15",
+  "2b8a7e2e4dcc": "2026-12-15",
+  "9b379b878296": "2026-12-15",
+  "a0eadb746310": "2026-12-15",
+  "c0f71415d60b": "2026-12-15",
+  "40469ee9622a": "2026-12-15",
+  "246f6fcc14d2": "2026-12-15",
+  "cafd87678185": "2026-12-15",
+  "4b9c962337bf": "2026-12-15",
+  "663bdc2b0fb1": "2026-12-15",
+  "9f181935b5c8": "2026-12-15",
+  "6f5b61a72a66": "2026-12-15",
+  "4f20dcf85c09": "2026-12-15",
+  "a4fab982dbd7": "2026-12-15",
+  "c1c4caf3d9f7": "2026-12-15",
+  "4f8784b95ffe": "2026-12-15"
  },
- "letzter_lauf": "2026-12-11T00:20",
+ "letzter_lauf": "2026-12-15T03:40",
  "letzter_kader": {
   "bayern-muenchen": {
    "start": [
@@ -275,25 +250,25 @@
     "Borggräfe",
     "Merino",
     "Turányi",
-    "Ostermeier",
+    "Wenger",
     "Simon",
-    "Mädl",
     "Zdebel",
-    "Bender",
     "Müller",
-    "Sternad",
-    "Kramer"
+    "Bender",
+    "Mädl",
+    "Kehrer",
+    "Sternad"
    ],
    "bank": [
-    "Voll",
-    "Brandau",
-    "Wenger",
-    "Platner",
-    "Misini",
+    "Tomasiak",
     "Fudalla",
-    "Kehrer",
+    "Ostermeier",
     "Loonen",
-    "Tomasiak"
+    "Voll",
+    "Wallrabenstein",
+    "Brandau",
+    "Platner",
+    "Misini"
    ]
   },
   "eintracht-frankfurt": {
@@ -373,7 +348,7 @@
   },
   "1-fc-koeln": {
    "start": [
-    "Schmitz",
+    "Fuchs",
     "Degen",
     "Vogt",
     "Hegering",
@@ -386,15 +361,15 @@
     "Andrade"
    ],
    "bank": [
-    "Fuchs",
+    "Hendrich",
     "Sterner",
-    "Stenevik",
-    "Weber",
     "Schiffarth",
-    "Heiðarsdóttir",
-    "Zawistowska",
     "Zeller",
-    "Stolze"
+    "Stolze",
+    "Dübel",
+    "Hokamp",
+    "Gerhardt",
+    "Zawistowska"
    ]
   },
   "hamburger-sv": {
