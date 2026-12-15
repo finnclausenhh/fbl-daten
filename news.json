@@ -2,6 +2,319 @@
  "stand": "2026-12-15T07:51",
  "meldungen": [
   {
+   "id": "moment-00101-20261215",
+   "pid": "00101",
+   "zeit": "2026-12-15T08:42",
+   "spielerin": "Luca-Emily Birkholz",
+   "verein": "SC Freiburg",
+   "nr": "23",
+   "pos": "ST",
+   "tags": [
+    "INSIDER"
+   ],
+   "headline": "Birkholz im Daten-Check: Was sie so stark macht",
+   "kurz": "Birkholz im Daten-Check: Was sie so stark macht",
+   "text": [
+    "Am 11. Spieltag holte Luca-Emily Birkholz die Note 8,2. Zeit für den Blick auf ihre ganze Saison. Birkholz stand in 9 von 12 Ligaspielen in der Startelf, mit 2 Toren und 1 Vorlage.",
+    "Verglichen wird sie mit den anderen 16 Stürmerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
+   ],
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Im Aufbau mit Ideen",
+      "g": {
+       "typ": "perzentil",
+       "n": "Luca-Emily Birkholz",
+       "k": "SCF",
+       "verein": "SC Freiburg",
+       "posname": "Stürmerin",
+       "gruppe": "Stürmerinnen",
+       "pos": "ST",
+       "min": 782,
+       "vgl": 17,
+       "hinweis": "",
+       "bl": [
+        {
+         "t": "OFFENSIVE",
+         "z": [
+          {
+           "k": "tb",
+           "l": "Torbeteiligungen",
+           "w": "0,32",
+           "p": 12,
+           "r": 15,
+           "hb": 1
+          },
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "2,76",
+           "p": 50,
+           "r": 9,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "1,27",
+           "p": 38,
+           "r": 11,
+           "hb": 1
+          },
+          {
+           "k": "drib",
+           "l": "Dribblings erfolgreich",
+           "w": "0,35",
+           "p": 44,
+           "r": 10,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "75 %",
+           "p": 88,
+           "r": 3,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "1,04",
+           "p": 31,
+           "r": 12,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "54 %",
+           "p": 81,
+           "r": 4,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "6,9",
+           "p": 50,
+           "r": 9,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Passquote (75 %, Platz 3 von 17) und Zweikampfquote (54 %, Platz 4 von 17). Luft nach oben hat sie bei den Torbeteiligungen.",
+       "Zur Einordnung: Der SC Freiburg steht auf Platz 8, gibt 14,2 Schüsse pro Spiel ab (Platz 8 der Liga) und muss 18,9 Schüsse pro Spiel verteidigen, die meisten der Liga. Hinten steht sie fast jedes Spiel unter Druck: Zweikampfquote 54 %, besser als 81 % der Stürmerinnen, und das bei so vielen Schüssen gegen ihr Team."
+      ]
+     },
+     {
+      "h": "Gefahr vor dem Tor: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "GEFAHR VOR DEM TOR",
+       "ecke": "BEIDES STARK",
+       "x": "Torschüsse pro 90 Min.",
+       "y": "Torbeteiligungen pro 90 Min.",
+       "chips": [
+        "FBL 2026/27",
+        "ST",
+        "pro 90 Min.",
+        "17 Spielerinnen"
+       ],
+       "lab": [
+        "Luca-Emily Birkholz",
+        "Edna Imade",
+        "Laura Freigang",
+        "Nastassja Lein"
+       ],
+       "mx": 2.76,
+       "my": 0.57,
+       "p": [
+        {
+         "n": "Nele Bauereisen",
+         "k": "FCU",
+         "x": 3.11,
+         "y": 0.54,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Edna Imade",
+         "k": "FCB",
+         "x": 2.98,
+         "y": 1.41,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Luca-Emily Birkholz",
+         "k": "SCF",
+         "x": 2.76,
+         "y": 0.32,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Nikola Karczewska",
+         "k": "HSV",
+         "x": 1.99,
+         "y": 0.58,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Delice Boboy",
+         "k": "RBL",
+         "x": 3.29,
+         "y": 0.35,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Maja Sternad",
+         "k": "B04",
+         "x": 0.93,
+         "y": 0.57,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Cornelia Kramer",
+         "k": "B04",
+         "x": 3.07,
+         "y": 0.67,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lydia Andrade",
+         "k": "KOE",
+         "x": 3.17,
+         "y": 0.64,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Pauline Bremer",
+         "k": "KOE",
+         "x": 2.33,
+         "y": 0.66,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svenja Fölmli",
+         "k": "TSG",
+         "x": 3.82,
+         "y": 0.65,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nicole Billa",
+         "k": "VFB",
+         "x": 2.32,
+         "y": 0.46,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Mei Shimada",
+         "k": "SVW",
+         "x": 2.62,
+         "y": 0.7,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Louna Lapassouse",
+         "k": "FCN",
+         "x": 2.25,
+         "y": 0.45,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lara Prašnikar",
+         "k": "WOB",
+         "x": 1.96,
+         "y": 0.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Rebecka Blomqvist",
+         "k": "SGE",
+         "x": 2.3,
+         "y": 0.52,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nastassja Lein",
+         "k": "FCN",
+         "x": 4.27,
+         "y": 0.27,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Laura Freigang",
+         "k": "SGE",
+         "x": 3.64,
+         "y": 0.75,
+         "l": 1,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Birkholz über dem Median bei den Abschlüssen, unter dem Median bei den Torbeteiligungen. Oben rechts stehen Edna Imade (FC Bayern) und Laura Freigang (Eintracht Frankfurt)."
+      ]
+     }
+    ],
+    "fazit": [
+     "Birkholz ist eine Stürmerin mit sauberem Passspiel und sicheren Zweikämpfen. Zulegen kann sie noch bei den Torbeteiligungen."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Stürmerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "9 von 12 Ligaspielen in der Startelf. Für den 13. Spieltag: erwartet in der Startelf. Das nächste Ligaspiel ist am 18.12. in Frankfurt.",
+   "quellen": [
+    {
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    }
+   ],
+   "moment": {
+    "art": "daten",
+    "modus": "positiv"
+   }
+  },
+  {
    "id": "pk-md13",
    "zeit": "2026-12-14T20:46",
    "spielerin": "Pressekonferenzen",
