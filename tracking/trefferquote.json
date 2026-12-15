@@ -1,14 +1,14 @@
 {
  "modus": "live",
- "stand": "2026-12-13T21:55",
+ "stand": "2026-12-15T02:09",
  "hinweis": "Letzte veröffentlichte Prognose vor Anpfiff gegen offizielle Startelf. Quelle: Git-Historie von spielplan.json.",
  "gesamt": {
-  "teams": 56,
-  "elf_treffer_schnitt": 8.96,
-  "elf_quote": 0.815,
+  "teams": 58,
+  "elf_treffer_schnitt": 9.0,
+  "elf_quote": 0.818,
   "elf_verteilung": {
    "11": 7,
-   "10": 19,
+   "10": 21,
    "9": 8,
    "8": 12,
    "7": 7,
@@ -16,84 +16,84 @@
   },
   "je_stufe": {
    "sicher": {
-    "n": 288,
-    "begonnen": 268,
-    "quote": 0.931
+    "n": 303,
+    "begonnen": 281,
+    "quote": 0.927
    },
    "erwartet": {
-    "n": 301,
-    "begonnen": 220,
-    "quote": 0.731
+    "n": 307,
+    "begonnen": 226,
+    "quote": 0.736
    },
    "unsicher": {
-    "n": 339,
-    "begonnen": 109,
-    "quote": 0.322
+    "n": 351,
+    "begonnen": 111,
+    "quote": 0.316
    },
    "unwahrscheinlich": {
-    "n": 191,
-    "begonnen": 13,
-    "quote": 0.068
+    "n": 198,
+    "begonnen": 14,
+    "quote": 0.071
    },
    "ausgeschlossen": {
-    "n": 188,
+    "n": 195,
     "begonnen": 3,
-    "quote": 0.016
+    "quote": 0.015
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 267,
-    "begonnen": 249,
-    "quote": 0.933
+    "n": 280,
+    "begonnen": 260,
+    "quote": 0.929
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 298,
-    "begonnen": 276,
-    "quote": 0.926
+    "n": 313,
+    "begonnen": 289,
+    "quote": 0.923
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 353,
-    "begonnen": 319,
-    "quote": 0.904
+    "n": 370,
+    "begonnen": 334,
+    "quote": 0.903
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 410,
-    "begonnen": 365,
+    "n": 428,
+    "begonnen": 381,
     "quote": 0.89
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 454,
-    "begonnen": 394,
-    "quote": 0.868
+    "n": 473,
+    "begonnen": 411,
+    "quote": 0.869
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 543,
-    "begonnen": 454,
-    "quote": 0.836
+    "n": 562,
+    "begonnen": 471,
+    "quote": 0.838
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 672,
-    "begonnen": 521,
-    "quote": 0.775
+    "n": 695,
+    "begonnen": 541,
+    "quote": 0.778
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 865,
-    "begonnen": 587,
-    "quote": 0.679
+    "n": 892,
+    "begonnen": 608,
+    "quote": 0.682
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 12,
-   "nicht im Kader": 8
+   "bank": 13,
+   "nicht im Kader": 9
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -235,16 +235,30 @@
     "n": "Achcińska",
     "stufe": "sicher",
     "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Bayer Leverkusen",
+    "n": "Ostermeier",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "1. FC Köln",
+    "n": "Schmitz",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
    }
   ]
  },
  "gesamt_24h": {
-  "teams": 56,
-  "elf_treffer_schnitt": 8.91,
-  "elf_quote": 0.81,
+  "teams": 58,
+  "elf_treffer_schnitt": 8.95,
+  "elf_quote": 0.813,
   "elf_verteilung": {
    "11": 7,
-   "10": 19,
+   "10": 21,
    "9": 8,
    "8": 11,
    "7": 6,
@@ -252,27 +266,27 @@
   },
   "je_stufe": {
    "sicher": {
-    "n": 288,
-    "begonnen": 268,
-    "quote": 0.931
+    "n": 303,
+    "begonnen": 281,
+    "quote": 0.927
    },
    "erwartet": {
-    "n": 305,
-    "begonnen": 220,
-    "quote": 0.721
+    "n": 311,
+    "begonnen": 226,
+    "quote": 0.727
    },
    "unsicher": {
-    "n": 337,
-    "begonnen": 109,
-    "quote": 0.323
+    "n": 349,
+    "begonnen": 111,
+    "quote": 0.318
    },
    "unwahrscheinlich": {
-    "n": 189,
-    "begonnen": 15,
-    "quote": 0.079
+    "n": 196,
+    "begonnen": 16,
+    "quote": 0.082
    },
    "ausgeschlossen": {
-    "n": 185,
+    "n": 192,
     "begonnen": 1,
     "quote": 0.005
    }
@@ -280,56 +294,56 @@
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 268,
-    "begonnen": 249,
-    "quote": 0.929
+    "n": 281,
+    "begonnen": 260,
+    "quote": 0.925
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 299,
-    "begonnen": 276,
-    "quote": 0.923
+    "n": 314,
+    "begonnen": 289,
+    "quote": 0.92
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 354,
-    "begonnen": 319,
-    "quote": 0.901
+    "n": 371,
+    "begonnen": 334,
+    "quote": 0.9
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 411,
-    "begonnen": 365,
+    "n": 429,
+    "begonnen": 381,
     "quote": 0.888
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 455,
-    "begonnen": 394,
-    "quote": 0.866
+    "n": 474,
+    "begonnen": 411,
+    "quote": 0.867
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 544,
-    "begonnen": 454,
-    "quote": 0.835
+    "n": 563,
+    "begonnen": 471,
+    "quote": 0.837
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 674,
-    "begonnen": 522,
-    "quote": 0.774
+    "n": 697,
+    "begonnen": 542,
+    "quote": 0.778
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 867,
-    "begonnen": 588,
-    "quote": 0.678
+    "n": 894,
+    "begonnen": 609,
+    "quote": 0.681
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 12,
-   "nicht im Kader": 8
+   "bank": 13,
+   "nicht im Kader": 9
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -471,6 +485,20 @@
     "n": "Achcińska",
     "stufe": "sicher",
     "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Bayer Leverkusen",
+    "n": "Ostermeier",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "1. FC Köln",
+    "n": "Schmitz",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
    }
   ]
  },
@@ -565,12 +593,12 @@
   "sicher_aber_nicht_begonnen": []
  },
  "normale_woche": {
-  "teams": 55,
-  "elf_treffer_schnitt": 8.95,
-  "elf_quote": 0.813,
+  "teams": 57,
+  "elf_treffer_schnitt": 8.98,
+  "elf_quote": 0.817,
   "elf_verteilung": {
    "11": 7,
-   "10": 18,
+   "10": 20,
    "9": 8,
    "8": 12,
    "7": 7,
@@ -578,27 +606,27 @@
   },
   "je_stufe": {
    "sicher": {
-    "n": 288,
-    "begonnen": 268,
-    "quote": 0.931
+    "n": 303,
+    "begonnen": 281,
+    "quote": 0.927
    },
    "erwartet": {
-    "n": 290,
-    "begonnen": 210,
-    "quote": 0.724
+    "n": 296,
+    "begonnen": 216,
+    "quote": 0.73
    },
    "unsicher": {
-    "n": 334,
-    "begonnen": 108,
-    "quote": 0.323
+    "n": 346,
+    "begonnen": 110,
+    "quote": 0.318
    },
    "unwahrscheinlich": {
-    "n": 187,
-    "begonnen": 13,
-    "quote": 0.07
+    "n": 194,
+    "begonnen": 14,
+    "quote": 0.072
    },
    "ausgeschlossen": {
-    "n": 183,
+    "n": 190,
     "begonnen": 3,
     "quote": 0.016
    }
@@ -606,56 +634,56 @@
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 262,
-    "begonnen": 244,
-    "quote": 0.931
+    "n": 275,
+    "begonnen": 255,
+    "quote": 0.927
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 292,
-    "begonnen": 270,
-    "quote": 0.925
+    "n": 307,
+    "begonnen": 283,
+    "quote": 0.922
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 347,
-    "begonnen": 313,
-    "quote": 0.902
+    "n": 364,
+    "begonnen": 328,
+    "quote": 0.901
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 404,
-    "begonnen": 359,
+    "n": 422,
+    "begonnen": 375,
     "quote": 0.889
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 448,
-    "begonnen": 388,
-    "quote": 0.866
+    "n": 467,
+    "begonnen": 405,
+    "quote": 0.867
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 534,
-    "begonnen": 447,
-    "quote": 0.837
+    "n": 553,
+    "begonnen": 464,
+    "quote": 0.839
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 658,
-    "begonnen": 510,
-    "quote": 0.775
+    "n": 681,
+    "begonnen": 530,
+    "quote": 0.778
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 849,
-    "begonnen": 576,
-    "quote": 0.678
+    "n": 876,
+    "begonnen": 597,
+    "quote": 0.682
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 12,
-   "nicht im Kader": 8
+   "bank": 13,
+   "nicht im Kader": 9
   },
   "sicher_aber_nicht_begonnen": [
    {
@@ -797,6 +825,20 @@
     "n": "Achcińska",
     "stufe": "sicher",
     "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "Bayer Leverkusen",
+    "n": "Ostermeier",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 12,
+    "verein": "1. FC Köln",
+    "n": "Schmitz",
+    "stufe": "sicher",
+    "kader": "nicht im Kader"
    }
   ]
  },
@@ -1255,12 +1297,12 @@
    ]
   },
   "12": {
-   "teams": 12,
-   "elf_treffer_schnitt": 8.58,
-   "elf_quote": 0.78,
+   "teams": 14,
+   "elf_treffer_schnitt": 8.79,
+   "elf_quote": 0.799,
    "elf_verteilung": {
     "11": 2,
-    "10": 2,
+    "10": 4,
     "9": 2,
     "8": 2,
     "7": 3,
@@ -1268,27 +1310,27 @@
    },
    "je_stufe": {
     "sicher": {
-     "n": 64,
-     "begonnen": 55,
-     "quote": 0.859
+     "n": 79,
+     "begonnen": 68,
+     "quote": 0.861
     },
     "erwartet": {
-     "n": 62,
-     "begonnen": 45,
-     "quote": 0.726
+     "n": 68,
+     "begonnen": 51,
+     "quote": 0.75
     },
     "unsicher": {
-     "n": 73,
-     "begonnen": 26,
-     "quote": 0.356
+     "n": 85,
+     "begonnen": 28,
+     "quote": 0.329
     },
     "unwahrscheinlich": {
-     "n": 40,
-     "begonnen": 4,
-     "quote": 0.1
+     "n": 47,
+     "begonnen": 5,
+     "quote": 0.106
     },
     "ausgeschlossen": {
-     "n": 41,
+     "n": 48,
      "begonnen": 0,
      "quote": 0.0
     }
@@ -1296,56 +1338,56 @@
    "kalibrierung": [
     {
      "ab_einsatzwert": 1.0,
-     "n": 58,
-     "begonnen": 51,
-     "quote": 0.879
+     "n": 71,
+     "begonnen": 62,
+     "quote": 0.873
     },
     {
      "ab_einsatzwert": 0.95,
-     "n": 65,
-     "begonnen": 56,
-     "quote": 0.862
+     "n": 80,
+     "begonnen": 69,
+     "quote": 0.863
     },
     {
      "ab_einsatzwert": 0.9,
-     "n": 72,
-     "begonnen": 61,
-     "quote": 0.847
+     "n": 89,
+     "begonnen": 76,
+     "quote": 0.854
     },
     {
      "ab_einsatzwert": 0.85,
-     "n": 83,
-     "begonnen": 69,
-     "quote": 0.831
+     "n": 101,
+     "begonnen": 85,
+     "quote": 0.842
     },
     {
      "ab_einsatzwert": 0.8,
-     "n": 96,
-     "begonnen": 80,
-     "quote": 0.833
+     "n": 115,
+     "begonnen": 97,
+     "quote": 0.843
     },
     {
      "ab_einsatzwert": 0.7,
-     "n": 113,
-     "begonnen": 92,
-     "quote": 0.814
+     "n": 132,
+     "begonnen": 109,
+     "quote": 0.826
     },
     {
      "ab_einsatzwert": 0.55,
-     "n": 148,
-     "begonnen": 111,
-     "quote": 0.75
+     "n": 171,
+     "begonnen": 131,
+     "quote": 0.766
     },
     {
      "ab_einsatzwert": 0.3,
-     "n": 187,
-     "begonnen": 123,
-     "quote": 0.658
+     "n": 214,
+     "begonnen": 144,
+     "quote": 0.673
     }
    ],
    "sicher_daneben_grund": {
-    "bank": 5,
-    "nicht im Kader": 4
+    "bank": 6,
+    "nicht im Kader": 5
    },
    "sicher_aber_nicht_begonnen": [
     {
@@ -1410,6 +1452,20 @@
      "n": "Achcińska",
      "stufe": "sicher",
      "kader": "bank"
+    },
+    {
+     "md": 12,
+     "verein": "Bayer Leverkusen",
+     "n": "Ostermeier",
+     "stufe": "sicher",
+     "kader": "bank"
+    },
+    {
+     "md": 12,
+     "verein": "1. FC Köln",
+     "n": "Schmitz",
+     "stufe": "sicher",
+     "kader": "nicht im Kader"
     }
    ]
   }
