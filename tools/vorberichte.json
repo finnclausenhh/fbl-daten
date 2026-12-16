@@ -197,6 +197,11 @@
     "zeit": "2026-12-14T21:50",
     "titel": "Weihnachtszauber beim heimspiel der hsv frauen gegen bayern",
     "url": "https://www.hsv.de/news/weihnachtszauber-beim-heimspiel-der-hsv-frauen-gegen-bayern"
+   },
+   "SCF": {
+    "zeit": "2026-12-16T00:00",
+    "titel": "Hinrundenabschluss in Frankfurt",
+    "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/hinrundenabschluss-in-frankfurt/"
    }
   }
  },
@@ -350,6 +355,11 @@
     "md": 12,
     "tage_vorher": 2,
     "uhr": null
+   },
+   {
+    "md": 13,
+    "tage_vorher": 2,
+    "uhr": null
    }
   ],
   "TSG": [
@@ -450,7 +460,7 @@
    }
   ]
  },
- "stand": "2026-12-16T09:50",
+ "stand": "2026-12-16T10:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
