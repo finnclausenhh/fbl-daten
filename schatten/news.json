@@ -1,6 +1,880 @@
 {
- "stand": "2026-12-15T03:40",
+ "stand": "2026-12-16T03:34",
  "meldungen": [
+  {
+   "id": "schmitz-1412",
+   "pid": "00181",
+   "zeit": "2026-12-14T22:47",
+   "spielerin": "Lisa Schmitz",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Köln: Schmitz angeschlagen, Hendrich nach Kopftreffer raus",
+   "kurz": "Schmitz angeschlagen, Hendrich nach Kopftreffer",
+   "text": [
+    "Beim 1:1 in Leverkusen stand beim 1. FC Köln nicht Stammtorhüterin Lisa Schmitz im Tor, sondern Irina Fuchs. Laut come-on-fc.com ist Schmitz angeschlagen. Eine Art der Beschwerde und eine Ausfallzeit nennt der Bericht nicht.",
+    "Kathrin Hendrich kam zur zweiten Halbzeit ins Spiel und musste nach einem Kopftreffer zur Behandlung vom Platz. Köln spielte danach mit zehn und zeitweise neun Feldspielerinnen. Ob Hendrich wieder einsatzbereit ist, steht nicht in dem Bericht. Am Samstag spielt Köln zum Jahresabschluss gegen den VfB Stuttgart."
+   ],
+   "kickbase": "Im Tor ist vorerst Fuchs zu erwarten, solange Schmitz nicht zurückgemeldet ist. Hendrich gilt für das Spiel gegen Stuttgart als fraglich.",
+   "quellen": [
+    {
+     "name": "come-on-fc.com",
+     "url": "https://come-on-fc.com/news/spielbericht-fc-koeln-frauen-leverkusen/"
+    }
+   ],
+   "foto": "fotos/koe-lisa-schmitz.webp",
+   "foto_credit": {
+    "autor": "1. FC Köln",
+    "lizenz": "mit Genehmigung: 1. FC Köln",
+    "url": "https://fc.de/mannschaften/frauen/kader"
+   }
+  },
+  {
+   "id": "dallmann-1512",
+   "pid": "00017",
+   "zeit": "2026-12-15T10:37",
+   "spielerin": "Linda Dallmann",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE"
+   ],
+   "status": "fit",
+   "headline": "Dallmann verlängert beim FC Bayern bis 2029",
+   "text": [
+    "Linda Dallmann hat ihren Vertrag beim FC Bayern bis 2029 verlängert. Die 32-Jährige kam 2019 aus Essen nach München und könnte damit zehn Jahre beim Klub bleiben.",
+    "Sie wünscht sich, dass der Kern der Mannschaft zusammenbleibt. Die Verträge von Klara Bühl, Giulia Gwinn, Franziska Kett und Alara laufen zum Saisonende aus."
+   ],
+   "kickbase": "Für die Aufstellung ändert die Verlängerung nichts. Dallmann bleibt als Spielmacherin gesetzt, der Vertrag gibt nur Planungssicherheit.",
+   "quellen": [
+    {
+     "name": "Kicker",
+     "url": "https://www.kicker.de/unser-hunger-ist-gross-dallmann-verlaengert-bis-2029-beim-fc-bayern-1281291/artikel"
+    },
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/regional/br/br-haben-noch-eine-rechung-offen-fcb-frauen-fordern-barcelona-102.html"
+    }
+   ],
+   "foto": "fotos/fcb-linda-dallmann.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2021-09-21_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Serbien_1DX_5008_by_Stepro_(cropped).jpg"
+   }
+  },
+  {
+   "id": "buehl-1512",
+   "pid": "00023",
+   "zeit": "2026-12-15T15:41",
+   "spielerin": "Klara Bühl",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "UPDATE"
+   ],
+   "status": "fit",
+   "headline": "Bühl: Zukunft offen, Barcelona gilt als Interessent",
+   "text": [
+    "Der Vertrag von Klara Bühl beim FC Bayern endet im Sommer, sie kann ablösefrei wechseln. Laut dpa gilt der FC Barcelona als Wunschverein, Aitana Bonmatí hat öffentlich für eine Verpflichtung geworben. Ein Wechsel ist nicht bestätigt.",
+    "Ihr Berater Jörg Neblung sagt, es gebe noch keine Verhandlungen mit einem Verein. Bühl will sich in der Winterpause Gedanken machen. Präsident Herbert Hainer hat sie und Giulia Gwinn öffentlich zum Bleiben aufgefordert, ein Verbleib von Gwinn gilt als wahrscheinlicher."
+   ],
+   "kickbase": "Für diese Saison ändert das nichts, Bühl bleibt in der Startelf gesetzt. Für Kickbase-Verträge über den Sommer hinaus ist ein Abgang ein Risiko.",
+   "quellen": [
+    {
+     "name": "Saarbrücker Zeitung (dpa)",
+     "url": "https://www.saarbruecker-zeitung.de/sport/fussball/frauenfussball/bayern-vor-barcelona-spiel-was-wird-aus-klara-buehl_aid-160077841"
+    }
+   ],
+   "foto": "fotos/fcb-klara-buhl.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg"
+   }
+  },
+  {
+   "id": "moment-00101-20261215",
+   "pid": "00101",
+   "zeit": "2026-12-15T08:42",
+   "spielerin": "Luca-Emily Birkholz",
+   "verein": "SC Freiburg",
+   "nr": "23",
+   "pos": "ST",
+   "tags": [
+    "INSIDER"
+   ],
+   "headline": "Birkholz im Daten-Check: Was sie so stark macht",
+   "kurz": "Birkholz im Daten-Check: Was sie so stark macht",
+   "text": [
+    "Am 11. Spieltag holte Luca-Emily Birkholz die Note 8,2. Zeit für den Blick auf ihre ganze Saison. Birkholz stand in 9 von 12 Ligaspielen in der Startelf, mit 2 Toren und 1 Vorlage.",
+    "Verglichen wird sie mit den anderen 16 Stürmerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
+   ],
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Im Aufbau mit Ideen",
+      "g": {
+       "typ": "perzentil",
+       "n": "Luca-Emily Birkholz",
+       "k": "SCF",
+       "verein": "SC Freiburg",
+       "posname": "Stürmerin",
+       "gruppe": "Stürmerinnen",
+       "pos": "ST",
+       "min": 782,
+       "vgl": 17,
+       "hinweis": "",
+       "bl": [
+        {
+         "t": "OFFENSIVE",
+         "z": [
+          {
+           "k": "tb",
+           "l": "Torbeteiligungen",
+           "w": "0,32",
+           "p": 12,
+           "r": 15,
+           "hb": 1
+          },
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "2,76",
+           "p": 50,
+           "r": 9,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "1,27",
+           "p": 38,
+           "r": 11,
+           "hb": 1
+          },
+          {
+           "k": "drib",
+           "l": "Dribblings erfolgreich",
+           "w": "0,35",
+           "p": 44,
+           "r": 10,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "75 %",
+           "p": 88,
+           "r": 3,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "1,04",
+           "p": 31,
+           "r": 12,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "54 %",
+           "p": 81,
+           "r": 4,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "6,9",
+           "p": 50,
+           "r": 9,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Passquote (75 %, Platz 3 von 17) und Zweikampfquote (54 %, Platz 4 von 17). Luft nach oben hat sie bei den Torbeteiligungen.",
+       "Zur Einordnung: Der SC Freiburg steht auf Platz 8, gibt 14,2 Schüsse pro Spiel ab (Platz 8 der Liga) und muss 18,9 Schüsse pro Spiel verteidigen, die meisten der Liga. Hinten steht sie fast jedes Spiel unter Druck: Zweikampfquote 54 %, besser als 81 % der Stürmerinnen, und das bei so vielen Schüssen gegen ihr Team."
+      ]
+     },
+     {
+      "h": "Gefahr vor dem Tor: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "GEFAHR VOR DEM TOR",
+       "ecke": "BEIDES STARK",
+       "x": "Torschüsse pro 90 Min.",
+       "y": "Torbeteiligungen pro 90 Min.",
+       "chips": [
+        "FBL 2026/27",
+        "ST",
+        "pro 90 Min.",
+        "17 Spielerinnen"
+       ],
+       "lab": [
+        "Luca-Emily Birkholz",
+        "Edna Imade",
+        "Laura Freigang",
+        "Nastassja Lein"
+       ],
+       "mx": 2.76,
+       "my": 0.57,
+       "p": [
+        {
+         "n": "Nele Bauereisen",
+         "k": "FCU",
+         "x": 3.11,
+         "y": 0.54,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Edna Imade",
+         "k": "FCB",
+         "x": 2.98,
+         "y": 1.41,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Luca-Emily Birkholz",
+         "k": "SCF",
+         "x": 2.76,
+         "y": 0.32,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Nikola Karczewska",
+         "k": "HSV",
+         "x": 1.99,
+         "y": 0.58,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Delice Boboy",
+         "k": "RBL",
+         "x": 3.29,
+         "y": 0.35,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Maja Sternad",
+         "k": "B04",
+         "x": 0.93,
+         "y": 0.57,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Cornelia Kramer",
+         "k": "B04",
+         "x": 3.07,
+         "y": 0.67,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lydia Andrade",
+         "k": "KOE",
+         "x": 3.17,
+         "y": 0.64,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Pauline Bremer",
+         "k": "KOE",
+         "x": 2.33,
+         "y": 0.66,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svenja Fölmli",
+         "k": "TSG",
+         "x": 3.82,
+         "y": 0.65,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nicole Billa",
+         "k": "VFB",
+         "x": 2.32,
+         "y": 0.46,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Mei Shimada",
+         "k": "SVW",
+         "x": 2.62,
+         "y": 0.7,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Louna Lapassouse",
+         "k": "FCN",
+         "x": 2.25,
+         "y": 0.45,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lara Prašnikar",
+         "k": "WOB",
+         "x": 1.96,
+         "y": 0.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Rebecka Blomqvist",
+         "k": "SGE",
+         "x": 2.3,
+         "y": 0.52,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nastassja Lein",
+         "k": "FCN",
+         "x": 4.27,
+         "y": 0.27,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Laura Freigang",
+         "k": "SGE",
+         "x": 3.64,
+         "y": 0.75,
+         "l": 1,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Birkholz über dem Median bei den Abschlüssen, unter dem Median bei den Torbeteiligungen. Oben rechts stehen Edna Imade (FC Bayern) und Laura Freigang (Eintracht Frankfurt)."
+      ]
+     }
+    ],
+    "fazit": [
+     "Birkholz ist eine Stürmerin mit sauberem Passspiel und sicheren Zweikämpfen. Zulegen kann sie noch bei den Torbeteiligungen."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Stürmerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "9 von 12 Ligaspielen in der Startelf. Für den 13. Spieltag: erwartet in der Startelf. Das nächste Ligaspiel ist am 18.12. in Frankfurt.",
+   "quellen": [
+    {
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    }
+   ],
+   "moment": {
+    "art": "daten",
+    "modus": "positiv"
+   }
+  },
+  {
+   "id": "moment-00167-20261126",
+   "pid": "00167",
+   "zeit": "2026-11-26T21:03",
+   "spielerin": "Svea Stoldt",
+   "verein": "Hamburger SV",
+   "nr": "8",
+   "pos": "ABW",
+   "tags": [
+    "INSIDER",
+    "NATIONALTEAM"
+   ],
+   "headline": "U23-Ruf für die Torjägerin aus der Abwehr",
+   "kurz": "U23-Ruf für die Torjägerin aus der Abwehr",
+   "text": [
+    "Svea Stoldt ist für die U23-Länderspiele gegen die USA (30.11. in Worms) und Frankreich (4.12.) nachnominiert. Stoldt stand in 11 von 11 Ligaspielen in der Startelf, mit 5 Toren und 1 Vorlage.",
+    "Wichtig für die Einordnung: Innenverteidigerin war sie in 9 von 11 Spielen. Gegen Union Berlin und Bayer Leverkusen spielte sie im Mittelfeld, dort fielen 3 ihrer Tore. Für den Vergleich zählen deshalb nur ihre 810 Minuten als Innenverteidigerin.",
+    "Verglichen wird sie mit den anderen 29 Innenverteidigerinnen der Liga, die mindestens 450 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
+   ],
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
+     {
+      "h": "Im Aufbau mit Ideen",
+      "g": {
+       "typ": "perzentil",
+       "n": "Svea Stoldt",
+       "k": "HSV",
+       "verein": "Hamburger SV",
+       "posname": "Innenverteidigerin",
+       "gruppe": "Innenverteidigerinnen",
+       "pos": "IV",
+       "min": 810,
+       "vgl": 30,
+       "hinweis": "nur Spiele als Innenverteidigerin",
+       "bl": [
+        {
+         "t": "SPIELAUFBAU",
+         "z": [
+          {
+           "k": "pass",
+           "l": "Pässe",
+           "w": "48,8",
+           "p": 45,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "pass_ok",
+           "l": "Angekommene Pässe",
+           "w": "39,1",
+           "p": 41,
+           "r": 18,
+           "hb": 1
+          },
+          {
+           "k": "pq",
+           "l": "Passquote %",
+           "w": "80 %",
+           "p": 34,
+           "r": 20,
+           "hb": 1
+          },
+          {
+           "k": "kp",
+           "l": "Schlüsselpässe",
+           "w": "0,56",
+           "p": 90,
+           "r": 4,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "ABWEHR",
+         "z": [
+          {
+           "k": "bg",
+           "l": "Ballgewinne",
+           "w": "2,44",
+           "p": 34,
+           "r": 20,
+           "hb": 1
+          },
+          {
+           "k": "tkl",
+           "l": "Tacklings",
+           "w": "1,33",
+           "p": 38,
+           "r": 19,
+           "hb": 1
+          },
+          {
+           "k": "int",
+           "l": "Interceptions",
+           "w": "1,11",
+           "p": 45,
+           "r": 17,
+           "hb": 1
+          },
+          {
+           "k": "zkw",
+           "l": "Zweikämpfe gewonnen",
+           "w": "2,11",
+           "p": 14,
+           "r": 26,
+           "hb": 1
+          },
+          {
+           "k": "zq",
+           "l": "Zweikampfquote %",
+           "w": "63 %",
+           "p": 72,
+           "r": 9,
+           "hb": 1
+          }
+         ]
+        },
+        {
+         "t": "DISZIPLIN",
+         "z": [
+          {
+           "k": "foul",
+           "l": "Fouls",
+           "w": "0,22",
+           "p": 97,
+           "r": 2,
+           "hb": 0
+          },
+          {
+           "k": "gelb",
+           "l": "Gelbe Karten",
+           "w": "0,11",
+           "p": 55,
+           "r": 14,
+           "hb": 0
+          }
+         ]
+        },
+        {
+         "t": "SONSTIGES",
+         "z": [
+          {
+           "k": "shot",
+           "l": "Torschüsse",
+           "w": "0,56",
+           "p": 48,
+           "r": 16,
+           "hb": 1
+          },
+          {
+           "k": "note",
+           "l": "Note Ø",
+           "w": "6,8",
+           "p": 83,
+           "r": 6,
+           "hb": 1
+          }
+         ]
+        }
+       ]
+      },
+      "text": [
+       "Ihre Stärken: Schlüsselpässe (0,56 pro 90, Platz 4 von 30), wenige Fouls (0,22 pro 90, Platz 2 von 30) und Note (6,8, Platz 6 von 30). Luft nach oben hat sie bei der Zahl gewonnener Zweikämpfe.",
+       "Zur Einordnung: Der Hamburger SV steht auf Platz 12, gibt 12,2 Schüsse pro Spiel ab (Platz 12 der Liga) und muss 18,6 Schüsse pro Spiel verteidigen, die zweitmeisten der Liga. Spitzenteams wie Bayern und Köln kommen auf deutlich mehr Abschlüsse. Dass Stoldt trotzdem bei Ideen im Spielaufbau vorne liegt, ist deshalb umso höher einzuordnen. Hinten steht sie fast jedes Spiel unter Druck: Zweikampfquote 63 %, besser als 72 % der Innenverteidigerinnen, und das bei so vielen Schüssen gegen ihr Team."
+      ]
+     },
+     {
+      "h": "Klassisch verteidigen: Wo steht sie?",
+      "g": {
+       "typ": "streu",
+       "titel": "STÄRKEN IN DER ABWEHR",
+       "ecke": "VIEL UND SICHER",
+       "x": "Ballgewinne pro 90 Min.",
+       "y": "Zweikampfquote in %",
+       "chips": [
+        "FBL 2026/27",
+        "IV",
+        "pro 90 Min.",
+        "30 Spielerinnen"
+       ],
+       "lab": [
+        "Svea Stoldt",
+        "Marina Hegering",
+        "Celina Degen",
+        "Glódís Viggósdóttir"
+       ],
+       "mx": 2.84,
+       "my": 59.46,
+       "p": [
+        {
+         "n": "Amber Tysiak",
+         "k": "FCU",
+         "x": 2.3,
+         "y": 57.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Samantha Steuerwald",
+         "k": "FCU",
+         "x": 3.39,
+         "y": 63.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Stine Ballisager",
+         "k": "FCB",
+         "x": 3.3,
+         "y": 47.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Glódís Viggósdóttir",
+         "k": "FCB",
+         "x": 3.17,
+         "y": 68.9,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Alina Axtmann",
+         "k": "SCF",
+         "x": 2.22,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Svea Stoldt",
+         "k": "HSV",
+         "x": 2.44,
+         "y": 63.3,
+         "l": 1,
+         "ich": 1
+        },
+        {
+         "n": "Annaleen Böhler",
+         "k": "HSV",
+         "x": 2.56,
+         "y": 67.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Nikoline Dudek",
+         "k": "RBL",
+         "x": 1.22,
+         "y": 47.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Zenia Mertens",
+         "k": "RBL",
+         "x": 3.0,
+         "y": 65.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Andrea Norheim",
+         "k": "RBL",
+         "x": 2.67,
+         "y": 48.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Selina Ostermeier",
+         "k": "B04",
+         "x": 3.17,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lilla Turányi",
+         "k": "B04",
+         "x": 2.13,
+         "y": 55.6,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Johanna Berg",
+         "k": "M05",
+         "x": 3.5,
+         "y": 49.2,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Julia Stierli",
+         "k": "SCF",
+         "x": 2.69,
+         "y": 56.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Celina Degen",
+         "k": "KOE",
+         "x": 3.62,
+         "y": 62.5,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Marina Hegering",
+         "k": "KOE",
+         "x": 4.4,
+         "y": 68.3,
+         "l": 1,
+         "ich": 0
+        },
+        {
+         "n": "Amelie Bohnen",
+         "k": "KOE",
+         "x": 3.97,
+         "y": 42.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Jonna van de Velde",
+         "k": "TSG",
+         "x": 3.1,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lisa Doorn",
+         "k": "TSG",
+         "x": 2.22,
+         "y": 60.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Greta Stegemann",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 67.5,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Luzie Zähringer",
+         "k": "VFB",
+         "x": 1.9,
+         "y": 52.8,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Janina Hechler",
+         "k": "VFB",
+         "x": 4.35,
+         "y": 65.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Michelle Ulbrich",
+         "k": "SVW",
+         "x": 2.3,
+         "y": 58.9,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Alexsandra Lobanova",
+         "k": "FCN",
+         "x": 3.29,
+         "y": 60.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Leia Varley",
+         "k": "FCN",
+         "x": 2.8,
+         "y": 43.1,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Lieske Carleer",
+         "k": "WOB",
+         "x": 1.51,
+         "y": 50.0,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Camilla Küver",
+         "k": "WOB",
+         "x": 2.87,
+         "y": 60.3,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Sarah Gutmann",
+         "k": "SVW",
+         "x": 2.91,
+         "y": 71.4,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Marthine Østenstad",
+         "k": "SGE",
+         "x": 1.69,
+         "y": 41.7,
+         "l": 0,
+         "ich": 0
+        },
+        {
+         "n": "Amanda Ilestedt",
+         "k": "SGE",
+         "x": 2.37,
+         "y": 61.5,
+         "l": 0,
+         "ich": 0
+        }
+       ]
+      },
+      "text": [
+       "Im Streudiagramm liegt Stoldt unter dem Median bei den Ballgewinnen, über dem Median bei der Zweikampfquote. Oben rechts stehen Marina Hegering und Celina Degen (beide 1. FC Köln)."
+      ]
+     }
+    ],
+    "fazit": [
+     "Stoldt ist eine Innenverteidigerin mit Ideen im Spielaufbau, fairem Zweikampfverhalten und konstant guten Noten. Zulegen kann sie noch bei der Zahl gewonnener Zweikämpfe."
+    ],
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Innenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
+   },
+   "kickbase": "11 von 11 Ligaspielen in der Startelf. Sie ist Elfmeterschützin und tritt Ecken und Freistöße. Für den 12. Spieltag: gesetzt. Die Länderspiele fallen in die Pause. Zwei Einsätze in fünf Tagen, danach eine Woche Pause: kein Grund, sie aufzustellen oder zu verkaufen, nur weil sie unterwegs ist. Das nächste Ligaspiel ist am 12.12. in Hoffenheim.",
+   "quellen": [
+    {
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
+    {
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    },
+    {
+     "name": "DFB U23",
+     "url": "https://www.dfb.de/frauen/nationalmannschaften/u-23"
+    }
+   ],
+   "moment": {
+    "art": "nachnominierung",
+    "modus": "positiv"
+   }
+  },
   {
    "id": "fenger-1512",
    "pid": "00140",

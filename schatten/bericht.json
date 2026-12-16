@@ -1,30 +1,38 @@
 {
- "zeit": "2026-12-15T03:45",
+ "zeit": "2026-12-16T04:35",
  "nichts_neu": false,
  "kandidaten": 12,
- "verworfen": 10,
+ "verworfen": 9,
  "neue_meldungen": [
   {
-   "id": "vogt-1412",
-   "zeit": "2026-12-14T21:03",
-   "spielerin": "Laura Vogt",
+   "id": "schmitz-1412",
+   "zeit": "2026-12-14T22:47",
+   "spielerin": "Lisa Schmitz",
    "verein": "1. FC Köln",
    "tags": [
-    "TOP",
-    "SPERRE"
+    "VERLETZUNG"
    ],
-   "headline": "Vogt fehlt Köln nach Gelb-Rot gegen Stuttgart"
+   "headline": "Köln: Schmitz angeschlagen, Hendrich nach Kopftreffer raus"
   },
   {
-   "id": "fenger-1512",
-   "zeit": "2026-12-15",
-   "spielerin": "Martine Fenger",
-   "verein": "TSG Hoffenheim",
+   "id": "dallmann-1512",
+   "zeit": "2026-12-15T10:37",
+   "spielerin": "Linda Dallmann",
+   "verein": "FC Bayern",
    "tags": [
-    "TOP",
-    "SPERRE"
+    "UPDATE"
    ],
-   "headline": "Fenger fehlt Hoffenheim wegen fünfter Gelber"
+   "headline": "Dallmann verlängert beim FC Bayern bis 2029"
+  },
+  {
+   "id": "buehl-1512",
+   "zeit": "2026-12-15T15:41",
+   "spielerin": "Klara Bühl",
+   "verein": "FC Bayern",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Bühl: Zukunft offen, Barcelona gilt als Interessent"
   }
  ],
  "ergaenzt": [],
@@ -32,9 +40,8 @@
  "spielerinnen_geaendert": true,
  "anlaesse": [],
  "fehler": [
-  "Vanzeir (Anderlecht) und NDR-Wolfsburg-Feed: Seite ohne lesbaren Inhalt, verworfen",
-  "Live-Aufstellungen: 10 Meldungen übernommen, moment-00167-20261126 wegen Alter >14 Tage entfernt",
-  "Doucouré steht in spielerstatus.csv noch als gesperrt (Gelb-Rot 17.10., Eintrag vom 22.10.), vermutlich überholt"
+  "Moment-Analysen aus GitHub (2 Meldungen, moment-00101-20261215 und moment-00167-20261126) vorne eingefügt, Live-Aufstellungen: keine neuen, alle Ableitungen schon in prognose_anpassungen.json",
+  "Kicker-Artikel (Dallmann) und LVZ (Leipzig Wintertransfer) per curl nicht lesbar (leer/JS); Leipzig-Transfer verworfen, Dallmann über Sportschau und dpa belegt"
  ],
- "nachricht": "2 neue Meldungen: Vogt fehlt Köln nach Gelb-Rot gegen Stuttgart; Fenger fehlt Hoffenheim wegen fünfter Gelber"
+ "nachricht": "3 neue Meldungen: Köln: Schmitz angeschlagen, Hendrich nach Kopftreffer raus; Dallmann verlängert beim FC Bayern bis 2029; Bühl: Zukunft offen, Barcelona gilt als Interessent"
 }
