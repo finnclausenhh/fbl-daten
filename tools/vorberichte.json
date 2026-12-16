@@ -202,6 +202,11 @@
     "zeit": "2026-12-16T00:00",
     "titel": "Hinrundenabschluss in Frankfurt",
     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/hinrundenabschluss-in-frankfurt/"
+   },
+   "SGE": {
+    "zeit": "2026-12-16T11:04",
+    "titel": "Jahresabschluss gegen Freiburg",
+    "url": "https://frauen.eintracht.de/news/jahresabschluss-gegen-freiburg-181012"
    }
   }
  },
@@ -423,6 +428,11 @@
     "md": 12,
     "tage_vorher": 2,
     "uhr": "16:00"
+   },
+   {
+    "md": 13,
+    "tage_vorher": 2,
+    "uhr": "11:04"
    }
   ],
   "WOB": [
@@ -460,7 +470,7 @@
    }
   ]
  },
- "stand": "2026-12-16T17:45",
+ "stand": "2026-12-16T17:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
