@@ -1,29 +1,8 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-16T10:51",
+ "stand": "2026-12-16T11:46",
  "md": "13",
- "offen": [
-  {
-   "id": "SCF-vincze-md13",
-   "spielerin": "Borbála Vincze",
-   "pid": "00117",
-   "verein": "SC Freiburg",
-   "k": "SCF",
-   "pos": "ST",
-   "art": "raus",
-   "satz": "Ingibjörg Sigurðardóttir, Meret Felde (beide Schwangerschaftspause), Nora Scherer, Zoe Schick (beide Kreuzbandriss), Nia Szenk (Adduktorenprobleme), Borbála Vincze (Sprunggelenksverletzung), Laura Benkarth, Tessa Blumenberg sowie Jana Vojteková (alle Aufbautraining) stehen dem Freiburger Trainerteam im letzten Spiel des Jahres nicht zur Verfügung.",
-   "status_bisher": "fit",
-   "grund_bisher": "",
-   "status_stand": "",
-   "prognose": "erwartet",
-   "quelle": {
-    "name": "Vorbericht Hinrundenabschluss in Frankfurt",
-    "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/hinrundenabschluss-in-frankfurt/"
-   },
-   "vorbericht_zeit": "2026-12-16T00:00",
-   "vorbericht_verein": "SCF"
-  }
- ],
+ "offen": [],
  "bekannt": [
   {
    "id": "SCF-benkarth-md13",
@@ -186,7 +165,29 @@
    "vorbericht_verein": "SCF"
   }
  ],
- "erledigt": [],
+ "erledigt": [
+  {
+   "id": "SCF-vincze-md13",
+   "spielerin": "Borbála Vincze",
+   "pid": "00117",
+   "verein": "SC Freiburg",
+   "k": "SCF",
+   "pos": "ST",
+   "art": "raus",
+   "satz": "Ingibjörg Sigurðardóttir, Meret Felde (beide Schwangerschaftspause), Nora Scherer, Zoe Schick (beide Kreuzbandriss), Nia Szenk (Adduktorenprobleme), Borbála Vincze (Sprunggelenksverletzung), Laura Benkarth, Tessa Blumenberg sowie Jana Vojteková (alle Aufbautraining) stehen dem Freiburger Trainerteam im letzten Spiel des Jahres nicht zur Verfügung.",
+   "status_bisher": "raus",
+   "grund_bisher": "Sprunggelenksverletzung",
+   "status_stand": "2026-12-16",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht Hinrundenabschluss in Frankfurt",
+    "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/hinrundenabschluss-in-frankfurt/"
+   },
+   "vorbericht_zeit": "2026-12-16T00:00",
+   "vorbericht_verein": "SCF",
+   "ergebnis": "meldung vincze-1612"
+  }
+ ],
  "ohne_text": [],
  "texte": {
   "https://www.hsv.de/news/weihnachtszauber-beim-heimspiel-der-hsv-frauen-gegen-bayern": "Mit winterlichen Aktionen, festlichen Leckereien und jeder Menge Weihnachtszauber wartet beim Heimspiel der HSV-Frauen gegen den FC Bayern München am Sonntag ein buntes Rahmenprogramm rund um den Stadionbesuch. FanshopWerde MitgliedHSVtvHamburger SVMenüHamburger SVHamburger SVNur Der HSV NewsWeihnachtszauber beim Heimspiel der HSV-Frauen gegen Bayern14.12.2026 Mit winterlichen Aktionen, festlichen Leckereien und jeder Menge Weihnachtszauber wartet beim Heimspiel der HSV-Frauen gegen den FC Bayern München am Sonntag ein buntes Rahmenprogramm rund um den Stadionbesuch. Bevor sich das (Fußball-)Jahr 2026 dem Ende neigt, verwandelt sich das Volksparkstadion noch einmal in eine Winterwelt: Beim Heimspiel der HSV-Frauen gegen den FC Bayern München am Sonntag (20. Dezember) wartet rund um die Partie ein buntes Rahmenprogramm passend zur Weihnachtszeit. Denn auf der Westplaza sind mehrere festliche Aktionen geplant. Bereits ab 14.30 Uhr, also anderthalb Stunden vor Anpfiff, werden zahlreiche Aktivitäten für Groß und Klein dazu einladen, sich gemeinsam auf den Fußballnachmittag einzustimmen. Neben den herkömmlichen Getränkeständen und Essensbuden können sich alle Stadionbesucherinnen und Stadionbesucher auch bei (Kinder-)Punsch und frisch gebrannten Mandeln auf Betriebstemperatur und in Festtagsstimmung bringen. Darüber hinaus können sich die jüngeren HSV-Fans aufs Basteln von Lebkuchenhäusern freuen, bei dem sie tatkräftig von Spielerinnen aus der HSV-Mannschaft unterstützt werden. Zudem wird eine Werkstatt aufgebaut, in der individuelle Fan-Buttons gestaltet werden können, die als Erinnerungsstück auch mit nach Hause genommen werden dürfen. Ob mit der Familie, mit Freunden oder einfach anderen HSV-Fans – das Rahmenprogramm bietet beste Voraussetzungen für einen besinnlichen Nachmittag im Volksparkstadion. Neben dem Drumherum stellt das Spielgeschehen ein sportliches Highlights dar, denn mit dem FC Bayern München gastiert niemand Geringeres als der amtierende Meister in Hamburg. Die Münchnerinnen werden mit zahlreichen Größen des Sports anreisen wie etwa Klara Bühl, Pernille Harder oder Ena Mahmutovic. Wenngleich die Aufgabe für die Rothosen anspruchsvoll ist, wollen sie dem FCB wieder die Stirn bieten. Beim bis dato letzten Duell im vergangenen Mai standen die Zeichen lange auf Unentschieden, bis ein Elfmeter von Georgia Stanway für einen knappen 1:0-Sieg des haushohen Favoriten sorgte. HSV-Vorständin Kathleen Krüger, die 23 Jahre in unterschiedlichen Rollen beim FCB tätig war, hat für Sonntag ein Ziel vor Augen. „Ich kenne die Bayern sehr gut und freue mich auf das Wiedersehen mit Bianca Rech, der Direktorin der Frauenfußball-Abteilung. Mit ihr habe ich damals sogar noch zusammengespielt. Das sind persönliche Begegnungen, auf die man sich freut. Umso schöner wäre es natürlich, wenn wir am Ende des Tages auch den einen oder anderen ein bisschen ärgern könnten“, sagt die 41-Jährige mit einem Grinsen auf den Lippen. Das letzte Highlight dieses Jahres im Volksparkstadion steht vor der Tür. Kommt vorbei – Tickets sind hier erhältlich.",
