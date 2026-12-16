@@ -1,23 +1,18 @@
 {
- "stand": "2026-12-16T19:51",
+ "stand": "2026-12-16T20:21",
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12537033",
-   "zeit": "2026-12-16T19:40",
+   "id": "aufstellung-cl-fcb-1612",
+   "zeit": "2026-12-16T20:21",
    "spielerin": "Spielansetzung",
    "verein": "FC Bayern",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG",
     "EUROPAPOKAL"
    ],
-   "headline": "Aufstellung FC Bayern gegen FC Barcelona folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 21:00",
-   "text": [
-    "Anpfiff in der Champions League ist um 21:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Für Pokal- und Europapokalspiele gibt es keine Prognose, die Aufstellung kommt hier automatisch."
-   ],
+   "headline": "Offizielle Aufstellung: FC Bayern gegen FC Barcelona",
+   "text": [],
    "kickbase": "",
    "quellen": [
     {
@@ -25,9 +20,170 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537033/bayern-muenchen_fc-barcelona/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-16T21:00",
-   "wettbewerb": "Champions League"
+   "aufstellung": {
+    "gegner": "FC Barcelona",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Mahmutovic",
+      "p": "TW",
+      "pid": "00003"
+     },
+     {
+      "n": "Gwinn",
+      "p": "ABW",
+      "pid": "00009"
+     },
+     {
+      "n": "Viggósdóttir",
+      "p": "ABW",
+      "pid": "00013"
+     },
+     {
+      "n": "Ballisager",
+      "p": "ABW",
+      "pid": "00005"
+     },
+     {
+      "n": "Kett",
+      "p": "ABW",
+      "pid": "00011"
+     },
+     {
+      "n": "Zadrazil",
+      "p": "DM",
+      "pid": "00022",
+      "kp": "MF"
+     },
+     {
+      "n": "Amani",
+      "p": "DM",
+      "pid": "00016",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Dallmann",
+      "p": "OM",
+      "pid": "00017",
+      "kp": "MF"
+     },
+     {
+      "n": "Harder",
+      "p": "OM",
+      "pid": "00025",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Bühl",
+      "p": "OM",
+      "pid": "00023",
+      "kp": "ST"
+     },
+     {
+      "n": "Tanikawa",
+      "p": "ST",
+      "pid": "00021",
+      "kp": "MF"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Klink",
+      "p": "TW",
+      "pid": "00002"
+     },
+     {
+      "n": "Eriksson",
+      "p": "ABW",
+      "pid": "00007"
+     },
+     {
+      "n": "Gilles",
+      "p": "ABW",
+      "pid": "00008",
+      "f": "neu"
+     },
+     {
+      "n": "Naschenweng",
+      "p": "ABW",
+      "pid": "00012"
+     },
+     {
+      "n": "Dunst",
+      "p": "MF",
+      "pid": "00018"
+     },
+     {
+      "n": "Proost",
+      "p": "MF",
+      "pid": "00020",
+      "f": "raus"
+     },
+     {
+      "n": "Alara",
+      "p": "MF",
+      "pid": "00015"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024",
+      "f": "neu"
+     },
+     {
+      "n": "Imade",
+      "p": "ST",
+      "pid": "00026",
+      "f": "raus"
+     },
+     {
+      "n": "Mattner-Trembleau",
+      "p": "ABW",
+      "pid": "00027"
+     },
+     {
+      "n": "Potsi",
+      "p": "ST",
+      "pid": "00028"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Oberdorf",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Klein",
+      "p": "TW"
+     },
+     {
+      "n": "Eijk",
+      "p": "TW"
+     },
+     {
+      "n": "Dafinger",
+      "p": "ABW"
+     },
+     {
+      "n": "Kappes",
+      "p": "ABW"
+     },
+     {
+      "n": "Wegscheider",
+      "p": "ABW"
+     },
+     {
+      "n": "Rauscha",
+      "p": "ST"
+     }
+    ],
+    "wettbewerb": "Champions League"
+   },
+   "quelle_live": true
   },
   {
    "id": "ilestedt-1612",
