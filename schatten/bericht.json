@@ -1,38 +1,19 @@
 {
- "zeit": "2026-12-16T04:35",
+ "zeit": "2026-12-16T18:40",
  "nichts_neu": false,
  "kandidaten": 12,
- "verworfen": 9,
+ "verworfen": 11,
  "neue_meldungen": [
   {
-   "id": "schmitz-1412",
-   "zeit": "2026-12-14T22:47",
-   "spielerin": "Lisa Schmitz",
-   "verein": "1. FC Köln",
-   "tags": [
-    "VERLETZUNG"
-   ],
-   "headline": "Köln: Schmitz angeschlagen, Hendrich nach Kopftreffer raus"
-  },
-  {
-   "id": "dallmann-1512",
-   "zeit": "2026-12-15T10:37",
-   "spielerin": "Linda Dallmann",
+   "id": "amani-1612",
+   "zeit": "2026-12-16T10:54",
+   "spielerin": "Bernadette Amani",
    "verein": "FC Bayern",
    "tags": [
-    "UPDATE"
+    "UPDATE",
+    "RÜCKKEHR"
    ],
-   "headline": "Dallmann verlängert beim FC Bayern bis 2029"
-  },
-  {
-   "id": "buehl-1512",
-   "zeit": "2026-12-15T15:41",
-   "spielerin": "Klara Bühl",
-   "verein": "FC Bayern",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Bühl: Zukunft offen, Barcelona gilt als Interessent"
+   "headline": "Amani nach Erkältung zurück für Barcelona"
   }
  ],
  "ergaenzt": [],
@@ -40,8 +21,8 @@
  "spielerinnen_geaendert": true,
  "anlaesse": [],
  "fehler": [
-  "Moment-Analysen aus GitHub (2 Meldungen, moment-00101-20261215 und moment-00167-20261126) vorne eingefügt, Live-Aufstellungen: keine neuen, alle Ableitungen schon in prognose_anpassungen.json",
-  "Kicker-Artikel (Dallmann) und LVZ (Leipzig Wintertransfer) per curl nicht lesbar (leer/JS); Leipzig-Transfer verworfen, Dallmann über Sportschau und dpa belegt"
+  "Kicker (Ilestedt-Vertragsklausel) und fussballnationalmannschaft.net per curl mit 403 gesperrt; Ilestedt verworfen, Amani-Meldung nur aus dem Kandidaten-Auszug (als unbestätigt gekennzeichnet)",
+  "Live-Aufstellungen: keine Ableitung neu, Amani-Abzug in prognose_anpassungen.json entfernt (Grund Erkältung)"
  ],
- "nachricht": "3 neue Meldungen: Köln: Schmitz angeschlagen, Hendrich nach Kopftreffer raus; Dallmann verlängert beim FC Bayern bis 2029; Bühl: Zukunft offen, Barcelona gilt als Interessent"
+ "nachricht": "1 neue Meldung: Amani nach Erkältung zurück für Barcelona (FC Bayern, unbestätigt)"
 }
