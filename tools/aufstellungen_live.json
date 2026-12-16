@@ -1,294 +1,32 @@
 {
  "meldungen": [
   {
-   "id": "erstmals-hokamp-koe-1412",
-   "pid": "00190",
-   "zeit": "2026-12-14T18:00",
-   "spielerin": "Merle Hokamp",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Hokamp erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Merle Hokamp steht gegen Bayer Leverkusen zum ersten Mal in dieser Saison im Spieltagskader des 1. FC Köln.",
-    "Gegen Bayer Leverkusen saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306355/bayer-leverkusen_1-fc-koeln/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306355",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
-  },
-  {
-   "id": "erstmals-dubel-koe-1412",
-   "pid": "00177",
-   "zeit": "2026-12-14T18:00",
-   "spielerin": "Anika Dübel",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Dübel erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Anika Dübel steht gegen Bayer Leverkusen zum ersten Mal in dieser Saison im Spieltagskader des 1. FC Köln.",
-    "Gegen Bayer Leverkusen saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306355/bayer-leverkusen_1-fc-koeln/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306355",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
-  },
-  {
-   "id": "endstand-b04-1412",
-   "zeit": "2026-12-14T19:52",
-   "spielerin": "Bayer Leverkusen gegen 1. FC Köln",
-   "verein": "Bayer Leverkusen",
+   "id": "aufstellung-folgt-ma12537033",
+   "zeit": "2026-12-16T19:40",
+   "spielerin": "Spielansetzung",
+   "verein": "FC Bayern",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "SPIELBERICHT"
+    "AUFSTELLUNG",
+    "EUROPAPOKAL"
    ],
-   "headline": "Leverkusen und Köln 1:1",
+   "headline": "Aufstellung FC Bayern gegen FC Barcelona folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 21:00",
    "text": [
-    "Bayer Leverkusen und 1. FC Köln trennen sich 1:1.",
-    "Tore: 0:1 Andrade (11.), 1:1 Loonen (89., Vorlage Bender)."
+    "Anpfiff in der Champions League ist um 21:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Für Pokal- und Europapokalspiele gibt es keine Prognose, die Aufstellung kommt hier automatisch."
    ],
    "kickbase": "",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306355/bayer-leverkusen_1-fc-koeln/liveticker"
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537033/bayern-muenchen_fc-barcelona/aufstellung"
     }
    ],
-   "quelle_live": true,
-   "partie_id": "12306355",
-   "nachgeholt": true
-  },
-  {
-   "id": "erstmals-kogel-rbl-1312",
-   "pid": "",
-   "zeit": "2026-12-13T18:30",
-   "spielerin": "Evita Kogel",
-   "verein": "RB Leipzig",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Kogel erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Evita Kogel steht gegen VfB Stuttgart zum ersten Mal in dieser Saison im Spieltagskader von RB Leipzig.",
-    "Gegen VfB Stuttgart saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306352",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
-  },
-  {
-   "id": "endstand-vfb-1312",
-   "zeit": "2026-12-13T20:51",
-   "spielerin": "VfB Stuttgart gegen RB Leipzig",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "Endstand: VfB Stuttgart 1:1 RB Leipzig",
-   "kurz": "Endstand VFB 1:1 RBL",
-   "text": [
-    "VfB Stuttgart und RB Leipzig trennen sich 1:1.",
-    "Tore: 0:1 van Dijk (4., Vorlage Tuin), 1:1 Billa (30., Elfmeter).",
-    "Noten und der ausführliche Bericht folgen."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306352"
-  },
-  {
-   "id": "erstmals-eisenbei-wob-1312",
-   "pid": "00388",
-   "zeit": "2026-12-13T15:42",
-   "spielerin": "Ylvi Eisenbeiß",
-   "verein": "VfL Wolfsburg",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Eisenbeiß erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Ylvi Eisenbeiß steht gegen SC Freiburg zum ersten Mal in dieser Saison im Spieltagskader des VfL Wolfsburg.",
-    "Gegen SC Freiburg saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306346",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
-  },
-  {
-   "id": "endstand-scf-1312",
-   "zeit": "2026-12-13T17:52",
-   "spielerin": "SC Freiburg gegen VfL Wolfsburg",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "Wolfsburg siegt 2:0 in Freiburg",
-   "text": [
-    "VfL Wolfsburg gewinnt beim SC Freiburg mit 2:0.",
-    "Tore: 0:1 Fløe (10.), 0:2 Vallotto (27., Vorlage Fløe)."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306346",
-   "nachgeholt": true
-  },
-  {
-   "id": "erstmals-kogel-vfb-1312",
-   "pid": "",
-   "zeit": "2026-12-13T17:45",
-   "spielerin": "Kogel",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Kogel erstmals im Kader",
-   "text": [
-    "Kogel steht gegen RB Leipzig zum ersten Mal in dieser Saison im Spieltagskader des VfB Stuttgart.",
-    "Gegen RB Leipzig sitzt sie zunächst auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306352",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "kader"
-   }
-  },
-  {
-   "id": "endstand-fcu-1312",
-   "zeit": "2026-12-13T15:52",
-   "spielerin": "Union Berlin gegen Mainz 05",
-   "verein": "Union Berlin",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "Union Berlin und Mainz 05 0:0",
-   "text": [
-    "Union Berlin und Mainz 05 trennen sich 0:0."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306340",
-   "nachgeholt": true
-  },
-  {
-   "id": "erstmals-eurlings-fcu-1312",
-   "pid": "00384",
-   "zeit": "2026-12-13T15:15",
-   "spielerin": "Hannah Eurlings",
-   "verein": "Union Berlin",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Eurlings feiert Saisondebüt",
-   "text": [
-    "Hannah Eurlings steht gegen Mainz 05 zum ersten Mal in dieser Saison im Spieltagskader von Union Berlin.",
-    "Gegen Mainz 05 kam sie in der 60. Minute ins Spiel. Insgesamt spielte sie rund 30 Minuten."
-   ],
-   "kickbase": "Erste Einsatzminuten der Saison. Für Kickbase vorerst eine Ergänzung, keine feste Größe.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306340",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "einsatz"
-   }
+   "platzhalter": true,
+   "anstoss": "2026-12-16T21:00",
+   "wettbewerb": "Champions League"
   }
  ],
  "entfernt": [
