@@ -1,28 +1,40 @@
 {
- "zeit": "2026-12-16T18:40",
+ "zeit": "2026-12-17T01:40",
  "nichts_neu": false,
  "kandidaten": 12,
- "verworfen": 11,
+ "verworfen": 9,
  "neue_meldungen": [
   {
-   "id": "amani-1612",
-   "zeit": "2026-12-16T10:54",
-   "spielerin": "Bernadette Amani",
+   "id": "buehl-cl-1612",
+   "zeit": "2026-12-17T00:18",
+   "spielerin": "Klara Bühl",
    "verein": "FC Bayern",
    "tags": [
-    "UPDATE",
-    "RÜCKKEHR"
+    "SPIELBERICHT",
+    "EUROPAPOKAL"
    ],
-   "headline": "Amani nach Erkältung zurück für Barcelona"
+   "headline": "Bühl trifft doppelt beim 4:2 gegen Barcelona"
+  },
+  {
+   "id": "ilestedt-1612",
+   "zeit": "2026-12-16T13:38",
+   "spielerin": "Amanda Ilestedt",
+   "verein": "Eintracht Frankfurt",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Ilestedt: Vertrag verlängert sich möglicherweise bis 2029"
   }
  ],
- "ergaenzt": [],
+ "ergaenzt": [
+  "buehl-1512"
+ ],
  "spielplan_geaendert": true,
  "spielerinnen_geaendert": true,
  "anlaesse": [],
  "fehler": [
-  "Kicker (Ilestedt-Vertragsklausel) und fussballnationalmannschaft.net per curl mit 403 gesperrt; Ilestedt verworfen, Amani-Meldung nur aus dem Kandidaten-Auszug (als unbestätigt gekennzeichnet)",
-  "Live-Aufstellungen: keine Ableitung neu, Amani-Abzug in prognose_anpassungen.json entfernt (Grund Erkältung)"
+  "Live-Meldung aufstellung-cl-fcb-1612 und moment-Analysen eingefügt; Ableitung Amani nicht übernommen (durch amani-1612 erklärt)",
+  "Kandidat Kolb (Tribuna) ohne Text, verworfen"
  ],
- "nachricht": "1 neue Meldung: Amani nach Erkältung zurück für Barcelona (FC Bayern, unbestätigt)"
+ "nachricht": "2 neue Meldungen: Bühl trifft doppelt beim 4:2 gegen Barcelona; Ilestedt: Vertrag verlängert sich möglicherweise bis 2029"
 }

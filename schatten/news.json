@@ -1,6 +1,412 @@
 {
- "stand": "2026-12-16T18:35",
+ "stand": "2026-12-17T01:40",
  "meldungen": [
+  {
+   "id": "buehl-cl-1612",
+   "pid": "00023",
+   "zeit": "2026-12-17T00:18",
+   "spielerin": "Klara Bühl",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "SPIELBERICHT",
+    "EUROPAPOKAL"
+   ],
+   "status": "fit",
+   "headline": "Bühl trifft doppelt beim 4:2 gegen Barcelona",
+   "kurz": "Bühl trifft doppelt, FC Bayern schlägt Barca",
+   "text": [
+    "Der FC Bayern gewinnt in der Champions League 4:2 gegen den FC Barcelona. Momoko Tanikawa (4.) und Klara Bühl (6., 18.) brachten die Gastgeberinnen früh 3:0 in Front, Edna Imade erhöhte nach ihrer Einwechslung in der 63. Minute auf 4:1.",
+    "Für Bühl war es das fünfte Tor im sechsten CL-Spiel der Saison. Pernille Harder und Amani begannen neu in der Startelf, Harder wurde zur Pause ersetzt."
+   ],
+   "kickbase": "Bühl bleibt in der Startelf gesetzt und liefert in Form. Imade kam als Joker und traf, an ihrer Rolle hinter Bühl und Tanikawa ändert das zunächst nichts.",
+   "quellen": [
+    {
+     "name": "SPOX",
+     "url": "https://www.spox.com/fussball/news/3-0-nach-18-minuten-frauen-des-fc-bayern-dominieren-den-fc-barcelona/blt54a6b5b9c172a28e"
+    },
+    {
+     "name": "Sportschau (BR)",
+     "url": "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-106.html"
+    }
+   ],
+   "spiel_aufstellung": [
+    {
+     "verein": "FC Bayern",
+     "k": "FCB",
+     "gegner": "FC Barcelona",
+     "wettbewerb": "Champions League",
+     "ergebnis": "4:2",
+     "tore": [
+      {
+       "min": "4",
+       "n": "Tanikawa",
+       "eigen": true
+      },
+      {
+       "min": "6",
+       "n": "Bühl",
+       "eigen": true,
+       "vorlage": "Tanikawa"
+      },
+      {
+       "min": "18",
+       "n": "Bühl",
+       "eigen": true,
+       "vorlage": "Dallmann"
+      },
+      {
+       "min": "60",
+       "n": "Patri Guijarro",
+       "eigen": false,
+       "vorlage": "Clara Serrajordi"
+      },
+      {
+       "min": "63",
+       "n": "Imade",
+       "eigen": true,
+       "vorlage": "Zadrazil"
+      },
+      {
+       "min": "90+3",
+       "n": "Claudia Pina",
+       "eigen": false,
+       "vorlage": "van Asten"
+      }
+     ],
+     "vergleich": "12. Spieltag",
+     "startelf": [
+      {
+       "n": "Mahmutovic",
+       "p": "TW"
+      },
+      {
+       "n": "Ballisager",
+       "p": "ABW"
+      },
+      {
+       "n": "Kett",
+       "p": "ABW"
+      },
+      {
+       "n": "Gwinn",
+       "p": "ABW"
+      },
+      {
+       "n": "Viggósdóttir",
+       "p": "ABW",
+       "aus": "89"
+      },
+      {
+       "n": "Tanikawa",
+       "p": "DM",
+       "tore": 1,
+       "vorl": 1
+      },
+      {
+       "n": "Zadrazil",
+       "p": "DM",
+       "vorl": 1
+      },
+      {
+       "n": "Harder",
+       "p": "MF",
+       "f": "neu",
+       "aus": "46"
+      },
+      {
+       "n": "Amani",
+       "p": "MF",
+       "f": "neu",
+       "aus": "84"
+      },
+      {
+       "n": "Bühl",
+       "p": "OM",
+       "aus": "79",
+       "tore": 2
+      },
+      {
+       "n": "Dallmann",
+       "p": "OM",
+       "aus": "89",
+       "vorl": 1
+      }
+     ],
+     "eingewechselt": [
+      {
+       "n": "Imade",
+       "p": "ST",
+       "ein_min": "46",
+       "tore": 1
+      },
+      {
+       "n": "Proost",
+       "p": "OM",
+       "ein_min": "79"
+      },
+      {
+       "n": "Alara",
+       "p": "MF",
+       "ein_min": "84"
+      },
+      {
+       "n": "Eriksson",
+       "p": "ABW",
+       "ein_min": "89"
+      },
+      {
+       "n": "Damnjanović",
+       "p": "ST",
+       "ein_min": "89"
+      }
+     ],
+     "raus": [
+      {
+       "n": "Proost",
+       "p": "OM",
+       "wo": "Bank"
+      },
+      {
+       "n": "Imade",
+       "p": "ST",
+       "wo": "Bank"
+      }
+     ],
+     "ohne_einsatz": [
+      "Klink",
+      "Gilles",
+      "Naschenweng",
+      "Dunst",
+      "Mattner-Trembleau",
+      "Potsi"
+     ]
+    }
+   ],
+   "foto": "fotos/fcb-klara-buhl.webp",
+   "foto_credit": {
+    "autor": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg"
+   }
+  },
+  {
+   "id": "ilestedt-1612",
+   "pid": "00062",
+   "zeit": "2026-12-16T13:38",
+   "spielerin": "Amanda Ilestedt",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "status": "fit",
+   "headline": "Ilestedt: Vertrag verlängert sich möglicherweise bis 2029",
+   "kurz": "Ilestedt: Vertrag könnte bis 2029 laufen",
+   "text": [
+    "Der Vertrag von Amanda Ilestedt bei Eintracht Frankfurt läuft bis 30. Juni 2028. Nach Vereinsangaben verlängert er sich beim Eintreten bestimmter Parameter automatisch um ein Jahr bis Sommer 2029.",
+    "Die Innenverteidigerin kam im Sommer 2025 vom FC Arsenal und ist Stammspielerin. Sportdirektorin Babett Peter nennt sie eine Führungsspielerin."
+   ],
+   "kickbase": "Für diese Saison ändert das nichts, Ilestedt bleibt in der Abwehr gesetzt. Für Kickbase-Verträge über den Sommer hinaus ist sie ein sicherer Wert.",
+   "quellen": [
+    {
+     "name": "Allgemeine Zeitung (dpa)",
+     "url": "https://www.allgemeine-zeitung.de/lokales/hessen/eintracht-fussballerin-ilestedt-mit-option-auf-verlaengerung-7468990"
+    }
+   ],
+   "foto": "fotos/sge-amanda-ilestedt.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
+   "id": "aufstellung-cl-fcb-1612",
+   "zeit": "2026-12-16T20:21",
+   "spielerin": "Spielansetzung",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "EUROPAPOKAL"
+   ],
+   "headline": "Offizielle Aufstellung: FC Bayern gegen FC Barcelona",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537033/bayern-muenchen_fc-barcelona/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "FC Barcelona",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Mahmutovic",
+      "p": "TW",
+      "pid": "00003"
+     },
+     {
+      "n": "Gwinn",
+      "p": "ABW",
+      "pid": "00009"
+     },
+     {
+      "n": "Viggósdóttir",
+      "p": "ABW",
+      "pid": "00013"
+     },
+     {
+      "n": "Ballisager",
+      "p": "ABW",
+      "pid": "00005"
+     },
+     {
+      "n": "Kett",
+      "p": "ABW",
+      "pid": "00011"
+     },
+     {
+      "n": "Zadrazil",
+      "p": "DM",
+      "pid": "00022",
+      "kp": "MF"
+     },
+     {
+      "n": "Amani",
+      "p": "DM",
+      "pid": "00016",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Dallmann",
+      "p": "OM",
+      "pid": "00017",
+      "kp": "MF"
+     },
+     {
+      "n": "Harder",
+      "p": "OM",
+      "pid": "00025",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Bühl",
+      "p": "OM",
+      "pid": "00023",
+      "kp": "ST"
+     },
+     {
+      "n": "Tanikawa",
+      "p": "ST",
+      "pid": "00021",
+      "kp": "MF"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Klink",
+      "p": "TW",
+      "pid": "00002"
+     },
+     {
+      "n": "Eriksson",
+      "p": "ABW",
+      "pid": "00007"
+     },
+     {
+      "n": "Gilles",
+      "p": "ABW",
+      "pid": "00008",
+      "f": "neu"
+     },
+     {
+      "n": "Naschenweng",
+      "p": "ABW",
+      "pid": "00012"
+     },
+     {
+      "n": "Dunst",
+      "p": "MF",
+      "pid": "00018"
+     },
+     {
+      "n": "Proost",
+      "p": "MF",
+      "pid": "00020",
+      "f": "raus"
+     },
+     {
+      "n": "Alara",
+      "p": "MF",
+      "pid": "00015"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024",
+      "f": "neu"
+     },
+     {
+      "n": "Imade",
+      "p": "ST",
+      "pid": "00026",
+      "f": "raus"
+     },
+     {
+      "n": "Mattner-Trembleau",
+      "p": "ABW",
+      "pid": "00027"
+     },
+     {
+      "n": "Potsi",
+      "p": "ST",
+      "pid": "00028"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Oberdorf",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Klein",
+      "p": "TW"
+     },
+     {
+      "n": "Eijk",
+      "p": "TW"
+     },
+     {
+      "n": "Dafinger",
+      "p": "ABW"
+     },
+     {
+      "n": "Kappes",
+      "p": "ABW"
+     },
+     {
+      "n": "Wegscheider",
+      "p": "ABW"
+     },
+     {
+      "n": "Rauscha",
+      "p": "ST"
+     }
+    ],
+    "wettbewerb": "Champions League"
+   },
+   "quelle_live": true
+  },
   {
    "id": "amani-1612",
    "pid": "00016",
@@ -116,13 +522,18 @@
    "headline": "Bühl: Zukunft offen, Barcelona gilt als Interessent",
    "text": [
     "Der Vertrag von Klara Bühl beim FC Bayern endet im Sommer, sie kann ablösefrei wechseln. Laut dpa gilt der FC Barcelona als Wunschverein, Aitana Bonmatí hat öffentlich für eine Verpflichtung geworben. Ein Wechsel ist nicht bestätigt.",
-    "Ihr Berater Jörg Neblung sagt, es gebe noch keine Verhandlungen mit einem Verein. Bühl will sich in der Winterpause Gedanken machen. Präsident Herbert Hainer hat sie und Giulia Gwinn öffentlich zum Bleiben aufgefordert, ein Verbleib von Gwinn gilt als wahrscheinlicher."
+    "Ihr Berater Jörg Neblung sagt, es gebe noch keine Verhandlungen mit einem Verein. Bühl will sich in der Winterpause Gedanken machen. Präsident Herbert Hainer hat sie und Giulia Gwinn öffentlich zum Bleiben aufgefordert, ein Verbleib von Gwinn gilt als wahrscheinlicher.",
+    "Update 00:18: Nach dem 4:2 gegen Barcelona sagte Hainer im ZDF zur Halbzeit, er sehe keinen Grund, warum Bühl nach Barcelona wechseln sollte. Sie traf beim 4:2 doppelt (SPOX, Sportschau)."
    ],
    "kickbase": "Für diese Saison ändert das nichts, Bühl bleibt in der Startelf gesetzt. Für Kickbase-Verträge über den Sommer hinaus ist ein Abgang ein Risiko.",
    "quellen": [
     {
      "name": "Saarbrücker Zeitung (dpa)",
      "url": "https://www.saarbruecker-zeitung.de/sport/fussball/frauenfussball/bayern-vor-barcelona-spiel-was-wird-aus-klara-buehl_aid-160077841"
+    },
+    {
+     "name": "SPOX",
+     "url": "https://www.spox.com/fussball/news/3-0-nach-18-minuten-frauen-des-fc-bayern-dominieren-den-fc-barcelona/blt54a6b5b9c172a28e"
     }
    ],
    "foto": "fotos/fcb-klara-buhl.webp",
@@ -1240,436 +1651,6 @@
     "autor": "SC Freiburg",
     "lizenz": "mit Genehmigung: SC Freiburg",
     "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
-   }
-  },
-  {
-   "id": "touon-0212",
-   "zeit": "2026-12-02T12:29",
-   "spielerin": "Ella Touon",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Köln verpflichtet Ella Touon aus St. Pölten",
-   "text": [
-    "Der 1. FC Köln hat Außenbahnspielerin Ella Touon vom österreichischen Meister SKN St. Pölten verpflichtet. Die 21-Jährige unterschrieb einen Vertrag bis zum 30. Juni 2027.",
-    "Touon lief bereits für die Schweizer Nationalmannschaft und in der Champions League auf."
-   ],
-   "kickbase": "Touon steht noch nicht in unserem Kader. Ein Startelfeinsatz ist nach dem Wechsel mitten in der Saison nicht sofort zu erwarten.",
-   "quellen": [
-    {
-     "name": "1. FC Köln",
-     "url": "https://fc.de/fc-tv/video-ella-touon-verstaerkt-die-fc-frauen/POxfqokT"
-    }
-   ]
-  },
-  {
-   "id": "altenburg-0212",
-   "pid": "00056",
-   "zeit": "2026-12-02T16:41",
-   "spielerin": "Lina Altenburg",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "TOP",
-    "VERLETZUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Altenburg muss bei der U23 nach Kopfschlag raus",
-   "kurz": "Altenburg raus nach Schlag gegen den Kopf",
-   "text": [
-    "Frankfurts Stammtorhüterin Lina Altenburg wurde im U23-Länderspiel gegen die USA (4:3) in der zweiten Halbzeit nach einem Schlag gegen den Kopf ausgewechselt. Für sie kam Janne Krumme zu ihrem Debüt in der deutschen U23.",
-    "Wie schwer die Folgen sind, nennt Eintracht Frankfurt nicht. Ob sie für das nächste Ligaspiel zur Verfügung steht, ist offen."
-   ],
-   "kickbase": "Altenburg ist bei Frankfurt gesetzt, ihr Einsatz im nächsten Ligaspiel ist wegen der Kopfverletzung fraglich. Eine Kopfverletzung kann Pausen nach sich ziehen. Sophia Winkler wäre die erste Vertretung.",
-   "quellen": [
-    {
-     "name": "Eintracht Frankfurt",
-     "url": "https://frauen.eintracht.de/news/nationalspielerinnen-im-einsatz-180748"
-    }
-   ],
-   "foto": "fotos/sge-lina-altenburg.webp",
-   "foto_credit": {
-    "autor": "Eintracht Frankfurt",
-    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
-    "url": "https://frauen.eintracht.de/kader/"
-   }
-  },
-  {
-   "id": "moment-00009-20261202",
-   "pid": "00009",
-   "zeit": "2026-12-02T09:01",
-   "spielerin": "Giulia Gwinn",
-   "verein": "FC Bayern",
-   "nr": "7",
-   "pos": "ABW",
-   "tags": [
-    "INSIDER",
-    "NATIONALTEAM"
-   ],
-   "headline": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
-   "kurz": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
-   "text": [
-    "Bundestrainer Christian Wück hat Giulia Gwinn für die Südamerikareise nominiert: Argentinien in La Plata (30.11.) und Peru in Rio (4.12.). Nach ihrem Außenbandriss im linken Sprunggelenk ist die Kapitänin wieder dabei. Gwinn stand in 5 von 11 Ligaspielen in der Startelf, mit 1 Tor und 2 Vorlagen.",
-    "Verglichen wird sie mit den anderen 26 Außenverteidigerinnen der Liga, die mindestens 300 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
-   ],
-   "grafik": {
-    "typ": "analyse",
-    "modus": "positiv",
-    "abschnitte": [
-     {
-      "h": "Wie viel spielt sie schon?",
-      "g": {
-       "typ": "verlauf",
-       "titel": "DER WEG ZURÜCK",
-       "s": [
-        {
-         "md": 1,
-         "gk": "FCU",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 2,
-         "gk": "M05",
-         "min": 64,
-         "art": "S"
-        },
-        {
-         "md": 3,
-         "gk": "SCF",
-         "min": 90,
-         "art": "S"
-        },
-        {
-         "md": 4,
-         "gk": "B04",
-         "min": 90,
-         "art": "S"
-        },
-        {
-         "md": 5,
-         "gk": "KOE",
-         "min": 0,
-         "art": "B"
-        },
-        {
-         "md": 6,
-         "gk": "SGE",
-         "min": 86,
-         "art": "S"
-        },
-        {
-         "md": 7,
-         "gk": "VFB",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 8,
-         "gk": "RBL",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 9,
-         "gk": "SVW",
-         "min": 27,
-         "art": "E"
-        },
-        {
-         "md": 10,
-         "gk": "WOB",
-         "min": 62,
-         "art": "S"
-        },
-        {
-         "md": 11,
-         "gk": "TSG",
-         "min": 0,
-         "art": "B"
-        }
-       ],
-       "ausfall": [
-        7,
-        8,
-        "Außenbandriss"
-       ]
-      },
-      "text": [
-       "Gwinn fehlte am 7. und 8. Spieltag. Gegen Werder kam sie für 27 Minuten, in Wolfsburg stand sie 62 Minuten in der Startelf, gegen Hoffenheim saß sie 90 Minuten auf der Bank. In der Champions League gegen Austria Wien spielte sie 78 Minuten. Die Minuten kommen, ein Selbstläufer ist der Platz rechts hinten aber noch nicht."
-      ]
-     },
-     {
-      "h": "Wenn sie spielt, gehört sie zu den Besten ihrer Position",
-      "g": {
-       "typ": "strahl",
-       "titel": "WO STEHT SIE UNTER DEN AUSSENVERTEIDIGERINNEN?",
-       "n": "Giulia Gwinn",
-       "k": "FCB",
-       "z": [
-        {
-         "k": "note",
-         "l": "Note Ø",
-         "w": "7,5",
-         "rang": 1,
-         "von": 27,
-         "alle": [
-          6.14,
-          6.71,
-          5.97,
-          6.59,
-          6.27,
-          6.43,
-          6.35,
-          5.85,
-          6.97,
-          5.89,
-          6.38,
-          6.23,
-          6.56,
-          5.82,
-          5.95,
-          6.4,
-          6.25,
-          6.96,
-          6.99,
-          6.44,
-          6.59,
-          6.76,
-          6.2,
-          6.89,
-          5.35,
-          6.43
-         ],
-         "ich": 7.53,
-         "hb": 1
-        },
-        {
-         "k": "tb",
-         "l": "Torbeteiligungen",
-         "w": "0,64",
-         "rang": 1,
-         "von": 27,
-         "alle": [
-          0.0,
-          0.0,
-          0.1,
-          0.41,
-          0.22,
-          0.17,
-          0.38,
-          0.0,
-          0.0,
-          0.2,
-          0.0,
-          0.0,
-          0.11,
-          0.3,
-          0.0,
-          0.18,
-          0.0,
-          0.2,
-          0.12,
-          0.0,
-          0.34,
-          0.0,
-          0.0,
-          0.58,
-          0.0,
-          0.41
-         ],
-         "ich": 0.64,
-         "hb": 1
-        },
-        {
-         "k": "kp",
-         "l": "Schlüsselpässe",
-         "w": "1,29",
-         "rang": 8,
-         "von": 27,
-         "alle": [
-          0.63,
-          0.64,
-          0.4,
-          0.94,
-          0.54,
-          0.68,
-          1.41,
-          0.61,
-          2.65,
-          1.3,
-          0.28,
-          0.5,
-          1.04,
-          0.59,
-          0.32,
-          0.61,
-          0.8,
-          0.97,
-          1.03,
-          1.62,
-          1.3,
-          0.68,
-          1.6,
-          1.35,
-          0.24,
-          0.42
-         ],
-         "ich": 1.29,
-         "hb": 1
-        },
-        {
-         "k": "zq",
-         "l": "Zweikampfquote %",
-         "w": "62 %",
-         "rang": 4,
-         "von": 27,
-         "alle": [
-          48.94,
-          59.26,
-          53.06,
-          72.06,
-          59.05,
-          54.29,
-          59.09,
-          52.0,
-          55.26,
-          60.83,
-          60.0,
-          57.47,
-          62.5,
-          46.15,
-          52.5,
-          54.67,
-          59.72,
-          66.67,
-          54.05,
-          51.06,
-          38.1,
-          51.06,
-          57.5,
-          51.61,
-          46.15,
-          59.32
-         ],
-         "ich": 62.16,
-         "hb": 1
-        },
-        {
-         "k": "pq",
-         "l": "Passquote %",
-         "w": "86 %",
-         "rang": 4,
-         "von": 27,
-         "alle": [
-          75.45,
-          85.92,
-          68.97,
-          69.59,
-          75.65,
-          62.8,
-          56.2,
-          71.43,
-          74.09,
-          64.62,
-          68.18,
-          82.61,
-          77.5,
-          63.41,
-          65.29,
-          73.08,
-          71.58,
-          83.11,
-          88.57,
-          80.0,
-          79.73,
-          88.98,
-          73.33,
-          88.11,
-          65.41,
-          66.92
-         ],
-         "ich": 86.31,
-         "hb": 1
-        },
-        {
-         "k": "bg",
-         "l": "Ballgewinne",
-         "w": "2,79",
-         "rang": 14,
-         "von": 27,
-         "alle": [
-          2.63,
-          2.09,
-          3.7,
-          5.77,
-          5.11,
-          2.25,
-          3.28,
-          4.68,
-          2.96,
-          7.45,
-          2.75,
-          3.22,
-          2.72,
-          2.36,
-          2.7,
-          4.26,
-          5.26,
-          2.79,
-          2.2,
-          2.7,
-          2.16,
-          4.95,
-          5.25,
-          2.16,
-          1.22,
-          4.39
-         ],
-         "ich": 2.79,
-         "hb": 1
-        }
-       ],
-       "chips": [
-        "FBL 2026/27",
-        "ab 300 Min.",
-        "27 Spielerinnen",
-        "pro 90 Min."
-       ],
-       "hinweis": "Wenig Spielzeit: erst 419 Minuten, die Werte schwanken noch stärker."
-      },
-      "text": [
-       "Unter 27 Außenverteidigerinnen ist sie stark bei Torbeteiligungen (0,64 pro 90, Platz 1 von 27), Zweikampfquote (62 %, Platz 4 von 27) und Passquote (86 %, Platz 4 von 27). Die Werte stehen auf nur 419 Minuten."
-      ]
-     }
-    ],
-    "fazit": [
-     "Gwinn ist eine Außenverteidigerin mit vielen Torbeteiligungen, sicheren Zweikämpfen und sauberem Passspiel."
-    ],
-    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Außenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
-   },
-   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: unsicher. Die Reise ist lang: Nachtspiel in La Plata, dann Rio am 4.12. um 22.15 Uhr. Zuletzt saß sie 90 Minuten auf der Bank. Spielt sie, gehört sie zu den Besten ihrer Position. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
-   "quellen": [
-    {
-     "name": "API-Football (Werte pro 90)",
-     "url": "https://www.api-football.com"
-    },
-    {
-     "name": "Sportschau (Minuten, Tore)",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
-    },
-    {
-     "name": "DFB",
-     "url": "https://www.dfb.de/news/aufgebot-fuer-suedamerikareise-lohmann-zurueck-im-dfb-kader"
-    }
-   ],
-   "moment": {
-    "art": "rueckkehr",
-    "modus": "positiv"
    }
   }
  ]
