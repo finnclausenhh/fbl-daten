@@ -1,11 +1,13 @@
 {
- "zeit": "2026-12-17T20:13",
+ "zeit": "2026-12-17T23:59",
  "nichts_neu": true,
- "kandidaten": 12,
- "verworfen": 12,
+ "kandidaten": 5,
+ "verworfen": 5,
  "neue_meldungen": [],
- "ergaenzt": [],
- "spielplan_geaendert": false,
+ "ergaenzt": [
+  "buehl-cl-1612"
+ ],
+ "spielplan_geaendert": true,
  "spielerinnen_geaendert": false,
  "anlaesse": [],
  "fehler": [],
