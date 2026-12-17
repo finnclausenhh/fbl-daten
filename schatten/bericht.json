@@ -1,40 +1,26 @@
 {
- "zeit": "2026-12-17T01:40",
+ "zeit": "2026-12-17T14:41",
  "nichts_neu": false,
  "kandidaten": 12,
- "verworfen": 9,
+ "verworfen": 12,
  "neue_meldungen": [
   {
-   "id": "buehl-cl-1612",
-   "zeit": "2026-12-17T00:18",
-   "spielerin": "Klara Bühl",
+   "id": "gilles-1612",
+   "zeit": "2026-12-16T21:00",
+   "spielerin": "Vanessa Gilles",
    "verein": "FC Bayern",
    "tags": [
-    "SPIELBERICHT",
-    "EUROPAPOKAL"
+    "RÜCKKEHR"
    ],
-   "headline": "Bühl trifft doppelt beim 4:2 gegen Barcelona"
-  },
-  {
-   "id": "ilestedt-1612",
-   "zeit": "2026-12-16T13:38",
-   "spielerin": "Amanda Ilestedt",
-   "verein": "Eintracht Frankfurt",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Ilestedt: Vertrag verlängert sich möglicherweise bis 2029"
+   "headline": "Gilles nach 38 Tagen wieder im Kader, ohne Einsatz"
   }
  ],
  "ergaenzt": [
-  "buehl-1512"
+  "buehl-cl-1612"
  ],
  "spielplan_geaendert": true,
  "spielerinnen_geaendert": true,
  "anlaesse": [],
- "fehler": [
-  "Live-Meldung aufstellung-cl-fcb-1612 und moment-Analysen eingefügt; Ableitung Amani nicht übernommen (durch amani-1612 erklärt)",
-  "Kandidat Kolb (Tribuna) ohne Text, verworfen"
- ],
- "nachricht": "2 neue Meldungen: Bühl trifft doppelt beim 4:2 gegen Barcelona; Ilestedt: Vertrag verlängert sich möglicherweise bis 2029"
+ "fehler": [],
+ "nachricht": "1 neue Meldung: Gilles nach 38 Tagen wieder im Kader, ohne Einsatz"
 }
