@@ -1,6 +1,63 @@
 {
- "stand": "2026-12-18T15:45",
+ "stand": "2026-12-18T16:50",
  "meldungen": [
+  {
+   "id": "wob-ausfaelle-1812",
+   "pid": "00412",
+   "zeit": "2026-12-18T01:00",
+   "spielerin": "Lara Prašnikar",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "VORBERICHT",
+    "VERLETZUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Prašnikar fraglich, Lattwein nach Hand-OP raus",
+   "kurz": "Prašnikar fraglich, Lattwein nach Hand-OP raus",
+   "text": [
+    "Beim VfL Wolfsburg ist vor dem Heimspiel gegen Union Berlin am Montag um 18 Uhr Lara Prašnikar fraglich. Sie hat laut Trainer Stephan Lerch diese Woche wegen Sprunggelenkproblemen individuell trainiert und steigt am Samstag wieder ein, um die Belastung zu testen.",
+    "Lena Lattwein hat sich im Freiburg-Spiel eine Handverletzung zugezogen, wurde operiert und fehlt. Zum Trainingsstart im neuen Jahr soll sie zurück sein. Torhüterin Martina Tufeković fällt wegen einer Schilddrüsenentzündung auf unbestimmte Zeit aus, Sophia Kleinherne ist weiter im Aufbautraining."
+   ],
+   "kickbase": "Prašnikar stand zuletzt in drei der vergangenen fünf Ligaspiele in der Startelf, ihr Einsatz am Montag ist offen. Lattwein kam meist als Joker und fällt für die Hinrunde aus, Tufeković ist nur Ersatztorhüterin.",
+   "quellen": [
+    {
+     "name": "VfL Wolfsburg",
+     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/woelfinnen-wollen-2026-erfolgreich-abschliessen"
+    }
+   ],
+   "foto": "fotos/wob-lara-prasnikar.webp",
+   "foto_credit": {
+    "autor": "VfL Wolfsburg",
+    "lizenz": "mit Genehmigung: VfL Wolfsburg",
+    "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
+   }
+  },
+  {
+   "id": "kromp-1812",
+   "zeit": "2026-12-18T16:40",
+   "spielerin": "Fritzy Kromp",
+   "verein": "Werder Bremen",
+   "nr": "",
+   "pos": "Trainerin",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Kromp lässt Zukunft bei Werder offen",
+   "kurz": "Kromp lässt Zukunft bei Werder offen",
+   "text": [
+    "Der Vertrag von Fritzy Kromp als Trainerin der Werder-Frauen läuft im Sommer aus. Die 41-Jährige hat laut Kreiszeitung noch keine Entscheidung über ihre Zukunft getroffen.",
+    "Sie sagt: \"Ich kann es noch nicht sagen, dass ich auf alle Fälle verlängern werde.\" Werder steht aktuell auf Tabellenplatz fünf."
+   ],
+   "kickbase": "Für Kickbase ändert sich kurzfristig nichts, die Entscheidung betrifft erst die Zeit nach der Saison.",
+   "quellen": [
+    {
+     "name": "Kreiszeitung",
+     "url": "https://www.kreiszeitung.de/werder-bremen/werder-bremen-frauen-vertrag-laeuft-aus-doch-trainerin-fritzy-kromp-laesst-zukunft-offen-bundesliga-zr-94646354.html"
+    }
+   ]
+  },
   {
    "id": "cl-auslosung-1812",
    "zeit": "2026-12-18T13:51",
