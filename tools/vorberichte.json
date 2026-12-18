@@ -207,6 +207,11 @@
     "zeit": "2026-12-16T11:04",
     "titel": "Jahresabschluss gegen Freiburg",
     "url": "https://frauen.eintracht.de/news/jahresabschluss-gegen-freiburg-181012"
+   },
+   "VFB": {
+    "zeit": "2026-12-18T11:41",
+    "titel": "Matchfacts: 1. FC Köln – VfB-Frauen",
+    "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--1--fc-koeln---vfb-frauen/"
    }
   }
  },
@@ -348,6 +353,11 @@
     "md": 12,
     "tage_vorher": 3,
     "uhr": "19:57"
+   },
+   {
+    "md": 13,
+    "tage_vorher": 1,
+    "uhr": "11:41"
    }
   ],
   "SCF": [
@@ -470,7 +480,7 @@
    }
   ]
  },
- "stand": "2026-12-18T10:51",
+ "stand": "2026-12-18T11:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
