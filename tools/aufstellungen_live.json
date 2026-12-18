@@ -1,6 +1,66 @@
 {
  "meldungen": [
   {
+   "id": "endstand-sge-1812",
+   "zeit": "2026-12-18T20:27",
+   "spielerin": "Eintracht Frankfurt gegen SC Freiburg",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Endstand: Eintracht Frankfurt 3:0 SC Freiburg",
+   "kurz": "Endstand SGE 3:0 SCF",
+   "text": [
+    "Eintracht Frankfurt gewinnt gegen den SC Freiburg mit 3:0.",
+    "Tore: 1:0 Memeti (6., Vorlage Acikgöz), 2:0 Lührßen (38., Vorlage Wolter), 3:0 Blomqvist (41., Vorlage Lührßen).",
+    "Gelb: Arnautis (Trainerbank), Doorsoun.",
+    "Noten und der ausführliche Bericht folgen."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306367"
+  },
+  {
+   "id": "erstmals-matijevic-sge-1812",
+   "pid": "00065",
+   "zeit": "2026-12-18T17:29",
+   "spielerin": "Mina Matijević",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG",
+    "UPDATE"
+   ],
+   "status": "fit",
+   "headline": "Matijević erstmals im Kader, aber ohne Einsatz",
+   "text": [
+    "Mina Matijević steht gegen SC Freiburg zum ersten Mal in dieser Saison im Spieltagskader von Eintracht Frankfurt.",
+    "Gegen SC Freiburg saß sie die gesamte Spielzeit auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306367",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "ohne"
+   }
+  },
+  {
    "id": "fehlt-krumbiegel-sge-1812",
    "pid": "00072",
    "zeit": "2026-12-18T17:29",
@@ -53,37 +113,6 @@
    ],
    "quelle_live": true,
    "kurz": "Axtmann nicht im Kader"
-  },
-  {
-   "id": "erstmals-matijevic-sge-1812",
-   "pid": "00065",
-   "zeit": "2026-12-18T17:29",
-   "spielerin": "Mina Matijević",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Matijević erstmals im Kader",
-   "text": [
-    "Mina Matijević steht gegen SC Freiburg zum ersten Mal in dieser Saison im Spieltagskader von Eintracht Frankfurt.",
-    "Gegen SC Freiburg sitzt sie zunächst auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306367",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "kader"
-   }
   },
   {
    "id": "aufstellung-sge-1812",
