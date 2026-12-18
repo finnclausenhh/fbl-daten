@@ -212,6 +212,11 @@
     "zeit": "2026-12-18T11:41",
     "titel": "Matchfacts: 1. FC Köln – VfB-Frauen",
     "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--1--fc-koeln---vfb-frauen/"
+   },
+   "FCU": {
+    "zeit": "2026-12-18T15:00",
+    "titel": "Unionerinnen gastieren zum Jahresabschluss in Wolfsburg",
+    "url": "https://www.fc-union-berlin.de/de/meldungen/unionerinnen-gastieren-zum-jahresabschluss-in-wolfsburg-NuzuTM"
    }
   }
  },
@@ -409,6 +414,11 @@
     "md": 12,
     "tage_vorher": 3,
     "uhr": "15:00"
+   },
+   {
+    "md": 13,
+    "tage_vorher": 3,
+    "uhr": "15:00"
    }
   ],
   "KOE": [
@@ -480,7 +490,7 @@
    }
   ]
  },
- "stand": "2026-12-18T15:51",
+ "stand": "2026-12-18T16:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
