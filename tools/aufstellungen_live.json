@@ -1,20 +1,18 @@
 {
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306367",
-   "zeit": "2026-12-18T17:10",
+   "id": "aufstellung-sge-1812",
+   "zeit": "2026-12-18T17:29",
    "spielerin": "Spielansetzung",
    "verein": "Eintracht Frankfurt",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "TOP"
    ],
-   "headline": "Aufstellung Eintracht Frankfurt gegen SC Freiburg folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 18:30",
+   "headline": "Offizielle Aufstellung: Eintracht Frankfurt gegen SC Freiburg",
    "text": [
-    "Anpfiff in der Liga ist um 18:30 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Krumbiegel. Einen Grund nennt bisher keine Quelle."
    ],
    "kickbase": "",
    "quellen": [
@@ -23,9 +21,401 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-18T18:30",
-   "partie_id": "12306367"
+   "aufstellung": {
+    "gegner": "SC Freiburg",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Winkler",
+      "p": "TW",
+      "pid": "00059",
+      "f": "neu"
+     },
+     {
+      "n": "Wolter",
+      "p": "ABW",
+      "pid": "00075",
+      "f": "neu"
+     },
+     {
+      "n": "Ilestedt",
+      "p": "ABW",
+      "pid": "00062"
+     },
+     {
+      "n": "Østenstad",
+      "p": "ABW",
+      "pid": "00066"
+     },
+     {
+      "n": "Lührßen",
+      "p": "ABW",
+      "pid": "00064"
+     },
+     {
+      "n": "Bennison",
+      "p": "DM",
+      "pid": "00069",
+      "kp": "MF"
+     },
+     {
+      "n": "Acikgöz",
+      "p": "DM",
+      "pid": "00060",
+      "kp": "MF"
+     },
+     {
+      "n": "Raso",
+      "p": "OM",
+      "pid": "00081",
+      "kp": "ST"
+     },
+     {
+      "n": "Mühlhaus",
+      "p": "OM",
+      "pid": "00080",
+      "kp": "MF"
+     },
+     {
+      "n": "Memeti",
+      "p": "OM",
+      "pid": "00079",
+      "kp": "MF"
+     },
+     {
+      "n": "Blomqvist",
+      "p": "ST",
+      "pid": "00070"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Altenburg",
+      "p": "TW",
+      "pid": "00056",
+      "f": "raus"
+     },
+     {
+      "n": "Doorsoun",
+      "p": "ABW",
+      "pid": "00061"
+     },
+     {
+      "n": "Ivelj",
+      "p": "MF",
+      "pid": "00063"
+     },
+     {
+      "n": "Matijević",
+      "p": "ABW",
+      "pid": "00065",
+      "f": "neu"
+     },
+     {
+      "n": "Ainhoa Alguacil",
+      "p": "MF",
+      "pid": "00068"
+     },
+     {
+      "n": "Teulings",
+      "p": "MF",
+      "pid": "00074",
+      "f": "neu"
+     },
+     {
+      "n": "Lundgaard",
+      "p": "MF",
+      "pid": "00073"
+     },
+     {
+      "n": "Tolhoek",
+      "p": "ST",
+      "pid": "00082",
+      "f": "neu"
+     },
+     {
+      "n": "Lia",
+      "p": "ST",
+      "pid": "00078"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Krumbiegel",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Schwörer",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Jeppe",
+      "p": "TW"
+     },
+     {
+      "n": "Krumme",
+      "p": "TW"
+     },
+     {
+      "n": "Rankin",
+      "p": "ABW"
+     },
+     {
+      "n": "Demirbas",
+      "p": "MF"
+     },
+     {
+      "n": "Zimmermann",
+      "p": "MF"
+     },
+     {
+      "n": "Freigang",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "Eintracht Frankfurt",
+     "n": "Krumbiegel",
+     "spielerin": "Paulina Krumbiegel",
+     "war": "Startelf",
+     "zeit": "2026-12-18T18:30",
+     "gegner": "SC Freiburg",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-28",
+     "grund": "stand am 18.12. gegen SC Freiburg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
+  },
+  {
+   "id": "aufstellung-scf-1812",
+   "zeit": "2026-12-18T17:29",
+   "spielerin": "Spielansetzung",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: SC Freiburg gegen Eintracht Frankfurt",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Axtmann. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Eintracht Frankfurt",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Reimann",
+      "p": "TW",
+      "pid": "00085"
+     },
+     {
+      "n": "Karl",
+      "p": "ABW",
+      "pid": "00091"
+     },
+     {
+      "n": "Maas",
+      "p": "ABW",
+      "pid": "00092",
+      "f": "neu"
+     },
+     {
+      "n": "Stierli",
+      "p": "ABW",
+      "pid": "00095"
+     },
+     {
+      "n": "Memminger",
+      "p": "ABW",
+      "pid": "00093"
+     },
+     {
+      "n": "Acikgöz",
+      "p": "DM",
+      "pid": "00098",
+      "kp": "MF"
+     },
+     {
+      "n": "Ojukwu",
+      "p": "DM",
+      "pid": "00106",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Arfaoui",
+      "p": "OM",
+      "pid": "00099",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Kolb",
+      "p": "OM",
+      "pid": "00113",
+      "kp": "ST"
+     },
+     {
+      "n": "Seghir",
+      "p": "ST",
+      "pid": "00109",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Birkholz",
+      "p": "ST",
+      "pid": "00101"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Barth",
+      "p": "TW",
+      "pid": "00083"
+     },
+     {
+      "n": "Vobian",
+      "p": "MF",
+      "pid": "00111"
+     },
+     {
+      "n": "Bienz",
+      "p": "MF",
+      "pid": "00100"
+     },
+     {
+      "n": "Schneider",
+      "p": "MF",
+      "pid": "00108",
+      "f": "raus"
+     },
+     {
+      "n": "Hebben",
+      "p": "MF",
+      "pid": "00105"
+     },
+     {
+      "n": "Simmen",
+      "p": "MF",
+      "pid": "00110"
+     },
+     {
+      "n": "Brunold",
+      "p": "ST",
+      "pid": "00112",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Axtmann",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Vincze",
+      "p": "ST",
+      "f": "raus",
+      "i": "verletzt",
+      "war": "Startelf"
+     },
+     {
+      "n": "Benkarth",
+      "p": "TW"
+     },
+     {
+      "n": "Schrader",
+      "p": "TW"
+     },
+     {
+      "n": "Ernst",
+      "p": "ABW"
+     },
+     {
+      "n": "Ihme",
+      "p": "ABW"
+     },
+     {
+      "n": "Jansen",
+      "p": "ABW"
+     },
+     {
+      "n": "Sigurðardóttir",
+      "p": "ABW"
+     },
+     {
+      "n": "Szenk",
+      "p": "ABW"
+     },
+     {
+      "n": "Vojteková",
+      "p": "ABW"
+     },
+     {
+      "n": "Blumenberg",
+      "p": "MF"
+     },
+     {
+      "n": "Felde",
+      "p": "MF"
+     },
+     {
+      "n": "Grund",
+      "p": "MF"
+     },
+     {
+      "n": "Schick",
+      "p": "MF"
+     },
+     {
+      "n": "Putzer",
+      "p": "ST"
+     },
+     {
+      "n": "Scherer",
+      "p": "ST"
+     },
+     {
+      "n": "Schmitz",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "SC Freiburg",
+     "n": "Axtmann",
+     "spielerin": "Alina Axtmann",
+     "war": "Startelf",
+     "zeit": "2026-12-18T18:30",
+     "gegner": "Eintracht Frankfurt",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-28",
+     "grund": "stand am 18.12. gegen Eintracht Frankfurt nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
   }
  ],
  "entfernt": [
@@ -80,7 +470,8 @@
   "aufstellung-folgt-ma12306340",
   "aufstellung-folgt-ma12306346",
   "aufstellung-folgt-ma12306355",
-  "aufstellung-folgt-ma12537033"
+  "aufstellung-folgt-ma12537033",
+  "aufstellung-folgt-ma12306367"
  ],
  "ableitungen": [
   {
@@ -173,6 +564,32 @@
    "delta": -1,
    "bis": "2026-12-22",
    "grund": "stand am 12.12. gegen TSG Hoffenheim nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+  },
+  {
+   "verein": "Eintracht Frankfurt",
+   "n": "Krumbiegel",
+   "spielerin": "Paulina Krumbiegel",
+   "war": "Startelf",
+   "zeit": "2026-12-18T18:30",
+   "gegner": "SC Freiburg",
+   "wettbewerb": "Liga",
+   "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung",
+   "delta": -1,
+   "bis": "2026-12-28",
+   "grund": "stand am 18.12. gegen SC Freiburg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+  },
+  {
+   "verein": "SC Freiburg",
+   "n": "Axtmann",
+   "spielerin": "Alina Axtmann",
+   "war": "Startelf",
+   "zeit": "2026-12-18T18:30",
+   "gegner": "Eintracht Frankfurt",
+   "wettbewerb": "Liga",
+   "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung",
+   "delta": -1,
+   "bis": "2026-12-28",
+   "grund": "stand am 18.12. gegen Eintracht Frankfurt nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
   }
  ]
 }
