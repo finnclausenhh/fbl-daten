@@ -217,6 +217,11 @@
     "zeit": "2026-12-18T15:00",
     "titel": "Unionerinnen gastieren zum Jahresabschluss in Wolfsburg",
     "url": "https://www.fc-union-berlin.de/de/meldungen/unionerinnen-gastieren-zum-jahresabschluss-in-wolfsburg-NuzuTM"
+   },
+   "M05": {
+    "zeit": "2026-12-18T00:00",
+    "titel": "\"Die defensive Sicherheit ist das Wichtigste\"",
+    "url": "https://www.mainz05.de/news/vorbericht-frauen-leverkusen-2627"
    }
   }
  },
@@ -335,6 +340,11 @@
    {
     "md": 12,
     "tage_vorher": 1,
+    "uhr": null
+   },
+   {
+    "md": 13,
+    "tage_vorher": 2,
     "uhr": null
    }
   ],
@@ -490,7 +500,7 @@
    }
   ]
  },
- "stand": "2026-12-18T17:55",
+ "stand": "2026-12-18T18:45",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
