@@ -1,29 +1,8 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-19T17:51",
+ "stand": "2026-12-19T18:51",
  "md": "13",
- "offen": [
-  {
-   "id": "FCN-bednorz-md13",
-   "spielerin": "Keira Bednorz",
-   "pid": "00301",
-   "verein": "1. FC Nürnberg",
-   "k": "FCN",
-   "pos": "ABW",
-   "art": "raus",
-   "satz": "Verletzungsbedingt muss Omar Adlani weiterhin auf Amelie Thöle, Marlene Lindner und Keira Bednorz verzichten.",
-   "status_bisher": "fraglich",
-   "grund_bisher": "Rückenbeschwerden, fehlte in Freiburg",
-   "status_stand": "2026-11-06",
-   "prognose": null,
-   "quelle": {
-    "name": "Vorbericht Vorbericht: Das Jahr und die Hinrunde positiv beenden",
-    "url": "https://www.fcn.de/news/artikel/vorbericht-das-jahr-und-die-hinrunde-positiv-beenden/"
-   },
-   "vorbericht_zeit": "2026-12-18T00:00",
-   "vorbericht_verein": "FCN"
-  }
- ],
+ "offen": [],
  "bekannt": [
   {
    "id": "SCF-benkarth-md13",
@@ -473,6 +452,27 @@
    "vorbericht_zeit": "2026-12-19T00:00",
    "vorbericht_verein": "B04",
    "ergebnis": "verworfen: Rückkehr nach Krankheit in kramer-1912 erwähnt"
+  },
+  {
+   "id": "FCN-bednorz-md13",
+   "spielerin": "Keira Bednorz",
+   "pid": "00301",
+   "verein": "1. FC Nürnberg",
+   "k": "FCN",
+   "pos": "ABW",
+   "art": "raus",
+   "satz": "Verletzungsbedingt muss Omar Adlani weiterhin auf Amelie Thöle, Marlene Lindner und Keira Bednorz verzichten.",
+   "status_bisher": "raus",
+   "grund_bisher": "verletzungsbedingt, fehlt weiterhin (Vorbericht FCN)",
+   "status_stand": "2026-12-18",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht Vorbericht: Das Jahr und die Hinrunde positiv beenden",
+    "url": "https://www.fcn.de/news/artikel/vorbericht-das-jahr-und-die-hinrunde-positiv-beenden/"
+   },
+   "vorbericht_zeit": "2026-12-18T00:00",
+   "vorbericht_verein": "FCN",
+   "ergebnis": "verworfen: Relevanz-Regel, keine Stammspielerin (zuletzt Spieltag 5 in der Startelf, seit Spieltag 9 nicht im Kader), Ausfall seit Wochen bekannt"
   }
  ],
  "ohne_text": [
@@ -509,7 +509,7 @@
   "https://www.fc-union-berlin.de/de/meldungen/unionerinnen-gastieren-zum-jahresabschluss-in-wolfsburg-NuzuTM": "2026-12-18T16:52",
   "https://www.mainz05.de/news/vorbericht-frauen-leverkusen-2627": "2026-12-18T18:45",
   "https://rbleipzig.com/de/news/rb-leipzig-frauen-tsg-hoffenheim-heimspiel-vorschau": "2026-12-19T07:51",
-  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen": "2026-12-19T14:52",
+  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen": "2026-12-19T18:51",
   "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz": "2026-12-19T15:46",
   "https://www.fcn.de/news/artikel/vorbericht-das-jahr-und-die-hinrunde-positiv-beenden/": "2026-12-19T16:51"
  }
