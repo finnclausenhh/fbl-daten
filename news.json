@@ -1,378 +1,422 @@
 {
- "stand": "2026-12-19T14:00",
+ "stand": "2026-12-19T11:50",
  "meldungen": [
   {
-   "id": "moment-00009-20261202",
-   "pid": "00009",
-   "zeit": "2026-12-02T09:01",
-   "spielerin": "Giulia Gwinn",
-   "verein": "FC Bayern",
-   "nr": "7",
-   "pos": "ABW",
+   "id": "aufstellung-folgt-ma12306382",
+   "zeit": "2026-12-19T12:40",
+   "spielerin": "Spielansetzung",
+   "verein": "1. FC Nürnberg",
+   "nr": "",
+   "pos": "Spielansetzung",
    "tags": [
-    "INSIDER",
-    "NATIONALTEAM"
+    "AUFSTELLUNG"
    ],
-   "headline": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
-   "kurz": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
+   "headline": "Aufstellung 1. FC Nürnberg gegen Werder Bremen folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 14:00",
    "text": [
-    "Bundestrainer Christian Wück hat Giulia Gwinn für die Südamerikareise nominiert: Argentinien in La Plata (30.11.) und Peru in Rio (4.12.). Nach ihrem Außenbandriss im linken Sprunggelenk ist die Kapitänin wieder dabei. Gwinn stand in 5 von 11 Ligaspielen in der Startelf, mit 1 Tor und 2 Vorlagen.",
-    "Verglichen wird sie mit den anderen 26 Außenverteidigerinnen der Liga, die mindestens 300 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
+    "Anpfiff in der Liga ist um 14:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
    ],
-   "grafik": {
-    "typ": "analyse",
-    "modus": "positiv",
-    "abschnitte": [
-     {
-      "h": "Wie viel spielt sie schon?",
-      "g": {
-       "typ": "verlauf",
-       "titel": "DER WEG ZURÜCK",
-       "s": [
-        {
-         "md": 1,
-         "gk": "FCU",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 2,
-         "gk": "M05",
-         "min": 64,
-         "art": "S"
-        },
-        {
-         "md": 3,
-         "gk": "SCF",
-         "min": 90,
-         "art": "S"
-        },
-        {
-         "md": 4,
-         "gk": "B04",
-         "min": 90,
-         "art": "S"
-        },
-        {
-         "md": 5,
-         "gk": "KOE",
-         "min": 0,
-         "art": "B"
-        },
-        {
-         "md": 6,
-         "gk": "SGE",
-         "min": 86,
-         "art": "S"
-        },
-        {
-         "md": 7,
-         "gk": "VFB",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 8,
-         "gk": "RBL",
-         "min": 0,
-         "art": "X"
-        },
-        {
-         "md": 9,
-         "gk": "SVW",
-         "min": 27,
-         "art": "E"
-        },
-        {
-         "md": 10,
-         "gk": "WOB",
-         "min": 62,
-         "art": "S"
-        },
-        {
-         "md": 11,
-         "gk": "TSG",
-         "min": 0,
-         "art": "B"
-        }
-       ],
-       "ausfall": [
-        7,
-        8,
-        "Außenbandriss"
-       ]
-      },
-      "text": [
-       "Gwinn fehlte am 7. und 8. Spieltag. Gegen Werder kam sie für 27 Minuten, in Wolfsburg stand sie 62 Minuten in der Startelf, gegen Hoffenheim saß sie 90 Minuten auf der Bank. In der Champions League gegen Austria Wien spielte sie 78 Minuten. Die Minuten kommen, ein Selbstläufer ist der Platz rechts hinten aber noch nicht."
-      ]
-     },
-     {
-      "h": "Wenn sie spielt, gehört sie zu den Besten ihrer Position",
-      "g": {
-       "typ": "strahl",
-       "titel": "WO STEHT SIE UNTER DEN AUSSENVERTEIDIGERINNEN?",
-       "n": "Giulia Gwinn",
-       "k": "FCB",
-       "z": [
-        {
-         "k": "note",
-         "l": "Note Ø",
-         "w": "7,5",
-         "rang": 1,
-         "von": 27,
-         "alle": [
-          6.14,
-          6.71,
-          5.97,
-          6.59,
-          6.27,
-          6.43,
-          6.35,
-          5.85,
-          6.97,
-          5.89,
-          6.38,
-          6.23,
-          6.56,
-          5.82,
-          5.95,
-          6.4,
-          6.25,
-          6.96,
-          6.99,
-          6.44,
-          6.59,
-          6.76,
-          6.2,
-          6.89,
-          5.35,
-          6.43
-         ],
-         "ich": 7.53,
-         "hb": 1
-        },
-        {
-         "k": "tb",
-         "l": "Torbeteiligungen",
-         "w": "0,64",
-         "rang": 1,
-         "von": 27,
-         "alle": [
-          0.0,
-          0.0,
-          0.1,
-          0.41,
-          0.22,
-          0.17,
-          0.38,
-          0.0,
-          0.0,
-          0.2,
-          0.0,
-          0.0,
-          0.11,
-          0.3,
-          0.0,
-          0.18,
-          0.0,
-          0.2,
-          0.12,
-          0.0,
-          0.34,
-          0.0,
-          0.0,
-          0.58,
-          0.0,
-          0.41
-         ],
-         "ich": 0.64,
-         "hb": 1
-        },
-        {
-         "k": "kp",
-         "l": "Schlüsselpässe",
-         "w": "1,29",
-         "rang": 8,
-         "von": 27,
-         "alle": [
-          0.63,
-          0.64,
-          0.4,
-          0.94,
-          0.54,
-          0.68,
-          1.41,
-          0.61,
-          2.65,
-          1.3,
-          0.28,
-          0.5,
-          1.04,
-          0.59,
-          0.32,
-          0.61,
-          0.8,
-          0.97,
-          1.03,
-          1.62,
-          1.3,
-          0.68,
-          1.6,
-          1.35,
-          0.24,
-          0.42
-         ],
-         "ich": 1.29,
-         "hb": 1
-        },
-        {
-         "k": "zq",
-         "l": "Zweikampfquote %",
-         "w": "62 %",
-         "rang": 4,
-         "von": 27,
-         "alle": [
-          48.94,
-          59.26,
-          53.06,
-          72.06,
-          59.05,
-          54.29,
-          59.09,
-          52.0,
-          55.26,
-          60.83,
-          60.0,
-          57.47,
-          62.5,
-          46.15,
-          52.5,
-          54.67,
-          59.72,
-          66.67,
-          54.05,
-          51.06,
-          38.1,
-          51.06,
-          57.5,
-          51.61,
-          46.15,
-          59.32
-         ],
-         "ich": 62.16,
-         "hb": 1
-        },
-        {
-         "k": "pq",
-         "l": "Passquote %",
-         "w": "86 %",
-         "rang": 4,
-         "von": 27,
-         "alle": [
-          75.45,
-          85.92,
-          68.97,
-          69.59,
-          75.65,
-          62.8,
-          56.2,
-          71.43,
-          74.09,
-          64.62,
-          68.18,
-          82.61,
-          77.5,
-          63.41,
-          65.29,
-          73.08,
-          71.58,
-          83.11,
-          88.57,
-          80.0,
-          79.73,
-          88.98,
-          73.33,
-          88.11,
-          65.41,
-          66.92
-         ],
-         "ich": 86.31,
-         "hb": 1
-        },
-        {
-         "k": "bg",
-         "l": "Ballgewinne",
-         "w": "2,79",
-         "rang": 14,
-         "von": 27,
-         "alle": [
-          2.63,
-          2.09,
-          3.7,
-          5.77,
-          5.11,
-          2.25,
-          3.28,
-          4.68,
-          2.96,
-          7.45,
-          2.75,
-          3.22,
-          2.72,
-          2.36,
-          2.7,
-          4.26,
-          5.26,
-          2.79,
-          2.2,
-          2.7,
-          2.16,
-          4.95,
-          5.25,
-          2.16,
-          1.22,
-          4.39
-         ],
-         "ich": 2.79,
-         "hb": 1
-        }
-       ],
-       "chips": [
-        "FBL 2026/27",
-        "ab 300 Min.",
-        "27 Spielerinnen",
-        "pro 90 Min."
-       ],
-       "hinweis": "Wenig Spielzeit: erst 419 Minuten, die Werte schwanken noch stärker."
-      },
-      "text": [
-       "Unter 27 Außenverteidigerinnen ist sie stark bei Torbeteiligungen (0,64 pro 90, Platz 1 von 27), Zweikampfquote (62 %, Platz 4 von 27) und Passquote (86 %, Platz 4 von 27). Die Werte stehen auf nur 419 Minuten."
-      ]
-     }
-    ],
-    "fazit": [
-     "Gwinn ist eine Außenverteidigerin mit vielen Torbeteiligungen, sicheren Zweikämpfen und sauberem Passspiel."
-    ],
-    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Außenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
-   },
-   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: unsicher. Die Reise ist lang: Nachtspiel in La Plata, dann Rio am 4.12. um 22.15 Uhr. Zuletzt saß sie 90 Minuten auf der Bank. Spielt sie, gehört sie zu den Besten ihrer Position. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
+   "kickbase": "",
    "quellen": [
     {
-     "name": "API-Football (Werte pro 90)",
-     "url": "https://www.api-football.com"
-    },
-    {
-     "name": "Sportschau (Minuten, Tore)",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
-    },
-    {
-     "name": "DFB",
-     "url": "https://www.dfb.de/news/aufgebot-fuer-suedamerikareise-lohmann-zurueck-im-dfb-kader"
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
     }
    ],
-   "moment": {
-    "art": "rueckkehr",
-    "modus": "positiv"
+   "platzhalter": true,
+   "anstoss": "2026-12-19T14:00",
+   "partie_id": "12306382"
+  },
+  {
+   "id": "aufstellung-koe-1912",
+   "zeit": "2026-12-19T11:43",
+   "spielerin": "Spielansetzung",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: 1. FC Köln gegen VfB Stuttgart",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "VfB Stuttgart",
+    "formation": "3-3-2-2",
+    "startelf": [
+     {
+      "n": "Fuchs",
+      "p": "TW",
+      "pid": "00178"
+     },
+     {
+      "n": "Degen",
+      "p": "ABW",
+      "pid": "00185"
+     },
+     {
+      "n": "Hendrich",
+      "p": "ABW",
+      "pid": "00189",
+      "f": "neu"
+     },
+     {
+      "n": "Hegering",
+      "p": "ABW",
+      "pid": "00188"
+     },
+     {
+      "n": "Imping",
+      "p": "DM",
+      "pid": "00191",
+      "kp": "ABW"
+     },
+     {
+      "n": "Feiersinger",
+      "p": "DM",
+      "pid": "00196",
+      "kp": "MF"
+     },
+     {
+      "n": "Leimenstoll",
+      "p": "DM",
+      "pid": "00209",
+      "kp": "MF"
+     },
+     {
+      "n": "Donhauser",
+      "p": "OM",
+      "pid": "00186",
+      "kp": "ABW"
+     },
+     {
+      "n": "Elsen",
+      "p": "OM",
+      "pid": "00208",
+      "kp": "MF"
+     },
+     {
+      "n": "Bremer",
+      "p": "ST",
+      "pid": "00206"
+     },
+     {
+      "n": "Andrade",
+      "p": "ST",
+      "pid": "00205"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Dübel",
+      "p": "TW",
+      "pid": "00177"
+     },
+     {
+      "n": "Sterner",
+      "p": "MF",
+      "pid": "00193"
+     },
+     {
+      "n": "Hokamp",
+      "p": "ABW",
+      "pid": "00190"
+     },
+     {
+      "n": "Gerhardt",
+      "p": "ABW",
+      "pid": "00187"
+     },
+     {
+      "n": "Weber",
+      "p": "ABW",
+      "pid": "00195",
+      "f": "neu"
+     },
+     {
+      "n": "Schiffarth",
+      "p": "MF",
+      "pid": "00202"
+     },
+     {
+      "n": "Heiðarsdóttir",
+      "p": "MF",
+      "pid": "00197",
+      "f": "neu"
+     },
+     {
+      "n": "Zeller",
+      "p": "ST",
+      "pid": "00212"
+     },
+     {
+      "n": "Stolze",
+      "p": "ST",
+      "pid": "00210"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Vogt",
+      "p": "MF",
+      "f": "raus"
+     },
+     {
+      "n": "Zawistowska",
+      "p": "ST",
+      "f": "raus"
+     },
+     {
+      "n": "Hoppe",
+      "p": "TW"
+     },
+     {
+      "n": "Nelles",
+      "p": "TW"
+     },
+     {
+      "n": "Schmitz",
+      "p": "TW"
+     },
+     {
+      "n": "Schuldt",
+      "p": "TW"
+     },
+     {
+      "n": "Treede",
+      "p": "TW"
+     },
+     {
+      "n": "Bohnen",
+      "p": "ABW"
+     },
+     {
+      "n": "Stenevik",
+      "p": "ABW"
+     },
+     {
+      "n": "Szaraz",
+      "p": "ABW"
+     },
+     {
+      "n": "Jessen",
+      "p": "MF"
+     },
+     {
+      "n": "Kerschbaumer",
+      "p": "MF"
+     },
+     {
+      "n": "Nachtigall",
+      "p": "MF"
+     },
+     {
+      "n": "Schäfer",
+      "p": "MF"
+     },
+     {
+      "n": "Ziemer",
+      "p": "ST"
+     },
+     {
+      "n": "Elmazi",
+      "p": "ST"
+     }
+    ]
+   }
+  },
+  {
+   "id": "aufstellung-vfb-1912",
+   "zeit": "2026-12-19T11:43",
+   "spielerin": "Spielansetzung",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: VfB Stuttgart gegen 1. FC Köln",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "1. FC Köln",
+    "formation": "3-4-1-2",
+    "startelf": [
+     {
+      "n": "Giuliani",
+      "p": "TW",
+      "pid": "00329"
+     },
+     {
+      "n": "Norman",
+      "p": "ABW",
+      "pid": "00336",
+      "f": "neu"
+     },
+     {
+      "n": "Stegemann",
+      "p": "ABW",
+      "pid": "00339"
+     },
+     {
+      "n": "Müller",
+      "p": "ABW",
+      "pid": "00346",
+      "kp": "MF"
+     },
+     {
+      "n": "Dongus",
+      "p": "DM",
+      "pid": "",
+      "kp": "ABW"
+     },
+     {
+      "n": "Dongus",
+      "p": "DM",
+      "pid": "",
+      "kp": "ABW"
+     },
+     {
+      "n": "Achcińska",
+      "p": "DM",
+      "pid": "00341",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Rall",
+      "p": "DM",
+      "pid": "00337",
+      "kp": "MF"
+     },
+     {
+      "n": "Wieder",
+      "p": "OM",
+      "pid": "00356",
+      "kp": "ST"
+     },
+     {
+      "n": "Billa",
+      "p": "ST",
+      "pid": "00351"
+     },
+     {
+      "n": "Rückert",
+      "p": "ST",
+      "pid": "00354"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Beck",
+      "p": "TW",
+      "pid": "00327"
+     },
+     {
+      "n": "Schäfer",
+      "p": "ABW",
+      "pid": "00338"
+     },
+     {
+      "n": "Dürr",
+      "p": "ABW",
+      "pid": "00332",
+      "f": "neu"
+     },
+     {
+      "n": "Zähringer",
+      "p": "ABW",
+      "pid": "00340"
+     },
+     {
+      "n": "Hagel",
+      "p": "MF",
+      "pid": "00343",
+      "f": "raus"
+     },
+     {
+      "n": "Redzepi",
+      "p": "MF",
+      "pid": "00347",
+      "f": "raus"
+     },
+     {
+      "n": "Beuschlein",
+      "p": "ST",
+      "pid": "00350"
+     },
+     {
+      "n": "Osawa",
+      "p": "ST",
+      "pid": "00353"
+     },
+     {
+      "n": "Arouna",
+      "p": "ST",
+      "pid": "00349"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Hechler",
+      "p": "ABW",
+      "f": "raus"
+     },
+     {
+      "n": "Kogel",
+      "p": "MF",
+      "f": "raus"
+     },
+     {
+      "n": "Böttcher",
+      "p": "TW"
+     },
+     {
+      "n": "Carollo",
+      "p": "ABW"
+     },
+     {
+      "n": "Hofmann",
+      "p": "ABW"
+     },
+     {
+      "n": "Mickenhagen",
+      "p": "ABW"
+     },
+     {
+      "n": "Hecke",
+      "p": "MF"
+     },
+     {
+      "n": "Hirano",
+      "p": "MF"
+     },
+     {
+      "n": "Wichmann",
+      "p": "MF"
+     },
+     {
+      "n": "Glaser",
+      "p": "ST"
+     },
+     {
+      "n": "Schetter",
+      "p": "ST"
+     }
+    ]
    }
   },
   {
@@ -839,828 +883,377 @@
    }
   },
   {
-   "id": "muehlhaus-1912",
-   "pid": "00080",
-   "zeit": "2026-12-19T13:34",
-   "spielerin": "Larissa Mühlhaus",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "VERLETZUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Mühlhaus mit Knöchelverletzung im Krankenhaus",
-   "kurz": "Mühlhaus nach Knöchelverletzung im Krankenhaus",
-   "text": [
-    "Larissa Mühlhaus ist im Heimspiel von Eintracht Frankfurt gegen den SC Freiburg (3:0) nach 55 Minuten nach einer Kollision mit Ilayda Acikgöz zu Boden gegangen und hat sich an den Knöchel gegriffen. Sie wurde minutenlang auf dem Feld behandelt und mit der Trage vom Platz gebracht.",
-    "Anschließend kam sie ins Krankenhaus. Trainer Niko Arnautis sagte nach dem Abpfiff, man müsse abwarten. Eine Diagnose gibt es bisher nicht."
-   ],
-   "kickbase": "Wie lange sie ausfällt, ist offen. Bis zur Diagnose führen wir sie als fraglich und planen sie für den nächsten Ligaspieltag nicht fest ein.",
-   "quellen": [
-    {
-     "name": "Sportschau (hr)",
-     "url": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-frauen-verletzungsschock-ueberschattet-starken-jahresausklang-100.html"
-    },
-    {
-     "name": "hessenschau.de",
-     "url": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/eintracht-frankfurt-frauen-verletzungsschock-ueberschattet-starken-jahresausklang-v1,eintracht-nach-freiburg-106.html"
-    }
-   ],
-   "foto": "fotos/sge-larissa-muhlhaus.webp",
-   "foto_credit": {
-    "autor": "Eintracht Frankfurt",
-    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
-    "url": "https://frauen.eintracht.de/kader/"
-   }
-  },
-  {
-   "id": "fehlt-gutmann-svw-1912",
-   "pid": "00035",
-   "zeit": "2026-12-19T13:18",
-   "spielerin": "Sarah Gutmann",
-   "verein": "Werder Bremen",
-   "nr": "",
+   "id": "moment-00009-20261202",
+   "pid": "00009",
+   "zeit": "2026-12-02T09:01",
+   "spielerin": "Giulia Gwinn",
+   "verein": "FC Bayern",
+   "nr": "7",
    "pos": "ABW",
    "tags": [
-    "AUFSTELLUNG"
+    "INSIDER",
+    "NATIONALTEAM"
    ],
-   "status": "fraglich",
-   "headline": "Gutmann nicht im Kader gegen 1. FC Nürnberg",
+   "headline": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
+   "kurz": "Gwinn zurück im DFB-Team: Wie weit ist sie?",
    "text": [
-    "Sarah Gutmann steht in der Liga gegen 1. FC Nürnberg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+    "Bundestrainer Christian Wück hat Giulia Gwinn für die Südamerikareise nominiert: Argentinien in La Plata (30.11.) und Peru in Rio (4.12.). Nach ihrem Außenbandriss im linken Sprunggelenk ist die Kapitänin wieder dabei. Gwinn stand in 5 von 11 Ligaspielen in der Startelf, mit 1 Tor und 2 Vorlagen.",
+    "Verglichen wird sie mit den anderen 26 Außenverteidigerinnen der Liga, die mindestens 300 Minuten gespielt haben. „Besser als 90 %“ heißt: 90 Prozent von ihnen liegen bei diesem Wert unter ihr."
    ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "aufstellung-fcn-1912",
-   "zeit": "2026-12-19T13:18",
-   "spielerin": "Spielansetzung",
-   "verein": "1. FC Nürnberg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: 1. FC Nürnberg gegen Werder Bremen",
-   "text": [],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "Werder Bremen",
-    "formation": "4-2-2-2",
-    "startelf": [
+   "grafik": {
+    "typ": "analyse",
+    "modus": "positiv",
+    "abschnitte": [
      {
-      "n": "Romero",
-      "p": "TW",
-      "pid": "00298"
+      "h": "Wie viel spielt sie schon?",
+      "g": {
+       "typ": "verlauf",
+       "titel": "DER WEG ZURÜCK",
+       "s": [
+        {
+         "md": 1,
+         "gk": "FCU",
+         "min": 0,
+         "art": "X"
+        },
+        {
+         "md": 2,
+         "gk": "M05",
+         "min": 64,
+         "art": "S"
+        },
+        {
+         "md": 3,
+         "gk": "SCF",
+         "min": 90,
+         "art": "S"
+        },
+        {
+         "md": 4,
+         "gk": "B04",
+         "min": 90,
+         "art": "S"
+        },
+        {
+         "md": 5,
+         "gk": "KOE",
+         "min": 0,
+         "art": "B"
+        },
+        {
+         "md": 6,
+         "gk": "SGE",
+         "min": 86,
+         "art": "S"
+        },
+        {
+         "md": 7,
+         "gk": "VFB",
+         "min": 0,
+         "art": "X"
+        },
+        {
+         "md": 8,
+         "gk": "RBL",
+         "min": 0,
+         "art": "X"
+        },
+        {
+         "md": 9,
+         "gk": "SVW",
+         "min": 27,
+         "art": "E"
+        },
+        {
+         "md": 10,
+         "gk": "WOB",
+         "min": 62,
+         "art": "S"
+        },
+        {
+         "md": 11,
+         "gk": "TSG",
+         "min": 0,
+         "art": "B"
+        }
+       ],
+       "ausfall": [
+        7,
+        8,
+        "Außenbandriss"
+       ]
+      },
+      "text": [
+       "Gwinn fehlte am 7. und 8. Spieltag. Gegen Werder kam sie für 27 Minuten, in Wolfsburg stand sie 62 Minuten in der Startelf, gegen Hoffenheim saß sie 90 Minuten auf der Bank. In der Champions League gegen Austria Wien spielte sie 78 Minuten. Die Minuten kommen, ein Selbstläufer ist der Platz rechts hinten aber noch nicht."
+      ]
      },
      {
-      "n": "Bleil",
-      "p": "ABW",
-      "pid": "00321"
-     },
-     {
-      "n": "Lobanova",
-      "p": "ABW",
-      "pid": "00304"
-     },
-     {
-      "n": "Pollak",
-      "p": "ABW",
-      "pid": "00305"
-     },
-     {
-      "n": "Homann",
-      "p": "ABW",
-      "pid": "00313"
-     },
-     {
-      "n": "Pápai",
-      "p": "DM",
-      "pid": "00325",
-      "kp": "ST"
-     },
-     {
-      "n": "Miller",
-      "p": "DM",
-      "pid": "00316",
-      "kp": "MF"
-     },
-     {
-      "n": "Meroni",
-      "p": "OM",
-      "pid": "00324",
-      "kp": "ST"
-     },
-     {
-      "n": "Proniez",
-      "p": "OM",
-      "pid": "00317",
-      "kp": "MF"
-     },
-     {
-      "n": "Lein",
-      "p": "ST",
-      "pid": "00323"
-     },
-     {
-      "n": "Lapassouse",
-      "p": "ST",
-      "pid": "00322"
+      "h": "Wenn sie spielt, gehört sie zu den Besten ihrer Position",
+      "g": {
+       "typ": "strahl",
+       "titel": "WO STEHT SIE UNTER DEN AUSSENVERTEIDIGERINNEN?",
+       "n": "Giulia Gwinn",
+       "k": "FCB",
+       "z": [
+        {
+         "k": "note",
+         "l": "Note Ø",
+         "w": "7,5",
+         "rang": 1,
+         "von": 27,
+         "alle": [
+          6.14,
+          6.71,
+          5.97,
+          6.59,
+          6.27,
+          6.43,
+          6.35,
+          5.85,
+          6.97,
+          5.89,
+          6.38,
+          6.23,
+          6.56,
+          5.82,
+          5.95,
+          6.4,
+          6.25,
+          6.96,
+          6.99,
+          6.44,
+          6.59,
+          6.76,
+          6.2,
+          6.89,
+          5.35,
+          6.43
+         ],
+         "ich": 7.53,
+         "hb": 1
+        },
+        {
+         "k": "tb",
+         "l": "Torbeteiligungen",
+         "w": "0,64",
+         "rang": 1,
+         "von": 27,
+         "alle": [
+          0.0,
+          0.0,
+          0.1,
+          0.41,
+          0.22,
+          0.17,
+          0.38,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.11,
+          0.3,
+          0.0,
+          0.18,
+          0.0,
+          0.2,
+          0.12,
+          0.0,
+          0.34,
+          0.0,
+          0.0,
+          0.58,
+          0.0,
+          0.41
+         ],
+         "ich": 0.64,
+         "hb": 1
+        },
+        {
+         "k": "kp",
+         "l": "Schlüsselpässe",
+         "w": "1,29",
+         "rang": 8,
+         "von": 27,
+         "alle": [
+          0.63,
+          0.64,
+          0.4,
+          0.94,
+          0.54,
+          0.68,
+          1.41,
+          0.61,
+          2.65,
+          1.3,
+          0.28,
+          0.5,
+          1.04,
+          0.59,
+          0.32,
+          0.61,
+          0.8,
+          0.97,
+          1.03,
+          1.62,
+          1.3,
+          0.68,
+          1.6,
+          1.35,
+          0.24,
+          0.42
+         ],
+         "ich": 1.29,
+         "hb": 1
+        },
+        {
+         "k": "zq",
+         "l": "Zweikampfquote %",
+         "w": "62 %",
+         "rang": 4,
+         "von": 27,
+         "alle": [
+          48.94,
+          59.26,
+          53.06,
+          72.06,
+          59.05,
+          54.29,
+          59.09,
+          52.0,
+          55.26,
+          60.83,
+          60.0,
+          57.47,
+          62.5,
+          46.15,
+          52.5,
+          54.67,
+          59.72,
+          66.67,
+          54.05,
+          51.06,
+          38.1,
+          51.06,
+          57.5,
+          51.61,
+          46.15,
+          59.32
+         ],
+         "ich": 62.16,
+         "hb": 1
+        },
+        {
+         "k": "pq",
+         "l": "Passquote %",
+         "w": "86 %",
+         "rang": 4,
+         "von": 27,
+         "alle": [
+          75.45,
+          85.92,
+          68.97,
+          69.59,
+          75.65,
+          62.8,
+          56.2,
+          71.43,
+          74.09,
+          64.62,
+          68.18,
+          82.61,
+          77.5,
+          63.41,
+          65.29,
+          73.08,
+          71.58,
+          83.11,
+          88.57,
+          80.0,
+          79.73,
+          88.98,
+          73.33,
+          88.11,
+          65.41,
+          66.92
+         ],
+         "ich": 86.31,
+         "hb": 1
+        },
+        {
+         "k": "bg",
+         "l": "Ballgewinne",
+         "w": "2,79",
+         "rang": 14,
+         "von": 27,
+         "alle": [
+          2.63,
+          2.09,
+          3.7,
+          5.77,
+          5.11,
+          2.25,
+          3.28,
+          4.68,
+          2.96,
+          7.45,
+          2.75,
+          3.22,
+          2.72,
+          2.36,
+          2.7,
+          4.26,
+          5.26,
+          2.79,
+          2.2,
+          2.7,
+          2.16,
+          4.95,
+          5.25,
+          2.16,
+          1.22,
+          4.39
+         ],
+         "ich": 2.79,
+         "hb": 1
+        }
+       ],
+       "chips": [
+        "FBL 2026/27",
+        "ab 300 Min.",
+        "27 Spielerinnen",
+        "pro 90 Min."
+       ],
+       "hinweis": "Wenig Spielzeit: erst 419 Minuten, die Werte schwanken noch stärker."
+      },
+      "text": [
+       "Unter 27 Außenverteidigerinnen ist sie stark bei Torbeteiligungen (0,64 pro 90, Platz 1 von 27), Zweikampfquote (62 %, Platz 4 von 27) und Passquote (86 %, Platz 4 von 27). Die Werte stehen auf nur 419 Minuten."
+      ]
      }
     ],
-    "bank": [
-     {
-      "n": "Adamczyk",
-      "p": "TW",
-      "pid": "00296"
-     },
-     {
-      "n": "Fröhlich",
-      "p": "ABW",
-      "pid": "00302"
-     },
-     {
-      "n": "Barboz",
-      "p": "ABW",
-      "pid": "00300"
-     },
-     {
-      "n": "Brengel",
-      "p": "MF",
-      "pid": "00308"
-     },
-     {
-      "n": "Coutel",
-      "p": "MF",
-      "pid": "00310"
-     },
-     {
-      "n": "Ličina",
-      "p": "MF",
-      "pid": "00314"
-     },
-     {
-      "n": "Seguin",
-      "p": "MF",
-      "pid": "00318"
-     },
-     {
-      "n": "Mai",
-      "p": "MF",
-      "pid": "00315",
-      "f": "neu"
-     },
-     {
-      "n": "Baumgärtel",
-      "p": "ST",
-      "pid": "00320"
-     }
+    "fazit": [
+     "Gwinn ist eine Außenverteidigerin mit vielen Torbeteiligungen, sicheren Zweikämpfen und sauberem Passspiel."
     ],
-    "fehlt": [
-     {
-      "n": "Schuster",
-      "p": "MF",
-      "f": "raus",
-      "war": "Bank"
-     },
-     {
-      "n": "Richter",
-      "p": "TW"
-     },
-     {
-      "n": "Tölzel",
-      "p": "TW"
-     },
-     {
-      "n": "Bednorz",
-      "p": "ABW"
-     },
-     {
-      "n": "Lindner",
-      "p": "ABW"
-     },
-     {
-      "n": "Thöle",
-      "p": "ABW"
-     },
-     {
-      "n": "Varley",
-      "p": "ABW"
-     },
-     {
-      "n": "Büttner",
-      "p": "MF"
-     },
-     {
-      "n": "Deuber",
-      "p": "MF"
-     },
-     {
-      "n": "Grzywińska",
-      "p": "MF"
-     },
-     {
-      "n": "Wedler",
-      "p": "MF"
-     },
-     {
-      "n": "Turi",
-      "p": "ST"
-     }
-    ]
+    "daten": "Datenbasis: API-Football (Werte pro 90, nur Spiele als Außenverteidigerin), Tore und Minuten aus Spielberichten. Stand 11. Spieltag."
    },
-   "quelle_live": true
-  },
-  {
-   "id": "aufstellung-svw-1912",
-   "zeit": "2026-12-19T13:18",
-   "spielerin": "Spielansetzung",
-   "verein": "Werder Bremen",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: Werder Bremen gegen 1. FC Nürnberg",
-   "text": [
-    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Gutmann. Einen Grund nennt bisher keine Quelle."
-   ],
-   "kickbase": "",
+   "kickbase": "5 von 11 Ligaspielen in der Startelf. Für den 12. Spieltag: unsicher. Die Reise ist lang: Nachtspiel in La Plata, dann Rio am 4.12. um 22.15 Uhr. Zuletzt saß sie 90 Minuten auf der Bank. Spielt sie, gehört sie zu den Besten ihrer Position. Das nächste Ligaspiel ist am 11.12. zu Hause gegen den 1. FC Nürnberg.",
    "quellen": [
     {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "1. FC Nürnberg",
-    "formation": "4-2-3-1",
-    "startelf": [
-     {
-      "n": "El Sherif",
-      "p": "TW",
-      "pid": "00030"
-     },
-     {
-      "n": "Weiß",
-      "p": "ABW",
-      "pid": "00041"
-     },
-     {
-      "n": "Ulbrich",
-      "p": "ABW",
-      "pid": "00040"
-     },
-     {
-      "n": "Gmeineder",
-      "p": "ABW",
-      "pid": "00044",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Zieniewicz",
-      "p": "ABW",
-      "pid": "00042"
-     },
-     {
-      "n": "Hipp",
-      "p": "DM",
-      "pid": "00045",
-      "kp": "MF"
-     },
-     {
-      "n": "Wirtz",
-      "p": "DM",
-      "pid": "00048",
-      "kp": "MF"
-     },
-     {
-      "n": "Purtscheller",
-      "p": "OM",
-      "pid": "00047",
-      "kp": "MF"
-     },
-     {
-      "n": "Vanzeir",
-      "p": "OM",
-      "pid": "00055",
-      "kp": "MF"
-     },
-     {
-      "n": "Dešić",
-      "p": "OM",
-      "pid": "00049",
-      "kp": "ST",
-      "f": "neu"
-     },
-     {
-      "n": "Mahmoud",
-      "p": "ST",
-      "pid": "00052",
-      "f": "neu"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Fischer",
-      "p": "TW",
-      "pid": "00032"
-     },
-     {
-      "n": "Sträßer",
-      "p": "ABW",
-      "pid": "00039"
-     },
-     {
-      "n": "D'Angelo",
-      "p": "ABW",
-      "pid": "00034"
-     },
-     {
-      "n": "Penner",
-      "p": "ABW",
-      "pid": "00037",
-      "f": "neu"
-     },
-     {
-      "n": "Mühlemann",
-      "p": "MF",
-      "pid": "00046"
-     },
-     {
-      "n": "Ernst",
-      "p": "MF",
-      "pid": "00043"
-     },
-     {
-      "n": "Jaron",
-      "p": "ST",
-      "pid": "00051"
-     },
-     {
-      "n": "Dhont",
-      "p": "ST",
-      "pid": "00050",
-      "f": "raus"
-     },
-     {
-      "n": "Shimada",
-      "p": "ST",
-      "pid": "00054",
-      "f": "raus"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Gutmann",
-      "p": "ABW",
-      "f": "raus",
-      "war": "Startelf"
-     },
-     {
-      "n": "Farwick",
-      "p": "TW"
-     },
-     {
-      "n": "Özdemir",
-      "p": "TW"
-     },
-     {
-      "n": "Magerl",
-      "p": "ABW"
-     },
-     {
-      "n": "Siems",
-      "p": "ABW"
-     },
-     {
-      "n": "Petermann",
-      "p": "ST"
-     }
-    ]
-   },
-   "quelle_live": true,
-   "ableitungen": [
+     "name": "API-Football (Werte pro 90)",
+     "url": "https://www.api-football.com"
+    },
     {
-     "verein": "Werder Bremen",
-     "n": "Gutmann",
-     "spielerin": "Sarah Gutmann",
-     "war": "Startelf",
-     "zeit": "2026-12-19T14:00",
-     "gegner": "1. FC Nürnberg",
-     "wettbewerb": "Liga",
-     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung",
-     "delta": -1,
-     "bis": "2026-12-29",
-     "grund": "stand am 19.12. gegen 1. FC Nürnberg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
-    }
-   ]
-  },
-  {
-   "id": "aufstellung-koe-1912",
-   "zeit": "2026-12-19T11:43",
-   "spielerin": "Spielansetzung",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: 1. FC Köln gegen VfB Stuttgart",
-   "text": [],
-   "kickbase": "",
-   "quellen": [
+     "name": "Sportschau (Minuten, Tore)",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/"
+    },
     {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/aufstellung"
+     "name": "DFB",
+     "url": "https://www.dfb.de/news/aufgebot-fuer-suedamerikareise-lohmann-zurueck-im-dfb-kader"
     }
    ],
-   "aufstellung": {
-    "gegner": "VfB Stuttgart",
-    "formation": "3-3-2-2",
-    "startelf": [
-     {
-      "n": "Fuchs",
-      "p": "TW",
-      "pid": "00178"
-     },
-     {
-      "n": "Degen",
-      "p": "ABW",
-      "pid": "00185"
-     },
-     {
-      "n": "Hendrich",
-      "p": "ABW",
-      "pid": "00189",
-      "f": "neu"
-     },
-     {
-      "n": "Hegering",
-      "p": "ABW",
-      "pid": "00188"
-     },
-     {
-      "n": "Imping",
-      "p": "DM",
-      "pid": "00191",
-      "kp": "ABW"
-     },
-     {
-      "n": "Feiersinger",
-      "p": "DM",
-      "pid": "00196",
-      "kp": "MF"
-     },
-     {
-      "n": "Leimenstoll",
-      "p": "DM",
-      "pid": "00209",
-      "kp": "MF"
-     },
-     {
-      "n": "Donhauser",
-      "p": "OM",
-      "pid": "00186",
-      "kp": "ABW"
-     },
-     {
-      "n": "Elsen",
-      "p": "OM",
-      "pid": "00208",
-      "kp": "MF"
-     },
-     {
-      "n": "Bremer",
-      "p": "ST",
-      "pid": "00206"
-     },
-     {
-      "n": "Andrade",
-      "p": "ST",
-      "pid": "00205"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Dübel",
-      "p": "TW",
-      "pid": "00177"
-     },
-     {
-      "n": "Sterner",
-      "p": "MF",
-      "pid": "00193"
-     },
-     {
-      "n": "Hokamp",
-      "p": "ABW",
-      "pid": "00190"
-     },
-     {
-      "n": "Gerhardt",
-      "p": "ABW",
-      "pid": "00187"
-     },
-     {
-      "n": "Weber",
-      "p": "ABW",
-      "pid": "00195",
-      "f": "neu"
-     },
-     {
-      "n": "Schiffarth",
-      "p": "MF",
-      "pid": "00202"
-     },
-     {
-      "n": "Heiðarsdóttir",
-      "p": "MF",
-      "pid": "00197",
-      "f": "neu"
-     },
-     {
-      "n": "Zeller",
-      "p": "ST",
-      "pid": "00212"
-     },
-     {
-      "n": "Stolze",
-      "p": "ST",
-      "pid": "00210"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Vogt",
-      "p": "MF",
-      "f": "raus"
-     },
-     {
-      "n": "Zawistowska",
-      "p": "ST",
-      "f": "raus"
-     },
-     {
-      "n": "Hoppe",
-      "p": "TW"
-     },
-     {
-      "n": "Nelles",
-      "p": "TW"
-     },
-     {
-      "n": "Schmitz",
-      "p": "TW"
-     },
-     {
-      "n": "Schuldt",
-      "p": "TW"
-     },
-     {
-      "n": "Treede",
-      "p": "TW"
-     },
-     {
-      "n": "Bohnen",
-      "p": "ABW"
-     },
-     {
-      "n": "Stenevik",
-      "p": "ABW"
-     },
-     {
-      "n": "Szaraz",
-      "p": "ABW"
-     },
-     {
-      "n": "Jessen",
-      "p": "MF"
-     },
-     {
-      "n": "Kerschbaumer",
-      "p": "MF"
-     },
-     {
-      "n": "Nachtigall",
-      "p": "MF"
-     },
-     {
-      "n": "Schäfer",
-      "p": "MF"
-     },
-     {
-      "n": "Ziemer",
-      "p": "ST"
-     },
-     {
-      "n": "Elmazi",
-      "p": "ST"
-     }
-    ]
-   }
-  },
-  {
-   "id": "aufstellung-vfb-1912",
-   "zeit": "2026-12-19T11:43",
-   "spielerin": "Spielansetzung",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: VfB Stuttgart gegen 1. FC Köln",
-   "text": [],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "1. FC Köln",
-    "formation": "3-4-1-2",
-    "startelf": [
-     {
-      "n": "Giuliani",
-      "p": "TW",
-      "pid": "00329"
-     },
-     {
-      "n": "Norman",
-      "p": "ABW",
-      "pid": "00336",
-      "f": "neu"
-     },
-     {
-      "n": "Stegemann",
-      "p": "ABW",
-      "pid": "00339"
-     },
-     {
-      "n": "Müller",
-      "p": "ABW",
-      "pid": "00346",
-      "kp": "MF"
-     },
-     {
-      "n": "Dongus",
-      "p": "DM",
-      "pid": "",
-      "kp": "ABW"
-     },
-     {
-      "n": "Dongus",
-      "p": "DM",
-      "pid": "",
-      "kp": "ABW"
-     },
-     {
-      "n": "Achcińska",
-      "p": "DM",
-      "pid": "00341",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Rall",
-      "p": "DM",
-      "pid": "00337",
-      "kp": "MF"
-     },
-     {
-      "n": "Wieder",
-      "p": "OM",
-      "pid": "00356",
-      "kp": "ST"
-     },
-     {
-      "n": "Billa",
-      "p": "ST",
-      "pid": "00351"
-     },
-     {
-      "n": "Rückert",
-      "p": "ST",
-      "pid": "00354"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Beck",
-      "p": "TW",
-      "pid": "00327"
-     },
-     {
-      "n": "Schäfer",
-      "p": "ABW",
-      "pid": "00338"
-     },
-     {
-      "n": "Dürr",
-      "p": "ABW",
-      "pid": "00332",
-      "f": "neu"
-     },
-     {
-      "n": "Zähringer",
-      "p": "ABW",
-      "pid": "00340"
-     },
-     {
-      "n": "Hagel",
-      "p": "MF",
-      "pid": "00343",
-      "f": "raus"
-     },
-     {
-      "n": "Redzepi",
-      "p": "MF",
-      "pid": "00347",
-      "f": "raus"
-     },
-     {
-      "n": "Beuschlein",
-      "p": "ST",
-      "pid": "00350"
-     },
-     {
-      "n": "Osawa",
-      "p": "ST",
-      "pid": "00353"
-     },
-     {
-      "n": "Arouna",
-      "p": "ST",
-      "pid": "00349"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Hechler",
-      "p": "ABW",
-      "f": "raus"
-     },
-     {
-      "n": "Kogel",
-      "p": "MF",
-      "f": "raus"
-     },
-     {
-      "n": "Böttcher",
-      "p": "TW"
-     },
-     {
-      "n": "Carollo",
-      "p": "ABW"
-     },
-     {
-      "n": "Hofmann",
-      "p": "ABW"
-     },
-     {
-      "n": "Mickenhagen",
-      "p": "ABW"
-     },
-     {
-      "n": "Hecke",
-      "p": "MF"
-     },
-     {
-      "n": "Hirano",
-      "p": "MF"
-     },
-     {
-      "n": "Wichmann",
-      "p": "MF"
-     },
-     {
-      "n": "Glaser",
-      "p": "ST"
-     },
-     {
-      "n": "Schetter",
-      "p": "ST"
-     }
-    ]
+   "moment": {
+    "art": "rueckkehr",
+    "modus": "positiv"
    }
   },
   {
@@ -6874,6 +6467,37 @@
     "autor": "MichaelEmilio",
     "lizenz": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_Fotball_Damer_v_FC_Bayern_M%C3%BCnchen_Frauen,_21_November_2024_08_(cropped).jpg"
+   }
+  },
+  {
+   "id": "scherer-0412",
+   "pid": "00115",
+   "zeit": "2026-12-04T12:09",
+   "spielerin": "Nora Scherer",
+   "verein": "SC Freiburg",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Scherer verlängert in Freiburg trotz Kreuzbandriss",
+   "kurz": "Scherer verlängert beim SC trotz Kreuzbandriss",
+   "text": [
+    "Der SC Freiburg hat den Vertrag mit Angreiferin Nora Scherer verlängert. Sie fällt nach einem Kreuzbandriss aus, die Laufzeit des neuen Vertrags nennt die Quelle nicht.",
+    "Scherer spielt seit 2019 für den Sport-Club und gab im August 2024 ihr Bundesliga-Debüt. Im Sommer 2025 rückte sie fest in den Bundesligakader auf."
+   ],
+   "kickbase": "Für diese Saison spielt Scherer wegen des Kreuzbandrisses keine Rolle mehr, an ihrem Ausfall ändert die Verlängerung nichts.",
+   "quellen": [
+    {
+     "name": "n-tv.de",
+     "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-SC-Freiburg-verlaengert-Vertrag-mit-Nora-Scherer-id31610794.html"
+    }
+   ],
+   "foto": "fotos/scf-nora-scherer.webp",
+   "foto_credit": {
+    "autor": "SC Freiburg",
+    "lizenz": "mit Genehmigung: SC Freiburg",
+    "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
    }
   }
  ]
