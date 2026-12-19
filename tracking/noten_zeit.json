@@ -297,5 +297,10 @@
   "spiel": "VFB-RBL",
   "anstoss": "2026-12-13T18:30",
   "hinweis": "Spiel bei API-Football nicht gefunden (Team-Zuordnung fehlt?)"
+ },
+ "12306367": {
+  "spiel": "SGE-SCF",
+  "anstoss": "2026-12-18T18:30",
+  "hinweis": "Spiel bei API-Football nicht gefunden (Team-Zuordnung fehlt?)"
  }
 }
