@@ -1,33 +1,6 @@
 {
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306376",
-   "zeit": "2026-12-19T10:51",
-   "spielerin": "Spielansetzung",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "headline": "Aufstellung 1. FC Köln gegen VfB Stuttgart folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 12:00",
-   "text": [
-    "Anpfiff in der Liga ist um 12:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/aufstellung"
-    }
-   ],
-   "platzhalter": true,
-   "anstoss": "2026-12-19T12:00",
-   "partie_id": "12306376"
-  },
-  {
    "id": "erstmals-matijevic-sge-1812",
    "pid": "00065",
    "zeit": "2026-12-18T17:29",
@@ -611,7 +584,8 @@
   "aufstellung-folgt-ma12306346",
   "aufstellung-folgt-ma12306355",
   "aufstellung-folgt-ma12537033",
-  "aufstellung-folgt-ma12306367"
+  "aufstellung-folgt-ma12306367",
+  "aufstellung-folgt-ma12306376"
  ],
  "ableitungen": [
   {
