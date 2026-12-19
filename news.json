@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T23:51",
+ "stand": "2026-12-20T00:59",
  "meldungen": [
   {
    "id": "endstand-fcn-1912",
@@ -2728,7 +2728,7 @@
    "kurz": "13. Spieltag: wer wann spricht, wer wann berichtet (11 von 14 Vorberichten da)",
    "text": [
     "Vor dem 13. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
-    "FC Bayern (gegen Hamburger SV, So 20.12., 16:00 Uhr): Vor solchen Spielen gibt es üblicherweise eine Pressekonferenz mit Trainer José Barcala, meist am Vortag (Sa 19.12.). Einen Termin hat der Verein noch nicht genannt, danach FC Bayern TV, Aussagen meist auch auf fcbayern.com.",
+    "FC Bayern (gegen Hamburger SV, So 20.12., 16:00 Uhr): Die Pressekonferenz war üblicherweise am Vortag (Sa 19.12.). Neue Personalinfos daraus haben wir nicht gefunden.",
     "Keine Pressekonferenz vor dem Spiel bekannt: Eintracht Frankfurt, SC Freiburg, 1. FC Köln, VfB Stuttgart, 1. FC Nürnberg, Werder Bremen, RB Leipzig, TSG Hoffenheim, Hamburger SV, Mainz 05, Bayer Leverkusen, VfL Wolfsburg, Union Berlin. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
     "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
     "Eintracht Frankfurt gegen SC Freiburg (Fr 18.12., 18:30 Uhr): Eintracht Frankfurt seit Mi 16.12., 11:04 Uhr: „Jahresabschluss gegen Freiburg“; SC Freiburg seit Mi 16.12.: „Hinrundenabschluss in Frankfurt“.",
@@ -2740,7 +2740,7 @@
     "VfL Wolfsburg gegen Union Berlin (Mo 21.12., 18:00 Uhr): VfL Wolfsburg seit Fr 18.12., 01:00 Uhr: „Prašnikar fraglich, Lattwein nach Hand-OP raus“; Union Berlin seit Fr 18.12., 15:00 Uhr: „Unionerinnen gastieren zum Jahresabschluss in Wolfsburg“.",
     "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
    ],
-   "kickbase": "Aufstellung erst nach den Pressekonferenzen festzurren (FC Bayern). Bei allen anderen ist die offizielle Aufstellung vor Anpfiff die erste sichere Info.",
+   "kickbase": "Die Pressekonferenzen sind gelaufen, die Infos daraus stehen in den News. Die nächste sichere Info ist die offizielle Aufstellung etwa eine Stunde vor Anpfiff.",
    "quellen": [
     {
      "name": "Vorbericht Eintracht Frankfurt",
@@ -2922,8 +2922,9 @@
       "seite": "https://fcbayern.com/frauen/de",
       "pk": {
        "tag": "Sa 19.12.",
-       "bestaetigt": false,
-       "kurz": null
+       "bestaetigt": true,
+       "kurz": "Sa 19.12., gelaufen",
+       "gelaufen": true
       }
      },
      {
@@ -2980,7 +2981,7 @@
       "pk": null
      }
     ],
-    "stand": "2026-12-19T23:51"
+    "stand": "2026-12-20T00:59"
    }
   },
   {
