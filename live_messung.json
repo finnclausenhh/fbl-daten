@@ -1,19 +1,10 @@
 {
  "datum": "2026-12-19",
  "spiele": {
-  "12306376": {
-   "spiel": "KOE-VFB",
-   "2:0": {
-    "sportschau": "12:41:09"
-   }
-  },
   "12306382": {
    "spiel": "FCN-SVW",
-   "0:0": {
-    "sportschau": "14:00:53"
-   },
    "1:0": {
-    "sportschau": "14:36:54"
+    "sportschau": "15:31:36"
    }
   }
  }
