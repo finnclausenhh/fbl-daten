@@ -1,5 +1,5 @@
 {
-"spiele": 85,
+"spiele": 87,
 "teams": {
 "FCB": [
 {
@@ -422,12 +422,28 @@
 "ecke_r": 0,
 "fs_l": 0,
 "fs_r": 0,
-"fs_direkt": 0,
+"fs_direkt": 1,
 "fs_flanke": 0
 },
 {
 "k": "KOE",
 "n": "Marina Hegering",
+"kopf": 1,
+"std_kopf": 1,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 0,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 0
+},
+{
+"k": "KOE",
+"n": "Celina Degen",
 "kopf": 1,
 "std_kopf": 1,
 "std_tore": 0,
@@ -948,6 +964,22 @@
 },
 {
 "k": "FCN",
+"n": "Marie Bleil",
+"kopf": 1,
+"std_kopf": 1,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 0,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 0
+},
+{
+"k": "FCN",
 "n": "Emőke Pápai",
 "kopf": 1,
 "std_kopf": 0,
@@ -1183,8 +1215,8 @@
 {
 "k": "VFB",
 "n": "Maximiliane Rall",
-"kopf": 4,
-"std_kopf": 4,
+"kopf": 5,
+"std_kopf": 5,
 "std_tore": 0,
 "ecke_tritt": 0,
 "fs_tritt": 0,
@@ -1211,6 +1243,22 @@
 "fs_r": 0,
 "fs_direkt": 0,
 "fs_flanke": 0
+},
+{
+"k": "VFB",
+"n": "Chantal Hagel",
+"kopf": 1,
+"std_kopf": 1,
+"std_tore": 0,
+"ecke_tritt": 1,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 1,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 1
 },
 {
 "k": "VFB",
@@ -1259,22 +1307,6 @@
 "fs_r": 0,
 "fs_direkt": 0,
 "fs_flanke": 3
-},
-{
-"k": "VFB",
-"n": "Chantal Hagel",
-"kopf": 0,
-"std_kopf": 0,
-"std_tore": 0,
-"ecke_tritt": 1,
-"fs_tritt": 0,
-"std_kopftore": 0,
-"ecke_l": 0,
-"ecke_r": 1,
-"fs_l": 0,
-"fs_r": 0,
-"fs_direkt": 0,
-"fs_flanke": 1
 }
 ],
 "B04": [
@@ -2064,19 +2096,35 @@
 },
 {
 "k": "SVW",
+"n": "Medina Dešić",
+"kopf": 2,
+"std_kopf": 2,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 0,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 0
+},
+{
+"k": "SVW",
 "n": "Luna Vanzeir",
 "kopf": 3,
 "std_kopf": 1,
 "std_tore": 0,
 "ecke_tritt": 3,
-"fs_tritt": 2,
+"fs_tritt": 3,
 "std_kopftore": 0,
 "ecke_l": 0,
 "ecke_r": 2,
 "fs_l": 0,
-"fs_r": 1,
+"fs_r": 2,
 "fs_direkt": 0,
-"fs_flanke": 4
+"fs_flanke": 5
 },
 {
 "k": "SVW",
@@ -2151,22 +2199,6 @@
 "ecke_tritt": 0,
 "fs_tritt": 0,
 "std_kopftore": 1,
-"ecke_l": 0,
-"ecke_r": 0,
-"fs_l": 0,
-"fs_r": 0,
-"fs_direkt": 0,
-"fs_flanke": 0
-},
-{
-"k": "SVW",
-"n": "Medina Dešić",
-"kopf": 1,
-"std_kopf": 1,
-"std_tore": 0,
-"ecke_tritt": 0,
-"fs_tritt": 0,
-"std_kopftore": 0,
 "ecke_l": 0,
 "ecke_r": 0,
 "fs_l": 0,
