@@ -222,6 +222,11 @@
     "zeit": "2026-12-18T00:00",
     "titel": "\"Die defensive Sicherheit ist das Wichtigste\"",
     "url": "https://www.mainz05.de/news/vorbericht-frauen-leverkusen-2627"
+   },
+   "RBL": {
+    "zeit": "2026-12-18T15:22",
+    "titel": "Rb leipzig frauen tsg hoffenheim heimspiel vorschau",
+    "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-tsg-hoffenheim-heimspiel-vorschau"
    }
   }
  },
@@ -285,6 +290,11 @@
     "md": 12,
     "tage_vorher": 2,
     "uhr": "14:05"
+   },
+   {
+    "md": 13,
+    "tage_vorher": 2,
+    "uhr": "15:22"
    }
   ],
   "FCN": [
@@ -500,7 +510,7 @@
    }
   ]
  },
- "stand": "2026-12-19T01:52",
+ "stand": "2026-12-19T07:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
