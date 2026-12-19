@@ -232,6 +232,11 @@
     "zeit": "2026-12-19T10:00",
     "titel": "Vorschau, Bundesliga: Hamburger SV - FC Bayern Frauen",
     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen"
+   },
+   "B04": {
+    "zeit": "2026-12-19T00:00",
+    "titel": "„Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
    }
   }
  },
@@ -338,6 +343,11 @@
    {
     "md": 12,
     "tage_vorher": 2,
+    "uhr": null
+   },
+   {
+    "md": 13,
+    "tage_vorher": 1,
     "uhr": null
    }
   ],
@@ -520,7 +530,7 @@
    }
   ]
  },
- "stand": "2026-12-19T14:52",
+ "stand": "2026-12-19T15:46",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",

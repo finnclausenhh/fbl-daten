@@ -1,8 +1,109 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-19T14:52",
+ "stand": "2026-12-19T15:46",
  "md": "13",
- "offen": [],
+ "offen": [
+  {
+   "id": "B04-voll-md13",
+   "spielerin": "Charlotte Voll",
+   "pid": "00240",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "TW",
+   "art": "fraglich",
+   "satz": "Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": "unwahrscheinlich",
+   "quelle": {
+    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "vorbericht_zeit": "2026-12-19T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-coskun-md13",
+   "spielerin": "Sana Coşkun",
+   "pid": "00242",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "ABW",
+   "art": "fraglich",
+   "satz": "Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus.",
+   "status_bisher": "raus",
+   "grund_bisher": "Muskel-Sehnen-Verletzung",
+   "status_stand": "2026-10-22",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "vorbericht_zeit": "2026-12-19T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-friedrich-md13",
+   "spielerin": "Melissa Friedrich",
+   "pid": "00244",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "ABW",
+   "art": "fraglich",
+   "satz": "Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus.",
+   "status_bisher": "raus",
+   "grund_bisher": "Aufbautraining",
+   "status_stand": "2026-10-22",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "vorbericht_zeit": "2026-12-19T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-wrigge-md13",
+   "spielerin": "Amy Wrigge",
+   "pid": "00255",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "MF",
+   "art": "fraglich",
+   "satz": "Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus.",
+   "status_bisher": "raus",
+   "grund_bisher": "Kreuzbandriss",
+   "status_stand": "2026-10-22",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "vorbericht_zeit": "2026-12-19T00:00",
+   "vorbericht_verein": "B04"
+  },
+  {
+   "id": "B04-kowalski-md13",
+   "spielerin": "Natasha Kowalski",
+   "pid": "00251",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "MF",
+   "art": "unklar",
+   "satz": "Natasha Kowalski kehrt derweil nach überstandener Krankheit zurück.",
+   "status_bisher": "fit",
+   "grund_bisher": "",
+   "status_stand": "",
+   "prognose": null,
+   "quelle": {
+    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "vorbericht_zeit": "2026-12-19T00:00",
+   "vorbericht_verein": "B04"
+  }
+ ],
  "bekannt": [
   {
    "id": "SCF-benkarth-md13",
@@ -286,6 +387,27 @@
    "vorbericht_zeit": "2026-12-16T00:00",
    "vorbericht_verein": "SCF",
    "ergebnis": "meldung vincze-1612"
+  },
+  {
+   "id": "B04-kramer-md13",
+   "spielerin": "Cornelia Kramer",
+   "pid": "00260",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "ST",
+   "art": "fraglich",
+   "satz": "Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus.",
+   "status_bisher": "raus",
+   "grund_bisher": "angeschlagen, fehlt in Mainz",
+   "status_stand": "2026-12-19",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "vorbericht_zeit": "2026-12-19T00:00",
+   "vorbericht_verein": "B04",
+   "ergebnis": "meldung kramer-1912"
   }
  ],
  "ohne_text": [
@@ -310,7 +432,8 @@
   "https://www.fc-union-berlin.de/de/meldungen/unionerinnen-gastieren-zum-jahresabschluss-in-wolfsburg-NuzuTM": "Mit einem Auswärtsspiel am Montagabend endet für die Profi-Frauen des 1. FC Union Berlin das Kalenderjahr 2026. Um 18 Uhr gastieren die Eisernen beim VfL Wolf SucheMega MenuStartseiteMeldungenProfis FrauenMeldungenMontagsschicht in der Autostadt:Unionerinnen gastieren zum Jahresabschluss in WolfsburgMit einem Auswärtsspiel am Montagabend endet für die Profi-Frauen des 1. FC Union Berlin das Kalenderjahr 2026. Um 18 Uhr gastieren die Eisernen beim VfL Wolfsburg im AOK Stadion. Die AusgangslageNach der 1:4-Niederlage im Spitzenspiel gegen den FC Bayern München am 10. Spieltag fand der VfL Wolfsburg zuletzt wieder in die Erfolgsspur zurück. Sowohl bei RasenBallsport Leipzig (2:1) als auch beim SC Freiburg (2:0) setzten sich die Grün-Weißen durch. Die Eisernen mussten sich hingegen am vergangenen Spieltag zum Heimspielabschluss des Jahres trotz eines Chancenplus mit einem 0:0 gegen den 1. FSV Mainz 05 begnügen. Der GegnercheckDer VfL Wolfsburg spielt bislang eine starke Saison: 17 seiner 21 Pflichtspiele konnten die Wölfinnen gewinnen, lediglich viermal ging die Mannschaft von Trainer Stephan Lerch als Verlierer vom Platz. Zweimal hieß der Gegner dabei FC Bayern München – zunächst im Sommer im Supercup (0:3), vor wenigen Wochen dann auch in der Bundesliga (1:4). Zuvor war Wolfsburg in der Liga lediglich am 5. Spieltag überraschend gegen die TSG 1899 Hoffenheim gestolpert, die sich in der Autostadt mit 2:1 durchsetzen konnte. Besonders bitter verlief für die Wölfe die Champions-League-Qualifikation im September: Nach einem 2:0-Hinspielsieg gegen Inter Mailand unterlag Wolfsburg im Rückspiel mit 1:3 und musste sich anschließend im Elfmeterschießen geschlagen geben. Damit verpasste der zweimalige Champions-League-Sieger zum zweiten Mal innerhalb der vergangenen 15 Jahre die Gruppenphase der Königsklasse. Stattdessen tritt der VfL in dieser Saison im Europa Cup an. Dort gewann Wolfsburg bislang alle vier Partien und steht bereits im Viertelfinale, wo im Februar Brøndby IF als Gegner wartet. Nach den Sommerabgängen der beiden Top-Torjägerinnen Lineth Beerensteyn (Real Madrid) und Alexandra Popp (Borussia Dortmund) sorgt in dieser Saison vor allem Edda Peddemors für die Treffer. Mit zehn Toren führt die 24-jährige Niederländerin derzeit auch die Bundesliga-Torschützenliste an. Pflichtspielübergreifend kommt sie bereits auf 15 Treffer, was besonders bemerkenswert ist, da Peddemors in keiner ihrer vorherigen sechs Spielzeiten mehr als fünf Tore erzielt hatte. Beim letzten Aufeinandertreffen in Wolfsburg setzten die Unionerinnen im März 2026 ein Ausrufezeichen: Damals trotzten die Eisernen dem Vizemeister beim 3:3 einen Punkt ab und führten zwischenzeitlich sogar mit 3:1. In der Schlussphase wurde es besonders kurios: Nach einem Platzverweis für VfL-Torhüterin Stina Johannes musste Feldspielerin Janina Minge ins Tor. Dennoch gelang Wolfsburg in der fünften Minute der Nachspielzeit noch der Ausgleich. Torschützin war ausgerechnet Judit Pujols, die wenige Monate später nach Köpenick wechseln sollte. Das Hinspiel der vergangenen Saison hatte Union nach einer 1:0-Halbzeitführung noch mit 1:4 verloren. Zuvor waren beide Mannschaften bereits 2017 im DFB-Pokal aufeinandergetroffen, damals setzte sich Wolfsburg mit 6:0 durch. Die bereits erwähnte Judit Pujols kehrt am Montag zu ihrem Ex-Verein zurück, bei dem sie eine Saison unter Vertrag stand und 24 Pflichtspiele absolvierte. Ihr einziger Treffer im Wolfsburger Trikot gelang ihr ausgerechnet gegen den 1. FC Union Berlin. Auch Torhüterin Nelly Smolarczyk wechselte im vergangenen Sommer aus Wolfsburg nach Köpenick. Die 19-Jährige spielte von 2023 bis 2026 für den VfL und kam dabei zweimal für die Profimannschaft sowie 37-mal für die U20 zum Einsatz. Lisanne Gräwe stand von 2019 bis 2021 ebenfalls in Wolfsburg unter Vertrag, machte dort ihre ersten Schritte im Frauenfußball und feierte ihr Bundesliga-Debüt. Auch Samantha Steuerwald lief zwischen 2015 und 2018 für die Wölfinnen auf. Darüber hinaus kehrt Torwarttrainerin Alisa Vetterlein an ihre alte Wirkungsstätte zurück. Von 2009 bis 2013 stand sie selbst für Wolfsburg zwischen den Pfosten, ehe sie von 2021 bis 2025 als Torwarttrainerin für den Verein tätig war. Das Trainerteam muss weiterhin auf die Dienste von Anna Aehling, Korina Janež, Mariann Noack und Nelly Smolarczyk verzichten. „Zum letzten Spiel des Jahres wartet mit dem VfL Wolfsburg noch einmal eine große Herausforderung auf uns. Wir wissen um die Qualität und die Stärken der Wolfsburgerinnen und werden defensiv sicherlich viel gefordert sein. Umso wichtiger wird es sein, dass wir als Mannschaft geschlossen auftreten, uns gegenseitig unterstützen und füreinander arbeiten. Gleichzeitig wollen wir selbst aktiv sein und uns nach vorne Chancen erspielen. Ich bin überzeugt, dass wir unsere Möglichkeiten bekommen werden, wenn wir als Team auftreten und die Energie aus der Trainingswoche auf den Platz bringen“, sagte Cheftrainerin Marie-Louise Eta vor der Partie in Wolfsburg. Tickets für das Spiel sind über den Ticketshop des VfL Wolfsburg erhältlich. Zum zehnjährigen Jubiläum des Union-Fahr-Zeughaus erhalten alle, sich vor Ort mit rot-weißen Fanartikeln eindecken, einen Rabatt von 10%. Das Spiel wird live bei DAZN, MagentaSport und Sport1 übertragen. Zudem informiert Union im vereinseigenen Liveticker über das Spielgeschehen.",
   "https://www.mainz05.de/news/vorbericht-frauen-leverkusen-2627": "Zum Hinrunden- und Jahresabschluss empfangen die 05-Frauen am Sonntagabend Bayer Leverkusen am Bruchweg Bestreitet gegen Leverkusen sein erstes Heimspiel als Cheftrainer der 05-Frauen: Florian Kästner (l.). Die Hinrunde der Frauen-Bundesliga steht kurz vor dem Abschluss: Am kommenden Wochenende absolviert der FSV den 13. Spieltag und außerdem die letzte Partie des Jahres. Auftrieb für den nächsten Spieltag dürfte der Punkt geben, den die Mainzerinnen am vergangenen Sonntag aus Berlin mitnehmen konnten. Auf sein Pflichtspiel-Debüt für die Mainzer Frauen an der Seitenlinie blickt Cheftrainer Florian Kästner auch mit ein paar Tagen Abstand zufrieden zurück: \"Wir sind als Mannschaft dort wirklich gut aufgetreten. Alle haben füreinander gekämpft, außerdem haben wir die Zweikämpfe gut angenommen, waren kompakt und haben die Räume auf dem Platz geschlossen.\" Auch die soliden Defensivleistungen aus den vergangenen Spielen können sich durchaus sehen lassen: \"Gegen Nürnberg, in Sand und Berlin stand die Null - das ist wirklich super. Potenzial haben wir hingegen noch im Spiel mit dem Ball, das muss man auch ganz klar sagen. Ich denke aber schon, dass wir es schaffen können, zu einer wirklich guten Mannschaft im Umschaltspiel zu werden, weil wir einige dynamische und temporeiche Spielerinnen in den eigenen Reihen haben. Daran müssen wir weiterhin arbeiten.\" Ebenso haben die Mainzerinnen laut Kästner eine erfolgreiche Trainingswoche hinter sich. \"Ich habe einen sehr positiven Eindruck, die Spielerinnen haben Einsatz gezeigt und viel Intensität an den Tag gelegt\", so der Mainzer Cheftrainer, der allerdings auch auf die kräftezehrenden vergangenen Monate hinweist. \"Man merkt natürlich trotzdem, dass das Jahresende näher rückt. Dieses Jahr waren viele Höhen und Tiefen dabei und es gab zuletzt auch immer mal wieder ein paar kleinere Blessuren. Ich hoffe, dass wir die letzten Tage vor dem nächsten Spiel gut überstehen, damit wir am Sonntag auf einen ähnlichen Kader wie in Berlin zurückgreifen können.\" Das zweite Pflichtspiel für den 28-jährigen Übungsleiter ist gleichbedeutend mit seinem Debüt am Bruchweg - auf die Heimspielkulisse freut sich Kästner sehr. \"Meine Kollegen aus dem Trainerteam haben mir schon erzählt, dass das Bruchwegstadion eine besondere Atmosphäre auszeichnet und dass die Akustik hier sehr gut sein soll. Flutlichtspiele sind sowieso immer eine coole Sache, daher ist die Vorfreude bei mir sehr groß.\" Fußball Frauen 18.12.2026 Anstatt: \"...dann ist für uns auf jeden Fall etwas drin\" Der FSV wird am Sonntag die Hinrunde gegen Bayer Leverkusen (18.30 Uhr, Bruchwegstadion, live bei MagentaSport und DAZN) abschließen. Die Werkself ist seit vier Ligaspielen ungeschlagen, zuletzt gab es im Duell mit dem 1. FC Köln ein 1:1-Remis. \"Bei allem Respekt vor Union Berlin muss man sagen, dass Leverkusen im Kollektiv nochmal über eine spielstärkere Mannschaft verfügt. Wir rechnen erstmal damit, dass wir es mit vielen Flanken zu tun bekommen werden, wenn wir im tiefen Block stehen - auf die Verteidigung solcher Aktionen legen wir aktuell im Training auch den Fokus. Grundsätzlich werden wir es aber ähnlich wie gegen Union angehen. Die defensive Sicherheit ist das Wichtigste, darüber müssen wir uns dann Selbstvertrauen für das Spiel mit dem Ball holen\", so Kästner. Der Mainzer Cheftrainer weiß, womit es seine Mannschaft am Sonntag zu tun bekommen wird. \"Leverkusen ist mutig im Dribbling, sie suchen die Eins-gegen-Eins-Situationen und haben viele temporeiche Spielerinnen im Kader, die zielstrebig sind und immer wieder gefährlich werden können. Außerdem sind sie sehr erfahren und ein eingespieltes Team, sie bringen insgesamt sehr viel Qualität mit.\" Dieser muss am Sonntag etwas entgegengesetzt werden, um das Jahr 2026 mit einem Erfolg abzuschließen, so Kästner weiter: \"Uns als Trainerteam ist es wichtig, dass wir die Grundtugenden auf den Platz bringen. Es geht darum, dass gemeinsam Laufwege gemacht und Zweikämpfe geführt werden und dass die Spielerinnen sich auf dem Platz aufeinander verlassen können. Im Vergleich zur Partie in Berlin wollen wir nicht viel verändern und unsere Spielidee wieder genau so an den Tag legen.\"",
   "https://rbleipzig.com/de/news/rb-leipzig-frauen-tsg-hoffenheim-heimspiel-vorschau": "Am 13. Spieltag wollen die Frauen von RB Leipzig gegen die TSG Hoffenheim ihre Sieglosserie beenden – möglicherweise ohne Jonas Stephan an der Seitenlinie.",
-  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen": ""
+  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen": "",
+  "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz": "Die Halbzeit in der Google Pixel Frauen-Bundesliga steht unmittelbar bevor. Im letzten Duell vor der Winterpause trifft die Werkself am Sonntag (18.30 Uhr, live bei MagentaSport und DAZN) im Bruchwegstadion auf Tabellen-Schlusslicht 1. FSV Mainz 05. Sollte zum Abschluss der Hinrunde der achte Saiso… Zurück zur Übersicht19.12.2026-Frauen Teilen „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz Die Halbzeit in der Google Pixel Frauen-Bundesliga steht unmittelbar bevor. Im letzten Duell vor der Winterpause trifft die Werkself am Sonntag (18.30 Uhr, live bei MagentaSport und DAZN) im Bruchwegstadion auf Tabellen-Schlusslicht 1. FSV Mainz 05. Sollte zum Abschluss der Hinrunde der achte Saisonsieg gelingen, könnte Schwarz-Rot den Anschluss an die internationalen Plätze halten.Das 1:1 im Derby gegen den 1. FC Köln stellt trotz des späten Ausgleichstreffers durch Lobke Loonen niemanden bei Bayer 04 so wirklich zufrieden. „Wir hatten alle den Anspruch, das Spiel zu gewinnen und haben viel dafür getan“, sagt Trainer Roberto Pätzold: „Wir waren deutlich überlegen, hatten aber in der ein oder anderen Szene nicht das Matchglück auf unserer Seite.“ Umso wichtiger wäre ein Sieg in Mainz: „Nachdem wir Köln zumindest auf Abstand gehalten haben, wollen wir uns jetzt einen positiven Jahresabschluss erarbeiten. Dann war es mit all den Herausforderungen der letzten Monate eine sehr erfolgreiche Hinrunde.“ Am vergangenen Montag ließ sein Team in einigen Situationen die nötige Effizienz vermissen. „In dieser Woche standen das Angriffsspiel und die Chancenverwertung unter Zeit- und Gegnerdruck im Mittelpunkt“, sagt Pätzold: „Wir wollen uns möglichst ähnlich viele Offensivsituationen erspielen wie gegen Köln und dann deutlich effektiver sein.“ Für die Bayer 04-Frauen ist es nach dem 2:0-Sieg im ersten Testspiel der diesjährigen Saisonvorbereitung derweil das erste Pflichtspiel-Duell mit dem Aufsteiger aus Rheinhessen. Nach zehn Niederlagen in den ersten Saisonspielen gewannen die Nullfünferinnen erst unter Interimstrainer Marcel Kostadinov 1:0 gegen den 1. FC Nürnberg und erkämpften sich dann unter dem neuen Coach Florian Kästner ein 0:0 beim 1. FC Union Berlin. „Für sie es das erste Heimspiel unter ihrem neuen Trainer. Sie hatten jetzt zwei Erfolgserlebnisse und haben jeweils die Null gehalten. Deshalb stellen wir uns auf eine defensiv sehr disziplinierte, zweikampf- und laufintensive Mannschaft ein“, so Pätzold: „Wir müssen Ball und Gegner bewegen, um Räume zu kreieren und offensiv mutig sein, um Eins-gegen-Eins-Situationen zu generieren.“ Mit einer ausschließlich defensiven Ausrichtung der Gastgeberinnen rechnet er nicht. „Mainz braucht jeden Punkt im Abstiegskampf und wird seine Chancen im Umschaltspiel suchen. Dementsprechend müssen wir unnötige Ballverluste minimieren. Wir wollen nach einer langen Hinrunde nochmal alle Kräfte mobilisieren, die nötigen Wege gehen, um einander zu unterstützen und so die entscheidenden Situationen für uns zu nutzen.“ Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus. Natasha Kowalski kehrt derweil nach überstandener Krankheit zurück. Wer die Leverkusenerinnen im Mainzer Bruchwegstadion unterstützen will, kann HIER Tickets erwerben. Für Gäste-Fans ist Block A vorgesehen. Bayer 04 - 19.12.2026 Ticket-Überblick für die Spiele von Bayer 04Ein Überblick über die aktuellen Ticket-Verkäufe der Heim- und Auswärtsspiele von Bayer 04 in der Saison 2026/27. Frauen - 19.12.2026 „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach MainzDie Halbzeit in der Google Pixel Frauen-Bundesliga steht unmittelbar bevor. Im letzten Duell vor der Winterpause trifft die Werkself am Sonntag (18.30 Uhr, live bei MagentaSport und DAZN) im Bruchwegstadion auf Tabellen-Schlusslicht 1. FSV Mainz 05. Sollte zum Abschluss der Hinrunde der achte Saisonsieg gelingen, könnte Schwarz-Rot den Anschluss an die internationalen Plätze halten. Werkself-TV - 18.12.2026 Carles Martínez: Im Herzen der BayArena | A New ChapterCarles Martínez nimmt Werkself-TV in der neuen Folge des Formats „A New Chapter“ mit ins Herz der BayArena. Direkt neben der Spielerkabine befindet sich das Kino, der Besprechungsraum für Video-Analyse und Spielvorbereitung. Dort spricht der spanische Cheftrainer über sein erstes Halbjahr bei Bayer 04, die Bedeutung des richtigen Energielevels und darüber, was er an Deutschland besonders schätzt. Außerdem blickt der 42-Jährige auf 2027 voraus und verrät, was für ihn noch wichtiger ist als ambitionierte Ziele für das neue Jahr. Darüber hinaus verrät er Details zur Aufgabenverteilung und zu den Redeanteilen innerhalb seines Trainerteams sowie seine Pläne für die Weihnachtszeit. Bayer 04 - 18.12.2026 Am Sonntagvormittag: Simon Rolfes im SPORT1 Doppelpass zu GastSimon Rolfes, Geschäftsführer Sport von Bayer 04, ist am Sonntag, 20. Dezember, beim Kult-Talk Doppelpass auf SPORT1 zu Gast. Moderator Florian König und Co-Moderatorin Ruth Hofmann begrüßen den 44-Jährigen ab 11 Uhr live im Studio in München. Gesprächsthema der Talkrunde wird unter anderem das Heimspiel der Werkself gegen Eintracht Frankfurt von Samstagnachmittag sein."
  },
  "leer_versuch": {
   "https://www.hsv.de/news/weihnachtszauber-beim-heimspiel-der-hsv-frauen-gegen-bayern": "2026-12-14T21:51",
@@ -320,6 +443,7 @@
   "https://www.fc-union-berlin.de/de/meldungen/unionerinnen-gastieren-zum-jahresabschluss-in-wolfsburg-NuzuTM": "2026-12-18T16:52",
   "https://www.mainz05.de/news/vorbericht-frauen-leverkusen-2627": "2026-12-18T18:45",
   "https://rbleipzig.com/de/news/rb-leipzig-frauen-tsg-hoffenheim-heimspiel-vorschau": "2026-12-19T07:51",
-  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen": "2026-12-19T14:52"
+  "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen": "2026-12-19T14:52",
+  "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz": "2026-12-19T15:46"
  }
 }
