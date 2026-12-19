@@ -66,5 +66,25 @@
  "SCF-vincze-md13": {
   "ergebnis": "Meldung vincze-1612",
   "zeit": "2026-12-16T11:55"
+ },
+ "B04-voll-md13": {
+  "ergebnis": "in Sammelmeldung kramer-1912 erfasst, Status raus nachgetragen",
+  "zeit": "2026-12-19T16:50"
+ },
+ "B04-coskun-md13": {
+  "ergebnis": "verworfen: bekannt, steht in kramer-1912",
+  "zeit": "2026-12-19T16:50"
+ },
+ "B04-friedrich-md13": {
+  "ergebnis": "verworfen: bekannt, steht in kramer-1912",
+  "zeit": "2026-12-19T16:50"
+ },
+ "B04-wrigge-md13": {
+  "ergebnis": "verworfen: Langzeitverletzte, Relevanz-Regel",
+  "zeit": "2026-12-19T16:50"
+ },
+ "B04-kowalski-md13": {
+  "ergebnis": "verworfen: Rückkehr nach Krankheit in kramer-1912 erwähnt",
+  "zeit": "2026-12-19T16:50"
  }
 }
