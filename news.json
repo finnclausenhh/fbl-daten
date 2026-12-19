@@ -2,20 +2,230 @@
  "stand": "2026-12-19T13:51",
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306382",
-   "zeit": "2026-12-19T12:40",
+   "id": "fehlt-gutmann-svw-1912",
+   "pid": "00035",
+   "zeit": "2026-12-19T13:18",
+   "spielerin": "Sarah Gutmann",
+   "verein": "Werder Bremen",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Gutmann nicht im Kader gegen 1. FC Nürnberg",
+   "text": [
+    "Sarah Gutmann steht in der Liga gegen 1. FC Nürnberg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-fcn-1912",
+   "zeit": "2026-12-19T13:18",
    "spielerin": "Spielansetzung",
    "verein": "1. FC Nürnberg",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "TOP"
    ],
-   "headline": "Aufstellung 1. FC Nürnberg gegen Werder Bremen folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 14:00",
+   "headline": "Offizielle Aufstellung: 1. FC Nürnberg gegen Werder Bremen",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Werder Bremen",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Romero",
+      "p": "TW",
+      "pid": "00298"
+     },
+     {
+      "n": "Bleil",
+      "p": "ABW",
+      "pid": "00321"
+     },
+     {
+      "n": "Lobanova",
+      "p": "ABW",
+      "pid": "00304"
+     },
+     {
+      "n": "Pollak",
+      "p": "ABW",
+      "pid": "00305"
+     },
+     {
+      "n": "Homann",
+      "p": "ABW",
+      "pid": "00313"
+     },
+     {
+      "n": "Pápai",
+      "p": "DM",
+      "pid": "00325",
+      "kp": "ST"
+     },
+     {
+      "n": "Miller",
+      "p": "DM",
+      "pid": "00316",
+      "kp": "MF"
+     },
+     {
+      "n": "Meroni",
+      "p": "OM",
+      "pid": "00324",
+      "kp": "ST"
+     },
+     {
+      "n": "Proniez",
+      "p": "OM",
+      "pid": "00317",
+      "kp": "MF"
+     },
+     {
+      "n": "Lein",
+      "p": "ST",
+      "pid": "00323"
+     },
+     {
+      "n": "Lapassouse",
+      "p": "ST",
+      "pid": "00322"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Adamczyk",
+      "p": "TW",
+      "pid": "00296"
+     },
+     {
+      "n": "Fröhlich",
+      "p": "ABW",
+      "pid": "00302"
+     },
+     {
+      "n": "Barboz",
+      "p": "ABW",
+      "pid": "00300"
+     },
+     {
+      "n": "Brengel",
+      "p": "MF",
+      "pid": "00308"
+     },
+     {
+      "n": "Coutel",
+      "p": "MF",
+      "pid": "00310"
+     },
+     {
+      "n": "Ličina",
+      "p": "MF",
+      "pid": "00314"
+     },
+     {
+      "n": "Seguin",
+      "p": "MF",
+      "pid": "00318"
+     },
+     {
+      "n": "Mai",
+      "p": "MF",
+      "pid": "00315",
+      "f": "neu"
+     },
+     {
+      "n": "Baumgärtel",
+      "p": "ST",
+      "pid": "00320"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Schuster",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Richter",
+      "p": "TW"
+     },
+     {
+      "n": "Tölzel",
+      "p": "TW"
+     },
+     {
+      "n": "Bednorz",
+      "p": "ABW"
+     },
+     {
+      "n": "Lindner",
+      "p": "ABW"
+     },
+     {
+      "n": "Thöle",
+      "p": "ABW"
+     },
+     {
+      "n": "Varley",
+      "p": "ABW"
+     },
+     {
+      "n": "Büttner",
+      "p": "MF"
+     },
+     {
+      "n": "Deuber",
+      "p": "MF"
+     },
+     {
+      "n": "Grzywińska",
+      "p": "MF"
+     },
+     {
+      "n": "Wedler",
+      "p": "MF"
+     },
+     {
+      "n": "Turi",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-svw-1912",
+   "zeit": "2026-12-19T13:18",
+   "spielerin": "Spielansetzung",
+   "verein": "Werder Bremen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Werder Bremen gegen 1. FC Nürnberg",
    "text": [
-    "Anpfiff in der Liga ist um 14:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Gutmann. Einen Grund nennt bisher keine Quelle."
    ],
    "kickbase": "",
    "quellen": [
@@ -24,9 +234,170 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-19T14:00",
-   "partie_id": "12306382"
+   "aufstellung": {
+    "gegner": "1. FC Nürnberg",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "El Sherif",
+      "p": "TW",
+      "pid": "00030"
+     },
+     {
+      "n": "Weiß",
+      "p": "ABW",
+      "pid": "00041"
+     },
+     {
+      "n": "Ulbrich",
+      "p": "ABW",
+      "pid": "00040"
+     },
+     {
+      "n": "Gmeineder",
+      "p": "ABW",
+      "pid": "00044",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Zieniewicz",
+      "p": "ABW",
+      "pid": "00042"
+     },
+     {
+      "n": "Hipp",
+      "p": "DM",
+      "pid": "00045",
+      "kp": "MF"
+     },
+     {
+      "n": "Wirtz",
+      "p": "DM",
+      "pid": "00048",
+      "kp": "MF"
+     },
+     {
+      "n": "Purtscheller",
+      "p": "OM",
+      "pid": "00047",
+      "kp": "MF"
+     },
+     {
+      "n": "Vanzeir",
+      "p": "OM",
+      "pid": "00055",
+      "kp": "MF"
+     },
+     {
+      "n": "Dešić",
+      "p": "OM",
+      "pid": "00049",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Mahmoud",
+      "p": "ST",
+      "pid": "00052",
+      "f": "neu"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Fischer",
+      "p": "TW",
+      "pid": "00032"
+     },
+     {
+      "n": "Sträßer",
+      "p": "ABW",
+      "pid": "00039"
+     },
+     {
+      "n": "D'Angelo",
+      "p": "ABW",
+      "pid": "00034"
+     },
+     {
+      "n": "Penner",
+      "p": "ABW",
+      "pid": "00037",
+      "f": "neu"
+     },
+     {
+      "n": "Mühlemann",
+      "p": "MF",
+      "pid": "00046"
+     },
+     {
+      "n": "Ernst",
+      "p": "MF",
+      "pid": "00043"
+     },
+     {
+      "n": "Jaron",
+      "p": "ST",
+      "pid": "00051"
+     },
+     {
+      "n": "Dhont",
+      "p": "ST",
+      "pid": "00050",
+      "f": "raus"
+     },
+     {
+      "n": "Shimada",
+      "p": "ST",
+      "pid": "00054",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Gutmann",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Farwick",
+      "p": "TW"
+     },
+     {
+      "n": "Özdemir",
+      "p": "TW"
+     },
+     {
+      "n": "Magerl",
+      "p": "ABW"
+     },
+     {
+      "n": "Siems",
+      "p": "ABW"
+     },
+     {
+      "n": "Petermann",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "Werder Bremen",
+     "n": "Gutmann",
+     "spielerin": "Sarah Gutmann",
+     "war": "Startelf",
+     "zeit": "2026-12-19T14:00",
+     "gegner": "1. FC Nürnberg",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-29",
+     "grund": "stand am 19.12. gegen 1. FC Nürnberg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
   },
   {
    "id": "aufstellung-koe-1912",
@@ -724,228 +1095,6 @@
      "delta": -1,
      "bis": "2026-12-28",
      "grund": "stand am 18.12. gegen SC Freiburg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
-    }
-   ]
-  },
-  {
-   "id": "aufstellung-scf-1812",
-   "zeit": "2026-12-18T17:29",
-   "spielerin": "Spielansetzung",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: SC Freiburg gegen Eintracht Frankfurt",
-   "text": [
-    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Axtmann. Einen Grund nennt bisher keine Quelle."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "Eintracht Frankfurt",
-    "formation": "4-2-2-2",
-    "startelf": [
-     {
-      "n": "Reimann",
-      "p": "TW",
-      "pid": "00085"
-     },
-     {
-      "n": "Karl",
-      "p": "ABW",
-      "pid": "00091"
-     },
-     {
-      "n": "Maas",
-      "p": "ABW",
-      "pid": "00092",
-      "f": "neu"
-     },
-     {
-      "n": "Stierli",
-      "p": "ABW",
-      "pid": "00095"
-     },
-     {
-      "n": "Memminger",
-      "p": "ABW",
-      "pid": "00093"
-     },
-     {
-      "n": "Acikgöz",
-      "p": "DM",
-      "pid": "00098",
-      "kp": "MF"
-     },
-     {
-      "n": "Ojukwu",
-      "p": "DM",
-      "pid": "00106",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Arfaoui",
-      "p": "OM",
-      "pid": "00099",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Kolb",
-      "p": "OM",
-      "pid": "00113",
-      "kp": "ST"
-     },
-     {
-      "n": "Seghir",
-      "p": "ST",
-      "pid": "00109",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Birkholz",
-      "p": "ST",
-      "pid": "00101"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Barth",
-      "p": "TW",
-      "pid": "00083"
-     },
-     {
-      "n": "Vobian",
-      "p": "MF",
-      "pid": "00111"
-     },
-     {
-      "n": "Bienz",
-      "p": "MF",
-      "pid": "00100"
-     },
-     {
-      "n": "Schneider",
-      "p": "MF",
-      "pid": "00108",
-      "f": "raus"
-     },
-     {
-      "n": "Hebben",
-      "p": "MF",
-      "pid": "00105"
-     },
-     {
-      "n": "Simmen",
-      "p": "MF",
-      "pid": "00110"
-     },
-     {
-      "n": "Brunold",
-      "p": "ST",
-      "pid": "00112",
-      "f": "raus"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Axtmann",
-      "p": "ABW",
-      "f": "raus",
-      "war": "Startelf"
-     },
-     {
-      "n": "Vincze",
-      "p": "ST",
-      "f": "raus",
-      "i": "verletzt",
-      "war": "Startelf"
-     },
-     {
-      "n": "Benkarth",
-      "p": "TW"
-     },
-     {
-      "n": "Schrader",
-      "p": "TW"
-     },
-     {
-      "n": "Ernst",
-      "p": "ABW"
-     },
-     {
-      "n": "Ihme",
-      "p": "ABW"
-     },
-     {
-      "n": "Jansen",
-      "p": "ABW"
-     },
-     {
-      "n": "Sigurðardóttir",
-      "p": "ABW"
-     },
-     {
-      "n": "Szenk",
-      "p": "ABW"
-     },
-     {
-      "n": "Vojteková",
-      "p": "ABW"
-     },
-     {
-      "n": "Blumenberg",
-      "p": "MF"
-     },
-     {
-      "n": "Felde",
-      "p": "MF"
-     },
-     {
-      "n": "Grund",
-      "p": "MF"
-     },
-     {
-      "n": "Schick",
-      "p": "MF"
-     },
-     {
-      "n": "Putzer",
-      "p": "ST"
-     },
-     {
-      "n": "Scherer",
-      "p": "ST"
-     },
-     {
-      "n": "Schmitz",
-      "p": "ST"
-     }
-    ]
-   },
-   "quelle_live": true,
-   "ableitungen": [
-    {
-     "verein": "SC Freiburg",
-     "n": "Axtmann",
-     "spielerin": "Alina Axtmann",
-     "war": "Startelf",
-     "zeit": "2026-12-18T18:30",
-     "gegner": "Eintracht Frankfurt",
-     "wettbewerb": "Liga",
-     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung",
-     "delta": -1,
-     "bis": "2026-12-28",
-     "grund": "stand am 18.12. gegen Eintracht Frankfurt nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
     }
    ]
   },
