@@ -1,42 +1,42 @@
 {
  "modus": "live",
- "stand": "2026-12-18T12:59",
+ "stand": "2026-12-19T12:30",
  "hinweis": "Letzte veröffentlichte Prognose vor Anpfiff gegen offizielle Startelf. Quelle: Git-Historie von spielplan.json.",
  "gesamt": {
-  "teams": 58,
-  "elf_treffer_schnitt": 9.0,
-  "elf_quote": 0.818,
+  "teams": 60,
+  "elf_treffer_schnitt": 8.97,
+  "elf_quote": 0.815,
   "elf_verteilung": {
    "11": 7,
    "10": 21,
-   "9": 8,
+   "9": 9,
    "8": 12,
-   "7": 7,
+   "7": 8,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 303,
-    "begonnen": 281,
-    "quote": 0.927
+    "n": 313,
+    "begonnen": 289,
+    "quote": 0.923
    },
    "erwartet": {
-    "n": 307,
-    "begonnen": 226,
-    "quote": 0.736
+    "n": 319,
+    "begonnen": 234,
+    "quote": 0.734
    },
    "unsicher": {
-    "n": 351,
-    "begonnen": 111,
-    "quote": 0.316
+    "n": 360,
+    "begonnen": 116,
+    "quote": 0.322
    },
    "unwahrscheinlich": {
-    "n": 198,
-    "begonnen": 14,
-    "quote": 0.071
+    "n": 207,
+    "begonnen": 15,
+    "quote": 0.072
    },
    "ausgeschlossen": {
-    "n": 195,
+    "n": 206,
     "begonnen": 3,
     "quote": 0.015
    }
@@ -44,55 +44,55 @@
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 280,
-    "begonnen": 260,
-    "quote": 0.929
+    "n": 290,
+    "begonnen": 268,
+    "quote": 0.924
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 313,
-    "begonnen": 289,
-    "quote": 0.923
+    "n": 323,
+    "begonnen": 297,
+    "quote": 0.92
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 370,
-    "begonnen": 334,
-    "quote": 0.903
+    "n": 382,
+    "begonnen": 343,
+    "quote": 0.898
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 428,
-    "begonnen": 381,
-    "quote": 0.89
+    "n": 442,
+    "begonnen": 392,
+    "quote": 0.887
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 473,
-    "begonnen": 411,
-    "quote": 0.869
+    "n": 489,
+    "begonnen": 424,
+    "quote": 0.867
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 562,
-    "begonnen": 471,
+    "n": 580,
+    "begonnen": 486,
     "quote": 0.838
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 695,
-    "begonnen": 541,
-    "quote": 0.778
+    "n": 719,
+    "begonnen": 558,
+    "quote": 0.776
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 892,
-    "begonnen": 608,
-    "quote": 0.682
+    "n": 921,
+    "begonnen": 629,
+    "quote": 0.683
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 13,
+   "bank": 15,
    "nicht im Kader": 9
   },
   "sicher_aber_nicht_begonnen": [
@@ -249,44 +249,58 @@
     "n": "Schmitz",
     "stufe": "sicher",
     "kader": "nicht im Kader"
+   },
+   {
+    "md": 13,
+    "verein": "Eintracht Frankfurt",
+    "n": "Altenburg",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 13,
+    "verein": "SC Freiburg",
+    "n": "Brunold",
+    "stufe": "sicher",
+    "kader": "bank"
    }
   ]
  },
  "gesamt_24h": {
-  "teams": 58,
-  "elf_treffer_schnitt": 8.95,
-  "elf_quote": 0.813,
+  "teams": 60,
+  "elf_treffer_schnitt": 8.92,
+  "elf_quote": 0.811,
   "elf_verteilung": {
    "11": 7,
    "10": 21,
-   "9": 8,
+   "9": 9,
    "8": 11,
-   "7": 6,
+   "7": 7,
    "6": 5
   },
   "je_stufe": {
    "sicher": {
-    "n": 303,
-    "begonnen": 281,
-    "quote": 0.927
+    "n": 313,
+    "begonnen": 289,
+    "quote": 0.923
    },
    "erwartet": {
-    "n": 311,
-    "begonnen": 226,
-    "quote": 0.727
+    "n": 323,
+    "begonnen": 234,
+    "quote": 0.724
    },
    "unsicher": {
-    "n": 349,
-    "begonnen": 111,
-    "quote": 0.318
+    "n": 358,
+    "begonnen": 116,
+    "quote": 0.324
    },
    "unwahrscheinlich": {
-    "n": 196,
-    "begonnen": 16,
-    "quote": 0.082
+    "n": 205,
+    "begonnen": 17,
+    "quote": 0.083
    },
    "ausgeschlossen": {
-    "n": 192,
+    "n": 203,
     "begonnen": 1,
     "quote": 0.005
    }
@@ -294,55 +308,55 @@
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 281,
-    "begonnen": 260,
-    "quote": 0.925
+    "n": 291,
+    "begonnen": 268,
+    "quote": 0.921
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 314,
-    "begonnen": 289,
-    "quote": 0.92
+    "n": 324,
+    "begonnen": 297,
+    "quote": 0.917
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 371,
-    "begonnen": 334,
-    "quote": 0.9
+    "n": 383,
+    "begonnen": 343,
+    "quote": 0.896
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 429,
-    "begonnen": 381,
-    "quote": 0.888
+    "n": 443,
+    "begonnen": 392,
+    "quote": 0.885
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 474,
-    "begonnen": 411,
-    "quote": 0.867
+    "n": 490,
+    "begonnen": 424,
+    "quote": 0.865
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 563,
-    "begonnen": 471,
-    "quote": 0.837
+    "n": 581,
+    "begonnen": 486,
+    "quote": 0.836
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 697,
-    "begonnen": 542,
-    "quote": 0.778
+    "n": 721,
+    "begonnen": 559,
+    "quote": 0.775
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 894,
-    "begonnen": 609,
-    "quote": 0.681
+    "n": 923,
+    "begonnen": 630,
+    "quote": 0.683
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 13,
+   "bank": 15,
    "nicht im Kader": 9
   },
   "sicher_aber_nicht_begonnen": [
@@ -499,6 +513,20 @@
     "n": "Schmitz",
     "stufe": "sicher",
     "kader": "nicht im Kader"
+   },
+   {
+    "md": 13,
+    "verein": "Eintracht Frankfurt",
+    "n": "Altenburg",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 13,
+    "verein": "SC Freiburg",
+    "n": "Brunold",
+    "stufe": "sicher",
+    "kader": "bank"
    }
   ]
  },
@@ -593,96 +621,96 @@
   "sicher_aber_nicht_begonnen": []
  },
  "normale_woche": {
-  "teams": 57,
-  "elf_treffer_schnitt": 8.98,
-  "elf_quote": 0.817,
+  "teams": 59,
+  "elf_treffer_schnitt": 8.95,
+  "elf_quote": 0.814,
   "elf_verteilung": {
    "11": 7,
    "10": 20,
-   "9": 8,
+   "9": 9,
    "8": 12,
-   "7": 7,
+   "7": 8,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 303,
-    "begonnen": 281,
-    "quote": 0.927
+    "n": 313,
+    "begonnen": 289,
+    "quote": 0.923
    },
    "erwartet": {
-    "n": 296,
-    "begonnen": 216,
-    "quote": 0.73
+    "n": 308,
+    "begonnen": 224,
+    "quote": 0.727
    },
    "unsicher": {
-    "n": 346,
-    "begonnen": 110,
-    "quote": 0.318
+    "n": 355,
+    "begonnen": 115,
+    "quote": 0.324
    },
    "unwahrscheinlich": {
-    "n": 194,
-    "begonnen": 14,
-    "quote": 0.072
+    "n": 203,
+    "begonnen": 15,
+    "quote": 0.074
    },
    "ausgeschlossen": {
-    "n": 190,
+    "n": 201,
     "begonnen": 3,
-    "quote": 0.016
+    "quote": 0.015
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 275,
-    "begonnen": 255,
-    "quote": 0.927
+    "n": 285,
+    "begonnen": 263,
+    "quote": 0.923
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 307,
-    "begonnen": 283,
-    "quote": 0.922
+    "n": 317,
+    "begonnen": 291,
+    "quote": 0.918
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 364,
-    "begonnen": 328,
-    "quote": 0.901
+    "n": 376,
+    "begonnen": 337,
+    "quote": 0.896
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 422,
-    "begonnen": 375,
-    "quote": 0.889
+    "n": 436,
+    "begonnen": 386,
+    "quote": 0.885
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 467,
-    "begonnen": 405,
-    "quote": 0.867
+    "n": 483,
+    "begonnen": 418,
+    "quote": 0.865
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 553,
-    "begonnen": 464,
+    "n": 571,
+    "begonnen": 479,
     "quote": 0.839
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 681,
-    "begonnen": 530,
-    "quote": 0.778
+    "n": 705,
+    "begonnen": 547,
+    "quote": 0.776
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 876,
-    "begonnen": 597,
-    "quote": 0.682
+    "n": 905,
+    "begonnen": 618,
+    "quote": 0.683
    }
   ],
   "sicher_daneben_grund": {
-   "bank": 13,
+   "bank": 15,
    "nicht im Kader": 9
   },
   "sicher_aber_nicht_begonnen": [
@@ -839,6 +867,20 @@
     "n": "Schmitz",
     "stufe": "sicher",
     "kader": "nicht im Kader"
+   },
+   {
+    "md": 13,
+    "verein": "Eintracht Frankfurt",
+    "n": "Altenburg",
+    "stufe": "sicher",
+    "kader": "bank"
+   },
+   {
+    "md": 13,
+    "verein": "SC Freiburg",
+    "n": "Brunold",
+    "stufe": "sicher",
+    "kader": "bank"
    }
   ]
  },
@@ -1466,6 +1508,112 @@
      "n": "Schmitz",
      "stufe": "sicher",
      "kader": "nicht im Kader"
+    }
+   ]
+  },
+  "13": {
+   "teams": 2,
+   "elf_treffer_schnitt": 8.0,
+   "elf_quote": 0.727,
+   "elf_verteilung": {
+    "9": 1,
+    "7": 1
+   },
+   "je_stufe": {
+    "sicher": {
+     "n": 10,
+     "begonnen": 8,
+     "quote": 0.8
+    },
+    "erwartet": {
+     "n": 12,
+     "begonnen": 8,
+     "quote": 0.667
+    },
+    "unsicher": {
+     "n": 9,
+     "begonnen": 5,
+     "quote": 0.556
+    },
+    "unwahrscheinlich": {
+     "n": 9,
+     "begonnen": 1,
+     "quote": 0.111
+    },
+    "ausgeschlossen": {
+     "n": 11,
+     "begonnen": 0,
+     "quote": 0.0
+    }
+   },
+   "kalibrierung": [
+    {
+     "ab_einsatzwert": 1.0,
+     "n": 10,
+     "begonnen": 8,
+     "quote": 0.8
+    },
+    {
+     "ab_einsatzwert": 0.95,
+     "n": 10,
+     "begonnen": 8,
+     "quote": 0.8
+    },
+    {
+     "ab_einsatzwert": 0.9,
+     "n": 12,
+     "begonnen": 9,
+     "quote": 0.75
+    },
+    {
+     "ab_einsatzwert": 0.85,
+     "n": 14,
+     "begonnen": 11,
+     "quote": 0.786
+    },
+    {
+     "ab_einsatzwert": 0.8,
+     "n": 16,
+     "begonnen": 13,
+     "quote": 0.812
+    },
+    {
+     "ab_einsatzwert": 0.7,
+     "n": 18,
+     "begonnen": 15,
+     "quote": 0.833
+    },
+    {
+     "ab_einsatzwert": 0.55,
+     "n": 24,
+     "begonnen": 17,
+     "quote": 0.708
+    },
+    {
+     "ab_einsatzwert": 0.3,
+     "n": 29,
+     "begonnen": 21,
+     "quote": 0.724
+    }
+   ],
+   "sicher_daneben_grund": {
+    "bank": 2,
+    "nicht im Kader": 0
+   },
+   "sicher_aber_nicht_begonnen": [
+    {
+     "md": 13,
+     "verein": "Eintracht Frankfurt",
+     "n": "Altenburg",
+     "stufe": "sicher",
+     "kader": "bank"
+    },
+    {
+     "md": 13,
+     "verein": "SC Freiburg",
+     "n": "Brunold",
+     "stufe": "sicher",
+     "kader": "bank"
     }
    ]
   }
