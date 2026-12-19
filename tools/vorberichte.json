@@ -237,6 +237,11 @@
     "zeit": "2026-12-19T00:00",
     "titel": "„Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
     "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "FCN": {
+    "zeit": "2026-12-18T00:00",
+    "titel": "Vorbericht: Das Jahr und die Hinrunde positiv beenden",
+    "url": "https://www.fcn.de/news/artikel/vorbericht-das-jahr-und-die-hinrunde-positiv-beenden/"
    }
   }
  },
@@ -326,6 +331,11 @@
    {
     "md": 11,
     "tage_vorher": 2,
+    "uhr": null
+   },
+   {
+    "md": 13,
+    "tage_vorher": 1,
     "uhr": null
    }
   ],
@@ -530,7 +540,7 @@
    }
   ]
  },
- "stand": "2026-12-19T15:51",
+ "stand": "2026-12-19T16:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
