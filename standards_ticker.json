@@ -1,5 +1,5 @@
 {
-"spiele": 84,
+"spiele": 85,
 "teams": {
 "FCB": [
 {
@@ -724,7 +724,7 @@
 "kopf": 0,
 "std_kopf": 0,
 "std_tore": 0,
-"ecke_tritt": 3,
+"ecke_tritt": 4,
 "fs_tritt": 0,
 "std_kopftore": 0,
 "ecke_l": 1,
@@ -1738,6 +1738,22 @@
 },
 {
 "k": "SCF",
+"n": "Emma Memminger",
+"kopf": 1,
+"std_kopf": 0,
+"std_tore": 0,
+"ecke_tritt": 0,
+"fs_tritt": 0,
+"std_kopftore": 0,
+"ecke_l": 0,
+"ecke_r": 0,
+"fs_l": 0,
+"fs_r": 0,
+"fs_direkt": 0,
+"fs_flanke": 0
+},
+{
+"k": "SCF",
 "n": "Nicole Ojukwu",
 "kopf": 0,
 "std_kopf": 0,
@@ -2192,6 +2208,10 @@
 {
 "spiel": "12306355",
 "satz": "Auch der zweite Ball mündet lediglich in einem harmlosen Kopfball aus der zweiten Reihe, der gemütlich in Richtung Tor trudelt und von Fuchs problemlos aufgenommen werden kann."
+},
+{
+"spiel": "12306367",
+"satz": "Die Ecke wird zunächst herausgeköpft, der Ball landet aber erneut im Toraus."
 }
 ]
 }
