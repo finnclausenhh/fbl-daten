@@ -1,6 +1,32 @@
 {
  "meldungen": [
   {
+   "id": "fehlt-gutmann-svw-1912",
+   "pid": "00035",
+   "zeit": "2026-12-19T13:18",
+   "spielerin": "Sarah Gutmann",
+   "verein": "Werder Bremen",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Gutmann nicht im Kader gegen 1. FC Nürnberg",
+   "text": [
+    "Sarah Gutmann steht in der Liga gegen 1. FC Nürnberg weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306382/1-fc-nuernberg_werder-bremen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
    "id": "aufstellung-fcn-1912",
    "zeit": "2026-12-19T13:18",
    "spielerin": "Spielansetzung",
