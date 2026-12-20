@@ -2,6 +2,34 @@
  "stand": "2026-12-20T18:51",
  "meldungen": [
   {
+   "id": "endstand-hsv-2012",
+   "zeit": "2026-12-20T17:55",
+   "spielerin": "Hamburger SV gegen FC Bayern",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Endstand: Hamburger SV 1:3 FC Bayern",
+   "kurz": "Endstand HSV 1:3 FCB",
+   "text": [
+    "FC Bayern gewinnt beim Hamburger SV mit 3:1.",
+    "Tore: 0:1 Mattner-Trembleau (1., Vorlage Proost), 0:2 Proost (15., Vorlage Alara), 1:2 Brunnthaler (46., Vorlage Böhler), 1:3 Damnjanović (72., Vorlage Bühl).",
+    "Gelb: Gilles, Imade, Obispo, Mattner-Trembleau, Gwinn.",
+    "Noten und der ausführliche Bericht folgen."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306373"
+  },
+  {
    "id": "aufstellung-m05-2012",
    "zeit": "2026-12-20T17:14",
    "spielerin": "Spielansetzung",
@@ -2513,228 +2541,6 @@
      "delta": -1,
      "bis": "2026-12-28",
      "grund": "stand am 18.12. gegen SC Freiburg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
-    }
-   ]
-  },
-  {
-   "id": "aufstellung-scf-1812",
-   "zeit": "2026-12-18T17:29",
-   "spielerin": "Spielansetzung",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: SC Freiburg gegen Eintracht Frankfurt",
-   "text": [
-    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Axtmann. Einen Grund nennt bisher keine Quelle."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "Eintracht Frankfurt",
-    "formation": "4-2-2-2",
-    "startelf": [
-     {
-      "n": "Reimann",
-      "p": "TW",
-      "pid": "00085"
-     },
-     {
-      "n": "Karl",
-      "p": "ABW",
-      "pid": "00091"
-     },
-     {
-      "n": "Maas",
-      "p": "ABW",
-      "pid": "00092",
-      "f": "neu"
-     },
-     {
-      "n": "Stierli",
-      "p": "ABW",
-      "pid": "00095"
-     },
-     {
-      "n": "Memminger",
-      "p": "ABW",
-      "pid": "00093"
-     },
-     {
-      "n": "Acikgöz",
-      "p": "DM",
-      "pid": "00098",
-      "kp": "MF"
-     },
-     {
-      "n": "Ojukwu",
-      "p": "DM",
-      "pid": "00106",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Arfaoui",
-      "p": "OM",
-      "pid": "00099",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Kolb",
-      "p": "OM",
-      "pid": "00113",
-      "kp": "ST"
-     },
-     {
-      "n": "Seghir",
-      "p": "ST",
-      "pid": "00109",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Birkholz",
-      "p": "ST",
-      "pid": "00101"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Barth",
-      "p": "TW",
-      "pid": "00083"
-     },
-     {
-      "n": "Vobian",
-      "p": "MF",
-      "pid": "00111"
-     },
-     {
-      "n": "Bienz",
-      "p": "MF",
-      "pid": "00100"
-     },
-     {
-      "n": "Schneider",
-      "p": "MF",
-      "pid": "00108",
-      "f": "raus"
-     },
-     {
-      "n": "Hebben",
-      "p": "MF",
-      "pid": "00105"
-     },
-     {
-      "n": "Simmen",
-      "p": "MF",
-      "pid": "00110"
-     },
-     {
-      "n": "Brunold",
-      "p": "ST",
-      "pid": "00112",
-      "f": "raus"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Axtmann",
-      "p": "ABW",
-      "f": "raus",
-      "war": "Startelf"
-     },
-     {
-      "n": "Vincze",
-      "p": "ST",
-      "f": "raus",
-      "i": "verletzt",
-      "war": "Startelf"
-     },
-     {
-      "n": "Benkarth",
-      "p": "TW"
-     },
-     {
-      "n": "Schrader",
-      "p": "TW"
-     },
-     {
-      "n": "Ernst",
-      "p": "ABW"
-     },
-     {
-      "n": "Ihme",
-      "p": "ABW"
-     },
-     {
-      "n": "Jansen",
-      "p": "ABW"
-     },
-     {
-      "n": "Sigurðardóttir",
-      "p": "ABW"
-     },
-     {
-      "n": "Szenk",
-      "p": "ABW"
-     },
-     {
-      "n": "Vojteková",
-      "p": "ABW"
-     },
-     {
-      "n": "Blumenberg",
-      "p": "MF"
-     },
-     {
-      "n": "Felde",
-      "p": "MF"
-     },
-     {
-      "n": "Grund",
-      "p": "MF"
-     },
-     {
-      "n": "Schick",
-      "p": "MF"
-     },
-     {
-      "n": "Putzer",
-      "p": "ST"
-     },
-     {
-      "n": "Scherer",
-      "p": "ST"
-     },
-     {
-      "n": "Schmitz",
-      "p": "ST"
-     }
-    ]
-   },
-   "quelle_live": true,
-   "ableitungen": [
-    {
-     "verein": "SC Freiburg",
-     "n": "Axtmann",
-     "spielerin": "Alina Axtmann",
-     "war": "Startelf",
-     "zeit": "2026-12-18T18:30",
-     "gegner": "Eintracht Frankfurt",
-     "wettbewerb": "Liga",
-     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung",
-     "delta": -1,
-     "bis": "2026-12-28",
-     "grund": "stand am 18.12. gegen Eintracht Frankfurt nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
     }
    ]
   },
