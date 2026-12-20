@@ -7,7 +7,7 @@
    {
     "art": "risk",
     "label": "Risiko",
-    "text": "Annabel Schasching, bei Leipzig für Elfmeter und Ecken eingetragen, spielte seit Spieltag 7 keine Ligaminute. Einen Grund nennt der Verein nicht."
+    "text": "Annabel Schasching, bei Leipzig für Elfmeter und Ecken eingetragen, spielte seit Spieltag 7 keine Ligaminute. Einen Grund nennt der Verein nicht. Auch am 20.12. beim 1:0 gegen Hoffenheim stand sie nicht im Kader."
    },
    {
     "art": "chance",
@@ -17,7 +17,7 @@
    {
     "art": "watch",
     "label": "Beobachten",
-    "text": "Der FC Bayern spielte am 16.12. in der Champions League gegen Barcelona und tritt 4 Tage später beim HSV an. Pernille Harder kam in den letzten beiden Ligaspielen nur von der Bank (29 und 31 Minuten)."
+    "text": "Pernille Harder fehlte am 20.12. beim 3:1 des FC Bayern in Hamburg im Spieltagskader, in den 5 Spielen davor stand sie dreimal in der Startelf. Das nächste Ligaspiel ist am 17.01. zu Hause gegen Union."
    }
   ]
  },
@@ -193,7 +193,7 @@
     "n": "Marleen Schimmer",
     "k": "RBL",
     "big": "270",
-    "big_txt": "Minuten in den letzten 3 Spielen",
+    "big_txt": "Minuten in den 3 Spielen bis Spieltag 12",
     "s": [
      [
       0,
@@ -257,18 +257,18 @@
      ]
     ],
     "text": "An den Spieltagen 1 bis 5 ohne Einsatz, seit Spieltag 9 jedes Mal in der Startelf. In den letzten 3 Spielen 10 Torschüsse, aber kein Tor.",
-    "kb": "Nächster Gegner ist Hoffenheim, zu Hause am 20.12. (Hoffenheim kassiert 1,4 Tore pro Spiel, auswärts 11 in 6 Spielen).",
+    "kb": "Leipzig gewann am 20.12. zu Hause 1:0 gegen Hoffenheim, sie stand in der Startelf. Das nächste Ligaspiel ist am 15.01. in Leverkusen (Leverkusen kassiert 1,2 Tore pro Spiel).",
     "next": {
-     "k": "TSG",
-     "ort": "H",
-     "datum": "So 20.12."
+     "k": "B04",
+     "ort": "A",
+     "datum": "Fr 15.01."
     }
    },
    {
     "n": "Stine Ballisager",
     "k": "FCB",
     "big": "4",
-    "big_txt": "Ligaspiele in Folge über die volle Spielzeit",
+    "big_txt": "Ligaspiele in Folge über die volle Spielzeit bis Spieltag 12",
     "s": [
      [
       62,
@@ -331,12 +331,12 @@
       0
      ]
     ],
-    "text": "An den Spieltagen 1 bis 8 dreimal in der Startelf, seit Spieltag 9 viermal über 90 Minuten. In den Rotationsdaten ist sie die einzige gesetzte Spielerin beim FC Bayern.",
-    "kb": "Nächster Gegner ist der HSV, auswärts am 20.12., vier Tage nach dem Spiel gegen Barcelona (HSV kassiert 2,1 Tore pro Spiel).",
+    "text": "An den Spieltagen 1 bis 8 dreimal in der Startelf, seit Spieltag 9 viermal über 90 Minuten. In den Rotationsdaten ist sie die einzige gesetzte Spielerin beim FC Bayern. Am 20.12. beim 3:1 in Hamburg kam sie zur zweiten Halbzeit von der Bank (ab der 46. Minute).",
+    "kb": "Das nächste Ligaspiel ist am 17.01. zu Hause gegen Union (Union kassiert 1,8 Tore pro Spiel).",
     "next": {
-     "k": "HSV",
-     "ort": "A",
-     "datum": "So 20.12."
+     "k": "FCU",
+     "ort": "H",
+     "datum": "So 17.01."
     }
    }
   ],
@@ -345,7 +345,7 @@
     "n": "Pernille Harder",
     "k": "FCB",
     "big": "122",
-    "big_txt": "Minuten in den letzten 3 Spielen",
+    "big_txt": "Minuten in den 3 Spielen bis Spieltag 12",
     "s": [
      [
       90,
@@ -408,12 +408,12 @@
       0
      ]
     ],
-    "text": "An den Spieltagen 1 bis 9 achtmal in der Startelf, danach 62 Minuten in Wolfsburg und zweimal eingewechselt (29 und 31 Minuten).",
-    "kb": "Nächster Gegner ist der HSV, auswärts am 20.12., vier Tage nach dem Spiel gegen Barcelona (HSV kassiert 2,1 Tore pro Spiel). Gegen Barcelona stand sie am 16.12. in der Startelf und wurde zur Pause ausgewechselt, einen Grund nennt bisher keine Quelle.",
+    "text": "An den Spieltagen 1 bis 9 achtmal in der Startelf, danach 62 Minuten in Wolfsburg und zweimal eingewechselt (29 und 31 Minuten). Am 20.12. in Hamburg stand sie nicht im Spieltagskader.",
+    "kb": "Gegen Barcelona stand sie am 16.12. in der Startelf und wurde zur Pause ausgewechselt, einen Grund nennt bisher keine Quelle. Das nächste Ligaspiel ist am 17.01. zu Hause gegen Union (Union kassiert 1,8 Tore pro Spiel).",
     "next": {
-     "k": "HSV",
-     "ort": "A",
-     "datum": "So 20.12."
+     "k": "FCU",
+     "ort": "H",
+     "datum": "So 17.01."
     }
    },
    {
@@ -483,12 +483,12 @@
       0
      ]
     ],
-    "text": "An den Spieltagen 1 bis 8 immer in der Startelf, seitdem in 4 Ligaspielen ohne Einsatz. Laut Status ist sie seit dem 12.11. fraglich, einen Grund nennt Hoffenheim nicht.",
-    "kb": "Nächster Gegner ist Leipzig, auswärts am 20.12. (Leipzig kassiert 2,1 Tore pro Spiel). Ob sie dann dabei ist, ist offen.",
+    "text": "An den Spieltagen 1 bis 8 immer in der Startelf, seitdem in 5 Ligaspielen ohne Einsatz. Laut Status ist sie seit dem 12.11. fraglich, einen Grund nennt Hoffenheim nicht. Am 20.12. beim 0:1 in Leipzig stand sie nicht im Kader.",
+    "kb": "Das nächste Ligaspiel ist am 18.01. in Stuttgart (Stuttgart kassiert 2,2 Tore pro Spiel). Ob sie dann dabei ist, ist offen.",
     "next": {
-     "k": "RBL",
+     "k": "VFB",
      "ort": "A",
-     "datum": "So 20.12."
+     "datum": "Mo 18.01."
     }
    },
    {
@@ -647,7 +647,7 @@
     "n": "Edna Imade",
     "k": "FCB",
     "big": "8",
-    "big_txt": "Ligatore in 12 Spielen",
+    "big_txt": "Ligatore in 13 Spielen",
     "s": [
      [
       0,
@@ -710,12 +710,12 @@
       1
      ]
     ],
-    "text": "Zuletzt zweimal in der Startelf mit 82 und 90 Minuten und je einem Tor. Sie hat die meisten Ligatore beim FC Bayern.",
-    "kb": "Nächster Gegner ist der HSV, auswärts am 20.12. (HSV kassiert 2,1 Tore pro Spiel), vier Tage nach dem Spiel gegen Barcelona.",
+    "text": "Am 20.12. beim 3:1 in Hamburg stand sie in der Startelf und wurde in der 63. Minute ausgewechselt, ohne Tor. Davor zweimal Startelf mit 82 und 90 Minuten und je einem Tor.",
+    "kb": "Das nächste Ligaspiel ist am 17.01. zu Hause gegen Union (Union kassiert 1,8 Tore pro Spiel).",
     "next": {
-     "k": "HSV",
-     "ort": "A",
-     "datum": "So 20.12."
+     "k": "FCU",
+     "ort": "H",
+     "datum": "So 17.01."
     }
    },
    {
@@ -785,12 +785,12 @@
       0
      ]
     ],
-    "text": "Elfmal in Folge in der Startelf, gegen Köln am 14.12. fehlte sie angeschlagen. Sie ist Leverkusens Elfmeterschützin.",
-    "kb": "Nächster Gegner ist Mainz, auswärts am 20.12. (Mainz kassiert 3,0 Tore pro Spiel). Ob sie wieder dabei ist, hat der Verein noch nicht gesagt.",
+    "text": "Elfmal in Folge in der Startelf, gegen Köln am 14.12. fehlte sie angeschlagen. Sie ist Leverkusens Elfmeterschützin. Am 20.12. beim 1:2 in Mainz stand sie nicht im Kader.",
+    "kb": "Das nächste Ligaspiel ist am 15.01. zu Hause gegen Leipzig (Leipzig kassiert 2,1 Tore pro Spiel). Ob sie dann wieder dabei ist, hat der Verein noch nicht gesagt.",
     "next": {
-     "k": "M05",
-     "ort": "A",
-     "datum": "So 20.12."
+     "k": "RBL",
+     "ort": "H",
+     "datum": "Fr 15.01."
     }
    }
   ]
@@ -983,7 +983,7 @@
      3
     ]
    ],
-   "hinweis": "Schasching stand auch am 13.12. nicht im Kader, Tuin trat zuletzt die Ecken"
+   "hinweis": "Schasching stand auch am 13.12. und am 20.12. nicht im Kader, Tuin trat zuletzt die Ecken"
   },
   {
    "k": "FCU",
@@ -1164,42 +1164,6 @@
    {
     "md": 13,
     "partien": [
-     {
-      "heim": "RBL",
-      "gast": "TSG",
-      "datum": "So 20.12.",
-      "zeit": "14:00",
-      "fakten": [
-       "Leipzig holte zu Hause <b>6 Punkte</b> aus 6 Spielen (10:15 Tore).",
-       "Hoffenheim holte auswärts <b>4 Punkte</b> aus 6 Spielen (5:11 Tore).",
-       "Meiste Ligatore beider Teams: Alieke Tuin (Leipzig) mit <b>4</b>."
-      ],
-      "kb": "Leipzig kassiert 2,1 Tore pro Spiel, Hoffenheim 1,4. Das spricht eher für die Offensive von Hoffenheim."
-     },
-     {
-      "heim": "HSV",
-      "gast": "FCB",
-      "datum": "So 20.12.",
-      "zeit": "16:00",
-      "fakten": [
-       "HSV holte zu Hause <b>9 Punkte</b> aus 5 Spielen (17:8 Tore).",
-       "FC Bayern holte auswärts <b>15 Punkte</b> aus 5 Spielen (17:5 Tore).",
-       "Meiste Ligatore beider Teams: Edna Imade (FC Bayern) mit <b>8</b>."
-      ],
-      "kb": "HSV kassiert 2,1 Tore pro Spiel, FC Bayern 0,8. Das spricht eher für die Offensive von FC Bayern."
-     },
-     {
-      "heim": "M05",
-      "gast": "B04",
-      "datum": "So 20.12.",
-      "zeit": "18:30",
-      "fakten": [
-       "Mainz holte zu Hause <b>3 Punkte</b> aus 6 Spielen (5:17 Tore).",
-       "Leverkusen holte auswärts <b>15 Punkte</b> aus 6 Spielen (12:6 Tore).",
-       "Meiste Ligatore beider Teams: Cornelia Kramer (Leverkusen) mit <b>5</b>."
-      ],
-      "kb": "Mainz kassiert 3,0 Tore pro Spiel, Leverkusen 1,2. Das spricht eher für die Offensive von Leverkusen."
-     },
      {
       "heim": "WOB",
       "gast": "FCU",
@@ -1524,7 +1488,7 @@
     }
    ]
   },
-  "hinweis": "Spieltag 13 läuft vom 18. bis 21.12., danach ruht die Liga bis zum 15.01. Ein weiteres Pflichtspiel hat in diesem Fenster nur der FC Bayern: am 16.12. gegen Barcelona in der Champions League, vier Tage vor dem Spiel beim HSV. Pokal (Viertelfinale) und Europa Cup (Viertelfinale) gehen erst im Februar und März weiter."
+  "hinweis": "Spieltag 13 endet am 21.12. mit Wolfsburg gegen Union, danach ruht die Liga bis zum 15.01. Der FC Bayern spielte am 16.12. in der Champions League gegen Barcelona und gewann am 20.12. beim HSV 3:1. Pokal (Viertelfinale) und Europa Cup (Viertelfinale) gehen erst im Februar"
  },
  "analyse": {
   "id": "analyse-leipzig-kw51",
@@ -5418,5 +5382,5 @@
   }
  ],
  "punkt_hinweis": null,
- "geprueft": "2026-12-19T23:10"
+ "geprueft": "2026-12-20T22:58"
 }
