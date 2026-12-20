@@ -1,8 +1,29 @@
 {
  "_hinweis": "Ausfälle aus den Vorberichten der Vereine (Finn 11.12.2026: \"Aus den Vorberichten sollten wir News machen, wenn's was",
- "stand": "2026-12-20T17:51",
+ "stand": "2026-12-20T18:51",
  "md": "13",
- "offen": [],
+ "offen": [
+  {
+   "id": "B04-kramer-md13",
+   "spielerin": "Cornelia Kramer",
+   "pid": "00260",
+   "verein": "Bayer Leverkusen",
+   "k": "B04",
+   "pos": "ST",
+   "art": "fraglich",
+   "satz": "Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus.",
+   "status_bisher": "raus",
+   "grund_bisher": "angeschlagen, fehlt in Mainz",
+   "status_stand": "2026-12-19",
+   "prognose": "ausgeschlossen",
+   "quelle": {
+    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+   },
+   "vorbericht_zeit": "2026-12-19T00:00",
+   "vorbericht_verein": "B04"
+  }
+ ],
  "bekannt": [
   {
    "id": "SCF-benkarth-md13",
@@ -410,27 +431,6 @@
    "vorbericht_zeit": "2026-12-19T00:00",
    "vorbericht_verein": "B04",
    "ergebnis": "verworfen: Langzeitverletzte, Relevanz-Regel"
-  },
-  {
-   "id": "B04-kramer-md13",
-   "spielerin": "Cornelia Kramer",
-   "pid": "00260",
-   "verein": "Bayer Leverkusen",
-   "k": "B04",
-   "pos": "ST",
-   "art": "fraglich",
-   "satz": "Wie schon gegen Köln wird auch in Mainz Torjägerin Cornelia Kramer (angeschlagen) fehlen, auch Torhüterin Charlotte Voll (Fußverletzung), Sana Coskun (Aufbautraining nach Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss) fallen aus.",
-   "status_bisher": "raus",
-   "grund_bisher": "angeschlagen, fehlt in Mainz",
-   "status_stand": "2026-12-19",
-   "prognose": "ausgeschlossen",
-   "quelle": {
-    "name": "Vorbericht „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
-    "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
-   },
-   "vorbericht_zeit": "2026-12-19T00:00",
-   "vorbericht_verein": "B04",
-   "ergebnis": "meldung kramer-1912"
   },
   {
    "id": "B04-kowalski-md13",
