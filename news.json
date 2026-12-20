@@ -2,6 +2,34 @@
  "stand": "2026-12-20T19:51",
  "meldungen": [
   {
+   "id": "endstand-m05-2012",
+   "zeit": "2026-12-20T20:23",
+   "spielerin": "Mainz 05 gegen Bayer Leverkusen",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Endstand: Mainz 05 2:1 Bayer Leverkusen",
+   "kurz": "Endstand M05 2:1 B04",
+   "text": [
+    "Mainz 05 gewinnt gegen Bayer Leverkusen mit 2:1.",
+    "Tore: 0:1 Mädl (12.), 1:1 Bukowski (63., Vorlage Bouziane), 2:1 Jackson (79.).",
+    "Gelb: Martin, Bender, Brandau.",
+    "Noten und der ausführliche Bericht folgen."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306364"
+  },
+  {
    "id": "krueger-2012",
    "pid": "00172",
    "zeit": "2026-12-20T17:55",
