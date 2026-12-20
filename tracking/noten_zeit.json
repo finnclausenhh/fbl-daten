@@ -312,5 +312,20 @@
   "spiel": "FCN-SVW",
   "anstoss": "2026-12-19T14:00",
   "hinweis": "Spiel bei API-Football nicht gefunden (Team-Zuordnung fehlt?)"
+ },
+ "12306379": {
+  "spiel": "RBL-TSG",
+  "anstoss": "2026-12-20T14:00",
+  "hinweis": "Spiel bei API-Football nicht gefunden (Team-Zuordnung fehlt?)"
+ },
+ "12306373": {
+  "spiel": "HSV-FCB",
+  "anstoss": "2026-12-20T16:00",
+  "hinweis": "Spiel bei API-Football nicht gefunden (Team-Zuordnung fehlt?)"
+ },
+ "12306364": {
+  "spiel": "M05-B04",
+  "anstoss": "2026-12-20T18:30",
+  "hinweis": "Spiel bei API-Football nicht gefunden (Team-Zuordnung fehlt?)"
  }
 }
