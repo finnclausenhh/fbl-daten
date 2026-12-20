@@ -1,6 +1,367 @@
 {
- "stand": "2026-12-20T16:49",
+ "stand": "2026-12-20T17:50",
  "meldungen": [
+  {
+   "id": "aufstellung-m05-2012",
+   "zeit": "2026-12-20T17:14",
+   "spielerin": "Spielansetzung",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Mainz 05 gegen Bayer Leverkusen",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Bayer Leverkusen",
+    "formation": "4-1-2-2-1",
+    "startelf": [
+     {
+      "n": "Matsumoto",
+      "p": "TW",
+      "pid": "00268"
+     },
+     {
+      "n": "Bathmann",
+      "p": "ABW",
+      "pid": "00278"
+     },
+     {
+      "n": "Georgieva",
+      "p": "ABW",
+      "pid": "00274"
+     },
+     {
+      "n": "Berg",
+      "p": "ABW",
+      "pid": "00279"
+     },
+     {
+      "n": "Pageler",
+      "p": "ABW",
+      "pid": "00293"
+     },
+     {
+      "n": "Jackson",
+      "p": "DM",
+      "pid": "00283",
+      "kp": "ABW"
+     },
+     {
+      "n": "Martin",
+      "p": "MF",
+      "pid": "00286"
+     },
+     {
+      "n": "Anstatt",
+      "p": "MF",
+      "pid": "00291",
+      "kp": "ST"
+     },
+     {
+      "n": "Strickler",
+      "p": "OM",
+      "pid": "00295",
+      "kp": "ST"
+     },
+     {
+      "n": "Fetaj",
+      "p": "OM",
+      "pid": "00281",
+      "kp": "MF"
+     },
+     {
+      "n": "Kats",
+      "p": "ST",
+      "pid": "00292"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Schön",
+      "p": "TW",
+      "pid": "00270"
+     },
+     {
+      "n": "Donner",
+      "p": "ABW",
+      "pid": "00272"
+     },
+     {
+      "n": "Hashitani",
+      "p": "ABW",
+      "pid": "00275"
+     },
+     {
+      "n": "Bukowski",
+      "p": "ABW",
+      "pid": "00271",
+      "f": "neu"
+     },
+     {
+      "n": "Junold",
+      "p": "MF",
+      "pid": "00284"
+     },
+     {
+      "n": "Bouziane",
+      "p": "ST",
+      "pid": "00280",
+      "f": "neu"
+     },
+     {
+      "n": "Takizawa",
+      "p": "MF",
+      "pid": "00289"
+     },
+     {
+      "n": "Kurishima",
+      "p": "MF",
+      "pid": "00285"
+     },
+     {
+      "n": "Stöhr",
+      "p": "ST",
+      "pid": "00294"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Hauk",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Gonzalez",
+      "p": "TW"
+     },
+     {
+      "n": "Pawlowski",
+      "p": "TW"
+     },
+     {
+      "n": "Flach",
+      "p": "ABW"
+     },
+     {
+      "n": "Kilian",
+      "p": "ABW"
+     },
+     {
+      "n": "Imai",
+      "p": "MF",
+      "i": "abwesend"
+     },
+     {
+      "n": "Matheis",
+      "p": "ABW"
+     },
+     {
+      "n": "Slipčević",
+      "p": "MF"
+     },
+     {
+      "n": "Voth",
+      "p": "MF"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-b04-2012",
+   "zeit": "2026-12-20T17:14",
+   "spielerin": "Spielansetzung",
+   "verein": "Bayer Leverkusen",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Bayer Leverkusen gegen Mainz 05",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Mainz 05",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Borggräfe",
+      "p": "TW",
+      "pid": "00238"
+     },
+     {
+      "n": "Merino",
+      "p": "ABW",
+      "pid": "00245"
+     },
+     {
+      "n": "Wenger",
+      "p": "ABW",
+      "pid": "00250",
+      "kp": "MF"
+     },
+     {
+      "n": "Brandau",
+      "p": "ABW",
+      "pid": "00241",
+      "f": "neu"
+     },
+     {
+      "n": "Ostermeier",
+      "p": "ABW",
+      "pid": "00246",
+      "f": "neu"
+     },
+     {
+      "n": "Zdebel",
+      "p": "DM",
+      "pid": "00256",
+      "kp": "MF"
+     },
+     {
+      "n": "Müller",
+      "p": "DM",
+      "pid": "00253",
+      "kp": "MF"
+     },
+     {
+      "n": "Bender",
+      "p": "OM",
+      "pid": "00257",
+      "kp": "ST"
+     },
+     {
+      "n": "Mädl",
+      "p": "OM",
+      "pid": "00263",
+      "kp": "ST"
+     },
+     {
+      "n": "Tomasiak",
+      "p": "ST",
+      "pid": "00266",
+      "f": "neu"
+     },
+     {
+      "n": "Sternad",
+      "p": "ST",
+      "pid": "00265"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Remien",
+      "p": "TW",
+      "pid": "00239",
+      "f": "neu"
+     },
+     {
+      "n": "Simon",
+      "p": "ABW",
+      "pid": "00247",
+      "f": "raus"
+     },
+     {
+      "n": "Turányi",
+      "p": "ABW",
+      "pid": "00248",
+      "f": "raus"
+     },
+     {
+      "n": "Kowalski",
+      "p": "MF",
+      "pid": "00251",
+      "f": "neu"
+     },
+     {
+      "n": "Platner",
+      "p": "MF",
+      "pid": "00254"
+     },
+     {
+      "n": "Misini",
+      "p": "MF",
+      "pid": "00252"
+     },
+     {
+      "n": "Fudalla",
+      "p": "ST",
+      "pid": "00258"
+     },
+     {
+      "n": "Kehrer",
+      "p": "ST",
+      "pid": "00259",
+      "f": "raus"
+     },
+     {
+      "n": "Loonen",
+      "p": "ST",
+      "pid": "00262"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Voll",
+      "p": "TW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Wallrabenstein",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Coşkun",
+      "p": "ABW"
+     },
+     {
+      "n": "Eltgen",
+      "p": "ABW"
+     },
+     {
+      "n": "Friedrich",
+      "p": "ABW"
+     },
+     {
+      "n": "Wrigge",
+      "p": "MF"
+     },
+     {
+      "n": "Kramer",
+      "p": "ST",
+      "i": "verletzt"
+     },
+     {
+      "n": "Lindner",
+      "p": "ST"
+     },
+     {
+      "n": "Sinani",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
   {
    "id": "endstand-rbl-2012",
    "zeit": "2026-12-20T15:55",
