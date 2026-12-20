@@ -1,94 +1,94 @@
 {
  "modus": "live",
- "stand": "2026-12-19T12:30",
+ "stand": "2026-12-20T12:36",
  "hinweis": "Letzte veröffentlichte Prognose vor Anpfiff gegen offizielle Startelf. Quelle: Git-Historie von spielplan.json.",
  "gesamt": {
-  "teams": 60,
-  "elf_treffer_schnitt": 8.97,
-  "elf_quote": 0.815,
+  "teams": 64,
+  "elf_treffer_schnitt": 9.0,
+  "elf_quote": 0.818,
   "elf_verteilung": {
-   "11": 7,
-   "10": 21,
-   "9": 9,
-   "8": 12,
+   "11": 8,
+   "10": 22,
+   "9": 10,
+   "8": 13,
    "7": 8,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 313,
-    "begonnen": 289,
-    "quote": 0.923
+    "n": 340,
+    "begonnen": 316,
+    "quote": 0.929
    },
    "erwartet": {
-    "n": 319,
-    "begonnen": 234,
-    "quote": 0.734
+    "n": 333,
+    "begonnen": 244,
+    "quote": 0.733
    },
    "unsicher": {
-    "n": 360,
-    "begonnen": 116,
-    "quote": 0.322
+    "n": 387,
+    "begonnen": 122,
+    "quote": 0.315
    },
    "unwahrscheinlich": {
-    "n": 207,
+    "n": 219,
     "begonnen": 15,
-    "quote": 0.072
+    "quote": 0.068
    },
    "ausgeschlossen": {
-    "n": 206,
+    "n": 218,
     "begonnen": 3,
-    "quote": 0.015
+    "quote": 0.014
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 290,
-    "begonnen": 268,
-    "quote": 0.924
+    "n": 316,
+    "begonnen": 294,
+    "quote": 0.93
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 323,
-    "begonnen": 297,
-    "quote": 0.92
+    "n": 350,
+    "begonnen": 324,
+    "quote": 0.926
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 382,
-    "begonnen": 343,
-    "quote": 0.898
+    "n": 412,
+    "begonnen": 372,
+    "quote": 0.903
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 442,
-    "begonnen": 392,
-    "quote": 0.887
+    "n": 474,
+    "begonnen": 422,
+    "quote": 0.89
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 489,
-    "begonnen": 424,
-    "quote": 0.867
+    "n": 523,
+    "begonnen": 456,
+    "quote": 0.872
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 580,
-    "begonnen": 486,
-    "quote": 0.838
+    "n": 619,
+    "begonnen": 521,
+    "quote": 0.842
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 719,
-    "begonnen": 558,
-    "quote": 0.776
+    "n": 765,
+    "begonnen": 596,
+    "quote": 0.779
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 921,
-    "begonnen": 629,
-    "quote": 0.683
+    "n": 981,
+    "begonnen": 671,
+    "quote": 0.684
    }
   ],
   "sicher_daneben_grund": {
@@ -267,40 +267,40 @@
   ]
  },
  "gesamt_24h": {
-  "teams": 60,
-  "elf_treffer_schnitt": 8.92,
-  "elf_quote": 0.811,
+  "teams": 64,
+  "elf_treffer_schnitt": 8.95,
+  "elf_quote": 0.814,
   "elf_verteilung": {
-   "11": 7,
-   "10": 21,
-   "9": 9,
-   "8": 11,
+   "11": 8,
+   "10": 22,
+   "9": 10,
+   "8": 12,
    "7": 7,
    "6": 5
   },
   "je_stufe": {
    "sicher": {
-    "n": 313,
-    "begonnen": 289,
-    "quote": 0.923
+    "n": 340,
+    "begonnen": 316,
+    "quote": 0.929
    },
    "erwartet": {
-    "n": 323,
-    "begonnen": 234,
+    "n": 337,
+    "begonnen": 244,
     "quote": 0.724
    },
    "unsicher": {
-    "n": 358,
-    "begonnen": 116,
-    "quote": 0.324
+    "n": 385,
+    "begonnen": 122,
+    "quote": 0.317
    },
    "unwahrscheinlich": {
-    "n": 205,
+    "n": 217,
     "begonnen": 17,
-    "quote": 0.083
+    "quote": 0.078
    },
    "ausgeschlossen": {
-    "n": 203,
+    "n": 215,
     "begonnen": 1,
     "quote": 0.005
    }
@@ -308,51 +308,51 @@
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 291,
-    "begonnen": 268,
-    "quote": 0.921
+    "n": 317,
+    "begonnen": 294,
+    "quote": 0.927
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 324,
-    "begonnen": 297,
-    "quote": 0.917
+    "n": 351,
+    "begonnen": 324,
+    "quote": 0.923
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 383,
-    "begonnen": 343,
-    "quote": 0.896
+    "n": 413,
+    "begonnen": 372,
+    "quote": 0.901
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 443,
-    "begonnen": 392,
-    "quote": 0.885
+    "n": 475,
+    "begonnen": 422,
+    "quote": 0.888
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 490,
-    "begonnen": 424,
-    "quote": 0.865
+    "n": 524,
+    "begonnen": 456,
+    "quote": 0.87
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 581,
-    "begonnen": 486,
-    "quote": 0.836
+    "n": 620,
+    "begonnen": 521,
+    "quote": 0.84
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 721,
-    "begonnen": 559,
-    "quote": 0.775
+    "n": 767,
+    "begonnen": 597,
+    "quote": 0.778
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 923,
-    "begonnen": 630,
-    "quote": 0.683
+    "n": 983,
+    "begonnen": 672,
+    "quote": 0.684
    }
   ],
   "sicher_daneben_grund": {
@@ -621,92 +621,92 @@
   "sicher_aber_nicht_begonnen": []
  },
  "normale_woche": {
-  "teams": 59,
-  "elf_treffer_schnitt": 8.95,
-  "elf_quote": 0.814,
+  "teams": 63,
+  "elf_treffer_schnitt": 8.98,
+  "elf_quote": 0.817,
   "elf_verteilung": {
-   "11": 7,
-   "10": 20,
-   "9": 9,
-   "8": 12,
+   "11": 8,
+   "10": 21,
+   "9": 10,
+   "8": 13,
    "7": 8,
    "6": 3
   },
   "je_stufe": {
    "sicher": {
-    "n": 313,
-    "begonnen": 289,
-    "quote": 0.923
+    "n": 340,
+    "begonnen": 316,
+    "quote": 0.929
    },
    "erwartet": {
-    "n": 308,
-    "begonnen": 224,
+    "n": 322,
+    "begonnen": 234,
     "quote": 0.727
    },
    "unsicher": {
-    "n": 355,
-    "begonnen": 115,
-    "quote": 0.324
+    "n": 382,
+    "begonnen": 121,
+    "quote": 0.317
    },
    "unwahrscheinlich": {
-    "n": 203,
+    "n": 215,
     "begonnen": 15,
-    "quote": 0.074
+    "quote": 0.07
    },
    "ausgeschlossen": {
-    "n": 201,
+    "n": 213,
     "begonnen": 3,
-    "quote": 0.015
+    "quote": 0.014
    }
   },
   "kalibrierung": [
    {
     "ab_einsatzwert": 1.0,
-    "n": 285,
-    "begonnen": 263,
-    "quote": 0.923
+    "n": 311,
+    "begonnen": 289,
+    "quote": 0.929
    },
    {
     "ab_einsatzwert": 0.95,
-    "n": 317,
-    "begonnen": 291,
-    "quote": 0.918
+    "n": 344,
+    "begonnen": 318,
+    "quote": 0.924
    },
    {
     "ab_einsatzwert": 0.9,
-    "n": 376,
-    "begonnen": 337,
-    "quote": 0.896
+    "n": 406,
+    "begonnen": 366,
+    "quote": 0.901
    },
    {
     "ab_einsatzwert": 0.85,
-    "n": 436,
-    "begonnen": 386,
-    "quote": 0.885
+    "n": 468,
+    "begonnen": 416,
+    "quote": 0.889
    },
    {
     "ab_einsatzwert": 0.8,
-    "n": 483,
-    "begonnen": 418,
-    "quote": 0.865
+    "n": 517,
+    "begonnen": 450,
+    "quote": 0.87
    },
    {
     "ab_einsatzwert": 0.7,
-    "n": 571,
-    "begonnen": 479,
-    "quote": 0.839
+    "n": 610,
+    "begonnen": 514,
+    "quote": 0.843
    },
    {
     "ab_einsatzwert": 0.55,
-    "n": 705,
-    "begonnen": 547,
-    "quote": 0.776
+    "n": 751,
+    "begonnen": 585,
+    "quote": 0.779
    },
    {
     "ab_einsatzwert": 0.3,
-    "n": 905,
-    "begonnen": 618,
-    "quote": 0.683
+    "n": 965,
+    "begonnen": 660,
+    "quote": 0.684
    }
   ],
   "sicher_daneben_grund": {
@@ -1512,36 +1512,39 @@
    ]
   },
   "13": {
-   "teams": 2,
-   "elf_treffer_schnitt": 8.0,
-   "elf_quote": 0.727,
+   "teams": 6,
+   "elf_treffer_schnitt": 9.0,
+   "elf_quote": 0.818,
    "elf_verteilung": {
-    "9": 1,
+    "11": 1,
+    "10": 1,
+    "9": 2,
+    "8": 1,
     "7": 1
    },
    "je_stufe": {
     "sicher": {
-     "n": 10,
-     "begonnen": 8,
-     "quote": 0.8
+     "n": 37,
+     "begonnen": 35,
+     "quote": 0.946
     },
     "erwartet": {
-     "n": 12,
-     "begonnen": 8,
-     "quote": 0.667
+     "n": 26,
+     "begonnen": 18,
+     "quote": 0.692
     },
     "unsicher": {
-     "n": 9,
-     "begonnen": 5,
-     "quote": 0.556
+     "n": 36,
+     "begonnen": 11,
+     "quote": 0.306
     },
     "unwahrscheinlich": {
-     "n": 9,
+     "n": 21,
      "begonnen": 1,
-     "quote": 0.111
+     "quote": 0.048
     },
     "ausgeschlossen": {
-     "n": 11,
+     "n": 23,
      "begonnen": 0,
      "quote": 0.0
     }
@@ -1549,51 +1552,51 @@
    "kalibrierung": [
     {
      "ab_einsatzwert": 1.0,
-     "n": 10,
-     "begonnen": 8,
-     "quote": 0.8
+     "n": 36,
+     "begonnen": 34,
+     "quote": 0.944
     },
     {
      "ab_einsatzwert": 0.95,
-     "n": 10,
-     "begonnen": 8,
-     "quote": 0.8
+     "n": 37,
+     "begonnen": 35,
+     "quote": 0.946
     },
     {
      "ab_einsatzwert": 0.9,
-     "n": 12,
-     "begonnen": 9,
-     "quote": 0.75
+     "n": 42,
+     "begonnen": 38,
+     "quote": 0.905
     },
     {
      "ab_einsatzwert": 0.85,
-     "n": 14,
-     "begonnen": 11,
-     "quote": 0.786
+     "n": 46,
+     "begonnen": 41,
+     "quote": 0.891
     },
     {
      "ab_einsatzwert": 0.8,
-     "n": 16,
-     "begonnen": 13,
-     "quote": 0.812
+     "n": 50,
+     "begonnen": 45,
+     "quote": 0.9
     },
     {
      "ab_einsatzwert": 0.7,
-     "n": 18,
-     "begonnen": 15,
-     "quote": 0.833
+     "n": 57,
+     "begonnen": 50,
+     "quote": 0.877
     },
     {
      "ab_einsatzwert": 0.55,
-     "n": 24,
-     "begonnen": 17,
-     "quote": 0.708
+     "n": 70,
+     "begonnen": 55,
+     "quote": 0.786
     },
     {
      "ab_einsatzwert": 0.3,
-     "n": 29,
-     "begonnen": 21,
-     "quote": 0.724
+     "n": 89,
+     "begonnen": 63,
+     "quote": 0.708
     }
    ],
    "sicher_daneben_grund": {
