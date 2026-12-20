@@ -1,6 +1,59 @@
 {
  "meldungen": [
   {
+   "id": "fehlt-morich-hsv-2012",
+   "pid": "00164",
+   "zeit": "2026-12-20T15:00",
+   "spielerin": "Carla Morich",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Morich nicht im Kader gegen FC Bayern",
+   "text": [
+    "Carla Morich steht in der Liga gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-kett-fcb-2012",
+   "pid": "00011",
+   "zeit": "2026-12-20T15:00",
+   "spielerin": "Franziska Kett",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Kett und Harder nicht im Kader gegen Hamburger SV",
+   "text": [
+    "In der Liga gegen Hamburger SV stehen weder in der Startelf noch auf der Bank: Franziska Kett (3 von 5 Ligaspielen in der Startelf), Pernille Harder (3 von 5 Ligaspielen in der Startelf).",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie alle als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Kett und Harder nicht im Kader"
+  },
+  {
    "id": "aufstellung-hsv-2012",
    "zeit": "2026-12-20T15:00",
    "spielerin": "Spielansetzung",
