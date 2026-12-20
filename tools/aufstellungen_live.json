@@ -1,6 +1,33 @@
 {
  "meldungen": [
   {
+   "id": "aufstellung-folgt-ma12306364",
+   "zeit": "2026-12-20T17:10",
+   "spielerin": "Spielansetzung",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "headline": "Aufstellung Mainz 05 gegen Bayer Leverkusen folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 18:30",
+   "text": [
+    "Anpfiff in der Liga ist um 18:30 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "platzhalter": true,
+   "anstoss": "2026-12-20T18:30",
+   "partie_id": "12306364"
+  },
+  {
    "id": "endstand-rbl-2012",
    "zeit": "2026-12-20T15:55",
    "spielerin": "RB Leipzig gegen TSG Hoffenheim",

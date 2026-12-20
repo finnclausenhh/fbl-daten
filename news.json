@@ -1,6 +1,33 @@
 {
- "stand": "2026-12-20T16:51",
+ "stand": "2026-12-20T17:10",
  "meldungen": [
+  {
+   "id": "aufstellung-folgt-ma12306364",
+   "zeit": "2026-12-20T17:10",
+   "spielerin": "Spielansetzung",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "headline": "Aufstellung Mainz 05 gegen Bayer Leverkusen folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 18:30",
+   "text": [
+    "Anpfiff in der Liga ist um 18:30 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/aufstellung"
+    }
+   ],
+   "platzhalter": true,
+   "anstoss": "2026-12-20T18:30",
+   "partie_id": "12306364"
+  },
   {
    "id": "endstand-rbl-2012",
    "zeit": "2026-12-20T15:55",
@@ -2152,228 +2179,6 @@
      "delta": -1,
      "bis": "2026-12-28",
      "grund": "stand am 18.12. gegen SC Freiburg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
-    }
-   ]
-  },
-  {
-   "id": "aufstellung-scf-1812",
-   "zeit": "2026-12-18T17:29",
-   "spielerin": "Spielansetzung",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "TOP"
-   ],
-   "headline": "Offizielle Aufstellung: SC Freiburg gegen Eintracht Frankfurt",
-   "text": [
-    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Axtmann. Einen Grund nennt bisher keine Quelle."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung"
-    }
-   ],
-   "aufstellung": {
-    "gegner": "Eintracht Frankfurt",
-    "formation": "4-2-2-2",
-    "startelf": [
-     {
-      "n": "Reimann",
-      "p": "TW",
-      "pid": "00085"
-     },
-     {
-      "n": "Karl",
-      "p": "ABW",
-      "pid": "00091"
-     },
-     {
-      "n": "Maas",
-      "p": "ABW",
-      "pid": "00092",
-      "f": "neu"
-     },
-     {
-      "n": "Stierli",
-      "p": "ABW",
-      "pid": "00095"
-     },
-     {
-      "n": "Memminger",
-      "p": "ABW",
-      "pid": "00093"
-     },
-     {
-      "n": "Acikgöz",
-      "p": "DM",
-      "pid": "00098",
-      "kp": "MF"
-     },
-     {
-      "n": "Ojukwu",
-      "p": "DM",
-      "pid": "00106",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Arfaoui",
-      "p": "OM",
-      "pid": "00099",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Kolb",
-      "p": "OM",
-      "pid": "00113",
-      "kp": "ST"
-     },
-     {
-      "n": "Seghir",
-      "p": "ST",
-      "pid": "00109",
-      "kp": "MF",
-      "f": "neu"
-     },
-     {
-      "n": "Birkholz",
-      "p": "ST",
-      "pid": "00101"
-     }
-    ],
-    "bank": [
-     {
-      "n": "Barth",
-      "p": "TW",
-      "pid": "00083"
-     },
-     {
-      "n": "Vobian",
-      "p": "MF",
-      "pid": "00111"
-     },
-     {
-      "n": "Bienz",
-      "p": "MF",
-      "pid": "00100"
-     },
-     {
-      "n": "Schneider",
-      "p": "MF",
-      "pid": "00108",
-      "f": "raus"
-     },
-     {
-      "n": "Hebben",
-      "p": "MF",
-      "pid": "00105"
-     },
-     {
-      "n": "Simmen",
-      "p": "MF",
-      "pid": "00110"
-     },
-     {
-      "n": "Brunold",
-      "p": "ST",
-      "pid": "00112",
-      "f": "raus"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Axtmann",
-      "p": "ABW",
-      "f": "raus",
-      "war": "Startelf"
-     },
-     {
-      "n": "Vincze",
-      "p": "ST",
-      "f": "raus",
-      "i": "verletzt",
-      "war": "Startelf"
-     },
-     {
-      "n": "Benkarth",
-      "p": "TW"
-     },
-     {
-      "n": "Schrader",
-      "p": "TW"
-     },
-     {
-      "n": "Ernst",
-      "p": "ABW"
-     },
-     {
-      "n": "Ihme",
-      "p": "ABW"
-     },
-     {
-      "n": "Jansen",
-      "p": "ABW"
-     },
-     {
-      "n": "Sigurðardóttir",
-      "p": "ABW"
-     },
-     {
-      "n": "Szenk",
-      "p": "ABW"
-     },
-     {
-      "n": "Vojteková",
-      "p": "ABW"
-     },
-     {
-      "n": "Blumenberg",
-      "p": "MF"
-     },
-     {
-      "n": "Felde",
-      "p": "MF"
-     },
-     {
-      "n": "Grund",
-      "p": "MF"
-     },
-     {
-      "n": "Schick",
-      "p": "MF"
-     },
-     {
-      "n": "Putzer",
-      "p": "ST"
-     },
-     {
-      "n": "Scherer",
-      "p": "ST"
-     },
-     {
-      "n": "Schmitz",
-      "p": "ST"
-     }
-    ]
-   },
-   "quelle_live": true,
-   "ableitungen": [
-    {
-     "verein": "SC Freiburg",
-     "n": "Axtmann",
-     "spielerin": "Alina Axtmann",
-     "war": "Startelf",
-     "zeit": "2026-12-18T18:30",
-     "gegner": "Eintracht Frankfurt",
-     "wettbewerb": "Liga",
-     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/aufstellung",
-     "delta": -1,
-     "bis": "2026-12-28",
-     "grund": "stand am 18.12. gegen Eintracht Frankfurt nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
     }
    ]
   },
