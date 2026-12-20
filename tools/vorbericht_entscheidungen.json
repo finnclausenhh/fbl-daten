@@ -90,5 +90,9 @@
  "FCN-bednorz-md13": {
   "ergebnis": "verworfen: Relevanz-Regel, keine Stammspielerin (zuletzt Spieltag 5 in der Startelf, seit Spieltag 9 nicht im Kader), Ausfall seit Wochen bekannt",
   "zeit": "2026-12-19T17:51"
+ },
+ "B04-kramer-md13": {
+  "ergebnis": "verworfen: Spiel in Mainz bereits gespielt, Status identisch in spielerstatus.csv",
+  "zeit": "2026-12-20T20:52"
  }
 }
