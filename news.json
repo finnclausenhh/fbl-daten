@@ -1,6 +1,34 @@
 {
- "stand": "2026-12-20T20:48",
+ "stand": "2026-12-20T20:51",
  "meldungen": [
+  {
+   "id": "endstand-m05-2012",
+   "zeit": "2026-12-20T20:24",
+   "spielerin": "Mainz 05 gegen Bayer Leverkusen",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Endstand: Mainz 05 2:1 Bayer Leverkusen",
+   "kurz": "Endstand M05 2:1 B04",
+   "text": [
+    "Mainz 05 gewinnt gegen Bayer Leverkusen mit 2:1.",
+    "Tore: 0:1 Mädl (12.), 1:1 Bukowski (63., Vorlage Bouziane), 2:1 Jackson (79.).",
+    "Gelb: Martin, Bender, Brandau.",
+    "Noten und der ausführliche Bericht folgen."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306364"
+  },
   {
    "id": "muehlhaus-2012",
    "pid": "00080",
@@ -36,34 +64,6 @@
     "lizenz": "mit Genehmigung: Eintracht Frankfurt",
     "url": "https://frauen.eintracht.de/kader/"
    }
-  },
-  {
-   "id": "endstand-m05-2012",
-   "zeit": "2026-12-20T20:24",
-   "spielerin": "Mainz 05 gegen Bayer Leverkusen",
-   "verein": "Mainz 05",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "Endstand: Mainz 05 2:1 Bayer Leverkusen",
-   "kurz": "Endstand M05 2:1 B04",
-   "text": [
-    "Mainz 05 gewinnt gegen Bayer Leverkusen mit 2:1.",
-    "Tore: 0:1 Mädl (12.), 1:1 Bukowski (63., Vorlage Bouziane), 2:1 Jackson (79.).",
-    "Gelb: Martin, Bender, Brandau.",
-    "Noten und der ausführliche Bericht folgen."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306364"
   },
   {
    "id": "krueger-2012",
@@ -2789,39 +2789,6 @@
    ]
   },
   {
-   "id": "wob-ausfaelle-1812",
-   "pid": "00412",
-   "zeit": "2026-12-18T01:00",
-   "spielerin": "Lara Prašnikar",
-   "verein": "VfL Wolfsburg",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "VORBERICHT",
-    "VERLETZUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Prašnikar fraglich, Lattwein nach Hand-OP raus",
-   "kurz": "Prašnikar fraglich, Lattwein nach Hand-OP raus",
-   "text": [
-    "Beim VfL Wolfsburg ist vor dem Heimspiel gegen Union Berlin am Montag um 18 Uhr Lara Prašnikar fraglich. Sie hat laut Trainer Stephan Lerch diese Woche wegen Sprunggelenkproblemen individuell trainiert und steigt am Samstag wieder ein, um die Belastung zu testen.",
-    "Lena Lattwein hat sich im Freiburg-Spiel eine Handverletzung zugezogen, wurde operiert und fehlt. Zum Trainingsstart im neuen Jahr soll sie zurück sein. Torhüterin Martina Tufeković fällt wegen einer Schilddrüsenentzündung auf unbestimmte Zeit aus, Sophia Kleinherne ist weiter im Aufbautraining."
-   ],
-   "kickbase": "Prašnikar stand zuletzt in drei der vergangenen fünf Ligaspiele in der Startelf, ihr Einsatz am Montag ist offen. Lattwein kam meist als Joker und fällt für die Hinrunde aus, Tufeković ist nur Ersatztorhüterin.",
-   "quellen": [
-    {
-     "name": "VfL Wolfsburg",
-     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/woelfinnen-wollen-2026-erfolgreich-abschliessen"
-    }
-   ],
-   "foto": "fotos/wob-lara-prasnikar.webp",
-   "foto_credit": {
-    "autor": "VfL Wolfsburg",
-    "lizenz": "mit Genehmigung: VfL Wolfsburg",
-    "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
-   }
-  },
-  {
    "id": "kromp-1812",
    "zeit": "2026-12-18T16:40",
    "spielerin": "Fritzy Kromp",
@@ -2903,35 +2870,36 @@
    }
   },
   {
-   "id": "sieger-1212",
-   "pid": "00150",
-   "zeit": "2026-12-12",
-   "spielerin": "Laura Sieger",
-   "verein": "Hamburger SV",
+   "id": "wob-ausfaelle-1812",
+   "pid": "00412",
+   "zeit": "2026-12-18T01:00",
+   "spielerin": "Lara Prašnikar",
+   "verein": "VfL Wolfsburg",
    "nr": "",
-   "pos": "TW",
+   "pos": "ST",
    "tags": [
-    "RÜCKKEHR"
+    "VORBERICHT",
+    "VERLETZUNG"
    ],
-   "status": "fit",
-   "headline": "Sieger spielt nach 455 Tagen wieder",
-   "kurz": "Sieger spielt nach 455 Tagen wieder",
+   "status": "fraglich",
+   "headline": "Prašnikar fraglich, Lattwein nach Hand-OP raus",
+   "kurz": "Prašnikar fraglich, Lattwein nach Hand-OP raus",
    "text": [
-    "Laura Sieger stand beim 0:5 des Hamburger SV in Hoffenheim nach 455 Tagen erstmals wieder in der Bundesliga im Tor. Sie hatte sich in der vergangenen Saison das Kreuzband gerissen.",
-    "Ins Tor rückte sie, weil Stammtorfrau Kinga Szemik krank fehlte. Sieger blieb über die gesamte Spielzeit im Kasten und wurde nicht ausgewechselt."
+    "Beim VfL Wolfsburg ist vor dem Heimspiel gegen Union Berlin am Montag um 18 Uhr Lara Prašnikar fraglich. Sie hat laut Trainer Stephan Lerch diese Woche wegen Sprunggelenkproblemen individuell trainiert und steigt am Samstag wieder ein, um die Belastung zu testen.",
+    "Lena Lattwein hat sich im Freiburg-Spiel eine Handverletzung zugezogen, wurde operiert und fehlt. Zum Trainingsstart im neuen Jahr soll sie zurück sein. Torhüterin Martina Tufeković fällt wegen einer Schilddrüsenentzündung auf unbestimmte Zeit aus, Sophia Kleinherne ist weiter im Aufbautraining."
    ],
-   "kickbase": "Sieger ist die Alternative, solange Szemik krank ausfällt. Ist Szemik am Sonntag wieder gesund, ist sie für Kickbase weiter die erste Wahl im HSV-Tor.",
+   "kickbase": "Prašnikar stand zuletzt in drei der vergangenen fünf Ligaspiele in der Startelf, ihr Einsatz am Montag ist offen. Lattwein kam meist als Joker und fällt für die Hinrunde aus, Tufeković ist nur Ersatztorhüterin.",
    "quellen": [
     {
-     "name": "Hamburger SV",
-     "url": "https://www.hsv.de/news/hsv-frauen-unterliegen-mit-0-5-in-hoffenheim"
+     "name": "VfL Wolfsburg",
+     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/woelfinnen-wollen-2026-erfolgreich-abschliessen"
     }
    ],
-   "foto": "fotos/hsv-01-sieger.webp",
+   "foto": "fotos/wob-lara-prasnikar.webp",
    "foto_credit": {
-    "autor": "HSV",
-    "lizenz": "mit Genehmigung des Hamburger SV",
-    "url": "Pressepaket Hamburger SV, Freigabe per Mail 10/2026"
+    "autor": "VfL Wolfsburg",
+    "lizenz": "mit Genehmigung: VfL Wolfsburg",
+    "url": "https://www.vfl-wolfsburg.de/teams/frauen/kader-2026/2027"
    }
   },
   {
@@ -3346,6 +3314,37 @@
    "quelle_live": true
   },
   {
+   "id": "ilestedt-1612",
+   "pid": "00062",
+   "zeit": "2026-12-16T10:50",
+   "spielerin": "Amanda Ilestedt",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Ilestedt: Vertrag kann bis 2029 laufen",
+   "kurz": "Ilestedt: Vertrag kann bis 2029 laufen",
+   "text": [
+    "Eintracht Frankfurt und Amanda Ilestedt haben ihren bis 30. Juni 2028 laufenden Vertrag angepasst. Er verlängert sich nun beim Eintreten bestimmter Parameter automatisch um eine Saison bis zum 30. Juni 2029.",
+    "Sportdirektorin Babett Peter nennt die schwedische Nationalspielerin eine Führungsspielerin, die nach ihrer Schwangerschaft schnell wieder Topniveau erreicht habe. Welche Parameter die Verlängerung auslösen, nennt der Verein nicht."
+   ],
+   "kickbase": "Für Kickbase ändert sich nichts an der Einordnung: Ilestedt bleibt in Frankfurt gesetzt, Wechselsorgen gibt es bei ihr nicht.",
+   "quellen": [
+    {
+     "name": "Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/vertragsanpassung-amanda-ilestedt-181007"
+    }
+   ],
+   "foto": "fotos/sge-amanda-ilestedt.webp",
+   "foto_credit": {
+    "autor": "Eintracht Frankfurt",
+    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
+    "url": "https://frauen.eintracht.de/kader/"
+   }
+  },
+  {
    "id": "vincze-1612",
    "pid": "00117",
    "zeit": "2026-12-16T01:00",
@@ -3376,37 +3375,6 @@
     "autor": "SC Freiburg",
     "lizenz": "mit Genehmigung: SC Freiburg",
     "url": "https://www.scfreiburg.com/teams/frauen/spielerinnen/"
-   }
-  },
-  {
-   "id": "ilestedt-1612",
-   "pid": "00062",
-   "zeit": "2026-12-16T10:50",
-   "spielerin": "Amanda Ilestedt",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "UPDATE"
-   ],
-   "headline": "Ilestedt: Vertrag kann bis 2029 laufen",
-   "kurz": "Ilestedt: Vertrag kann bis 2029 laufen",
-   "text": [
-    "Eintracht Frankfurt und Amanda Ilestedt haben ihren bis 30. Juni 2028 laufenden Vertrag angepasst. Er verlängert sich nun beim Eintreten bestimmter Parameter automatisch um eine Saison bis zum 30. Juni 2029.",
-    "Sportdirektorin Babett Peter nennt die schwedische Nationalspielerin eine Führungsspielerin, die nach ihrer Schwangerschaft schnell wieder Topniveau erreicht habe. Welche Parameter die Verlängerung auslösen, nennt der Verein nicht."
-   ],
-   "kickbase": "Für Kickbase ändert sich nichts an der Einordnung: Ilestedt bleibt in Frankfurt gesetzt, Wechselsorgen gibt es bei ihr nicht.",
-   "quellen": [
-    {
-     "name": "Eintracht Frankfurt",
-     "url": "https://frauen.eintracht.de/news/vertragsanpassung-amanda-ilestedt-181007"
-    }
-   ],
-   "foto": "fotos/sge-amanda-ilestedt.webp",
-   "foto_credit": {
-    "autor": "Eintracht Frankfurt",
-    "lizenz": "mit Genehmigung: Eintracht Frankfurt",
-    "url": "https://frauen.eintracht.de/kader/"
    }
   },
   {
@@ -3454,38 +3422,6 @@
     "autor": "Steffen Prößdorf",
     "lizenz": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg"
-   }
-  },
-  {
-   "id": "hendrich-1512",
-   "pid": "00189",
-   "zeit": "2026-12-14T22:47",
-   "spielerin": "Kathrin Hendrich",
-   "verein": "1. FC Köln",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "VERLETZUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Hendrich nach Kopftreffer in Leverkusen raus",
-   "kurz": "Hendrich nach Kopftreffer in Leverkusen raus",
-   "text": [
-    "Kathrin Hendrich musste beim 1:1 in Leverkusen nach einem Kopftreffer zur Behandlung vom Platz. Köln spielte danach zu neunt, weil Laura Vogt zuvor Gelb-Rot gesehen hatte, kurz darauf fiel der Ausgleich.",
-    "Zur Schwere der Verletzung und zu einem Einsatz am 19. Dezember gegen den VfB Stuttgart gibt es keine Angaben. Die Quelle ist come-on-fc.com, eine Bestätigung des Vereins steht aus."
-   ],
-   "kickbase": "Hendrich bis zu einer Klärung als fraglich für Spieltag 13 behandeln. Bei Kopfverletzungen entscheidet meist der Test nach dem Spiel, die Bestätigung bleibt abzuwarten.",
-   "quellen": [
-    {
-     "name": "come-on-fc.com",
-     "url": "https://come-on-fc.com/news/spielbericht-fc-koeln-frauen-leverkusen/"
-    }
-   ],
-   "foto": "fotos/koe-kathrin-hendrich.webp",
-   "foto_credit": {
-    "autor": "1. FC Köln",
-    "lizenz": "mit Genehmigung: 1. FC Köln",
-    "url": "https://fc.de/mannschaften/frauen/kader"
    }
   },
   {
@@ -3842,35 +3778,339 @@
    }
   },
   {
-   "id": "vogt-1412",
-   "pid": "00203",
-   "zeit": "2026-12-14T19:45",
-   "spielerin": "Laura Vogt",
+   "id": "hendrich-1512",
+   "pid": "00189",
+   "zeit": "2026-12-14T22:47",
+   "spielerin": "Kathrin Hendrich",
    "verein": "1. FC Köln",
    "nr": "",
-   "pos": "MF",
+   "pos": "ABW",
    "tags": [
-    "SPERRE"
+    "VERLETZUNG"
    ],
-   "status": "gesperrt",
-   "headline": "Vogt nach Gelb-Rot gegen Stuttgart gesperrt",
-   "kurz": "Vogt nach Gelb-Rot gegen Stuttgart gesperrt",
+   "status": "fraglich",
+   "headline": "Hendrich nach Kopftreffer in Leverkusen raus",
+   "kurz": "Hendrich nach Kopftreffer in Leverkusen raus",
    "text": [
-    "Köln-Mittelfeldspielerin Laura Vogt hat im Derby bei Bayer Leverkusen in der 79. Minute die Gelb-Rote Karte gesehen. Sie hatte schon in der 12. Minute Gelb bekommen, Köln spielte danach in Unterzahl und gab die Führung in der 89. Minute noch aus der Hand (1:1).",
-    "Nach der Regel des DFB fehlt sie damit automatisch im nächsten Ligaspiel. Das ist die Partie am 19. Dezember gegen den VfB Stuttgart. Eine längere Sperre ist nach bisherigen Angaben nicht zu erwarten."
+    "Kathrin Hendrich musste beim 1:1 in Leverkusen nach einem Kopftreffer zur Behandlung vom Platz. Köln spielte danach zu neunt, weil Laura Vogt zuvor Gelb-Rot gesehen hatte, kurz darauf fiel der Ausgleich.",
+    "Zur Schwere der Verletzung und zu einem Einsatz am 19. Dezember gegen den VfB Stuttgart gibt es keine Angaben. Die Quelle ist come-on-fc.com, eine Bestätigung des Vereins steht aus."
    ],
-   "kickbase": "Vogt für Spieltag 13 nicht einplanen, ab Spieltag 14 ist sie wieder spielberechtigt. Für Kickbase zählt: Köln braucht in der Startelf einen Ersatz im Mittelfeld.",
+   "kickbase": "Hendrich bis zu einer Klärung als fraglich für Spieltag 13 behandeln. Bei Kopfverletzungen entscheidet meist der Test nach dem Spiel, die Bestätigung bleibt abzuwarten.",
+   "quellen": [
+    {
+     "name": "come-on-fc.com",
+     "url": "https://come-on-fc.com/news/spielbericht-fc-koeln-frauen-leverkusen/"
+    }
+   ],
+   "foto": "fotos/koe-kathrin-hendrich.webp",
+   "foto_credit": {
+    "autor": "1. FC Köln",
+    "lizenz": "mit Genehmigung: 1. FC Köln",
+    "url": "https://fc.de/mannschaften/frauen/kader"
+   }
+  },
+  {
+   "id": "pk-md13",
+   "zeit": "2026-12-14T20:46",
+   "spielerin": "Pressekonferenzen",
+   "verein": "",
+   "nr": "",
+   "pos": "13. Spieltag",
+   "symbol": "pk",
+   "tags": [
+    "UPDATE"
+   ],
+   "headline": "Vor dem 13. Spieltag: Pressekonferenzen, Vorberichte und späte Updates",
+   "kurz": "13. Spieltag: wer wann spricht, wer wann berichtet (12 von 14 Vorberichten da)",
+   "text": [
+    "Vor dem 13. Spieltag geben nur wenige Vereine eine Pressekonferenz. Was dort zum Personal gesagt wird, ist oft die letzte Info vor der offiziellen Aufstellung.",
+    "FC Bayern (gegen Hamburger SV, So 20.12., 16:00 Uhr): Die Pressekonferenz war üblicherweise am Vortag (Sa 19.12.). Neue Personalinfos daraus haben wir nicht gefunden.",
+    "Keine Pressekonferenz vor dem Spiel bekannt: Eintracht Frankfurt, SC Freiburg, 1. FC Köln, VfB Stuttgart, 1. FC Nürnberg, Werder Bremen, RB Leipzig, TSG Hoffenheim, Hamburger SV, Mainz 05, Bayer Leverkusen, VfL Wolfsburg, Union Berlin. Dort steht das Personal meist im Vorbericht des Vereins, siehe unten.",
+    "Wann die Vereine ihre Vorberichte bringen (die Links stehen unten bei den Quellen):",
+    "Eintracht Frankfurt gegen SC Freiburg (Fr 18.12., 18:30 Uhr): Eintracht Frankfurt seit Mi 16.12., 11:04 Uhr: „Jahresabschluss gegen Freiburg“; SC Freiburg seit Mi 16.12.: „Hinrundenabschluss in Frankfurt“.",
+    "1. FC Köln gegen VfB Stuttgart (Sa 19.12., 12:00 Uhr): 1. FC Köln ohne Vorbericht; VfB Stuttgart seit Fr 18.12., 11:41 Uhr: „Matchfacts: 1. FC Köln – VfB-Frauen“.",
+    "1. FC Nürnberg gegen Werder Bremen (Sa 19.12., 14:00 Uhr): 1. FC Nürnberg seit Fr 18.12.: „Vorbericht: Das Jahr und die Hinrunde positiv beenden“; Werder Bremen ohne Vorbericht.",
+    "RB Leipzig gegen TSG Hoffenheim (So 20.12., 14:00 Uhr): RB Leipzig seit Fr 18.12., 15:22 Uhr: „Rb leipzig frauen tsg hoffenheim heimspiel vorschau“; TSG Hoffenheim seit Do 17.12., 18:12 Uhr: „Dietmar Hopp regelt sein sportliches Erbe“.",
+    "Hamburger SV gegen FC Bayern (So 20.12., 16:00 Uhr): Hamburger SV seit Mo 14.12., 21:50 Uhr: „Weihnachtszauber beim heimspiel der hsv frauen gegen bayern“; FC Bayern seit Sa 19.12., 10:00 Uhr: „Vorschau, Bundesliga: Hamburger SV - FC Bayern Frauen“.",
+    "Mainz 05 gegen Bayer Leverkusen (So 20.12., 18:30 Uhr): Mainz 05 seit Fr 18.12.: \"Die defensive Sicherheit ist das Wichtigste\"; Bayer Leverkusen seit Sa 19.12.: „Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz.",
+    "VfL Wolfsburg gegen Union Berlin (Mo 21.12., 18:00 Uhr): VfL Wolfsburg seit Fr 18.12., 01:00 Uhr: „Prašnikar fraglich, Lattwein nach Hand-OP raus“; Union Berlin seit Fr 18.12., 15:00 Uhr: „Unionerinnen gastieren zum Jahresabschluss in Wolfsburg“.",
+    "Die offiziellen Aufstellungen kommen etwa eine Stunde vor Anpfiff, wir melden sie automatisch. Bis dahin sind Last-Minute-Änderungen möglich, gerade bei Vereinen, die unter der Woche im Europapokal gespielt haben."
+   ],
+   "kickbase": "Die Pressekonferenzen sind gelaufen, die Infos daraus stehen in den News. Die nächste sichere Info ist die offizielle Aufstellung etwa eine Stunde vor Anpfiff.",
+   "quellen": [
+    {
+     "name": "Vorbericht Eintracht Frankfurt",
+     "url": "https://frauen.eintracht.de/news/jahresabschluss-gegen-freiburg-181012"
+    },
+    {
+     "name": "Vorbericht SC Freiburg",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/hinrundenabschluss-in-frankfurt/"
+    },
+    {
+     "name": "Vorbericht VfB Stuttgart",
+     "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--1--fc-koeln---vfb-frauen/"
+    },
+    {
+     "name": "Vorbericht 1. FC Nürnberg",
+     "url": "https://www.fcn.de/news/artikel/vorbericht-das-jahr-und-die-hinrunde-positiv-beenden/"
+    },
+    {
+     "name": "Vorbericht RB Leipzig",
+     "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-tsg-hoffenheim-heimspiel-vorschau"
+    },
+    {
+     "name": "Vorbericht TSG Hoffenheim",
+     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/dietmar-hopp-regelt-sein-sportliches-erbe"
+    },
+    {
+     "name": "Vorbericht Hamburger SV",
+     "url": "https://www.hsv.de/news/weihnachtszauber-beim-heimspiel-der-hsv-frauen-gegen-bayern"
+    },
+    {
+     "name": "Vorbericht FC Bayern",
+     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen"
+    },
+    {
+     "name": "Vorbericht Mainz 05",
+     "url": "https://www.mainz05.de/news/vorbericht-frauen-leverkusen-2627"
+    },
+    {
+     "name": "Vorbericht Bayer Leverkusen",
+     "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+    },
+    {
+     "name": "Vorbericht VfL Wolfsburg",
+     "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/woelfinnen-wollen-2026-erfolgreich-abschliessen"
+    },
+    {
+     "name": "Vorbericht Union Berlin",
+     "url": "https://www.fc-union-berlin.de/de/meldungen/unionerinnen-gastieren-zum-jahresabschluss-in-wolfsburg-NuzuTM"
+    },
+    {
+     "name": "FC Bayern Frauen",
+     "url": "https://fcbayern.com/frauen/de"
+    }
+   ],
+   "fahrplan": {
+    "md": 13,
+    "pin_bis": "2026-12-18T18:30",
+    "vereine": [
+     {
+      "k": "SGE",
+      "name": "Eintracht Frankfurt",
+      "anstoss": "2026-12-18T18:30",
+      "vb": {
+       "zeit": "2026-12-16T11:04",
+       "titel": "Jahresabschluss gegen Freiburg",
+       "url": "https://frauen.eintracht.de/news/jahresabschluss-gegen-freiburg-181012"
+      },
+      "erwartet": null,
+      "seite": "https://frauen.eintracht.de/",
+      "pk": null
+     },
+     {
+      "k": "SCF",
+      "name": "SC Freiburg",
+      "anstoss": "2026-12-18T18:30",
+      "vb": {
+       "zeit": "2026-12-16T00:00",
+       "titel": "Hinrundenabschluss in Frankfurt",
+       "url": "https://www.scfreiburg.com/aktuell/nachrichten/frauen-maedchen/2026/27/vorberichte/hinrundenabschluss-in-frankfurt/"
+      },
+      "erwartet": null,
+      "seite": "https://www.scfreiburg.com/",
+      "pk": null
+     },
+     {
+      "k": "KOE",
+      "name": "1. FC Köln",
+      "anstoss": "2026-12-19T12:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-17T12:00",
+       "uhr": true
+      },
+      "seite": "https://fc.de/",
+      "pk": null
+     },
+     {
+      "k": "VFB",
+      "name": "VfB Stuttgart",
+      "anstoss": "2026-12-19T12:00",
+      "vb": {
+       "zeit": "2026-12-18T11:41",
+       "titel": "Matchfacts: 1. FC Köln – VfB-Frauen",
+       "url": "https://www.vfb.de/de/vfb/aktuell/neues/vfb-frauen/26-27/matchfacts--1--fc-koeln---vfb-frauen/"
+      },
+      "erwartet": null,
+      "seite": "https://www.vfb.de/",
+      "pk": null
+     },
+     {
+      "k": "FCN",
+      "name": "1. FC Nürnberg",
+      "anstoss": "2026-12-19T14:00",
+      "vb": {
+       "zeit": "2026-12-18T00:00",
+       "titel": "Vorbericht: Das Jahr und die Hinrunde positiv beenden",
+       "url": "https://www.fcn.de/news/artikel/vorbericht-das-jahr-und-die-hinrunde-positiv-beenden/"
+      },
+      "erwartet": null,
+      "seite": "https://www.fcn.de/",
+      "pk": null
+     },
+     {
+      "k": "SVW",
+      "name": "Werder Bremen",
+      "anstoss": "2026-12-19T14:00",
+      "vb": null,
+      "erwartet": {
+       "bis": "2026-12-18T17:00",
+       "uhr": true
+      },
+      "seite": "https://www.werder.de/",
+      "pk": null
+     },
+     {
+      "k": "RBL",
+      "name": "RB Leipzig",
+      "anstoss": "2026-12-20T14:00",
+      "vb": {
+       "zeit": "2026-12-18T15:22",
+       "titel": "Rb leipzig frauen tsg hoffenheim heimspiel vorschau",
+       "url": "https://rbleipzig.com/de/news/rb-leipzig-frauen-tsg-hoffenheim-heimspiel-vorschau"
+      },
+      "erwartet": null,
+      "seite": "https://rbleipzig.com/",
+      "pk": null
+     },
+     {
+      "k": "TSG",
+      "name": "TSG Hoffenheim",
+      "anstoss": "2026-12-20T14:00",
+      "vb": {
+       "zeit": "2026-12-17T18:12",
+       "titel": "Dietmar Hopp regelt sein sportliches Erbe",
+       "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/dietmar-hopp-regelt-sein-sportliches-erbe"
+      },
+      "erwartet": null,
+      "seite": "https://www.tsg-hoffenheim.de/",
+      "pk": null
+     },
+     {
+      "k": "HSV",
+      "name": "Hamburger SV",
+      "anstoss": "2026-12-20T16:00",
+      "vb": {
+       "zeit": "2026-12-14T21:50",
+       "titel": "Weihnachtszauber beim heimspiel der hsv frauen gegen bayern",
+       "url": "https://www.hsv.de/news/weihnachtszauber-beim-heimspiel-der-hsv-frauen-gegen-bayern"
+      },
+      "erwartet": null,
+      "seite": "https://www.hsv.de/",
+      "pk": null
+     },
+     {
+      "k": "FCB",
+      "name": "FC Bayern",
+      "anstoss": "2026-12-20T16:00",
+      "vb": {
+       "zeit": "2026-12-19T10:00",
+       "titel": "Vorschau, Bundesliga: Hamburger SV - FC Bayern Frauen",
+       "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-hamburger-sv---fc-bayern-frauen"
+      },
+      "erwartet": null,
+      "seite": "https://fcbayern.com/frauen/de",
+      "pk": {
+       "tag": "Sa 19.12.",
+       "bestaetigt": true,
+       "kurz": "Sa 19.12., gelaufen",
+       "gelaufen": true
+      }
+     },
+     {
+      "k": "M05",
+      "name": "Mainz 05",
+      "anstoss": "2026-12-20T18:30",
+      "vb": {
+       "zeit": "2026-12-18T00:00",
+       "titel": "\"Die defensive Sicherheit ist das Wichtigste\"",
+       "url": "https://www.mainz05.de/news/vorbericht-frauen-leverkusen-2627"
+      },
+      "erwartet": null,
+      "seite": "https://www.mainz05.de/",
+      "pk": null
+     },
+     {
+      "k": "B04",
+      "name": "Bayer Leverkusen",
+      "anstoss": "2026-12-20T18:30",
+      "vb": {
+       "zeit": "2026-12-19T00:00",
+       "titel": "„Nochmal alle Kräfte mobilisieren“: Frauen reisen zum Jahresabschluss nach Mainz",
+       "url": "https://www.bayer04.de/de-de/news/frauen/nochmal-alle-kraefte-mobilisieren-frauen-reisen-zum-jahresabschluss-nach-mainz"
+      },
+      "erwartet": null,
+      "seite": "https://www.bayer04.de/",
+      "pk": null
+     },
+     {
+      "k": "WOB",
+      "name": "VfL Wolfsburg",
+      "anstoss": "2026-12-21T18:00",
+      "vb": {
+       "zeit": "2026-12-18T01:00",
+       "titel": "Prašnikar fraglich, Lattwein nach Hand-OP raus",
+       "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/woelfinnen-wollen-2026-erfolgreich-abschliessen",
+       "news_id": "wob-ausfaelle-1812"
+      },
+      "erwartet": null,
+      "seite": "https://www.vfl-wolfsburg.de/",
+      "pk": null
+     },
+     {
+      "k": "FCU",
+      "name": "Union Berlin",
+      "anstoss": "2026-12-21T18:00",
+      "vb": {
+       "zeit": "2026-12-18T15:00",
+       "titel": "Unionerinnen gastieren zum Jahresabschluss in Wolfsburg",
+       "url": "https://www.fc-union-berlin.de/de/meldungen/unionerinnen-gastieren-zum-jahresabschluss-in-wolfsburg-NuzuTM"
+      },
+      "erwartet": null,
+      "seite": "https://www.fc-union-berlin.de/",
+      "pk": null
+     }
+    ],
+    "stand": "2026-12-20T20:51"
+   }
+  },
+  {
+   "id": "schmitz-1412",
+   "pid": "00181",
+   "zeit": "2026-12-14T20:23",
+   "spielerin": "Lisa Schmitz",
+   "verein": "1. FC Köln",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Schmitz verletzt, Fuchs hütet Kölns Tor",
+   "kurz": "Schmitz verletzt, Fuchs im Köln-Tor",
+   "text": [
+    "Köln hat im Derby bei Bayer Leverkusen ohne Stammtorhüterin Lisa Schmitz gespielt. Laut Sportschau ersetzte Irina Fuchs die verletzte Keeperin. Das Spiel endete 1:1.",
+    "Zur Art der Verletzung und zur Ausfallzeit nennt die Quelle nichts. Schmitz stand in den ersten elf Ligaspielen der Saison jeweils in der Startelf. Köln empfängt am 19. Dezember den VfB Stuttgart."
+   ],
+   "kickbase": "Bis zur Klärung Schmitz nicht fest für Spieltag 13 einplanen, Fuchs hütet das Tor, wenn sie ausfällt. Eine Bestätigung des Vereins steht noch aus.",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306355/bayer-leverkusen_1-fc-koeln/liveticker"
-    },
-    {
-     "name": "Kölner Stadt-Anzeiger",
-     "url": "https://www.ksta.de/sport/1-fc-koeln/1-fc-koeln-fc-frauen-holen-1-1-bei-bayer-leverkusen-1440232"
+     "url": "https://www.sportschau.de/regional/wdr/wdr-last-minute-tor-gegen-koeln-leverkusen-rettet-punkt-im-derby-100.html"
     }
    ],
-   "foto": "fotos/koe-laura-vogt.webp",
+   "foto": "fotos/koe-lisa-schmitz.webp",
    "foto_credit": {
     "autor": "1. FC Köln",
     "lizenz": "mit Genehmigung: 1. FC Köln",
@@ -3904,31 +4144,35 @@
    "nachgeholt": true
   },
   {
-   "id": "schmitz-1412",
-   "pid": "00181",
-   "zeit": "2026-12-14T20:23",
-   "spielerin": "Lisa Schmitz",
+   "id": "vogt-1412",
+   "pid": "00203",
+   "zeit": "2026-12-14T19:45",
+   "spielerin": "Laura Vogt",
    "verein": "1. FC Köln",
    "nr": "",
-   "pos": "TW",
+   "pos": "MF",
    "tags": [
-    "VERLETZUNG"
+    "SPERRE"
    ],
-   "status": "verletzt",
-   "headline": "Schmitz verletzt, Fuchs hütet Kölns Tor",
-   "kurz": "Schmitz verletzt, Fuchs im Köln-Tor",
+   "status": "gesperrt",
+   "headline": "Vogt nach Gelb-Rot gegen Stuttgart gesperrt",
+   "kurz": "Vogt nach Gelb-Rot gegen Stuttgart gesperrt",
    "text": [
-    "Köln hat im Derby bei Bayer Leverkusen ohne Stammtorhüterin Lisa Schmitz gespielt. Laut Sportschau ersetzte Irina Fuchs die verletzte Keeperin. Das Spiel endete 1:1.",
-    "Zur Art der Verletzung und zur Ausfallzeit nennt die Quelle nichts. Schmitz stand in den ersten elf Ligaspielen der Saison jeweils in der Startelf. Köln empfängt am 19. Dezember den VfB Stuttgart."
+    "Köln-Mittelfeldspielerin Laura Vogt hat im Derby bei Bayer Leverkusen in der 79. Minute die Gelb-Rote Karte gesehen. Sie hatte schon in der 12. Minute Gelb bekommen, Köln spielte danach in Unterzahl und gab die Führung in der 89. Minute noch aus der Hand (1:1).",
+    "Nach der Regel des DFB fehlt sie damit automatisch im nächsten Ligaspiel. Das ist die Partie am 19. Dezember gegen den VfB Stuttgart. Eine längere Sperre ist nach bisherigen Angaben nicht zu erwarten."
    ],
-   "kickbase": "Bis zur Klärung Schmitz nicht fest für Spieltag 13 einplanen, Fuchs hütet das Tor, wenn sie ausfällt. Eine Bestätigung des Vereins steht noch aus.",
+   "kickbase": "Vogt für Spieltag 13 nicht einplanen, ab Spieltag 14 ist sie wieder spielberechtigt. Für Kickbase zählt: Köln braucht in der Startelf einen Ersatz im Mittelfeld.",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/regional/wdr/wdr-last-minute-tor-gegen-koeln-leverkusen-rettet-punkt-im-derby-100.html"
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306355/bayer-leverkusen_1-fc-koeln/liveticker"
+    },
+    {
+     "name": "Kölner Stadt-Anzeiger",
+     "url": "https://www.ksta.de/sport/1-fc-koeln/1-fc-koeln-fc-frauen-holen-1-1-bei-bayer-leverkusen-1440232"
     }
    ],
-   "foto": "fotos/koe-lisa-schmitz.webp",
+   "foto": "fotos/koe-laura-vogt.webp",
    "foto_credit": {
     "autor": "1. FC Köln",
     "lizenz": "mit Genehmigung: 1. FC Köln",
@@ -3998,59 +4242,6 @@
    }
   },
   {
-   "id": "endstand-vfb-1312",
-   "zeit": "2026-12-13T20:51",
-   "spielerin": "VfB Stuttgart gegen RB Leipzig",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "Endstand: VfB Stuttgart 1:1 RB Leipzig",
-   "kurz": "Endstand VFB 1:1 RBL",
-   "text": [
-    "VfB Stuttgart und RB Leipzig trennen sich 1:1.",
-    "Tore: 0:1 van Dijk (4., Vorlage Tuin), 1:1 Billa (30., Elfmeter).",
-    "Noten und der ausführliche Bericht folgen."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306352"
-  },
-  {
-   "id": "endstand-scf-1312",
-   "zeit": "2026-12-13T17:52",
-   "spielerin": "SC Freiburg gegen VfL Wolfsburg",
-   "verein": "SC Freiburg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "Wolfsburg siegt 2:0 in Freiburg",
-   "text": [
-    "VfL Wolfsburg gewinnt beim SC Freiburg mit 2:0.",
-    "Tore: 0:1 Fløe (10.), 0:2 Vallotto (27., Vorlage Fløe)."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306346",
-   "nachgeholt": true
-  },
-  {
    "id": "fenger-1412",
    "pid": "00140",
    "zeit": "2026-12-14",
@@ -4083,6 +4274,33 @@
    }
   },
   {
+   "id": "endstand-vfb-1312",
+   "zeit": "2026-12-13T20:51",
+   "spielerin": "VfB Stuttgart gegen RB Leipzig",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Endstand: VfB Stuttgart 1:1 RB Leipzig",
+   "kurz": "Endstand VFB 1:1 RBL",
+   "text": [
+    "VfB Stuttgart und RB Leipzig trennen sich 1:1.",
+    "Tore: 0:1 van Dijk (4., Vorlage Tuin), 1:1 Billa (30., Elfmeter).",
+    "Noten und der ausführliche Bericht folgen."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306352"
+  },
+  {
    "id": "erstmals-kogel-rbl-1312",
    "pid": "",
    "zeit": "2026-12-13T18:30",
@@ -4111,37 +4329,6 @@
    "comeback": {
     "art": "erstmals",
     "stufe": "ohne"
-   }
-  },
-  {
-   "id": "erstmals-kogel-vfb-1312",
-   "pid": "",
-   "zeit": "2026-12-13T17:45",
-   "spielerin": "Kogel",
-   "verein": "VfB Stuttgart",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Kogel erstmals im Kader",
-   "text": [
-    "Kogel steht gegen RB Leipzig zum ersten Mal in dieser Saison im Spieltagskader des VfB Stuttgart.",
-    "Gegen RB Leipzig sitzt sie zunächst auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306352",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "kader"
    }
   },
   {
@@ -4177,29 +4364,61 @@
    ]
   },
   {
-   "id": "endstand-fcu-1312",
-   "zeit": "2026-12-13T15:52",
-   "spielerin": "Union Berlin gegen Mainz 05",
-   "verein": "Union Berlin",
+   "id": "endstand-scf-1312",
+   "zeit": "2026-12-13T17:52",
+   "spielerin": "SC Freiburg gegen VfL Wolfsburg",
+   "verein": "SC Freiburg",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
     "SPIELBERICHT"
    ],
-   "headline": "Union Berlin und Mainz 05 0:0",
+   "headline": "Wolfsburg siegt 2:0 in Freiburg",
    "text": [
-    "Union Berlin und Mainz 05 trennen sich 0:0."
+    "VfL Wolfsburg gewinnt beim SC Freiburg mit 2:0.",
+    "Tore: 0:1 Fløe (10.), 0:2 Vallotto (27., Vorlage Fløe)."
    ],
    "kickbase": "",
    "quellen": [
     {
      "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306346/sc-freiburg_vfl-wolfsburg/liveticker"
     }
    ],
    "quelle_live": true,
-   "partie_id": "12306340",
+   "partie_id": "12306346",
    "nachgeholt": true
+  },
+  {
+   "id": "erstmals-kogel-vfb-1312",
+   "pid": "",
+   "zeit": "2026-12-13T17:45",
+   "spielerin": "Kogel",
+   "verein": "VfB Stuttgart",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Kogel erstmals im Kader",
+   "text": [
+    "Kogel steht gegen RB Leipzig zum ersten Mal in dieser Saison im Spieltagskader des VfB Stuttgart.",
+    "Gegen RB Leipzig sitzt sie zunächst auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306352",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "kader"
+   }
   },
   {
    "id": "aufstellung-vfb-1312",
@@ -4397,6 +4616,31 @@
    }
   },
   {
+   "id": "endstand-fcu-1312",
+   "zeit": "2026-12-13T15:52",
+   "spielerin": "Union Berlin gegen Mainz 05",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Union Berlin und Mainz 05 0:0",
+   "text": [
+    "Union Berlin und Mainz 05 trennen sich 0:0."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306340",
+   "nachgeholt": true
+  },
+  {
    "id": "erstmals-eisenbei-wob-1312",
    "pid": "00388",
    "zeit": "2026-12-13T15:42",
@@ -4425,63 +4669,6 @@
    "comeback": {
     "art": "erstmals",
     "stufe": "ohne"
-   }
-  },
-  {
-   "id": "endstand-fcb-1112",
-   "zeit": "2026-12-11T20:22",
-   "spielerin": "FC Bayern gegen 1. FC Nürnberg",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "FC Bayern schlägt Nürnberg 5:0",
-   "text": [
-    "FC Bayern gewinnt gegen den 1. FC Nürnberg mit 5:0.",
-    "Tore: 1:0 Zadrazil (5., Vorlage Gwinn), 2:0 Imade (31., Vorlage Dallmann), 3:0 Dallmann (50.), 4:0 Tanikawa (72., Vorlage Ballisager), 5:0 Proost (76., Vorlage Harder)."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306358",
-   "nachgeholt": true
-  },
-  {
-   "id": "erstmals-eurlings-fcu-1312",
-   "pid": "00384",
-   "zeit": "2026-12-13T15:15",
-   "spielerin": "Hannah Eurlings",
-   "verein": "Union Berlin",
-   "nr": "",
-   "pos": "ST",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Eurlings feiert Saisondebüt",
-   "text": [
-    "Hannah Eurlings steht gegen Mainz 05 zum ersten Mal in dieser Saison im Spieltagskader von Union Berlin.",
-    "Gegen Mainz 05 kam sie in der 60. Minute ins Spiel. Insgesamt spielte sie rund 30 Minuten."
-   ],
-   "kickbase": "Erste Einsatzminuten der Saison. Für Kickbase vorerst eine Ergänzung, keine feste Größe.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306340",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "einsatz"
    }
   },
   {
@@ -4854,6 +5041,37 @@
       "p": "ST"
      }
     ]
+   }
+  },
+  {
+   "id": "erstmals-eurlings-fcu-1312",
+   "pid": "00384",
+   "zeit": "2026-12-13T15:15",
+   "spielerin": "Hannah Eurlings",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "ST",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Eurlings feiert Saisondebüt",
+   "text": [
+    "Hannah Eurlings steht gegen Mainz 05 zum ersten Mal in dieser Saison im Spieltagskader von Union Berlin.",
+    "Gegen Mainz 05 kam sie in der 60. Minute ins Spiel. Insgesamt spielte sie rund 30 Minuten."
+   ],
+   "kickbase": "Erste Einsatzminuten der Saison. Für Kickbase vorerst eine Ergänzung, keine feste Größe.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306340/1-fc-union-berlin_1-fsv-mainz-05/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306340",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "einsatz"
    }
   },
   {
@@ -5248,65 +5466,6 @@
    ]
   },
   {
-   "id": "fehlt-matysik-hsv-1212",
-   "pid": "00156",
-   "zeit": "2026-12-12T12:58",
-   "spielerin": "Sylwia Matysik",
-   "verein": "Hamburger SV",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fraglich",
-   "headline": "Matysik nicht im Kader gegen TSG Hoffenheim",
-   "text": [
-    "Sylwia Matysik steht in der Liga gegen TSG Hoffenheim weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 1-mal.",
-    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
-   ],
-   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
-    }
-   ],
-   "quelle_live": true
-  },
-  {
-   "id": "szemik-linberg-1212",
-   "pid": "00151",
-   "zeit": "2026-12-12",
-   "spielerin": "Kinga Szemik",
-   "verein": "Hamburger SV",
-   "nr": "",
-   "pos": "TW",
-   "tags": [
-    "UPDATE",
-    "ABWESEND"
-   ],
-   "status": "abwesend",
-   "headline": "Szemik, Linberg, J. Wrede und Schwalm krank",
-   "kurz": "Szemik und Linberg beim HSV krank",
-   "text": [
-    "Der Grund für das Fehlen im Kader gegen Hoffenheim ist bekannt: Der HSV nennt vier krankheitsbedingte Ausfälle. Torhüterin Kinga Szemik und Stürmerin Camilla Linberg, die beide in allen fünf letzten Ligaspielen begonnen hatten, standen ebenso nicht zur Verfügung wie Jonna Wrede und Viktoria Schwalm.",
-    "Eine Verletzung ist damit nicht der Grund. Wie lange die vier fehlen, nennt der Verein nicht. Sylwia Matysik, die zuvor ebenfalls im Kader fehlte, wird im Bericht nicht erwähnt."
-   ],
-   "kickbase": "Ob Szemik und Linberg am 20. Dezember gegen den FC Bayern wieder dabei sind, ist offen. Bei Krankheit sind sie schneller zurück als bei einer Verletzung, wir führen sie als abwesend.",
-   "quellen": [
-    {
-     "name": "HSV Spielbericht",
-     "url": "https://www.hsv.de/news/hsv-frauen-unterliegen-mit-0-5-in-hoffenheim"
-    }
-   ],
-   "foto": "fotos/hsv-12-szemik.webp",
-   "foto_credit": {
-    "autor": "HSV",
-    "lizenz": "mit Genehmigung des Hamburger SV",
-    "url": "Pressepaket Hamburger SV, Freigabe per Mail 10/2026"
-   }
-  },
-  {
    "id": "endstand-tsg-1212",
    "zeit": "2026-12-12T16:00",
    "spielerin": "TSG Hoffenheim gegen Hamburger SV",
@@ -5333,101 +5492,6 @@
    ],
    "quelle_live": true,
    "partie_id": "12306349"
-  },
-  {
-   "id": "amani-gilles-1012",
-   "pid": "00016",
-   "zeit": "2026-12-10T16:00",
-   "spielerin": "Bernadette Amani",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "UPDATE",
-    "VERLETZUNG"
-   ],
-   "status": "abwesend",
-   "headline": "Amani erkältet, Damnjanović muskulär, Gilles im Training",
-   "kurz": "Amani erkältet, Damnjanović mit Muskelproblemen",
-   "text": [
-    "Der Vorbericht des FC Bayern nennt erstmals die Gründe für das Fehlen gegen Nürnberg: Bernadette Amani hat eine Erkältung, Jovana Damnjanović muskuläre Beschwerden.",
-    "Vanessa Gilles ist nach ihrer muskulären Verletzung wieder ins Mannschaftstraining eingestiegen, fehlte gegen Nürnberg aber noch. Einen Termin für ihre Rückkehr in den Kader nennt der Verein nicht."
-   ],
-   "kickbase": "Amani fällt wegen Krankheit aus und kann schnell zurück sein, bei Damnjanović bleibt die Dauer offen. Gilles ist näher am Kader, für den nächsten Spieltag aber noch kein sicherer Startelfplatz.",
-   "quellen": [
-    {
-     "name": "FC Bayern, Vorbericht",
-     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
-    }
-   ],
-   "foto": "fotos/fcb-bernadette-amani.webp",
-   "foto_credit": {
-    "autor": "WOSOINSIDER",
-    "lizenz": "Platzhalter (kein Vereinsfoto)",
-    "url": "https://fcbayern.com/frauen/de/teams/1.-mannschaft"
-   }
-  },
-  {
-   "id": "erstmals-kukuk-tsg-1212",
-   "pid": "",
-   "zeit": "2026-12-12T12:58",
-   "spielerin": "Sophie Kukuk",
-   "verein": "TSG Hoffenheim",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Kukuk erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Sophie Kukuk steht gegen Hamburger SV zum ersten Mal in dieser Saison im Spieltagskader der TSG Hoffenheim.",
-    "Gegen Hamburger SV saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306349",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
-  },
-  {
-   "id": "erstmals-schwoerer-sge-1212",
-   "pid": "",
-   "zeit": "2026-12-12T11:07",
-   "spielerin": "Carlotta Schwoerer",
-   "verein": "Eintracht Frankfurt",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG"
-   ],
-   "status": "fit",
-   "headline": "Schwoerer erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Carlotta Schwoerer steht gegen Werder Bremen zum ersten Mal in dieser Saison im Spieltagskader von Eintracht Frankfurt.",
-    "Gegen Werder Bremen saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306343",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
   },
   {
    "id": "endstand-svw-1212",
@@ -5458,36 +5522,60 @@
    "partie_id": "12306343"
   },
   {
-   "id": "imai-1212",
-   "pid": "00282",
-   "zeit": "2026-12-12T01:00",
-   "spielerin": "Yurina Imai",
-   "verein": "Mainz 05",
+   "id": "fehlt-matysik-hsv-1212",
+   "pid": "00156",
+   "zeit": "2026-12-12T12:58",
+   "spielerin": "Sylwia Matysik",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Matysik nicht im Kader gegen TSG Hoffenheim",
+   "text": [
+    "Sylwia Matysik steht in der Liga gegen TSG Hoffenheim weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 1-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "erstmals-kukuk-tsg-1212",
+   "pid": "",
+   "zeit": "2026-12-12T12:58",
+   "spielerin": "Sophie Kukuk",
+   "verein": "TSG Hoffenheim",
    "nr": "",
    "pos": "MF",
    "tags": [
-    "VORBERICHT",
-    "ABWESEND"
+    "AUFSTELLUNG"
    ],
-   "status": "abwesend",
-   "headline": "Imai fehlt Mainz bei Union, Strickler fraglich",
-   "kurz": "Imai fehlt Mainz bei Union Berlin",
+   "status": "fit",
+   "headline": "Kukuk erstmals im Kader, aber ohne Einsatz",
    "text": [
-    "Mainz muss am Sonntag bei Union Berlin (14 Uhr) auf Yurina Imai verzichten. Laut Vorbericht fehlt sie krankheits- oder verletzungsbedingt, einen genauen Grund nennt der Verein nicht. Auch Saskia Matheis steht weiterhin nicht zur Verfügung.",
-    "Hinter Einsätzen von Mattson Strickler, Emma Junold, Mara Bukowski und Paula Flach stehen noch Fragezeichen. Imai stand in den letzten fünf Ligaspielen jeweils in der Startelf, Strickler in drei davon."
+    "Sophie Kukuk steht gegen Hamburger SV zum ersten Mal in dieser Saison im Spieltagskader der TSG Hoffenheim.",
+    "Gegen Hamburger SV saß sie die gesamte Spielzeit auf der Bank."
    ],
-   "kickbase": "Imai gilt für Sonntag als ausgeplant, bei Strickler lohnt sich ein Blick auf die Aufstellung vor dem Anpfiff. Neu-Trainer Kästner gibt sein Debüt, die Startelf ist damit schwer vorherzusagen.",
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
    "quellen": [
     {
-     "name": "1. FSV Mainz 05",
-     "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/liveticker"
     }
    ],
-   "foto": "fotos/m05-yurina-imai.webp",
-   "foto_credit": {
-    "autor": "Mainz 05",
-    "lizenz": "mit Genehmigung: 1. FSV Mainz 05",
-    "url": "https://www.mainz05.de/Tab/Kader-Frauen"
+   "quelle_live": true,
+   "partie_id": "12306349",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "ohne"
    }
   },
   {
@@ -5990,36 +6078,34 @@
    "quelle_live": true
   },
   {
-   "id": "kramer-1212",
-   "pid": "00260",
-   "zeit": "2026-12-12T01:00",
-   "spielerin": "Cornelia Kramer",
-   "verein": "Bayer Leverkusen",
-   "nr": "7",
-   "pos": "ST",
+   "id": "erstmals-schwoerer-sge-1212",
+   "pid": "",
+   "zeit": "2026-12-12T11:07",
+   "spielerin": "Carlotta Schwoerer",
+   "verein": "Eintracht Frankfurt",
+   "nr": "",
+   "pos": "MF",
    "tags": [
-    "VORBERICHT",
-    "VERLETZUNG"
+    "AUFSTELLUNG"
    ],
-   "status": "verletzt",
-   "headline": "Kramer fehlt Leverkusen im Derby gegen Köln",
-   "kurz": "Kramer fehlt im Derby gegen Köln",
+   "status": "fit",
+   "headline": "Schwoerer erstmals im Kader, aber ohne Einsatz",
    "text": [
-    "Cornelia Kramer steht Bayer Leverkusen am Montag (18 Uhr) im Derby gegen den 1. FC Köln nicht zur Verfügung. Laut Vorbericht des Vereins ist sie angeschlagen, Näheres zur Art der Beschwerden nennt der Klub nicht.",
-    "Kramer ist mit fünf Treffern die beste Torschützin des Teams und stand in allen elf Ligaspielen in der Startelf. Weiterhin fehlen Sana Coşkun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss)."
+    "Carlotta Schwoerer steht gegen Werder Bremen zum ersten Mal in dieser Saison im Spieltagskader von Eintracht Frankfurt.",
+    "Gegen Werder Bremen saß sie die gesamte Spielzeit auf der Bank."
    ],
-   "kickbase": "Für den 12. Spieltag fällt eine feste Startelf-Stürmerin samt ihrer Torgefahr aus. Wie lange die Beschwerden dauern, ist offen; bis dahin ist sie für Kickbase keine sichere Punktequelle.",
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
    "quellen": [
     {
-     "name": "Bayer 04 Leverkusen",
-     "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/liveticker"
     }
    ],
-   "foto": "fotos/b04-cornelia-kramer.webp",
-   "foto_credit": {
-    "autor": "Bayer 04",
-    "lizenz": "mit Genehmigung: Bayer 04 Leverkusen",
-    "url": "https://www.bayer04.de/de-de/team/frauen/frauen"
+   "quelle_live": true,
+   "partie_id": "12306343",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "ohne"
    }
   },
   {
@@ -6377,6 +6463,163 @@
      "grund": "stand am 12.12. gegen Werder Bremen nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
     }
    ]
+  },
+  {
+   "id": "imai-1212",
+   "pid": "00282",
+   "zeit": "2026-12-12T01:00",
+   "spielerin": "Yurina Imai",
+   "verein": "Mainz 05",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "VORBERICHT",
+    "ABWESEND"
+   ],
+   "status": "abwesend",
+   "headline": "Imai fehlt Mainz bei Union, Strickler fraglich",
+   "kurz": "Imai fehlt Mainz bei Union Berlin",
+   "text": [
+    "Mainz muss am Sonntag bei Union Berlin (14 Uhr) auf Yurina Imai verzichten. Laut Vorbericht fehlt sie krankheits- oder verletzungsbedingt, einen genauen Grund nennt der Verein nicht. Auch Saskia Matheis steht weiterhin nicht zur Verfügung.",
+    "Hinter Einsätzen von Mattson Strickler, Emma Junold, Mara Bukowski und Paula Flach stehen noch Fragezeichen. Imai stand in den letzten fünf Ligaspielen jeweils in der Startelf, Strickler in drei davon."
+   ],
+   "kickbase": "Imai gilt für Sonntag als ausgeplant, bei Strickler lohnt sich ein Blick auf die Aufstellung vor dem Anpfiff. Neu-Trainer Kästner gibt sein Debüt, die Startelf ist damit schwer vorherzusagen.",
+   "quellen": [
+    {
+     "name": "1. FSV Mainz 05",
+     "url": "https://www.mainz05.de/news/vorbericht-union-frauen-2627"
+    }
+   ],
+   "foto": "fotos/m05-yurina-imai.webp",
+   "foto_credit": {
+    "autor": "Mainz 05",
+    "lizenz": "mit Genehmigung: 1. FSV Mainz 05",
+    "url": "https://www.mainz05.de/Tab/Kader-Frauen"
+   }
+  },
+  {
+   "id": "kramer-1212",
+   "pid": "00260",
+   "zeit": "2026-12-12T01:00",
+   "spielerin": "Cornelia Kramer",
+   "verein": "Bayer Leverkusen",
+   "nr": "7",
+   "pos": "ST",
+   "tags": [
+    "VORBERICHT",
+    "VERLETZUNG"
+   ],
+   "status": "verletzt",
+   "headline": "Kramer fehlt Leverkusen im Derby gegen Köln",
+   "kurz": "Kramer fehlt im Derby gegen Köln",
+   "text": [
+    "Cornelia Kramer steht Bayer Leverkusen am Montag (18 Uhr) im Derby gegen den 1. FC Köln nicht zur Verfügung. Laut Vorbericht des Vereins ist sie angeschlagen, Näheres zur Art der Beschwerden nennt der Klub nicht.",
+    "Kramer ist mit fünf Treffern die beste Torschützin des Teams und stand in allen elf Ligaspielen in der Startelf. Weiterhin fehlen Sana Coşkun (Muskel-Sehnen-Verletzung), Melissa Friedrich (Aufbautraining) und Amy Wrigge (Kreuzbandriss)."
+   ],
+   "kickbase": "Für den 12. Spieltag fällt eine feste Startelf-Stürmerin samt ihrer Torgefahr aus. Wie lange die Beschwerden dauern, ist offen; bis dahin ist sie für Kickbase keine sichere Punktequelle.",
+   "quellen": [
+    {
+     "name": "Bayer 04 Leverkusen",
+     "url": "https://www.bayer04.de/de-de/news/frauen/bedeutung-ist-allen-bewusst-frauen-empfangen-koeln-zum-flutlicht-derby"
+    }
+   ],
+   "foto": "fotos/b04-cornelia-kramer.webp",
+   "foto_credit": {
+    "autor": "Bayer 04",
+    "lizenz": "mit Genehmigung: Bayer 04 Leverkusen",
+    "url": "https://www.bayer04.de/de-de/team/frauen/frauen"
+   }
+  },
+  {
+   "id": "sieger-1212",
+   "pid": "00150",
+   "zeit": "2026-12-12",
+   "spielerin": "Laura Sieger",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "RÜCKKEHR"
+   ],
+   "status": "fit",
+   "headline": "Sieger spielt nach 455 Tagen wieder",
+   "kurz": "Sieger spielt nach 455 Tagen wieder",
+   "text": [
+    "Laura Sieger stand beim 0:5 des Hamburger SV in Hoffenheim nach 455 Tagen erstmals wieder in der Bundesliga im Tor. Sie hatte sich in der vergangenen Saison das Kreuzband gerissen.",
+    "Ins Tor rückte sie, weil Stammtorfrau Kinga Szemik krank fehlte. Sieger blieb über die gesamte Spielzeit im Kasten und wurde nicht ausgewechselt."
+   ],
+   "kickbase": "Sieger ist die Alternative, solange Szemik krank ausfällt. Ist Szemik am Sonntag wieder gesund, ist sie für Kickbase weiter die erste Wahl im HSV-Tor.",
+   "quellen": [
+    {
+     "name": "Hamburger SV",
+     "url": "https://www.hsv.de/news/hsv-frauen-unterliegen-mit-0-5-in-hoffenheim"
+    }
+   ],
+   "foto": "fotos/hsv-01-sieger.webp",
+   "foto_credit": {
+    "autor": "HSV",
+    "lizenz": "mit Genehmigung des Hamburger SV",
+    "url": "Pressepaket Hamburger SV, Freigabe per Mail 10/2026"
+   }
+  },
+  {
+   "id": "szemik-linberg-1212",
+   "pid": "00151",
+   "zeit": "2026-12-12",
+   "spielerin": "Kinga Szemik",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "TW",
+   "tags": [
+    "UPDATE",
+    "ABWESEND"
+   ],
+   "status": "abwesend",
+   "headline": "Szemik, Linberg, J. Wrede und Schwalm krank",
+   "kurz": "Szemik und Linberg beim HSV krank",
+   "text": [
+    "Der Grund für das Fehlen im Kader gegen Hoffenheim ist bekannt: Der HSV nennt vier krankheitsbedingte Ausfälle. Torhüterin Kinga Szemik und Stürmerin Camilla Linberg, die beide in allen fünf letzten Ligaspielen begonnen hatten, standen ebenso nicht zur Verfügung wie Jonna Wrede und Viktoria Schwalm.",
+    "Eine Verletzung ist damit nicht der Grund. Wie lange die vier fehlen, nennt der Verein nicht. Sylwia Matysik, die zuvor ebenfalls im Kader fehlte, wird im Bericht nicht erwähnt."
+   ],
+   "kickbase": "Ob Szemik und Linberg am 20. Dezember gegen den FC Bayern wieder dabei sind, ist offen. Bei Krankheit sind sie schneller zurück als bei einer Verletzung, wir führen sie als abwesend.",
+   "quellen": [
+    {
+     "name": "HSV Spielbericht",
+     "url": "https://www.hsv.de/news/hsv-frauen-unterliegen-mit-0-5-in-hoffenheim"
+    }
+   ],
+   "foto": "fotos/hsv-12-szemik.webp",
+   "foto_credit": {
+    "autor": "HSV",
+    "lizenz": "mit Genehmigung des Hamburger SV",
+    "url": "Pressepaket Hamburger SV, Freigabe per Mail 10/2026"
+   }
+  },
+  {
+   "id": "endstand-fcb-1112",
+   "zeit": "2026-12-11T20:22",
+   "spielerin": "FC Bayern gegen 1. FC Nürnberg",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "FC Bayern schlägt Nürnberg 5:0",
+   "text": [
+    "FC Bayern gewinnt gegen den 1. FC Nürnberg mit 5:0.",
+    "Tore: 1:0 Zadrazil (5., Vorlage Gwinn), 2:0 Imade (31., Vorlage Dallmann), 3:0 Dallmann (50.), 4:0 Tanikawa (72., Vorlage Ballisager), 5:0 Proost (76., Vorlage Harder)."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306358",
+   "nachgeholt": true
   },
   {
    "id": "erstmals-schuster-fcn-1112",
@@ -6746,6 +6989,39 @@
    "quelle_live": true
   },
   {
+   "id": "amani-gilles-1012",
+   "pid": "00016",
+   "zeit": "2026-12-10T16:00",
+   "spielerin": "Bernadette Amani",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "UPDATE",
+    "VERLETZUNG"
+   ],
+   "status": "abwesend",
+   "headline": "Amani erkältet, Damnjanović muskulär, Gilles im Training",
+   "kurz": "Amani erkältet, Damnjanović mit Muskelproblemen",
+   "text": [
+    "Der Vorbericht des FC Bayern nennt erstmals die Gründe für das Fehlen gegen Nürnberg: Bernadette Amani hat eine Erkältung, Jovana Damnjanović muskuläre Beschwerden.",
+    "Vanessa Gilles ist nach ihrer muskulären Verletzung wieder ins Mannschaftstraining eingestiegen, fehlte gegen Nürnberg aber noch. Einen Termin für ihre Rückkehr in den Kader nennt der Verein nicht."
+   ],
+   "kickbase": "Amani fällt wegen Krankheit aus und kann schnell zurück sein, bei Damnjanović bleibt die Dauer offen. Gilles ist näher am Kader, für den nächsten Spieltag aber noch kein sicherer Startelfplatz.",
+   "quellen": [
+    {
+     "name": "FC Bayern, Vorbericht",
+     "url": "https://fcbayern.com/frauen/de/news/vorberichte/2026/12/vorschau-fc-bayern-frauen---1.-fc-nuernberg"
+    }
+   ],
+   "foto": "fotos/fcb-bernadette-amani.webp",
+   "foto_credit": {
+    "autor": "WOSOINSIDER",
+    "lizenz": "Platzhalter (kein Vereinsfoto)",
+    "url": "https://fcbayern.com/frauen/de/teams/1.-mannschaft"
+   }
+  },
+  {
    "id": "oberdorf-1012",
    "pid": "00019",
    "zeit": "2026-12-10T15:05",
@@ -7090,37 +7366,6 @@
    }
   },
   {
-   "id": "eriksson-0712",
-   "pid": "00007",
-   "zeit": "2026-12-06T08:10",
-   "spielerin": "Magdalena Eriksson",
-   "verein": "FC Bayern",
-   "nr": "",
-   "pos": "ABW",
-   "tags": [
-    "NATIONALTEAM"
-   ],
-   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
-   "text": [
-    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
-    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
-   ],
-   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
-   "status": "fit",
-   "quellen": [
-    {
-     "name": "TV4 (Schweden)",
-     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
-    }
-   ],
-   "foto": "fotos/fcb-magdalena-eriksson.webp",
-   "foto_credit": {
-    "autor": "Mikael Hervestad",
-    "lizenz": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
-   }
-  },
-  {
    "id": "kats-0712",
    "pid": "00292",
    "zeit": "2026-12-07T17:33",
@@ -7180,6 +7425,37 @@
     "autor": "Union Berlin",
     "lizenz": "mit Genehmigung: 1. FC Union Berlin",
     "url": "https://www.fc-union-berlin.de/de/fussball/profis-frauen-nJqf"
+   }
+  },
+  {
+   "id": "eriksson-0712",
+   "pid": "00007",
+   "zeit": "2026-12-06T08:10",
+   "spielerin": "Magdalena Eriksson",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "NATIONALTEAM"
+   ],
+   "headline": "Eriksson beendet ihre Karriere im Nationalteam",
+   "text": [
+    "Magdalena Eriksson tritt aus der schwedischen Nationalmannschaft zurück. Der schwedische Verband gab es am Sonntag bekannt, sie kam auf 123 Länderspiele und vier Medaillen bei großen Turnieren.",
+    "Als Grund nennt die Innenverteidigerin des FC Bayern ihren Körper: Wegen wiederkehrender Verletzungsprobleme in den vergangenen Jahren müsse sie auf ihre Gesundheit hören. Eine Verletzung beim Verein nennt sie nicht, ihr Verbleib bei Bayern ist davon nicht berührt."
+   ],
+   "kickbase": "Für Kickbase fällt künftig die Länderspielbelastung weg, was ihrem Körper in der Saison helfen kann. Ein akuter Ausfall ist nicht gemeldet, sie bleibt bei Fitness normal einplanbar.",
+   "status": "fit",
+   "quellen": [
+    {
+     "name": "TV4 (Schweden)",
+     "url": "https://www.tv4.se/artikel/4HQ65X3gLPSYds8xJTE6VA/magdalena-eriksson-slutar-i-landslaget"
+    }
+   ],
+   "foto": "fotos/fcb-magdalena-eriksson.webp",
+   "foto_credit": {
+    "autor": "Mikael Hervestad",
+    "lizenz": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sweden_-_Serbia_06_(cropped).jpg"
    }
   }
  ]
