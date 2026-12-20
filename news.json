@@ -2,6 +2,34 @@
  "stand": "2026-12-20T17:51",
  "meldungen": [
   {
+   "id": "endstand-hsv-2012",
+   "zeit": "2026-12-20T17:55",
+   "spielerin": "Hamburger SV gegen FC Bayern",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Endstand: Hamburger SV 1:3 FC Bayern",
+   "kurz": "Endstand HSV 1:3 FCB",
+   "text": [
+    "FC Bayern gewinnt beim Hamburger SV mit 3:1.",
+    "Tore: 0:1 Mattner-Trembleau (1., Vorlage Proost), 0:2 Proost (15., Vorlage Alara), 1:2 Brunnthaler (46., Vorlage Böhler), 1:3 Damnjanović (72., Vorlage Bühl).",
+    "Gelb: Gilles, Imade, Obispo, Mattner-Trembleau, Gwinn.",
+    "Noten und der ausführliche Bericht folgen."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306373"
+  },
+  {
    "id": "aufstellung-m05-2012",
    "zeit": "2026-12-20T17:14",
    "spielerin": "Spielansetzung",
