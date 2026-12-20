@@ -2,6 +2,477 @@
  "stand": "2026-12-20T15:51",
  "meldungen": [
   {
+   "id": "fehlt-morich-hsv-2012",
+   "pid": "00164",
+   "zeit": "2026-12-20T15:00",
+   "spielerin": "Carla Morich",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Morich nicht im Kader gegen FC Bayern",
+   "text": [
+    "Carla Morich steht in der Liga gegen FC Bayern weder in der Startelf noch auf der Bank. Im letzten Ligaspiel stand sie in der Startelf, in den letzten 5 Ligaspielen begann sie 5-mal.",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung"
+    }
+   ],
+   "quelle_live": true
+  },
+  {
+   "id": "fehlt-kett-fcb-2012",
+   "pid": "00011",
+   "zeit": "2026-12-20T15:00",
+   "spielerin": "Franziska Kett",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "ABW",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fraglich",
+   "headline": "Kett und Harder nicht im Kader gegen Hamburger SV",
+   "text": [
+    "In der Liga gegen Hamburger SV stehen weder in der Startelf noch auf der Bank: Franziska Kett (3 von 5 Ligaspielen in der Startelf), Pernille Harder (3 von 5 Ligaspielen in der Startelf).",
+    "Einen Grund nennt bisher weder der Verein noch eine andere Quelle. Möglich sind Verletzung, Krankheit oder Schonung, das lässt sich aus der Aufstellung allein nicht ablesen."
+   ],
+   "kickbase": "Ein Ausfall auch am nächsten Ligaspieltag ist möglich. Bis eine Quelle den Grund nennt, führen wir sie alle als fraglich und stufen sie in der Prognose herunter.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung"
+    }
+   ],
+   "quelle_live": true,
+   "kurz": "Kett und Harder nicht im Kader"
+  },
+  {
+   "id": "aufstellung-hsv-2012",
+   "zeit": "2026-12-20T15:00",
+   "spielerin": "Spielansetzung",
+   "verein": "Hamburger SV",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Hamburger SV gegen FC Bayern",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Morich. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "FC Bayern",
+    "formation": "4-1-2-1-2",
+    "startelf": [
+     {
+      "n": "Sieger",
+      "p": "TW",
+      "pid": "00150"
+     },
+     {
+      "n": "Doucouré",
+      "p": "ABW",
+      "pid": "00154"
+     },
+     {
+      "n": "Mirzaliyeva",
+      "p": "ABW",
+      "pid": "00157",
+      "f": "neu"
+     },
+     {
+      "n": "Böhler",
+      "p": "ABW",
+      "pid": "00152"
+     },
+     {
+      "n": "Obispo",
+      "p": "ABW",
+      "pid": "00158"
+     },
+     {
+      "n": "Peneau",
+      "p": "DM",
+      "pid": "00165",
+      "kp": "MF"
+     },
+     {
+      "n": "Stoldt",
+      "p": "MF",
+      "pid": "00167",
+      "kp": "ABW"
+     },
+     {
+      "n": "Machtens",
+      "p": "MF",
+      "pid": "00163"
+     },
+     {
+      "n": "Bartz",
+      "p": "OM",
+      "pid": "00160",
+      "kp": "MF"
+     },
+     {
+      "n": "Karczewska",
+      "p": "ST",
+      "pid": "00171"
+     },
+     {
+      "n": "Brunnthaler",
+      "p": "ST",
+      "pid": "00169"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Engel",
+      "p": "TW",
+      "pid": "00147"
+     },
+     {
+      "n": "Martens",
+      "p": "ABW",
+      "pid": "00155"
+     },
+     {
+      "n": "Räcke",
+      "p": "ABW",
+      "pid": "00159"
+     },
+     {
+      "n": "Dönges",
+      "p": "ABW",
+      "pid": "00153"
+     },
+     {
+      "n": "Eggert",
+      "p": "MF",
+      "pid": "00162",
+      "f": "neu"
+     },
+     {
+      "n": "Wrede",
+      "p": "ABW",
+      "pid": ""
+     },
+     {
+      "n": "Krüger",
+      "p": "ST",
+      "pid": "00172",
+      "f": "neu"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Morich",
+      "p": "MF",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Baum",
+      "p": "TW"
+     },
+     {
+      "n": "Haidner",
+      "p": "TW"
+     },
+     {
+      "n": "Paulick",
+      "p": "TW"
+     },
+     {
+      "n": "Szemik",
+      "p": "TW",
+      "i": "fraglich"
+     },
+     {
+      "n": "Matysik",
+      "p": "ABW",
+      "i": "fraglich"
+     },
+     {
+      "n": "Burmann",
+      "p": "MF"
+     },
+     {
+      "n": "Schulz",
+      "p": "MF"
+     },
+     {
+      "n": "Hillebrand",
+      "p": "ST"
+     },
+     {
+      "n": "Linberg",
+      "p": "ST"
+     },
+     {
+      "n": "Schwalm",
+      "p": "ST"
+     },
+     {
+      "n": "Švíbková",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "Hamburger SV",
+     "n": "Morich",
+     "spielerin": "Carla Morich",
+     "war": "Startelf",
+     "zeit": "2026-12-20T16:00",
+     "gegner": "FC Bayern",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-30",
+     "grund": "stand am 20.12. gegen FC Bayern nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
+  },
+  {
+   "id": "aufstellung-fcb-2012",
+   "zeit": "2026-12-20T15:00",
+   "spielerin": "Spielansetzung",
+   "verein": "FC Bayern",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: FC Bayern gegen Hamburger SV",
+   "text": [
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Kett, Harder. Einen Grund nennt bisher keine Quelle."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "Hamburger SV",
+    "formation": "4-2-3-1",
+    "startelf": [
+     {
+      "n": "Mahmutovic",
+      "p": "TW",
+      "pid": "00003"
+     },
+     {
+      "n": "Mattner-Trembleau",
+      "p": "ABW",
+      "pid": "00027",
+      "f": "neu"
+     },
+     {
+      "n": "Gilles",
+      "p": "ABW",
+      "pid": "00008",
+      "f": "neu"
+     },
+     {
+      "n": "Eriksson",
+      "p": "ABW",
+      "pid": "00007",
+      "f": "neu"
+     },
+     {
+      "n": "Naschenweng",
+      "p": "ABW",
+      "pid": "00012",
+      "f": "neu"
+     },
+     {
+      "n": "Amani",
+      "p": "DM",
+      "pid": "00016",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Alara",
+      "p": "DM",
+      "pid": "00015",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Proost",
+      "p": "OM",
+      "pid": "00020",
+      "kp": "MF"
+     },
+     {
+      "n": "Tanikawa",
+      "p": "OM",
+      "pid": "00021",
+      "kp": "MF"
+     },
+     {
+      "n": "Potsi",
+      "p": "OM",
+      "pid": "00028",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Imade",
+      "p": "ST",
+      "pid": "00026"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Klink",
+      "p": "TW",
+      "pid": "00002"
+     },
+     {
+      "n": "Viggósdóttir",
+      "p": "ABW",
+      "pid": "00013",
+      "f": "raus"
+     },
+     {
+      "n": "Gwinn",
+      "p": "ABW",
+      "pid": "00009",
+      "f": "raus"
+     },
+     {
+      "n": "Ballisager",
+      "p": "ABW",
+      "pid": "00005",
+      "f": "raus"
+     },
+     {
+      "n": "Oberdorf",
+      "p": "MF",
+      "pid": "00019"
+     },
+     {
+      "n": "Dallmann",
+      "p": "MF",
+      "pid": "00017",
+      "f": "raus"
+     },
+     {
+      "n": "Zadrazil",
+      "p": "MF",
+      "pid": "00022",
+      "f": "raus"
+     },
+     {
+      "n": "Bühl",
+      "p": "ST",
+      "pid": "00023",
+      "f": "raus"
+     },
+     {
+      "n": "Damnjanović",
+      "p": "ST",
+      "pid": "00024",
+      "f": "neu"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Dunst",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Harder",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Kett",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Klein",
+      "p": "TW"
+     },
+     {
+      "n": "Eijk",
+      "p": "TW"
+     },
+     {
+      "n": "Dafinger",
+      "p": "ABW"
+     },
+     {
+      "n": "Kappes",
+      "p": "ABW"
+     },
+     {
+      "n": "Wegscheider",
+      "p": "ABW"
+     },
+     {
+      "n": "Rauscha",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "FC Bayern",
+     "n": "Kett",
+     "spielerin": "Franziska Kett",
+     "war": "Startelf",
+     "zeit": "2026-12-20T16:00",
+     "gegner": "Hamburger SV",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-30",
+     "grund": "stand am 20.12. gegen Hamburger SV nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    },
+    {
+     "verein": "FC Bayern",
+     "n": "Harder",
+     "spielerin": "Pernille Harder",
+     "war": "Bank",
+     "zeit": "2026-12-20T16:00",
+     "gegner": "Hamburger SV",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306373/hamburger-sv_bayern-muenchen/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-30",
+     "grund": "stand am 20.12. gegen Hamburger SV nicht im Spieltagskader, obwohl im letzten Ligaspiel auf der Bank; Grund nicht bekannt"
+    }
+   ]
+  },
+  {
    "id": "fehlt-hahn-tsg-2012",
    "pid": "00133",
    "zeit": "2026-12-20T13:03",
