@@ -1,21 +1,191 @@
 {
- "stand": "2026-12-20T12:51",
+ "stand": "2026-12-20T13:03",
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306379",
-   "zeit": "2026-12-20T12:40",
+   "id": "aufstellung-rbl-2012",
+   "zeit": "2026-12-20T13:03",
    "spielerin": "Spielansetzung",
    "verein": "RB Leipzig",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "TOP"
    ],
-   "headline": "Aufstellung RB Leipzig gegen TSG Hoffenheim folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 14:00",
+   "headline": "Offizielle Aufstellung: RB Leipzig gegen TSG Hoffenheim",
+   "text": [],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306379/rb-leipzig_tsg-hoffenheim/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "TSG Hoffenheim",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Herzog",
+      "p": "TW",
+      "pid": "00213"
+     },
+     {
+      "n": "Veefkind",
+      "p": "ABW",
+      "pid": "00222",
+      "f": "neu"
+     },
+     {
+      "n": "Norheim",
+      "p": "ABW",
+      "pid": "00226"
+     },
+     {
+      "n": "Mertens",
+      "p": "ABW",
+      "pid": "00225"
+     },
+     {
+      "n": "Tuin",
+      "p": "ABW",
+      "pid": "00221"
+     },
+     {
+      "n": "Dudek",
+      "p": "DM",
+      "pid": "00217",
+      "kp": "ABW"
+     },
+     {
+      "n": "Pusztai",
+      "p": "DM",
+      "pid": "00227",
+      "kp": "MF"
+     },
+     {
+      "n": "Kleemann",
+      "p": "OM",
+      "pid": "00232",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Schimmer",
+      "p": "OM",
+      "pid": "00234",
+      "kp": "ST"
+     },
+     {
+      "n": "van Dijk",
+      "p": "ST",
+      "pid": "00237"
+     },
+     {
+      "n": "Boboy",
+      "p": "ST",
+      "pid": "00230"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Kogel",
+      "p": "MF",
+      "pid": ""
+     },
+     {
+      "n": "Waldbillig",
+      "p": "TW",
+      "pid": "00216",
+      "f": "neu"
+     },
+     {
+      "n": "Mathys",
+      "p": "ABW",
+      "pid": "00219",
+      "f": "raus"
+     },
+     {
+      "n": "Kramer",
+      "p": "MF",
+      "pid": "00224",
+      "f": "neu"
+     },
+     {
+      "n": "Pfister",
+      "p": "ST",
+      "pid": "00233"
+     },
+     {
+      "n": "Simonsson",
+      "p": "ST",
+      "pid": "00235",
+      "f": "raus"
+     },
+     {
+      "n": "Kukuk",
+      "p": "MF",
+      "pid": "",
+      "f": "neu"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Kropp",
+      "p": "TW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Marti",
+      "p": "ABW",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Lindner",
+      "p": "TW"
+     },
+     {
+      "n": "Németh",
+      "p": "ABW"
+     },
+     {
+      "n": "Joly",
+      "p": "MF"
+     },
+     {
+      "n": "Schasching",
+      "p": "MF"
+     },
+     {
+      "n": "Ásgeirsdóttir",
+      "p": "ST"
+     },
+     {
+      "n": "Hulst",
+      "p": "ST"
+     },
+     {
+      "n": "Starke",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-tsg-2012",
+   "zeit": "2026-12-20T13:03",
+   "spielerin": "Spielansetzung",
+   "verein": "TSG Hoffenheim",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: TSG Hoffenheim gegen RB Leipzig",
    "text": [
-    "Anpfiff in der Liga ist um 14:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+    "Nicht im Spieltagskader, obwohl im letzten Ligaspiel dabei: Hahn. Einen Grund nennt bisher keine Quelle."
    ],
    "kickbase": "",
    "quellen": [
@@ -24,9 +194,182 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306379/rb-leipzig_tsg-hoffenheim/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-20T14:00",
-   "partie_id": "12306379"
+   "aufstellung": {
+    "gegner": "RB Leipzig",
+    "formation": "4-1-2-3",
+    "startelf": [
+     {
+      "n": "Dick",
+      "p": "TW",
+      "pid": "00119"
+     },
+     {
+      "n": "Gloning",
+      "p": "ABW",
+      "pid": "00131"
+     },
+     {
+      "n": "van de Velde",
+      "p": "ABW",
+      "pid": "00127"
+     },
+     {
+      "n": "Doorn",
+      "p": "ABW",
+      "pid": "00123"
+     },
+     {
+      "n": "Kaut",
+      "p": "ABW",
+      "pid": "00125"
+     },
+     {
+      "n": "Diehm",
+      "p": "DM",
+      "pid": "00122",
+      "kp": "MF"
+     },
+     {
+      "n": "Steiner",
+      "p": "OM",
+      "pid": "00145",
+      "kp": "MF"
+     },
+     {
+      "n": "Grimm",
+      "p": "OM",
+      "pid": "00132",
+      "kp": "MF"
+     },
+     {
+      "n": "Bitzer",
+      "p": "ST",
+      "pid": "00121",
+      "kp": "ABW",
+      "f": "neu"
+     },
+     {
+      "n": "Natter",
+      "p": "ST",
+      "pid": "00144",
+      "f": "neu"
+     },
+     {
+      "n": "Ampoorter",
+      "p": "ST",
+      "pid": "00129",
+      "kp": "MF",
+      "f": "neu"
+     }
+    ],
+    "bank": [
+     {
+      "n": "Douma",
+      "p": "ABW",
+      "pid": "00124"
+     },
+     {
+      "n": "Kemper",
+      "p": "MF",
+      "pid": "00135"
+     },
+     {
+      "n": "Thomann",
+      "p": "MF",
+      "pid": "00138",
+      "f": "neu"
+     },
+     {
+      "n": "Harsch",
+      "p": "MF",
+      "pid": "00134"
+     },
+     {
+      "n": "Vöhringer",
+      "p": "ABW",
+      "pid": "00139"
+     },
+     {
+      "n": "Fölmli",
+      "p": "ST",
+      "pid": "00141",
+      "f": "raus"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Fenger",
+      "p": "ST",
+      "f": "raus",
+      "i": "gesperrt",
+      "war": "Startelf"
+     },
+     {
+      "n": "Hahn",
+      "p": "MF",
+      "f": "raus",
+      "war": "Startelf"
+     },
+     {
+      "n": "Kukuk",
+      "p": "MF",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Bräutigam",
+      "p": "TW"
+     },
+     {
+      "n": "Lichtfus",
+      "p": "TW"
+     },
+     {
+      "n": "Ritter",
+      "p": "ABW"
+     },
+     {
+      "n": "Wileschek",
+      "p": "ABW"
+     },
+     {
+      "n": "Delacauw",
+      "p": "MF"
+     },
+     {
+      "n": "Luyet",
+      "p": "MF"
+     },
+     {
+      "n": "Röder",
+      "p": "MF"
+     },
+     {
+      "n": "Martret",
+      "p": "ST"
+     },
+     {
+      "n": "Lueger",
+      "p": "ST"
+     }
+    ]
+   },
+   "quelle_live": true,
+   "ableitungen": [
+    {
+     "verein": "TSG Hoffenheim",
+     "n": "Hahn",
+     "spielerin": "Chiara Hahn",
+     "war": "Startelf",
+     "zeit": "2026-12-20T14:00",
+     "gegner": "RB Leipzig",
+     "wettbewerb": "Liga",
+     "quelle": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306379/rb-leipzig_tsg-hoffenheim/aufstellung",
+     "delta": -1,
+     "bis": "2026-12-30",
+     "grund": "stand am 20.12. gegen RB Leipzig nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt"
+    }
+   ]
   },
   {
    "id": "endstand-fcn-1912",
