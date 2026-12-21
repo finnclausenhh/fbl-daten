@@ -247,6 +247,11 @@
     "zeit": "2026-12-17T18:12",
     "titel": "Dietmar Hopp regelt sein sportliches Erbe",
     "url": "https://www.tsg-hoffenheim.de/aktuelles/news/2026/12/dietmar-hopp-regelt-sein-sportliches-erbe"
+   },
+   "WOB": {
+    "zeit": "2026-12-21T00:00",
+    "titel": "LIVE-Infos zur Partie gegen Union Berlin",
+    "url": "https://www.vfl-wolfsburg.de/newsdetails/news-detail/detail/news/live-infos-zur-partie-gegen-union-berlin"
    }
   }
  },
@@ -530,6 +535,11 @@
     "md": 12,
     "tage_vorher": 0,
     "uhr": null
+   },
+   {
+    "md": 13,
+    "tage_vorher": 0,
+    "uhr": null
    }
   ],
   "HSV": [
@@ -550,7 +560,7 @@
    }
   ]
  },
- "stand": "2026-12-21T18:51",
+ "stand": "2026-12-21T19:51",
  "pk_news_zeit": {
   "11": "2026-11-20T08:05",
   "12": "2026-12-07T18:45",
