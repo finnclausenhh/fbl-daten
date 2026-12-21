@@ -2,6 +2,33 @@
  "stand": "2026-12-21T16:51",
  "meldungen": [
   {
+   "id": "aufstellung-folgt-ma12306385",
+   "zeit": "2026-12-21T16:40",
+   "spielerin": "Spielansetzung",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "headline": "Aufstellung VfL Wolfsburg gegen Union Berlin folgt",
+   "kurz": "Aufstellung folgt, Anpfiff 18:00",
+   "text": [
+    "Anpfiff in der Liga ist um 18:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
+    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/aufstellung"
+    }
+   ],
+   "platzhalter": true,
+   "anstoss": "2026-12-21T18:00",
+   "partie_id": "12306385"
+  },
+  {
    "id": "ulbrich-2112",
    "pid": "00040",
    "zeit": "2026-12-21",
