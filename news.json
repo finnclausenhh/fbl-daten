@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T21:51",
+ "stand": "2026-12-21T21:05",
  "meldungen": [
   {
    "id": "endstand-wob-2112",
@@ -80,7 +80,8 @@
    "nr": "",
    "pos": "MF",
    "tags": [
-    "AUFSTELLUNG"
+    "AUFSTELLUNG",
+    "UPDATE"
    ],
    "status": "fit",
    "headline": "Neuner erstmals im Kader, aber ohne Einsatz",
