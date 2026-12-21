@@ -1,34 +1,6 @@
 {
- "stand": "2026-12-21T19:50",
+ "stand": "2026-12-21T21:05",
  "meldungen": [
-  {
-   "id": "endstand-wob-2112",
-   "zeit": "2026-12-21T19:52",
-   "spielerin": "VfL Wolfsburg gegen Union Berlin",
-   "verein": "VfL Wolfsburg",
-   "nr": "",
-   "pos": "Spielansetzung",
-   "tags": [
-    "SPIELBERICHT"
-   ],
-   "headline": "Endstand: VfL Wolfsburg 4:1 Union Berlin",
-   "kurz": "Endstand WOB 4:1 FCU",
-   "text": [
-    "VfL Wolfsburg gewinnt gegen Union Berlin mit 4:1.",
-    "Tore: 1:0 Fløe (25., Vorlage Zicai), 2:0 Peddemors (70., Vorlage Minge), 2:1 Janssens (71., Vorlage Campbell), 3:1 Bussy (73., Vorlage Peddemors), 4:1 Prašnikar (86., Vorlage Piljic).",
-    "Gelb: Pujols, Wedemeyer, Minge.",
-    "Noten und der ausführliche Bericht folgen."
-   ],
-   "kickbase": "",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306385"
-  },
   {
    "id": "moment-00009-20261202",
    "pid": "00009",
@@ -865,6 +837,34 @@
     "art": "nachnominierung",
     "modus": "positiv"
    }
+  },
+  {
+   "id": "endstand-wob-2112",
+   "zeit": "2026-12-21T19:52",
+   "spielerin": "VfL Wolfsburg gegen Union Berlin",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "SPIELBERICHT"
+   ],
+   "headline": "Endstand: VfL Wolfsburg 4:1 Union Berlin",
+   "kurz": "Endstand WOB 4:1 FCU",
+   "text": [
+    "VfL Wolfsburg gewinnt gegen Union Berlin mit 4:1.",
+    "Tore: 1:0 Fløe (25., Vorlage Zicai), 2:0 Peddemors (70., Vorlage Minge), 2:1 Janssens (71., Vorlage Campbell), 3:1 Bussy (73., Vorlage Peddemors), 4:1 Prašnikar (86., Vorlage Piljic).",
+    "Gelb: Pujols, Wedemeyer, Minge.",
+    "Noten und der ausführliche Bericht folgen."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306385"
   },
   {
    "id": "buehl-2112",
