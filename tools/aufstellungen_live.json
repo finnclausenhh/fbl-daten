@@ -1,20 +1,18 @@
 {
  "meldungen": [
   {
-   "id": "aufstellung-folgt-ma12306385",
-   "zeit": "2026-12-21T16:40",
+   "id": "aufstellung-wob-2112",
+   "zeit": "2026-12-21T17:14",
    "spielerin": "Spielansetzung",
    "verein": "VfL Wolfsburg",
    "nr": "",
    "pos": "Spielansetzung",
    "tags": [
-    "AUFSTELLUNG"
+    "TOP"
    ],
-   "headline": "Aufstellung VfL Wolfsburg gegen Union Berlin folgt",
-   "kurz": "Aufstellung folgt, Anpfiff 18:00",
+   "headline": "Offizielle Aufstellung: VfL Wolfsburg gegen Union Berlin",
    "text": [
-    "Anpfiff in der Liga ist um 18:00 Uhr. Die offizielle Aufstellung kommt meist rund 60 Minuten vorher, wir ergänzen sie hier automatisch, sobald sie veröffentlicht ist.",
-    "Bis dahin steht unsere Prognose im Spielplan bei der Partie."
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alber, Wedemeyer. Die Bank folgt, sobald sie veröffentlicht ist."
    ],
    "kickbase": "",
    "quellen": [
@@ -23,9 +21,205 @@
      "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/aufstellung"
     }
    ],
-   "platzhalter": true,
-   "anstoss": "2026-12-21T18:00",
-   "partie_id": "12306385"
+   "aufstellung": {
+    "gegner": "Union Berlin",
+    "formation": "4-1-2-2-1",
+    "startelf": [
+     {
+      "n": "Johannes",
+      "p": "TW",
+      "pid": "00389"
+     },
+     {
+      "n": "Bjelde",
+      "p": "ABW",
+      "pid": "00392",
+      "f": "neu"
+     },
+     {
+      "n": "Carleer",
+      "p": "ABW",
+      "pid": "00394"
+     },
+     {
+      "n": "Küver",
+      "p": "ABW",
+      "pid": "00396"
+     },
+     {
+      "n": "Bogaert",
+      "p": "ABW",
+      "pid": "00393"
+     },
+     {
+      "n": "Minge",
+      "p": "DM",
+      "pid": "00404",
+      "kp": "MF"
+     },
+     {
+      "n": "Vallotto",
+      "p": "MF",
+      "pid": "00407"
+     },
+     {
+      "n": "Peddemors",
+      "p": "MF",
+      "pid": "00405"
+     },
+     {
+      "n": "Bussy",
+      "p": "OM",
+      "pid": "00408",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Zicai",
+      "p": "OM",
+      "pid": "00414",
+      "kp": "ST"
+     },
+     {
+      "n": "Fløe",
+      "p": "ST",
+      "pid": "00409"
+     }
+    ],
+    "bank": [],
+    "fehlt": [],
+    "bank_offen": true,
+    "nicht_startelf": [
+     {
+      "n": "Alber",
+      "p": "MF",
+      "pid": "00400"
+     },
+     {
+      "n": "Wedemeyer",
+      "p": "ABW",
+      "pid": "00399"
+     }
+    ]
+   },
+   "quelle_live": true
+  },
+  {
+   "id": "aufstellung-fcu-2112",
+   "zeit": "2026-12-21T17:14",
+   "spielerin": "Spielansetzung",
+   "verein": "Union Berlin",
+   "nr": "",
+   "pos": "Spielansetzung",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Offizielle Aufstellung: Union Berlin gegen VfL Wolfsburg",
+   "text": [
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Bauereisen, Heiseler, Janssens, Pawollek. Die Bank folgt, sobald sie veröffentlicht ist."
+   ],
+   "kickbase": "",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/aufstellung"
+    }
+   ],
+   "aufstellung": {
+    "gegner": "VfL Wolfsburg",
+    "formation": "4-2-2-2",
+    "startelf": [
+     {
+      "n": "Bösl",
+      "p": "TW",
+      "pid": "00358"
+     },
+     {
+      "n": "Schneider",
+      "p": "ABW",
+      "pid": "00366"
+     },
+     {
+      "n": "Tysiak",
+      "p": "ABW",
+      "pid": "00369"
+     },
+     {
+      "n": "Veit",
+      "p": "ABW",
+      "pid": "00370"
+     },
+     {
+      "n": "Judit Pujols",
+      "p": "ABW",
+      "pid": "00364"
+     },
+     {
+      "n": "Kamber",
+      "p": "DM",
+      "pid": "00376",
+      "kp": "MF"
+     },
+     {
+      "n": "Hausicke",
+      "p": "DM",
+      "pid": "00373",
+      "kp": "MF",
+      "f": "neu"
+     },
+     {
+      "n": "Reissner",
+      "p": "OM",
+      "pid": "00386",
+      "kp": "ST",
+      "f": "neu"
+     },
+     {
+      "n": "Campbell",
+      "p": "OM",
+      "pid": "00382",
+      "kp": "ST"
+     },
+     {
+      "n": "Egli",
+      "p": "ST",
+      "pid": "00383",
+      "f": "neu"
+     },
+     {
+      "n": "Weidauer",
+      "p": "ST",
+      "pid": "00387",
+      "f": "neu"
+     }
+    ],
+    "bank": [],
+    "fehlt": [],
+    "bank_offen": true,
+    "nicht_startelf": [
+     {
+      "n": "Bauereisen",
+      "p": "ST",
+      "pid": "00381"
+     },
+     {
+      "n": "Heiseler",
+      "p": "ST",
+      "pid": "00374"
+     },
+     {
+      "n": "Janssens",
+      "p": "ABW",
+      "pid": "00363"
+     },
+     {
+      "n": "Pawollek",
+      "p": "MF",
+      "pid": "00378"
+     }
+    ]
+   },
+   "quelle_live": true
   },
   {
    "id": "endstand-m05-2012",
@@ -1430,7 +1624,8 @@
   "aufstellung-folgt-ma12306382",
   "aufstellung-folgt-ma12306379",
   "aufstellung-folgt-ma12306373",
-  "aufstellung-folgt-ma12306364"
+  "aufstellung-folgt-ma12306364",
+  "aufstellung-folgt-ma12306385"
  ],
  "ableitungen": [
   {
