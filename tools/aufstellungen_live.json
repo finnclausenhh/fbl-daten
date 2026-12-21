@@ -12,7 +12,7 @@
    ],
    "headline": "Offizielle Aufstellung: VfL Wolfsburg gegen Union Berlin",
    "text": [
-    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alber, Wedemeyer. Die Bank folgt, sobald sie veröffentlicht ist."
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Alber, Wedemeyer."
    ],
    "kickbase": "",
    "quellen": [
@@ -86,19 +86,69 @@
       "pid": "00409"
      }
     ],
-    "bank": [],
-    "fehlt": [],
-    "bank_offen": true,
-    "nicht_startelf": [
+    "bank": [
      {
-      "n": "Alber",
-      "p": "MF",
-      "pid": "00400"
+      "n": "Schönwetter",
+      "p": "TW",
+      "pid": "00390"
+     },
+     {
+      "n": "Landenberger",
+      "p": "ABW",
+      "pid": "00397"
      },
      {
       "n": "Wedemeyer",
       "p": "ABW",
-      "pid": "00399"
+      "pid": "00399",
+      "f": "raus"
+     },
+     {
+      "n": "Neuner",
+      "p": "MF",
+      "pid": ""
+     },
+     {
+      "n": "Piljic",
+      "p": "MF",
+      "pid": "00406"
+     },
+     {
+      "n": "Alber",
+      "p": "MF",
+      "pid": "00400",
+      "f": "raus"
+     },
+     {
+      "n": "Kerim-Lindland",
+      "p": "ST",
+      "pid": "00411"
+     },
+     {
+      "n": "Prašnikar",
+      "p": "ST",
+      "pid": "00412"
+     },
+     {
+      "n": "Sælen",
+      "p": "ST",
+      "pid": "00413"
+     }
+    ],
+    "fehlt": [
+     {
+      "n": "Lattwein",
+      "p": "MF",
+      "pid": "00403",
+      "f": "raus",
+      "war": "Bank"
+     },
+     {
+      "n": "Eisenbeiß",
+      "p": "TW",
+      "pid": "00388",
+      "f": "raus",
+      "war": "Bank"
      }
     ]
    },
