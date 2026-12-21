@@ -2,6 +2,37 @@
  "stand": "2026-12-21T17:51",
  "meldungen": [
   {
+   "id": "erstmals-neuner-wob-2112",
+   "pid": "",
+   "zeit": "2026-12-21T17:14",
+   "spielerin": "Neuner",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Neuner erstmals im Kader",
+   "text": [
+    "Neuner steht gegen Union Berlin zum ersten Mal in dieser Saison im Spieltagskader des VfL Wolfsburg.",
+    "Gegen Union Berlin sitzt sie zunächst auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306385",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "kader"
+   }
+  },
+  {
    "id": "moment-00009-20261202",
    "pid": "00009",
    "zeit": "2026-12-02T09:01",
