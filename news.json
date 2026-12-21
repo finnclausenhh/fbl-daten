@@ -230,7 +230,7 @@
    ],
    "headline": "Offizielle Aufstellung: Union Berlin gegen VfL Wolfsburg",
    "text": [
-    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Bauereisen, Heiseler, Janssens, Pawollek."
+    "Nicht mehr in der Startelf gegenüber dem letzten Ligaspiel: Bauereisen, Heiseler, Janssens, Pawollek. Die Bank folgt, sobald sie veröffentlicht ist."
    ],
    "kickbase": "",
    "quellen": [
@@ -307,64 +307,29 @@
       "f": "neu"
      }
     ],
-    "bank": [
+    "bank": [],
+    "fehlt": [],
+    "bank_offen": true,
+    "nicht_startelf": [
      {
-      "n": "Böhi",
-      "p": "TW",
-      "pid": "00357"
-     },
-     {
-      "n": "Janssens",
-      "p": "ABW",
-      "pid": "00363",
-      "f": "raus"
-     },
-     {
-      "n": "Steuerwald",
-      "p": "ABW",
-      "pid": "00368"
-     },
-     {
-      "n": "Weiß",
-      "p": "ABW",
-      "pid": "00371"
-     },
-     {
-      "n": "Pawollek",
-      "p": "MF",
-      "pid": "00378",
-      "f": "raus"
+      "n": "Bauereisen",
+      "p": "ST",
+      "pid": "00381"
      },
      {
       "n": "Heiseler",
       "p": "ST",
-      "pid": "00374",
-      "f": "raus"
+      "pid": "00374"
      },
      {
-      "n": "Eurlings",
-      "p": "ST",
-      "pid": "00384"
+      "n": "Janssens",
+      "p": "ABW",
+      "pid": "00363"
      },
      {
-      "n": "Bauereisen",
-      "p": "ST",
-      "pid": "00381",
-      "f": "raus"
-     },
-     {
-      "n": "Orschmann",
-      "p": "ST",
-      "pid": "00385"
-     }
-    ],
-    "fehlt": [
-     {
-      "n": "Seifert",
+      "n": "Pawollek",
       "p": "MF",
-      "pid": "00379",
-      "f": "raus",
-      "war": "Bank"
+      "pid": "00378"
      }
     ]
    },
