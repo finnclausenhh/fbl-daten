@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T21:05",
+ "stand": "2026-12-21T20:51",
  "meldungen": [
   {
    "id": "moment-00009-20261202",
@@ -917,8 +917,7 @@
    "nr": "",
    "pos": "MF",
    "tags": [
-    "AUFSTELLUNG",
-    "UPDATE"
+    "AUFSTELLUNG"
    ],
    "status": "fit",
    "headline": "Neuner erstmals im Kader, aber ohne Einsatz",

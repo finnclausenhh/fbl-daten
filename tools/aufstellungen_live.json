@@ -1,6 +1,37 @@
 {
  "meldungen": [
   {
+   "id": "erstmals-neuner-wob-2112",
+   "pid": "",
+   "zeit": "2026-12-21T17:14",
+   "spielerin": "Sarai Neuner",
+   "verein": "VfL Wolfsburg",
+   "nr": "",
+   "pos": "MF",
+   "tags": [
+    "AUFSTELLUNG"
+   ],
+   "status": "fit",
+   "headline": "Neuner erstmals im Kader, aber ohne Einsatz",
+   "text": [
+    "Sarai Neuner steht gegen Union Berlin zum ersten Mal in dieser Saison im Spieltagskader des VfL Wolfsburg.",
+    "Gegen Union Berlin saß sie die gesamte Spielzeit auf der Bank."
+   ],
+   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
+   "quellen": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/liveticker"
+    }
+   ],
+   "quelle_live": true,
+   "partie_id": "12306385",
+   "comeback": {
+    "art": "erstmals",
+    "stufe": "ohne"
+   }
+  },
+  {
    "id": "endstand-wob-2112",
    "zeit": "2026-12-21T19:52",
    "spielerin": "VfL Wolfsburg gegen Union Berlin",
@@ -27,38 +58,6 @@
    ],
    "quelle_live": true,
    "partie_id": "12306385"
-  },
-  {
-   "id": "erstmals-neuner-wob-2112",
-   "pid": "",
-   "zeit": "2026-12-21T17:14",
-   "spielerin": "Sarai Neuner",
-   "verein": "VfL Wolfsburg",
-   "nr": "",
-   "pos": "MF",
-   "tags": [
-    "AUFSTELLUNG",
-    "UPDATE"
-   ],
-   "status": "fit",
-   "headline": "Neuner erstmals im Kader, aber ohne Einsatz",
-   "text": [
-    "Sarai Neuner steht gegen Union Berlin zum ersten Mal in dieser Saison im Spieltagskader des VfL Wolfsburg.",
-    "Gegen Union Berlin saß sie die gesamte Spielzeit auf der Bank."
-   ],
-   "kickbase": "Neu im Spieltagskader. Für Kickbase vorerst nur eine Ergänzung.",
-   "quellen": [
-    {
-     "name": "Sportschau",
-     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306385/vfl-wolfsburg_1-fc-union-berlin/liveticker"
-    }
-   ],
-   "quelle_live": true,
-   "partie_id": "12306385",
-   "comeback": {
-    "art": "erstmals",
-    "stufe": "ohne"
-   }
   },
   {
    "id": "aufstellung-wob-2112",
