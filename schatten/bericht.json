@@ -1,15 +1,49 @@
 {
- "zeit": "2026-12-17T23:59",
- "nichts_neu": true,
- "kandidaten": 5,
- "verworfen": 5,
- "neue_meldungen": [],
- "ergaenzt": [
-  "buehl-cl-1612"
+ "zeit": "2026-12-21T17:20",
+ "nichts_neu": false,
+ "kandidaten": 12,
+ "verworfen": 9,
+ "neue_meldungen": [
+  {
+   "id": "muehlhaus-2012",
+   "zeit": "2026-12-20T15:43",
+   "spielerin": "Larissa Mühlhaus",
+   "verein": "Eintracht Frankfurt",
+   "tags": [
+    "VERLETZUNG"
+   ],
+   "headline": "Mühlhaus: Bänderverletzung, aber bald zurück"
+  },
+  {
+   "id": "winkler-2012",
+   "zeit": "2026-12-20T15:43",
+   "spielerin": "Sophia Winkler",
+   "verein": "Eintracht Frankfurt",
+   "tags": [
+    "TOP"
+   ],
+   "headline": "Winkler steht erstmals in der Liga im Frankfurter Tor"
+  },
+  {
+   "id": "ulbrich-2112",
+   "zeit": "2026-12-21",
+   "spielerin": "Michelle Ulbrich",
+   "verein": "Werder Bremen",
+   "tags": [
+    "TOP",
+    "SPERRE"
+   ],
+   "headline": "Ulbrich fehlt Werder wegen fünfter Gelber"
+  }
  ],
+ "ergaenzt": [],
  "spielplan_geaendert": true,
- "spielerinnen_geaendert": false,
+ "spielerinnen_geaendert": true,
  "anlaesse": [],
- "fehler": [],
+ "fehler": [
+  "DFB-Sperrenliste führt Michelle Ulbrich unter 1. FC Nürnberg, Kader und Spielplan unter Werder Bremen; Meldung bei Werder mit Hinweis im Text.",
+  "Nacionale-Artikel zu Bühl/Barcelona nicht lesbar (leerer Abruf), verworfen.",
+  "Live-Meldungen aus GitHub eingefügt (14): aufstellung-tsg-2012, aufstellung-rbl-2012, erstmals-kukuk-rbl-2012, fehlt-hahn-tsg-2012, aufstellung-fcb-2012, aufstellung-hsv-2012, fehlt-kett-fcb-2012, fehlt-morich-hsv-2012, endstand-rbl-2012, aufstellung-b04-2012, aufstellung-m05-2012, endstand-hsv-2012, endstand-m05-2012, aufstellung-folgt-ma12306385"
+ ],
  "nachricht": ""
 }

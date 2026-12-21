@@ -3,13 +3,6 @@
  "anpassungen": [
   {
    "verein": "FC Bayern",
-   "spielerin": "Giulia Gwinn",
-   "stufe": "erwartet",
-   "grund": "nach dem Comeback in der CL gegen PSG (10.11.) und in Wolfsburg (14.11.) in der Startelf, Stammplatz rechts hinten zurück (Finn, 17.11.)",
-   "bis": "2026-12-20"
-  },
-  {
-   "verein": "FC Bayern",
    "spielerin": "Jovana Damnjanović",
    "delta": -1,
    "grund": "stand am 11.12. gegen 1. FC Nürnberg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
@@ -49,6 +42,55 @@
    "delta": -1,
    "grund": "stand am 12.12. gegen TSG Hoffenheim nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
    "bis": "2026-12-22"
+  },
+  {
+   "verein": "Eintracht Frankfurt",
+   "spielerin": "Paulina Krumbiegel",
+   "delta": -1,
+   "grund": "stand am 18.12. gegen SC Freiburg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
+   "bis": "2026-12-28"
+  },
+  {
+   "verein": "SC Freiburg",
+   "spielerin": "Alina Axtmann",
+   "delta": -1,
+   "grund": "stand am 18.12. gegen Eintracht Frankfurt nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
+   "bis": "2026-12-28"
+  },
+  {
+   "verein": "Werder Bremen",
+   "spielerin": "Sarah Gutmann",
+   "delta": -1,
+   "grund": "stand am 19.12. gegen 1. FC Nürnberg nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
+   "bis": "2026-12-29"
+  },
+  {
+   "verein": "TSG Hoffenheim",
+   "spielerin": "Chiara Hahn",
+   "delta": -1,
+   "grund": "stand am 20.12. gegen RB Leipzig nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
+   "bis": "2026-12-30"
+  },
+  {
+   "verein": "Hamburger SV",
+   "spielerin": "Carla Morich",
+   "delta": -1,
+   "grund": "stand am 20.12. gegen FC Bayern nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
+   "bis": "2026-12-30"
+  },
+  {
+   "verein": "FC Bayern",
+   "spielerin": "Franziska Kett",
+   "delta": -1,
+   "grund": "stand am 20.12. gegen Hamburger SV nicht im Spieltagskader, obwohl im letzten Ligaspiel in der Startelf; Grund nicht bekannt",
+   "bis": "2026-12-30"
+  },
+  {
+   "verein": "FC Bayern",
+   "spielerin": "Pernille Harder",
+   "delta": -1,
+   "grund": "stand am 20.12. gegen Hamburger SV nicht im Spieltagskader, obwohl im letzten Ligaspiel auf der Bank; Grund nicht bekannt",
+   "bis": "2026-12-30"
   }
  ]
 }

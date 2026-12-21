@@ -1,11 +1,8 @@
 {
  "sperren": [
-  "cf47e5abfc03"
+  "2f9ce72a73c7"
  ],
  "aufstellungen": [
-  "ma12306250/hamburger-sv_1-fc-union-berlin-ende",
-  "ma12306250/hamburger-sv_1-fc-union-berlin-start",
-  "ma12306253/tsg-hoffenheim_1-fsv-mainz-05-ende",
   "ma12306253/tsg-hoffenheim_1-fsv-mainz-05-start",
   "ma12306256/vfb-stuttgart_eintracht-frankfurt-ende",
   "ma12306256/vfb-stuttgart_eintracht-frankfurt-start",
@@ -58,6 +55,9 @@
   "ma12306337/bayern-muenchen_tsg-hoffenheim-ende",
   "ma12306337/bayern-muenchen_tsg-hoffenheim-start",
   "ma12306355/bayer-leverkusen_1-fc-koeln-ende",
+  "ma12306364/1-fsv-mainz-05_bayer-leverkusen-ende",
+  "ma12306373/hamburger-sv_bayern-muenchen-ende",
+  "ma12306379/rb-leipzig_tsg-hoffenheim-ende",
   "ma12537033/bayern-muenchen_fc-barcelona-ende",
   "ma12537093/austria-wien_bayern-muenchen-ende",
   "ma12537093/austria-wien_bayern-muenchen-start",
@@ -65,23 +65,6 @@
   "ma12537195/paris-saint-germain_bayern-muenchen-start"
  ],
  "gesehen": {
-  "c372a2adde49": "2026-12-15",
-  "8d2ba4db1bc0": "2026-12-15",
-  "2b8a7e2e4dcc": "2026-12-15",
-  "9b379b878296": "2026-12-15",
-  "a0eadb746310": "2026-12-15",
-  "c0f71415d60b": "2026-12-15",
-  "40469ee9622a": "2026-12-15",
-  "246f6fcc14d2": "2026-12-15",
-  "cafd87678185": "2026-12-15",
-  "4b9c962337bf": "2026-12-15",
-  "663bdc2b0fb1": "2026-12-15",
-  "9f181935b5c8": "2026-12-15",
-  "6f5b61a72a66": "2026-12-15",
-  "4f20dcf85c09": "2026-12-15",
-  "a4fab982dbd7": "2026-12-15",
-  "c1c4caf3d9f7": "2026-12-15",
-  "4f8784b95ffe": "2026-12-15",
   "b073e6049f53": "2026-12-16",
   "9543d857b3eb": "2026-12-16",
   "c2488363b482": "2026-12-16",
@@ -281,34 +264,49 @@
   "c4bd44e1c4c3": "2026-12-17",
   "0da984991b1b": "2026-12-17",
   "67827431f80f": "2026-12-17",
-  "4be25a8a7159": "2026-12-17"
+  "4be25a8a7159": "2026-12-17",
+  "f38d0fce84cd": "2026-12-21",
+  "fdbebc0f7f48": "2026-12-21",
+  "5ba679e5e77c": "2026-12-21",
+  "3039c4e0f284": "2026-12-21",
+  "80bd2027180d": "2026-12-21",
+  "0b9768cb5e0f": "2026-12-21",
+  "4b3db591e5b7": "2026-12-21",
+  "bc35d77aa6e7": "2026-12-21",
+  "3c9dbe00b6d5": "2026-12-21",
+  "100c7cbbb613": "2026-12-21",
+  "1a9712a2373f": "2026-12-21",
+  "a3e4bdc715d9": "2026-12-21",
+  "583771d34cda": "2026-12-21",
+  "81a86dc16202": "2026-12-21",
+  "6ac6cec1add1": "2026-12-21"
  },
- "letzter_lauf": "2026-12-17T23:58",
+ "letzter_lauf": "2026-12-21T16:59",
  "letzter_kader": {
   "bayern-muenchen": {
    "start": [
     "Mahmutovic",
     "Mattner-Trembleau",
-    "Ballisager",
-    "Viggósdóttir",
-    "Kett",
-    "Alara",
+    "Gilles",
+    "Eriksson",
+    "Naschenweng",
     "Amani",
+    "Alara",
     "Proost",
-    "Imade",
-    "Bühl",
-    "Damnjanović"
+    "Tanikawa",
+    "Potsi",
+    "Imade"
    ],
    "bank": [
-    "van Eijk",
-    "Gwinn",
-    "Naschenweng",
+    "Ballisager",
     "Oberdorf",
+    "Damnjanović",
+    "Bühl",
+    "Gwinn",
+    "Klink",
+    "Viggósdóttir",
     "Dallmann",
-    "Dunst",
-    "Zadrazil",
-    "Tanikawa",
-    "Harder"
+    "Zadrazil"
    ]
   },
   "vfb-stuttgart": {
@@ -338,28 +336,28 @@
   },
   "1-fsv-mainz-05": {
    "start": [
-    "Schön",
-    "Berg",
-    "Georgieva",
-    "Jackson",
-    "Flach",
-    "Martin",
-    "Imai",
+    "Matsumoto",
     "Bathmann",
+    "Georgieva",
+    "Berg",
+    "Pageler",
+    "Jackson",
+    "Martin",
     "Anstatt",
-    "Kats",
-    "Strickler"
+    "Strickler",
+    "Fetaj",
+    "Kats"
    ],
    "bank": [
-    "Kurishima",
-    "Pawlowski",
-    "Hashitani",
-    "Junold",
     "Bouziane",
-    "Takizawa",
-    "Fetaj",
+    "Bukowski",
     "Stöhr",
-    "Pageler"
+    "Hashitani",
+    "Schön",
+    "Donner",
+    "Junold",
+    "Takizawa",
+    "Kurishima"
    ]
   },
   "vfl-wolfsburg": {
@@ -392,26 +390,26 @@
    "start": [
     "Borggräfe",
     "Merino",
-    "Turányi",
     "Wenger",
-    "Simon",
+    "Brandau",
+    "Ostermeier",
     "Zdebel",
     "Müller",
     "Bender",
     "Mädl",
-    "Kehrer",
+    "Tomasiak",
     "Sternad"
    ],
    "bank": [
-    "Tomasiak",
-    "Fudalla",
-    "Ostermeier",
     "Loonen",
-    "Voll",
-    "Wallrabenstein",
-    "Brandau",
+    "Turányi",
+    "Kehrer",
+    "Remien",
+    "Simon",
+    "Kowalski",
     "Platner",
-    "Misini"
+    "Misini",
+    "Fudalla"
    ]
   },
   "eintracht-frankfurt": {
@@ -469,24 +467,24 @@
   "rb-leipzig": {
    "start": [
     "Herzog",
-    "Hulst",
+    "Veefkind",
     "Norheim",
     "Mertens",
     "Tuin",
     "Dudek",
     "Pusztai",
-    "van Dijk",
-    "Simonsson",
+    "Kleemann",
     "Schimmer",
+    "van Dijk",
     "Boboy"
    ],
    "bank": [
-    "Kleemann",
+    "Mathys",
+    "Pfister",
+    "Simonsson",
+    "Kogel",
     "Waldbillig",
-    "Marti",
-    "Veefkind",
-    "Kramer",
-    "Pfister"
+    "Kramer"
    ]
   },
   "1-fc-koeln": {
@@ -517,28 +515,27 @@
   },
   "hamburger-sv": {
    "start": [
-    "Szemik",
+    "Sieger",
     "Doucouré",
-    "Stoldt",
+    "Mirzaliyeva",
     "Böhler",
-    "Matysik",
-    "Machtens",
+    "Obispo",
     "Peneau",
-    "Linberg",
+    "Stoldt",
+    "Machtens",
     "Bartz",
-    "Morich",
-    "Karczewska"
+    "Karczewska",
+    "Brunnthaler"
    ],
    "bank": [
-    "Eggert",
+    "Wrede",
     "Martens",
-    "Mirzaliyeva",
-    "Schwalm",
-    "Brunnthaler",
-    "Sieger",
     "Räcke",
-    "Obispo",
-    "Wrede"
+    "Wrede",
+    "Krüger",
+    "Engel",
+    "Dönges",
+    "Eggert"
    ]
   },
   "1-fc-union-berlin": {
@@ -625,18 +622,19 @@
     "Kaut",
     "Diehm",
     "Steiner",
-    "Ampoorter",
-    "Fenger",
-    "Fölmli",
-    "Hahn"
+    "Grimm",
+    "Bitzer",
+    "Natter",
+    "Ampoorter"
    ],
    "bank": [
-    "Lichtfus",
-    "Douma",
+    "Thomann",
     "Kemper",
     "Harsch",
     "Vöhringer",
-    "Grimm"
+    "Kukuk",
+    "Douma",
+    "Fölmli"
    ]
   }
  }
